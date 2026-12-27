@@ -53,6 +53,23 @@
   ]
  },
  {
+  "id": "1101-4",
+  "month": 11,
+  "day": 1,
+  "states": [
+   "CH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Amit Shah opens or starts projects worth ₹258 crore in Chandigarh",
+  "hi": "अमित शाह ने चंडीगढ़ में ₹258 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
+  "url": "https://newsonair.gov.in/amit-shah-inaugurates-lays-foundation-stones-for-several-development-projects-worth-rs-258-crore-in-chandigarh/",
+  "added": "2026-12-28",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
   "id": "1102-1",
   "month": 11,
   "day": 2,
@@ -893,7 +910,7 @@
   ]
  },
  {
-  "id": "1120-1",
+  "id": "1120-2",
   "month": 11,
   "day": 20,
   "states": [
@@ -903,8 +920,31 @@
   "major": true,
   "title": "The 57th International Film Festival of India opens in Goa",
   "hi": "गोवा में भारत का 57वां अंतरराष्ट्रीय फिल्म महोत्सव शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-27"
+  "url": "https://newsonair.gov.in/57th-iffi-opens-in-goa-to-celebrate-diverse-cinema-and-storytelling-traditions-from-across-the-world/",
+  "added": "2026-12-27",
+  "detail": "The Polish film Fatherland, directed by Paweł Pawlikowski, opened it. The festival ran to 28 November.",
+  "detailHi": "पावेल पावलिकोव्स्की की पोलिश फिल्म फादरलैंड से शुरुआत हुई। समारोह 28 नवंबर तक चला।",
+  "detailUrl": "https://newsonair.gov.in/57th-iffi-opens-with-house-full-film-fatherland/"
+ },
+ {
+  "id": "1120-1",
+  "month": 11,
+  "day": 20,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Four cubs born in the wild at Kuno take India to 62 cheetahs",
+  "hi": "कूनो के जंगल में चार शावकों के जन्म से देश में चीते 62 हुए",
+  "url": "https://newsonair.gov.in/botswana-born-female-cheetah-gives-birth-to-four-cubs-in-india/",
+  "added": "2026-12-27",
+  "detail": "The mother was brought from Botswana in February and set free in the wild over four months before.",
+  "detailHi": "मां को फरवरी में बोत्सवाना से लाया गया था और चार महीने से ज़्यादा पहले जंगल में छोड़ा गया था।",
+  "detailUrl": "https://theprint.in/environment/botswana-born-cheetah-gives-birth-to-four-cubs-in-kuno/3104010/",
+  "districts": [
+   "MP:Sheopur"
+  ]
  },
  {
   "id": "1121-1",
@@ -1104,8 +1144,11 @@
   "major": true,
   "title": "A ₹2,014 crore airport at Doloo in Cachar is approved",
   "hi": "कछार के डोलू में ₹2,014 करोड़ का हवाई अड्डा मंज़ूर",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://ddindia.co.in/2026/11/cabinet-approves-rs-2014-crore-greenfield-airport-at-doloo-to-boost-air-connectivity-in-south-assam/",
   "added": "2026-12-27",
+  "detail": "It is planned for more than 10 lakh passengers a year, to ease the load on the present Silchar airport.",
+  "detailHi": "यहां साल में 10 लाख से ज़्यादा यात्रियों की योजना है, ताकि मौजूदा सिलचर हवाई अड्डे का बोझ घटे।",
+  "detailUrl": "https://constrofacilitator.com/?p=140637",
   "districts": [
    "AS:Cachar"
   ]
@@ -1138,28 +1181,25 @@
   "major": false,
   "title": "Kamarajar Port in Thiruvallur gets a ₹4,288 crore container terminal",
   "hi": "तिरुवल्लूर के कामराजर बंदरगाह को ₹4,288 करोड़ का कंटेनर टर्मिनल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/cabinet-approves-%E2%82%B911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
   "added": "2026-12-27",
   "districts": [
    "TN:Thiruvallur"
   ]
  },
  {
-  "id": "1126-1",
+  "id": "1125-4",
   "month": 11,
-  "day": 26,
+  "day": 25,
   "states": [
-   "MP"
+   "IN"
   ],
-  "sector": "N",
+  "sector": "E",
   "major": false,
-  "title": "Nine cubs born at Kuno take India to 62 cheetahs",
-  "hi": "कूनो में नौ शावकों के जन्म से देश में चीते 62 हुए",
-  "url": "https://businessnewsweek.in/news/indias-cheetah-population-reaches-62-after-birth-of-nine-cubs-at-kuno-national-park/",
-  "added": "2026-12-27",
-  "districts": [
-   "MP:Sheopur"
-  ]
+  "title": "Cabinet approves ₹11,000 crore to make construction machines in India",
+  "hi": "कैबिनेट ने देश में निर्माण मशीनें बनाने के लिए ₹11,000 करोड़ मंज़ूर किए",
+  "url": "https://newsonair.gov.in/cabinet-approves-%E2%82%B911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
+  "added": "2026-12-28"
  },
  {
   "id": "1127-1",

@@ -217,6 +217,22 @@
   ]
  },
  {
+  "id": "0407-3",
+  "month": 4,
+  "day": 7,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Palak Gulia and Mukesh Nelavalli win mixed air pistol gold at the World Cup in Granada",
+  "hi": "पलक गुलिया और मुकेश नेलावल्ली ने ग्रेनाडा विश्व कप में मिश्रित एयर पिस्टल स्वर्ण जीता",
+  "url": "https://www.newsonair.gov.in/issf-world-cup-indian-shooters-palak-mukesh-win-gold-medal-in-10-metre-air-pistol-mixed-team-event",
+  "added": "2026-12-28",
+  "detail": "They set a junior world record.",
+  "detailHi": "उन्होंने जूनियर विश्व रिकॉर्ड बनाया।"
+ },
+ {
   "id": "0408-1",
   "month": 4,
   "day": 8,
@@ -232,6 +248,22 @@
   "districts": [
    "OD:Rayagada"
   ]
+ },
+ {
+  "id": "0408-2",
+  "month": 4,
+  "day": 8,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet sets a ₹41,534 crore fertiliser subsidy for the summer crop",
+  "hi": "कैबिनेट ने खरीफ के लिए ₹41,534 करोड़ की खाद सब्सिडी तय की",
+  "url": "https://www.etvbharat.com/en/bharat/union-cabinet-approves-rs-41534-crore-nutrient-based-subsidy-for-kharif-season-2026-enn26040805105",
+  "added": "2026-12-28",
+  "detail": "That is about ₹4,317 crore more than the year before.",
+  "detailHi": "यह पिछले साल से करीब ₹4,317 करोड़ ज़्यादा है।"
  },
  {
   "id": "0409-1",
@@ -328,6 +360,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0410-3",
+  "month": 4,
+  "day": 10,
+  "states": [
+   "JH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on two road projects worth about ₹303 crore in Jharkhand",
+  "hi": "झारखंड में करीब ₹303 करोड़ की दो सड़क परियोजनाओं का शिलान्यास",
+  "url": "https://newsonair.gov.in/union-minister-sanjay-seth-launches-road-projects-to-boost-connectivity-in-jharkhand/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0411-2",
   "month": 4,
   "day": 11,
@@ -359,6 +405,25 @@
   "added": "2026-12-27",
   "districts": [
    "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0411-3",
+  "month": 4,
+  "day": 11,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "An Indian-born cheetah gives birth in the wild at Kuno, the first such birth of Project Cheetah",
+  "hi": "कूनो में भारत में जन्मी मादा चीता ने जंगल में शावकों को जन्म दिया, प्रोजेक्ट चीता में पहली बार",
+  "url": "https://scroll.in/latest/1092044/cheetah-cubs-born-in-wild-for-first-time-since-launch-of-translocation-project",
+  "added": "2026-12-28",
+  "detail": "There were four cubs. All of them were found dead a month later.",
+  "detailHi": "चार शावक थे। एक महीने बाद चारों मृत मिले।",
+  "districts": [
+   "MP:Sheopur"
   ]
  },
  {
@@ -395,6 +460,25 @@
   "added": "2026-12-27",
   "districts": [
    "MH:Thane"
+  ]
+ },
+ {
+  "id": "0413-2",
+  "month": 4,
+  "day": 13,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth over ₹308 crore are opened or started in Sukma",
+  "hi": "सुकमा में ₹308 करोड़ से ज़्यादा की परियोजनाओं का लोकार्पण और शिलान्यास",
+  "url": "https://theprint.in/india/chhattisgarh-cm-dedicates-and-lays-foundation-stone-for-projects-of-more-than-rs-308-cr-in-sukma/2904131",
+  "added": "2026-12-28",
+  "detail": "Of these, 69 were finished works and 159 were new ones.",
+  "detailHi": "इनमें 69 पूरे हो चुके काम और 159 नए थे।",
+  "districts": [
+   "CG:Sukma"
   ]
  },
  {
@@ -588,6 +672,37 @@
   "added": "2026-12-28",
   "detail": "The government guarantees ₹12,980 crore.",
   "detailHi": "सरकार की गारंटी ₹12,980 करोड़ की है।"
+ },
+ {
+  "id": "0418-4",
+  "month": 4,
+  "day": 18,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet extends the village roads scheme to March 2028 with ₹83,977 crore",
+  "hi": "कैबिनेट ने ग्राम सड़क योजना मार्च 2028 तक बढ़ाई, राशि ₹83,977 करोड़",
+  "url": "https://www.lokmattimes.com/business/cabinet-okays-continuation-of-pmgsy-iii-till-march-2028-with-revised-rs-83977-crore-outlay-1/amp/",
+  "added": "2026-12-28",
+  "detail": "This is the third phase of the scheme. Its first budget was ₹80,250 crore.",
+  "detailHi": "यह योजना का तीसरा चरण है। पहले इसकी राशि ₹80,250 करोड़ थी।"
+ },
+ {
+  "id": "0418-5",
+  "month": 4,
+  "day": 18,
+  "states": [
+   "UP",
+   "AP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet approves two rail projects worth ₹24,815 crore in Uttar Pradesh and Andhra Pradesh",
+  "hi": "कैबिनेट ने उत्तर प्रदेश और आंध्र प्रदेश में ₹24,815 करोड़ की दो रेल परियोजनाएं मंज़ूर कीं",
+  "url": "https://www.narendramodi.in/amp/category/news/cabinet-committee-on-economic-affairs",
+  "added": "2026-12-28"
  },
  {
   "id": "0419-1",

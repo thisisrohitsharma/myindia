@@ -186,7 +186,7 @@
   "major": true,
   "title": "Four cubs born at Kuno on Cheetah Day take the count to 66, 47 of them born in India",
   "hi": "चीता दिवस पर कूनो में चार शावक जन्मे; कुल 66 चीते, इनमें 47 भारत में जन्मे",
-  "url": "https://www.cavalier.in/cds-ota-current-affairs/2026-12-04/project-cheetah-four-years-66-cheetahs-2026",
+  "url": "https://newsonair.gov.in/four-cheetah-cubs-born-at-kuno-national-park-on-international-cheetah-day/",
   "added": "2026-12-27",
   "detail": "The mother came from Botswana earlier in the year.",
   "detailHi": "मां इसी साल बोत्सवाना से आई थी।",
@@ -894,6 +894,23 @@
   ]
  },
  {
+  "id": "1218-4",
+  "month": 12,
+  "day": 18,
+  "states": [
+   "CH"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chandigarh wins a silver state award for mapping its city land",
+  "hi": "शहरी ज़मीन के नक्शे के काम के लिए चंडीगढ़ को राज्य श्रेणी का रजत पुरस्कार",
+  "url": "https://newsonair.gov.in/chandigarh-administration-receives-naksha-achiever-award-at-national-symposium/",
+  "added": "2026-12-28",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
   "id": "1219-1",
   "month": 12,
   "day": 19,
@@ -938,10 +955,11 @@
   "major": false,
   "title": "India hands the BRICS chair to China at a meeting in Jaipur",
   "hi": "जयपुर की बैठक में भारत ने ब्रिक्स की अध्यक्षता चीन को सौंपी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.manoramayearbook.in/current-affairs/india/2026/12/21/india-hands-over-brics-chairship-to-china.html",
   "added": "2026-12-27",
   "detail": "China will host the 19th BRICS summit in 2027.",
   "detailHi": "चीन 2027 में 19वां ब्रिक्स शिखर सम्मेलन करेगा।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "districts": [
    "RJ:Jaipur"
   ]

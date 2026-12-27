@@ -162,3 +162,6 @@ Sabarmati|GJ|Ahmedabad
 Mundra|GJ|Kutch
 Kanyakumari|TN|Kanyakumari
 Pune|MH|Pune
+Netanar|CG|Bastar
+Sukma|CG|Sukma
+Tura|ML|West Garo Hills

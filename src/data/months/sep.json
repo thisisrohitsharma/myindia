@@ -324,6 +324,22 @@
   ]
  },
  {
+  "id": "0907-4",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "ML"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Vice President C. P. Radhakrishnan starts five big projects in Meghalaya",
+  "hi": "उपराष्ट्रपति सी. पी. राधाकृष्णन ने मेघालय में पांच बड़ी परियोजनाओं का शिलान्यास किया",
+  "url": "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_DIPR_170.pdf",
+  "added": "2026-12-28",
+  "detail": "One is an ₹850.58 crore water supply for New Shillong and 32 nearby villages.",
+  "detailHi": "इनमें न्यू शिलांग और पास की 32 बस्तियों के लिए ₹850.58 करोड़ की जल योजना है।"
+ },
+ {
   "id": "0908-1",
   "month": 9,
   "day": 8,
@@ -445,6 +461,20 @@
   "added": "2026-12-28",
   "detail": "The policy runs to 2031 and looks beyond Bengaluru.",
   "detailHi": "नीति 2031 तक है और बेंगलुरु के बाहर विस्तार चाहती है।"
+ },
+ {
+  "id": "0909-5",
+  "month": 9,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet approves eight rail projects in nine states worth over ₹20,800 crore",
+  "hi": "कैबिनेट ने नौ राज्यों में ₹20,800 करोड़ से ज़्यादा की आठ रेल परियोजनाएं मंज़ूर कीं",
+  "url": "https://newsonair.gov.in/union-cabinet-approves-seven-high-density-railway-corridors-for-four-laning/",
+  "added": "2026-12-28"
  },
  {
   "id": "0910-1",
@@ -824,6 +854,25 @@
   "added": "2026-12-28",
   "detail": "It aims for 1 GW of capacity by 2031, with about ₹1,300 crore of incentives.",
   "detailHi": "लक्ष्य 2031 तक 1 GW क्षमता है, करीब ₹1,300 करोड़ की प्रोत्साहन राशि के साथ।"
+ },
+ {
+  "id": "0918-5",
+  "month": 9,
+  "day": 18,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Four more cubs at Kuno take India to 56 cheetahs",
+  "hi": "कूनो में चार और शावकों से देश में चीते 56 हुए",
+  "url": "https://newsonair.gov.in/indian-born-cheetah-gives-birth-to-four-cubs-at-kuno-national-park/",
+  "added": "2026-12-28",
+  "detail": "The mother was born in India. Project Cheetah had completed four years a day earlier.",
+  "detailHi": "मां का जन्म भारत में हुआ था। एक दिन पहले प्रोजेक्ट चीता के चार साल पूरे हुए थे।",
+  "districts": [
+   "MP:Sheopur"
+  ]
  },
  {
   "id": "0919-1",

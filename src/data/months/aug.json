@@ -714,10 +714,11 @@
   "major": false,
   "title": "A ₹3,590.73 crore stretch of NH-22 is approved in Bihar",
   "hi": "बिहार में NH-22 के ₹3,590.73 करोड़ के हिस्से को मंज़ूरी",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://newsonair.gov.in/cabinet-approves-rs-13041-crore-rail-road-projects/",
   "added": "2026-12-28",
   "detail": "It covers 82.6 km from Muzaffarpur through Sitamarhi to Sonbarsa.",
-  "detailHi": "यह मुज़फ्फरपुर से सीतामढ़ी होकर सोनबरसा तक 82.6 किमी है।"
+  "detailHi": "यह मुज़फ्फरपुर से सीतामढ़ी होकर सोनबरसा तक 82.6 किमी है।",
+  "detailUrl": "https://www.examveda.com/current-affair-of-august-2026/"
  },
  {
   "id": "0820-2",
@@ -882,6 +883,25 @@
   "added": "2026-12-27",
   "detail": "The limits had been in place since 13 May 2022.",
   "detailHi": "यह रोक 13 मई 2022 से थी।"
+ },
+ {
+  "id": "0824-4",
+  "month": 8,
+  "day": 24,
+  "states": [
+   "PY"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ₹4,800 crore plan to expand Puducherry airport is announced",
+  "hi": "पुदुचेरी हवाई अड्डे के विस्तार की ₹4,800 करोड़ की योजना की घोषणा",
+  "url": "https://news.webindia123.com/news/articles/India/20260825/4490493.html",
+  "added": "2026-12-28",
+  "detail": "The Lieutenant Governor said it in the new assembly's first session.",
+  "detailHi": "उपराज्यपाल ने नई विधानसभा के पहले सत्र में यह बताया।",
+  "districts": [
+   "PY:Puducherry"
+  ]
  },
  {
   "id": "0825-1",

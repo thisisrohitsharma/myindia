@@ -120,6 +120,23 @@
   "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026"
  },
  {
+  "id": "0203-4",
+  "month": 2,
+  "day": 3,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "DRDO flight-tests a solid fuel ducted ramjet from Chandipur",
+  "hi": "DRDO ने चांदीपुर से सॉलिड फ्यूल डक्टेड रैमजेट का परीक्षण किया",
+  "url": "https://www.newsonair.gov.in/india-conducts-successful-demonstration-of-solid-fuel-ducted-ramjet-technology",
+  "added": "2026-12-28",
+  "detail": "The engine is meant for long-range air-to-air missiles.",
+  "detailHi": "यह इंजन लंबी दूरी की हवा से हवा में मार करने वाली मिसाइलों के लिए है।",
+  "detailUrl": "https://newsable.asianetnews.com/india/drdo-successfully-tests-sfdr-tech-for-longrange-airtoair-missiles-articleshow-3nbwytw"
+ },
+ {
   "id": "0204-1",
   "month": 2,
   "day": 4,
@@ -198,20 +215,6 @@
   "added": "2026-12-28"
  },
  {
-  "id": "0205-4",
-  "month": 2,
-  "day": 5,
-  "states": [
-   "OD"
-  ],
-  "sector": "D",
-  "major": false,
-  "title": "DRDO flight-tests a solid fuel ducted ramjet from Chandipur",
-  "hi": "DRDO ने चांदीपुर से सॉलिड फ्यूल डक्टेड रैमजेट का परीक्षण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28"
- },
- {
   "id": "0206-1",
   "month": 2,
   "day": 6,
@@ -273,6 +276,25 @@
   "added": "2026-12-27",
   "detail": "UPI was linked with Malaysia's DuitNow QR codes on 20 February.",
   "detailHi": "20 फरवरी को UPI मलेशिया के DuitNow QR से जुड़ा।"
+ },
+ {
+  "id": "0208-2",
+  "month": 2,
+  "day": 8,
+  "states": [
+   "DL"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Arjun Babuta and Elavenil Valarivan win Asian mixed air rifle gold with a world record",
+  "hi": "अर्जुन बबूता और एलावेनिल वालारिवन ने विश्व रिकॉर्ड के साथ एशियाई मिश्रित एयर राइफल स्वर्ण जीता",
+  "url": "https://www.newsonair.gov.in/indias-arjun-babuta-and-elavenil-valarivan-win-gold-with-world-record-at-asian-rifle-pistol-championship-202",
+  "added": "2026-12-28",
+  "detail": "The championship was held in New Delhi.",
+  "detailHi": "प्रतियोगिता नई दिल्ली में हुई।",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0209-1",
@@ -343,6 +365,23 @@
   ]
  },
  {
+  "id": "0211-2",
+  "month": 2,
+  "day": 11,
+  "states": [
+   "ML"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Nokrek Skate Park opens at Tura Government College",
+  "hi": "तुरा सरकारी कॉलेज में नोकरेक स्केट पार्क खुला",
+  "url": "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_Tura_Govt_College.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "ML:West Garo Hills"
+  ]
+ },
+ {
   "id": "0212-1",
   "month": 2,
   "day": 12,
@@ -376,6 +415,25 @@
   "added": "2026-12-28",
   "detail": "It is part of the National Quantum Mission, which has about ₹6,000 crore for 43 institutions.",
   "detailHi": "यह राष्ट्रीय क्वांटम मिशन का हिस्सा है, जिसमें 43 संस्थानों के लिए करीब ₹6,000 करोड़ हैं।"
+ },
+ {
+  "id": "0212-3",
+  "month": 2,
+  "day": 12,
+  "states": [
+   "DL"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Aishwary Pratap Singh Tomar wins Asian 50 m rifle gold with a world record",
+  "hi": "ऐश्वर्य प्रताप सिंह तोमर ने विश्व रिकॉर्ड के साथ एशियाई 50 मीटर राइफल स्वर्ण जीता",
+  "url": "https://www.newsonair.gov.in/indian-shooters-add-two-gold-medals-gold-tally-touches-39-at-asian-championship/",
+  "added": "2026-12-28",
+  "detail": "Indians took all three medals in the event.",
+  "detailHi": "इस स्पर्धा के तीनों पदक भारत को मिले।",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0213-1",
@@ -443,6 +501,28 @@
   "hi": "भारत की अध्यक्षता में ब्रिक्स शेरपाओं की पहली बैठक नई दिल्ली में",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0214-3",
+  "month": 2,
+  "day": 14,
+  "states": [
+   "DL",
+   "HR",
+   "MH",
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet approves three rail projects worth ₹18,509 crore",
+  "hi": "कैबिनेट ने ₹18,509 करोड़ की तीन रेल परियोजनाओं को मंज़ूरी दी",
+  "url": "https://newsable.asianetnews.com/amp/business/cabinet-approves-3-railway-multitracking-projects-worth-rs-18509-cr-articleshow-2hx8h54",
+  "added": "2026-12-28",
+  "detail": "They add 389 km of track.",
+  "detailHi": "इनसे 389 किमी पटरी जुड़ेगी।",
   "districts": [
    "DL:Delhi"
   ]
@@ -561,6 +641,26 @@
   "added": "2026-12-28",
   "detail": "It was his fourth visit to India.",
   "detailHi": "यह उनकी चौथी भारत यात्रा थी।"
+ },
+ {
+  "id": "0217-4",
+  "month": 2,
+  "day": 17,
+  "states": [
+   "MZ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "The Lengtekai bridge opens, linking Aizawl with its airport and Mamit district",
+  "hi": "आइज़ोल को हवाई अड्डे और मामित ज़िले से जोड़ने वाला लेंगटेकाई पुल खुला",
+  "url": "https://www.devdiscourse.com/article/business/3808543-bridge-to-progress-inauguration-of-the-faith-bridge-in-mizoram",
+  "added": "2026-12-28",
+  "detail": "The bridge over the Tlawng river cost ₹43.83 crore.",
+  "detailHi": "त्लाव्ंग नदी पर बने इस पुल पर ₹43.83 करोड़ खर्च हुए।",
+  "districts": [
+   "MZ:Aizawl",
+   "MZ:Mamit"
+  ]
  },
  {
   "id": "0218-1",
@@ -941,6 +1041,20 @@
   ]
  },
  {
+  "id": "0227-2",
+  "month": 2,
+  "day": 27,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "DRDO carries out three flight trials of a very short-range air defence missile at Chandipur",
+  "hi": "DRDO ने चांदीपुर में बहुत कम दूरी की वायु रक्षा मिसाइल के तीन परीक्षण किए",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2233776",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0228-1",
   "month": 2,
   "day": 28,
@@ -979,7 +1093,7 @@
   ]
  },
  {
-  "id": "0228-4",
+  "id": "0228-5",
   "month": 2,
   "day": 28,
   "states": [
@@ -997,6 +1111,20 @@
  },
  {
   "id": "0228-3",
+  "month": 2,
+  "day": 28,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Nine cheetahs arrive from Botswana to widen the gene pool of Project Cheetah",
+  "hi": "प्रोजेक्ट चीता के लिए बोत्सवाना से नौ चीते आए",
+  "url": "https://bigcatrescue.org/conservation-news/the-second-generation-rises",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0228-4",
   "month": 2,
   "day": 28,
   "states": [
@@ -1028,19 +1156,5 @@
   "detail": "The company is based in Mumbai. The figure is an enterprise value.",
   "detailHi": "कंपनी मुंबई की है। यह आंकड़ा एंटरप्राइज़ वैल्यू है।",
   "detailUrl": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
- },
- {
-  "id": "0200-2",
-  "month": 2,
-  "day": null,
-  "states": [
-   "MP"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "Nine cheetahs arrive from Botswana to widen the gene pool of Project Cheetah",
-  "hi": "प्रोजेक्ट चीता के लिए बोत्सवाना से नौ चीते आए",
-  "url": "https://www.shankariasparliament.com/current-affairs/articles/indias-cheetah-population-in-2026",
-  "added": "2026-12-27"
  }
 ]

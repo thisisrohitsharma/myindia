@@ -112,6 +112,22 @@
   "detailHi": "NH-63 और NH-563 चार लेन के होंगे।"
  },
  {
+  "id": "0603-3",
+  "month": 6,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet approves ₹10,000 crore to steady jet fuel prices for Indian airlines",
+  "hi": "कैबिनेट ने भारतीय एयरलाइनों के लिए विमान ईंधन के दाम स्थिर रखने को ₹10,000 करोड़ मंज़ूर किए",
+  "url": "https://www.narendramodi.in/cabinet-approves-price-stabilization-fund-for-scheduled-indian-airlines-towards-atf-pricing",
+  "added": "2026-12-28",
+  "detail": "World jet fuel prices rose from ₹60.50 a litre in March to ₹142 in May.",
+  "detailHi": "दुनिया में विमान ईंधन का दाम मार्च के ₹60.50 प्रति लीटर से मई में ₹142 हो गया।"
+ },
+ {
   "id": "0604-1",
   "month": 6,
   "day": 4,
@@ -489,10 +505,11 @@
   "major": true,
   "title": "Assam and Nagaland agree to explore oil and gas in their disputed border belt",
   "hi": "असम और नागालैंड विवादित सीमा पट्टी में तेल-गैस खोज पर सहमत",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2271941",
   "added": "2026-12-27",
-  "detail": "The agreement covers six disputed fields and more than 1,000 square km.",
-  "detailHi": "समझौते में छह विवादित क्षेत्र और 1,000 वर्ग किमी से ज़्यादा इलाका है।"
+  "detail": "It covers six disputed fields and more than 1,000 square km. Work there had stopped about 30 years ago, and the two states will share the revenue equally.",
+  "detailHi": "इसमें छह विवादित क्षेत्र और 1,000 वर्ग किमी से ज़्यादा इलाका है। वहां काम करीब 30 साल से बंद था। दोनों राज्य कमाई बराबर बांटेंगे।",
+  "detailUrl": "https://morungexpress.com/goi-assam-nagaland-tripartite-oil-mou-details-joint-governance-5050-revenue-sharing"
  },
  {
   "id": "0611-2",
@@ -691,6 +708,25 @@
   "detailHi": "यह सरकारी स्कूलों और जूनियर कॉलेजों में पूर्व-प्राथमिक से 12वीं तक है।"
  },
  {
+  "id": "0615-5",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "ML"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Nitin Gadkari launches six highway projects worth ₹3,214 crore in Shillong",
+  "hi": "नितिन गडकरी ने शिलांग में ₹3,214 करोड़ की छह राजमार्ग परियोजनाएं शुरू कीं",
+  "url": "https://www.businesstoday.in/amp/india/story/gadkari-launches-rs3214-crore-highway-projects-in-meghalaya-to-boost-northeast-connectivity-537042-2026-06-15",
+  "added": "2026-12-28",
+  "detail": "Four are new works and two are finished upgrades. The largest is the ₹952 crore Tura bypass.",
+  "detailHi": "चार नए काम और दो पूरे हो चुके हैं। सबसे बड़ा ₹952 करोड़ का तुरा बाईपास है।",
+  "districts": [
+   "ML:East Khasi Hills"
+  ]
+ },
+ {
   "id": "0616-1",
   "month": 6,
   "day": 16,
@@ -830,6 +866,23 @@
   ]
  },
  {
+  "id": "0619-2",
+  "month": 6,
+  "day": 19,
+  "states": [
+   "PY"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "An exhibition on the new criminal laws opens on Beach Road, Puducherry",
+  "hi": "पुदुचेरी के बीच रोड पर नए आपराधिक कानूनों की प्रदर्शनी खुली",
+  "url": "https://newsonair.gov.in/nyaya-sanhita-exhibition-on-new-criminal-laws-inaugurated-in-puducherry/",
+  "added": "2026-12-28",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
   "id": "0620-1",
   "month": 6,
   "day": 20,
@@ -881,6 +934,22 @@
   "districts": [
    "RJ:Jaipur"
   ]
+ },
+ {
+  "id": "0621-3",
+  "month": 6,
+  "day": 21,
+  "states": [
+   "XX"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Indian nationals die in an accident at Ras Laffan in Qatar",
+  "hi": "कतर के रास लफ़ान में हादसे में भारतीय नागरिकों की मौत",
+  "url": "https://www.narendramodi.in/cabinet-approves-regional-connectivity-scheme-modified-udan-with-a-total-outlay-of-rs-28-840-crore",
+  "added": "2026-12-28",
+  "detail": "The Amir of Qatar phoned PM Modi on 23 June to offer condolences.",
+  "detailHi": "कतर के अमीर ने 23 जून को प्रधानमंत्री मोदी को फोन कर शोक जताया।"
  },
  {
   "id": "0622-1",

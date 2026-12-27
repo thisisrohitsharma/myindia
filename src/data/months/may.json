@@ -97,6 +97,22 @@
   "detailHi": "इनमें एक क्वांटम विज्ञान पर आशय पत्र है।"
  },
  {
+  "id": "0506-2",
+  "month": 5,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet approves three rail projects worth ₹23,437 crore",
+  "hi": "कैबिनेट ने ₹23,437 करोड़ की तीन रेल परियोजनाएं मंज़ूर कीं",
+  "url": "https://www.angelone.in/news/economy/union-cabinet-of-india-approves-rs-23437-crore-railway-projects-to-boost-capacity",
+  "added": "2026-12-28",
+  "detail": "They add 901 km of track across six states.",
+  "detailHi": "इनसे छह राज्यों में 901 किमी पटरी जुड़ेगी।"
+ },
+ {
   "id": "0507-1",
   "month": 5,
   "day": 7,
@@ -256,6 +272,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0512-3",
+  "month": 5,
+  "day": 12,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "All four wild-born cheetah cubs are found dead at Kuno",
+  "hi": "कूनो में जंगल में जन्मे चारों चीता शावक मृत मिले",
+  "url": "https://m.thewire.in/article/environment/four-cheetah-cubs-in-kuno-found-dead-partially-eaten",
+  "added": "2026-12-28",
+  "detail": "The park's field director said a leopard may have killed them.",
+  "detailHi": "पार्क के फील्ड डायरेक्टर ने कहा कि शायद तेंदुए ने उन्हें मारा।",
+  "districts": [
+   "MP:Sheopur"
+  ]
+ },
+ {
   "id": "0513-2",
   "month": 5,
   "day": 13,
@@ -328,6 +363,20 @@
   "title": "The Centre launches a ₹189.79 crore ginger mission for Mizoram",
   "hi": "केंद्र ने मिज़ोरम के लिए ₹189.79 करोड़ का अदरक मिशन शुरू किया",
   "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0513-6",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet approves ₹37,500 crore to turn coal and lignite into gas",
+  "hi": "कैबिनेट ने कोयले और लिग्नाइट से गैस बनाने के लिए ₹37,500 करोड़ मंज़ूर किए",
+  "url": "https://www.narendramodi.in/amp/category/news/cabinet",
   "added": "2026-12-28"
  },
  {
@@ -469,6 +518,25 @@
   "detailHi": "आठ टीमों में सिंगलिंग एससी दूसरे स्थान पर रही।"
  },
  {
+  "id": "0518-4",
+  "month": 5,
+  "day": 18,
+  "states": [
+   "CG"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "A security camp at Netanar in Bastar becomes a public service centre",
+  "hi": "बस्तर के नेतानार का सुरक्षा कैंप जन सुविधा केंद्र बना",
+  "url": "https://newsonair.gov.in/chhattisgarh-hm-amit-shah-inaugurates-public-service-centre-in-bastar/",
+  "added": "2026-12-28",
+  "detail": "Home Minister Amit Shah opened it. The camp had been there since 2013.",
+  "detailHi": "गृह मंत्री अमित शाह ने इसका उद्घाटन किया। कैंप 2013 से वहां था।",
+  "districts": [
+   "CG:Bastar"
+  ]
+ },
+ {
   "id": "0519-1",
   "month": 5,
   "day": 19,
@@ -574,6 +642,25 @@
   "detailHi": "यह दांडेवाला क्षेत्र में मिली है।",
   "districts": [
    "RJ:Jaisalmer"
+  ]
+ },
+ {
+  "id": "0522-3",
+  "month": 5,
+  "day": 22,
+  "states": [
+   "ML"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on projects worth over ₹150 crore to renew Tura",
+  "hi": "तुरा को संवारने की ₹150 करोड़ से ज़्यादा की परियोजनाएं शुरू",
+  "url": "https://www.indiatodayne.in/amp/meghalaya/story/meghalaya-launches-rs-150-crore-urban-development-projects-for-tura-1395885-2026-05-22",
+  "added": "2026-12-28",
+  "detail": "The largest named part is the ₹60.76 crore rebuilding of Najing Bazar.",
+  "detailHi": "इसमें ₹60.76 करोड़ से नाजिंग बाज़ार का पुनर्निर्माण शामिल है।",
+  "districts": [
+   "ML:West Garo Hills"
   ]
  },
  {
@@ -731,6 +818,22 @@
   "districts": [
    "TS:Khammam"
   ]
+ },
+ {
+  "id": "0527-5",
+  "month": 5,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Cabinet extends the ration system support scheme to 2031 with ₹25,530 crore",
+  "hi": "कैबिनेट ने राशन व्यवस्था की सहायता योजना 2031 तक बढ़ाई, राशि ₹25,530 करोड़",
+  "url": "https://www.indiatvnews.com/business/markets/cabinet-clears-rs-25530-crore-for-extension-of-sarthak-pds-scheme-for-5-years-check-details-2026-05-27-1042675",
+  "added": "2026-12-28",
+  "detail": "The money helps states move food grain and modernise ration shops' systems.",
+  "detailHi": "यह पैसा राज्यों को अनाज ढुलाई और राशन व्यवस्था के आधुनिकीकरण में मदद देगा।"
  },
  {
   "id": "0528-1",

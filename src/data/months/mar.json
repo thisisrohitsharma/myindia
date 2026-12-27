@@ -17,6 +17,25 @@
   ]
  },
  {
+  "id": "0301-2",
+  "month": 3,
+  "day": 1,
+  "states": [
+   "PY"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "PM Modi launches projects worth over ₹2,700 crore in Puducherry",
+  "hi": "प्रधानमंत्री मोदी ने पुदुचेरी में ₹2,700 करोड़ से ज़्यादा की परियोजनाएं शुरू कीं",
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-dedicates-to-the-nation-and-lay-the-foundation-stone-of-various-development-projects-worth-over-rs-2700-crore-in-puducherry/",
+  "added": "2026-12-28",
+  "detail": "They include electric buses, homes for poorer families and a city control centre.",
+  "detailHi": "इनमें इलेक्ट्रिक बसें, गरीब परिवारों के लिए घर और शहर का नियंत्रण केंद्र शामिल हैं।",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
   "id": "0302-1",
   "month": 3,
   "day": 2,
@@ -78,6 +97,23 @@
   "added": "2026-12-27",
   "detail": "Speaker Om Birla chose the members.",
   "detailHi": "सदस्यों का चयन अध्यक्ष ओम बिरला ने किया।"
+ },
+ {
+  "id": "0303-3",
+  "month": 3,
+  "day": 3,
+  "states": [
+   "PY"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "The first group leaves on Puducherry's tour of places linked to B. R. Ambedkar",
+  "hi": "डॉ. आंबेडकर से जुड़े स्थानों की पुदुचेरी सरकार की यात्रा पर पहला दल रवाना",
+  "url": "https://www.newsonair.gov.in/first-batch-departs-under-puducherrys-dr-b-r-ambedkar-yatra-scheme",
+  "added": "2026-12-28",
+  "districts": [
+   "PY:Puducherry"
+  ]
  },
  {
   "id": "0304-1",
@@ -253,7 +289,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0310-3",
+  "id": "0310-4",
   "month": 3,
   "day": 10,
   "states": [
@@ -297,6 +333,26 @@
   "added": "2026-12-27",
   "detail": "He follows Shiv Pratap Shukla.",
   "detailHi": "वे शिव प्रताप शुक्ल की जगह आए।"
+ },
+ {
+  "id": "0310-3",
+  "month": 3,
+  "day": 10,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet gives Madurai airport international status",
+  "hi": "कैबिनेट ने मदुरै हवाई अड्डे को अंतरराष्ट्रीय दर्जा दिया",
+  "url": "https://knnindia.co.in/news/newsdetails/sectors/others/cabinet-approves-rs-4474-crore-rail-projects-rs-3839-crore-highway-project-also-gets-nod",
+  "added": "2026-12-27",
+  "detail": "It already had flights to Colombo, Dubai and Abu Dhabi.",
+  "detailHi": "यहां से कोलंबो, दुबई और अबू धाबी की उड़ानें पहले से थीं।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "districts": [
+   "TN:Madurai"
+  ]
  },
  {
   "id": "0311-1",
@@ -397,25 +453,6 @@
  },
  {
   "id": "0312-1",
-  "month": 3,
-  "day": 12,
-  "states": [
-   "TN"
-  ],
-  "sector": "I",
-  "major": false,
-  "title": "Cabinet gives Madurai airport international status",
-  "hi": "कैबिनेट ने मदुरै हवाई अड्डे को अंतरराष्ट्रीय दर्जा दिया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-27",
-  "detail": "It already had flights to Colombo, Dubai and Abu Dhabi.",
-  "detailHi": "यहां से कोलंबो, दुबई और अबू धाबी की उड़ानें पहले से थीं।",
-  "districts": [
-   "TN:Madurai"
-  ]
- },
- {
-  "id": "0312-2",
   "month": 3,
   "day": 12,
   "states": [
@@ -595,6 +632,25 @@
   ]
  },
  {
+  "id": "0317-2",
+  "month": 3,
+  "day": 17,
+  "states": [
+   "MZ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work to renew 17 hectares in the middle of Aizawl is launched",
+  "hi": "आइज़ोल के बीच 17 हेक्टेयर को संवारने की परियोजना शुरू",
+  "url": "https://www.devdiscourse.com/article/science-environment/3841360-aizawls-heartbeat-transforming-cityscape",
+  "added": "2026-12-28",
+  "detail": "The land was earlier an Assam Rifles base.",
+  "detailHi": "यह ज़मीन पहले असम राइफल्स का ठिकाना थी।",
+  "districts": [
+   "MZ:Aizawl"
+  ]
+ },
+ {
   "id": "0318-1",
   "month": 3,
   "day": 18,
@@ -662,6 +718,22 @@
   "districts": [
    "SK:East Sikkim"
   ]
+ },
+ {
+  "id": "0318-5",
+  "month": 3,
+  "day": 18,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Cabinet approves a ₹2,584.60 crore scheme for small hydropower",
+  "hi": "कैबिनेट ने छोटी पनबिजली के लिए ₹2,584.60 करोड़ की योजना मंज़ूर की",
+  "url": "https://www.narendramodi.in/amp/category/news/shp",
+  "added": "2026-12-28",
+  "detail": "It runs from 2026-27 to 2030-31.",
+  "detailHi": "यह 2026-27 से 2030-31 तक चलेगी।"
  },
  {
   "id": "0319-1",
@@ -821,6 +893,22 @@
   "districts": [
    "AP:Prakasam"
   ]
+ },
+ {
+  "id": "0325-2",
+  "month": 3,
+  "day": 25,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet approves a new UDAN scheme worth ₹28,840 crore for regional flights",
+  "hi": "कैबिनेट ने क्षेत्रीय उड़ानों के लिए ₹28,840 करोड़ की नई उड़ान योजना मंज़ूर की",
+  "url": "https://newsonair.gov.in/cabinet-approves-modified-udan-with-%E2%82%B928840-crore-outlay/",
+  "added": "2026-12-28",
+  "detail": "It covers ten years and plans 100 airports and 200 helipads.",
+  "detailHi": "यह दस साल की है और इसमें 100 हवाई अड्डे व 200 हेलीपैड की योजना है।"
  },
  {
   "id": "0326-1",

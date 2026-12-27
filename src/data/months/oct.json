@@ -102,6 +102,25 @@
   ]
  },
  {
+  "id": "1005-2",
+  "month": 10,
+  "day": 5,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Five cheetah cubs are born at Kuno to an Indian-born mother",
+  "hi": "कूनो में भारत में जन्मी मादा चीता ने पांच शावकों को जन्म दिया",
+  "url": "https://newsable.asianetnews.com/india/four-new-cheetah-cubs-born-at-kuno-national-park-on-cheetah-day-articleshow-868h2xx",
+  "added": "2026-12-28",
+  "detail": "Their father came from Botswana.",
+  "detailHi": "उनका पिता बोत्सवाना से आया था।",
+  "districts": [
+   "MP:Sheopur"
+  ]
+ },
+ {
   "id": "1006-1",
   "month": 10,
   "day": 6,
@@ -117,6 +136,20 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "1006-2",
+  "month": 10,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet commits ₹10,000 crore to a fund that buys stakes in small and medium firms",
+  "hi": "कैबिनेट ने छोटी और मझोली कंपनियों में हिस्सेदारी के लिए ₹10,000 करोड़ का फंड मंज़ूर किया",
+  "url": "https://pib.gov.in/newsite/pmreleases.aspx?mincode=61",
+  "added": "2026-12-28"
  },
  {
   "id": "1007-1",
@@ -313,6 +346,25 @@
   "hi": "अरुणाचल में 12 से 18 अक्टूबर तक आठ राज्यों के नॉर्थ ईस्ट गेम्स तय",
   "url": "https://en.wikipedia.org/wiki/2026_North_East_Games",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1012-3",
+  "month": 10,
+  "day": 12,
+  "states": [
+   "MZ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "An institute of arts and music for the North-East opens in Aizawl",
+  "hi": "आइज़ोल में पूर्वोत्तर के लिए कला और संगीत संस्थान खुला",
+  "url": "https://www.newkerala.com/news/a/scindia-unveils-rs-350-crore-projects-mizoram-inaugurates-180.htm",
+  "added": "2026-12-28",
+  "detail": "It was part of projects worth around ₹350 crore.",
+  "detailHi": "यह करीब ₹350 करोड़ की परियोजनाओं का हिस्सा था।",
+  "districts": [
+   "MZ:Aizawl"
+  ]
  },
  {
   "id": "1013-1",
@@ -595,6 +647,23 @@
   "detailHi": "उनसे पहले के राज्यपाल ओम प्रकाश माथुर केरल गए।"
  },
  {
+  "id": "1019-4",
+  "month": 10,
+  "day": 19,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Mona Agarwal wins India's first gold of the Asian Para Games; Avani Lekhara takes silver",
+  "hi": "मोना अग्रवाल ने एशियाई पैरा खेलों में भारत का पहला स्वर्ण जीता; अवनि लेखरा को रजत",
+  "url": "https://newsonair.gov.in/mona-agarwal-wins-gold-with-games-record-avani-lekhara-takes-silver-in-womens-10m-air-rifle-sh1-at-asian-para-games/",
+  "added": "2026-12-28",
+  "detail": "It came in the 10 m air rifle. She won a second gold on 23 October with a world record.",
+  "detailHi": "यह 10 मीटर एयर राइफल में मिला। 23 अक्टूबर को उन्होंने विश्व रिकॉर्ड के साथ दूसरा स्वर्ण जीता।",
+  "detailUrl": "https://chaseyoursport.com/indian-sports/asian-para-games-2026-mona-agarwal-world-record-second-gold-medal/13710"
+ },
+ {
   "id": "1020-1",
   "month": 10,
   "day": 20,
@@ -652,6 +721,23 @@
   "hi": "पंजाब ने 40 कॉलेजों में मानसिक स्वास्थ्य क्लब शुरू किए",
   "url": "https://www.gktoday.in/current-affairs/category/punjab/",
   "added": "2026-12-28"
+ },
+ {
+  "id": "1023-2",
+  "month": 10,
+  "day": 23,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "India end the Asian Para Games in Japan with a record 114 medals, 30 of them gold",
+  "hi": "भारत ने जापान में एशियाई पैरा खेल रिकॉर्ड 114 पदकों के साथ खत्म किए, 30 स्वर्ण",
+  "url": "https://www.outlookindia.com/sports/others/india-asian-para-games-2026-medal-tally-record-haul-campaign-end",
+  "added": "2026-12-28",
+  "detail": "There were also 35 silver and 49 bronze. India had won 108 at the last Games.",
+  "detailHi": "35 रजत और 49 कांस्य भी मिले। पिछले खेलों में भारत के 108 पदक थे।",
+  "detailUrl": "https://www.drishtiias.com/state-pcs-current-affairs/india-secures-record-114-medals-in-asian-para-games-2026"
  },
  {
   "id": "1023-1",

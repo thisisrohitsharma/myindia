@@ -542,6 +542,39 @@
   "detailHi": "उसी दिन मोबाइल फोन बनाने की ₹62,500 करोड़ की योजना भी मंज़ूर हुई।"
  },
  {
+  "id": "0715-3",
+  "month": 7,
+  "day": 15,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Cabinet approves a ₹62,500 crore scheme for making mobile phones",
+  "hi": "कैबिनेट ने मोबाइल फोन निर्माण के लिए ₹62,500 करोड़ की योजना मंज़ूर की",
+  "url": "https://newsonair.gov.in/govt-approves-semicon-2-0-to-strengthen-semiconductor-ecosystem/",
+  "added": "2026-12-28",
+  "detail": "It will run for five years.",
+  "detailHi": "यह पांच साल चलेगी।"
+ },
+ {
+  "id": "0715-4",
+  "month": 7,
+  "day": 15,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Two raised highways worth over ₹25,000 crore are approved for Varanasi",
+  "hi": "वाराणसी के लिए ₹25,000 करोड़ से ज़्यादा के दो एलिवेटेड राजमार्ग मंज़ूर",
+  "url": "https://newsonair.gov.in/cabinet-approves-highway-projects-worth-over-%E2%82%B925000-crore-for-varanasiuttar-pradesh/",
+  "added": "2026-12-28",
+  "districts": [
+   "UP:Varanasi"
+  ]
+ },
+ {
   "id": "0716-1",
   "month": 7,
   "day": 16,
@@ -595,6 +628,26 @@
   "detailHi": "लक्ष्य पांच साल में 1,000 आईटीआई सुधारना और 20 लाख युवाओं को प्रशिक्षण देना है।",
   "districts": [
    "AP:Visakhapatnam"
+  ]
+ },
+ {
+  "id": "0717-3",
+  "month": 7,
+  "day": 17,
+  "states": [
+   "CH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "PM Modi launches health, education and road projects in Chandigarh",
+  "hi": "प्रधानमंत्री मोदी ने चंडीगढ़ में स्वास्थ्य, शिक्षा और सड़क परियोजनाएं शुरू कीं",
+  "url": "https://www.pmindia.gov.in/?p=16884261",
+  "added": "2026-12-28",
+  "detail": "All India Radio put their value at about ₹4,700 crore.",
+  "detailHi": "आकाशवाणी के अनुसार इनकी लागत करीब ₹4,700 करोड़ है।",
+  "detailUrl": "https://newsonair.gov.in/wp-content/uploads/2026/07/chandigarh1305f-1.pdf",
+  "districts": [
+   "CH:Chandigarh"
   ]
  },
  {
@@ -912,6 +965,22 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0724-2",
+  "month": 7,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet approves the ₹3,030 crore Bhavya Rasayan scheme",
+  "hi": "कैबिनेट ने ₹3,030 करोड़ की भव्य रसायन योजना मंज़ूर की",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc2026724931401.pdf",
+  "added": "2026-12-28",
+  "detail": "It also cleared a third and fourth rail line between Ballari and Guntakal for ₹1,264 crore.",
+  "detailHi": "बल्लारी और गुंतकल के बीच तीसरी और चौथी रेल लाइन भी ₹1,264 करोड़ में मंज़ूर हुई।"
+ },
+ {
   "id": "0725-1",
   "month": 7,
   "day": 25,
@@ -1162,6 +1231,34 @@
   "hi": "कैबिनेट ने 2030-31 तक खेलो इंडिया और राष्ट्रीय महासंघों के लिए ₹36,441 करोड़ मंज़ूर किए",
   "url": "https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0731-7",
+  "month": 7,
+  "day": 31,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet extends PM-KISAN payments to farmers up to 2030-31, at ₹3.15 lakh crore",
+  "hi": "कैबिनेट ने किसानों के लिए पीएम-किसान को 2030-31 तक बढ़ाया, राशि ₹3.15 लाख करोड़",
+  "url": "https://sundayguardianlive.com/india/cabinet-approves-4-lakh-crore-package-for-farmers-sports-renewable-energy-and-offshore-exploration-250500/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0731-8",
+  "month": 7,
+  "day": 31,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Cabinet approves ₹84,084 crore for offshore oil and gas search and ₹5,070 crore for floating solar",
+  "hi": "कैबिनेट ने समुद्र में तेल-गैस खोज के लिए ₹84,084 करोड़ और तैरते सोलर के लिए ₹5,070 करोड़ मंज़ूर किए",
+  "url": "https://sundayguardianlive.com/india/cabinet-approves-4-lakh-crore-package-for-farmers-sports-renewable-energy-and-offshore-exploration-250500/",
+  "added": "2026-12-28"
  },
  {
   "id": "0700-1",
