@@ -35,7 +35,7 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Partly | Every state has a district map. 191 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 415 of 823 |
+| 32 | Two-line summaries for each event | Partly | 417 of 823 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |

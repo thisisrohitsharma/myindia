@@ -515,9 +515,9 @@
   "detailHi": "पक्ष में 298 और विपक्ष में 230 मत पड़े, जो संविधान संशोधन के लिए ज़रूरी दो-तिहाई से कम थे।"
  },
  {
-  "id": "0418-3",
+  "id": "0417-2",
   "month": 4,
-  "day": 18,
+  "day": 17,
   "states": [
    "TR"
   ],
@@ -525,8 +525,10 @@
   "major": true,
   "title": "Tipra Motha wins a second term in the Tripura tribal council",
   "hi": "त्रिपुरा जनजातीय परिषद में टिपरा मोथा लगातार दूसरी बार जीती",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28"
+  "url": "https://www.indiatodayne.in/tripura/story/tipra-motha-sweeps-ttaadc-polls-wins-24-of-28-seats-bjp-secures-four-1377142-2026-04-17",
+  "added": "2026-12-28",
+  "detail": "It won 24 of the 28 seats and the BJP four.",
+  "detailHi": "उसे 28 में से 24 और भाजपा को चार सीटें मिलीं।"
  },
  {
   "id": "0418-1",
@@ -557,7 +559,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0418-4",
+  "id": "0418-3",
   "month": 4,
   "day": 18,
   "states": [

@@ -699,6 +699,23 @@
   "detailHi": "2,500 से ज़्यादा छोटे किसानों को ₹2.9 करोड़ से ज़्यादा मिले।"
  },
  {
+  "id": "0917-3",
+  "month": 9,
+  "day": 17,
+  "states": [
+   "GJ"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Gujarat's Uniform Civil Code gets the President's assent",
+  "hi": "गुजरात की समान नागरिक संहिता को राष्ट्रपति की मंज़ूरी",
+  "url": "https://www.livelaw.in/news-updates/president-gives-assent-to-gujarats-uniform-civil-code-552901",
+  "added": "2026-12-27",
+  "detail": "It was published in the state gazette on 1 October. The state will announce separately when it takes effect.",
+  "detailHi": "यह 1 अक्टूबर को राज्य के राजपत्र में छपा। लागू होने की तारीख राज्य अलग से बताएगा।",
+  "detailUrl": "https://www.thedailyjagran.com/india/news/gujarat-ucc-president-murmu-approves-bill-polygamy-banned-live-in-rules-introduced-know-what-changes-10331326"
+ },
+ {
   "id": "0917-1",
   "month": 9,
   "day": 17,
@@ -1140,10 +1157,10 @@
   "major": true,
   "title": "Maharashtra declares drought in 265 of 358 talukas",
   "hi": "महाराष्ट्र ने 358 में से 265 तालुका सूखाग्रस्त घोषित किए",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.business-standard.com/india-news/maharashtra-declares-drought-in-265-talukas-announces-relief-measures-126092600678_1.html",
   "added": "2026-12-27",
-  "detail": "The talukas cover about 74% of the state. Rain was 18.8% short from 1 June to 18 September.",
-  "detailHi": "ये तालुका राज्य के करीब 74% हिस्से में हैं। 1 जून से 18 सितंबर तक बारिश 18.8% कम रही।"
+  "detail": "They lie in 32 districts and cover 74% of the state.",
+  "detailHi": "ये 32 ज़िलों में हैं और राज्य का 74% हिस्सा घेरते हैं।"
  },
  {
   "id": "0926-2",

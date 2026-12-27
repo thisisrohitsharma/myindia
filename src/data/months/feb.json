@@ -408,8 +408,11 @@
   "major": true,
   "title": "PM RAHAT is cleared: cashless treatment up to ₹1.5 lakh for road accident victims",
   "hi": "पीएम राहत मंज़ूर: सड़क हादसे के पीड़ितों को ₹1.5 लाख तक कैशलेस इलाज",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "url": "https://www.pmindia.gov.in/en/news_updates/pms-first-decisions-from-seva-teerth-reflect-a-spirit-of-seva-and-touch-every-section-of-society",
+  "added": "2026-12-27",
+  "detail": "The cover lasts seven days from the accident, on any road.",
+  "detailHi": "यह सुविधा किसी भी सड़क पर हादसे के बाद सात दिन तक मिलती है।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2228172"
  },
  {
   "id": "0214-1",
@@ -570,10 +573,11 @@
   "major": true,
   "title": "Visakhapatnam hosts the International Fleet Review and Exercise MILAN",
   "hi": "विशाखापत्तनम में अंतरराष्ट्रीय बेड़ा समीक्षा और मिलन अभ्यास",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "url": "https://www.hcicolombo.gov.in/section/press-releases/international-fleet-review-ifr-and-milan-2026-at-visakhapatnam/",
   "added": "2026-12-27",
-  "detail": "President Droupadi Murmu reviewed the ships.",
-  "detailHi": "राष्ट्रपति द्रौपदी मुर्मू ने जहाज़ों की समीक्षा की।",
+  "detail": "President Droupadi Murmu reviewed the ships. More than 70 countries' navies took part.",
+  "detailHi": "राष्ट्रपति द्रौपदी मुर्मू ने जहाज़ों की समीक्षा की। 70 से ज़्यादा देशों की नौसेनाएं शामिल हुईं।",
+  "detailUrl": "https://www.presidentofindia.gov.in/press_releases/president-india-witnesses-international-fleet-review-visakhapatnam",
   "districts": [
    "AP:Visakhapatnam"
   ]

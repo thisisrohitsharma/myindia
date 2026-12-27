@@ -25,7 +25,7 @@ A desert lizard new to India is found near Gajner in Bikaner|It is named Mesalin
 Cabinet approves widening 191 km of highways in Telangana fo|NH-63 and NH-563 will have four lanes.|NH-63 और NH-563 चार लेन के होंगे।
 India sends earthquake relief to Venezuela in Operation Amis|Two Air Force C-17 aircraft carried the material.|वायु सेना के दो C-17 विमान सामग्री ले गए।
 The Viksit UDAN airport scheme is launched in Rajasthan|It has ₹28,840 crore over ten years for about 100 airports and 200 helipads.|दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।
-The Kusha long-range air defence missile makes its first fli|It was fired from Abdul Kalam Island and hit a simulated fast, high-flying target.|इसे अब्दुल कलाम द्वीप से दागा गया और इसने तेज़, ऊंचे काल्पनिक लक्ष्य को भेदा।
+The Kusha long-range|It was fired from Abdul Kalam Island and hit a simulated fast, high-flying target.|इसे अब्दुल कलाम द्वीप से दागा गया और इसने तेज़, ऊंचे काल्पनिक लक्ष्य को भेदा।|https://www.devdiscourse.com/article/law-order/3954740-drdo-successfully-tests-indigenous-kusha-air-defence-missile
 More tracks are approved between Danapur and Fatuha, near Pa|The section is 29 km long.|यह हिस्सा 29 किमी लंबा है।
 Ladakh approves India's first guided high-altitude wildlife |The trails are for snow leopards and birds, in Hemis, Changthang, Nubra and other areas.|हेमिस, चांगथांग, नुब्रा और अन्य इलाकों में हिम तेंदुए और पक्षियों के रास्ते हैं।
 A 56 km rail section from Kailaras in Morena to Birpur opens|The Gwalior-Kailaras train now runs on to Birpur.|ग्वालियर-कैलारस ट्रेन अब बीरपुर तक जाती है।
@@ -73,7 +73,7 @@ The Rishikesh-Karnaprayag railway completes|The 125 km line costs ₹37,000 cror
 Five baby orangutans|Three males and two females were moved to Nandankanan Zoo.|तीन नर और दो मादा नंदनकानन चिड़ियाघर भेजे गए।|https://www.examveda.com/current-affair-of-september-2026/
 Home Ministry proposes a special|The proposal is for a new Chapter K under Article 371.|प्रस्ताव अनुच्छेद 371 के तहत नए अध्याय K का है।|https://www.examveda.com/current-affair-of-september-2026/
 Madurai's Meenakshi temple|The last such ceremony was in April 2009.|पिछली बार यह अप्रैल 2009 में हुआ था।|https://www.examveda.com/current-affair-of-september-2026/
-Maharashtra declares drought|The talukas cover about 74% of the state. Rain was 18.8% short from 1 June to 18 September.|ये तालुका राज्य के करीब 74% हिस्से में हैं। 1 जून से 18 सितंबर तक बारिश 18.8% कम रही।|https://www.examveda.com/current-affair-of-september-2026/
+Maharashtra declares drought in 265|They lie in 32 districts and cover 74% of the state.|ये 32 ज़िलों में हैं और राज्य का 74% हिस्सा घेरते हैं।
 Varanasi rail division|The work covers 614.75 km of route.|काम 614.75 किमी मार्ग पर होगा।|https://www.examveda.com/current-affair-of-september-2026/
 Delhi's old Town Hall|The complex covers about 12,180 square metres.|परिसर करीब 12,180 वर्ग मीटर का है।|https://www.examveda.com/current-affair-of-september-2026/
 Delhi moves to stage three|This stage usually applies when the index is between 401 and 450.|यह चरण आम तौर पर सूचकांक 401 से 450 होने पर लागू होता है।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
@@ -91,7 +91,7 @@ India sets a one-year minimum|The aim is to curb cheap Chinese imports.|मक�
 Supreme Court bars stem cell|It told the government to set up a regulator for stem cells.|उसने सरकार से स्टेम सेल नियामक बनाने को कहा।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
 Work begins on India's first river lighthouses, on the Brahm|The four sites are Bogibeel, Pandu, Silghat and Biswanath Ghat.|चार जगहें बोगीबील, पांडु, सिलघाट और विश्वनाथ घाट हैं।
 Amit Shah unveils Pragati and Vikas, the mascots of Census 2|The census will count castes, for the first time since 1931.|इसमें 1931 के बाद पहली बार जातियों की गिनती होगी।
-Cabinet extends the Jal Jeevan tap water mission to December|The outlay is about ₹8.69 lakh crore.|इसका खर्च करीब ₹8.69 लाख करोड़ है।
+Cabinet extends the Jal Jeevan|The outlay is ₹8.69 lakh crore, of which the Centre gives ₹3.59 lakh crore.|इसका खर्च ₹8.69 लाख करोड़ है, जिसमें केंद्र ₹3.59 लाख करोड़ देगा।
 Odisha tops NITI Aayog's fiscal health index of 18 major sta|It scored 73.1.|उसका अंक 73.1 रहा।
 Cabinet approves 100 ready-to-use industrial parks under the|The outlay is ₹33,660 crore.|इसका खर्च ₹33,660 करोड़ है।
 The fast breeder reactor at Kalpakkam reaches first critical|It is a key step in the second stage of India's nuclear programme.|यह भारत के परमाणु कार्यक्रम के दूसरे चरण का अहम कदम है।
@@ -107,7 +107,7 @@ Cabinet extends fast-track courts for rape and child abuse c|Their number will r
 Cabinet approves a ₹3,230 crore national museum in North and|It will be called the Yuge Yugeen Bharat National Museum.|इसका नाम युगे युगीन भारत राष्ट्रीय संग्रहालय होगा।
 Unemployment falls to 4.7% in November, from 4.9% in October|The figure covers people aged 15 and above.|यह आंकड़ा 15 साल और उससे ऊपर के लोगों का है।
 T-Mobile opens a technology|It covers 2.5 lakh sq ft and is the US company's first such centre outside America.|यह 2.5 लाख वर्ग फुट का है और अमेरिका के बाहर कंपनी का पहला ऐसा केंद्र है।|https://www.examveda.com/current-affair-of-june-2026/
-An airport costing up to|It is meant for both civilian and military flights, including the Navy's.|यह नागरिक और सैन्य, दोनों उड़ानों के लिए है, नौसेना सहित।|https://www.examveda.com/current-affair-of-june-2026/
+An airport costing up to|It will serve civil and military flights and replaces a plan to extend the naval airfield INS Baaz.|यहां नागरिक और सैन्य दोनों उड़ानें होंगी। पहले नौसेना के आईएनएस बाज़ को बढ़ाने की योजना थी।|https://www.businesstoday.in/india/story/govt-to-build-rs-13000-crore-airport-at-great-nicobar-instead-of-ins-baaz-expansion-535806-2026-06-09
 West Bengal joins the Ayushman|It is the 36th state or union territory to do so.|ऐसा करने वाला यह 36वां राज्य या केंद्र शासित प्रदेश है।|https://www.examveda.com/current-affair-of-june-2026/
 State Bank of India pays|The government owns about 55% of the bank.|बैंक में सरकार की करीब 55% हिस्सेदारी है।|https://www.examveda.com/current-affair-of-june-2026/
 A man in Kozhikode tests|The 40-year-old was on a ventilator at the medical college hospital.|40 साल के मरीज़ मेडिकल कॉलेज अस्पताल में वेंटिलेटर पर थे।|https://www.examveda.com/current-affair-of-june-2026/
@@ -119,19 +119,19 @@ Telangana starts a breakfast|It covers pre-primary to Class 12 in government sch
 Eight Mishmi takins|They were seen in the Tingda Reserve Forest.|ये तिंगदा रिज़र्व फॉरेस्ट में दिखे।|https://www.examveda.com/current-affair-of-june-2026/
 Coast Guard takes its first|H-561 is the first of six, built at Chowgule's yard.|H-561 छह में से पहला है, जिसे चौगुले के यार्ड में बनाया गया।|https://www.examveda.com/current-affair-of-june-2026/
 Fossils about 15 million|They include shark teeth, fish bones and shells.|इनमें शार्क के दांत, मछलियों की हड्डियां और सीप हैं।|https://www.examveda.com/current-affair-of-june-2026/
-Jonnagiri gold mine|Geomysore Services runs the mine in Tuggali mandal.|तुग्गली मंडल की यह खदान जियोमैसूर सर्विसेज़ चलाती है।|https://www.examveda.com/current-affair-of-june-2026/
-ISRO test-fires a semi|That is 88% of the target. It was the eighth hot test in the series.|यह लक्ष्य का 88% है। यह श्रृंखला का आठवां परीक्षण था।|https://www.examveda.com/current-affair-of-june-2026/
+Jonnagiri gold mine|The ₹405 crore project is expected to give about 400 kg of gold in its first year.|₹405 करोड़ की इस परियोजना से पहले साल करीब 400 किलो सोना मिलने की उम्मीद है।|https://telanganatoday.com/chandrababu-naidu-inaugurates-rs-405-crore-gold-mining-project-in-kurnool
+ISRO test-fires the power head|That is the engine without its thrust chamber. A later test reached the full 200 tonnes.|यानी थ्रस्ट चैंबर के बिना इंजन। बाद के एक परीक्षण में पूरा 200 टन हासिल हुआ।|https://www.isro.gov.in/ISRO_EN/Semicryogenic_Engine_Power_Head_Test.html
 BRICS energy ministers|They agreed guiding principles on smart grids and energy storage.|उन्होंने स्मार्ट ग्रिड और ऊर्जा भंडारण के सिद्धांतों पर सहमति दी।|https://www.examveda.com/current-affair-of-june-2026/
 Centre clears over ₹500|The project is put at about ₹645.59 crore, with a Japanese loan.|परियोजना करीब ₹645.59 करोड़ की है, जिसमें जापान का कर्ज़ है।|https://www.examveda.com/current-affair-of-june-2026/
 Varanasi gets one-stop|The first service is an Air India flight.|पहली सेवा एयर इंडिया की उड़ान है।|https://www.examveda.com/current-affair-of-june-2026/
 CBI searches more than 80|The target was digital arrest fraud. Sixty teams took part.|निशाना डिजिटल अरेस्ट ठगी थी। साठ टीमें लगीं।|https://www.examveda.com/current-affair-of-june-2026/
 A hydrogen plant opens at|It splits water with heat from the Fast Breeder Test Reactor.|यह फास्ट ब्रीडर टेस्ट रिएक्टर की गर्मी से पानी को तोड़ता है।|https://www.examveda.com/current-affair-of-june-2026/
 India's first landing approach|An IndiGo Airbus A320 flew it.|यह इंडिगो के एयरबस A320 ने किया।|https://www.examveda.com/current-affair-of-june-2026/
-Delhi approves an electric vehicle|It runs from 1 July 2026 to 31 March 2030, with about ₹15,000 crore of investment expected.|यह 1 जुलाई 2026 से 31 मार्च 2030 तक है, करीब ₹15,000 करोड़ के निवेश का अनुमान है।|https://www.examveda.com/current-affair-of-june-2026/
+Delhi approves an electric vehicle|Electric cars priced up to ₹30 lakh pay no road tax or registration fee.|₹30 लाख तक की इलेक्ट्रिक कारों पर रोड टैक्स और पंजीकरण शुल्क नहीं लगेगा।|https://www.thehansindia.com/amp/news/national/delhi-approves-ev-policy-with-incentives-1091902
 Six coal blocks are sold|They hold more than 1,503 million tonnes.|इनमें 1,503 मिलियन टन से ज़्यादा कोयला है।|https://www.examveda.com/current-affair-of-august-2026/
 An African swine fever|It was developed at an ICAR institute in the city.|इसे शहर के ICAR संस्थान में बनाया गया।|https://www.examveda.com/current-affair-of-august-2026/
 Chhattisgarh approves a ₹500 crore AI|The mission runs for five years.|मिशन पांच साल का है।|https://www.examveda.com/current-affair-of-august-2026/
-Agni-4 is test-fired|The Defence Ministry said all objectives were met.|रक्षा मंत्रालय के अनुसार सभी लक्ष्य पूरे हुए।|https://www.examveda.com/current-affair-of-august-2026/
+Agni-4 is test-fired|The Strategic Forces Command ran the test.|यह परीक्षण सामरिक बल कमान ने किया।
 Tamil Nadu raises its paddy|The new rates apply from 1 September.|नई दरें 1 सितंबर से लागू हैं।|https://www.examveda.com/current-affair-of-august-2026/
 Patrol ship Shruti|Shipbuilder GRSE is making a new class of patrol ships; this is the second.|GRSE नई श्रेणी के गश्ती जहाज़ बना रही है; यह दूसरा है।|https://www.examveda.com/current-affair-of-august-2026/
 Defence Secretary Rajesh Kumar Singh begins|The two sides signed an agreement on defence research and joint production on 17 August.|17 अगस्त को रक्षा अनुसंधान और संयुक्त उत्पादन पर समझौता हुआ।|https://www.examveda.com/current-affair-of-august-2026/
@@ -141,7 +141,7 @@ Kanda Express trains|They run to Delhi, Chennai, Kochi and Guwahati.|ये द�
 NSG begins its first commando|The course lasts 12 weeks and takes women from state police and central forces.|12 हफ्ते के कोर्स में राज्य पुलिस और केंद्रीय बलों की महिलाएं हैं।|https://www.examveda.com/current-affair-of-august-2026/
 India lifts its ban on wheat|The limits had been in place since 13 May 2022.|यह रोक 13 मई 2022 से थी।|https://www.examveda.com/current-affair-of-august-2026/
 Onions average ₹42|That was 19% above the month before.|यह एक महीने पहले से 19% ज़्यादा था।|https://www.examveda.com/current-affair-of-august-2026/
-Delhi launches the Lakshmi|It is for women aged 21 to 60 from lower-income families.|यह कम आय वाले परिवारों की 21 से 60 साल की महिलाओं के लिए है।|https://www.examveda.com/current-affair-of-august-2026/
+Delhi launches the Lakshmi Yojana|It is for women aged 21 to 60 from lower-income homes. The budget for 2026-27 is ₹5,100 crore.|यह कम आय वाले घरों की 21 से 60 साल की महिलाओं के लिए है। 2026-27 का बजट ₹5,100 करोड़ है।
 Singareni Collieries begins|The area is 199 sq km, at Lingadahalli.|लिंगदहल्ली में यह इलाका 199 वर्ग किमी का है।|https://www.examveda.com/current-affair-of-august-2026/
 Hindalco opens a plant|It makes a fine alumina material used for fire safety.|यहां अग्नि सुरक्षा में काम आने वाला महीन एल्युमिना पदार्थ बनता है।|https://www.examveda.com/current-affair-of-august-2026/
 Diving support ship INS Nipun|Hindustan Shipyard built it, and delivered it on 30 July.|हिंदुस्तान शिपयार्ड ने इसे बनाकर 30 जुलाई को सौंपा।|https://www.examveda.com/current-affair-of-august-2026/
@@ -155,7 +155,7 @@ Bengaluru scientists build|It uses tiny wires of nickel-cobalt oxide.|इसम�
 India and Malaysia agree to link|UPI was linked with Malaysia's DuitNow QR codes on 20 February.|20 फरवरी को UPI मलेशिया के DuitNow QR से जुड़ा।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
 Health Ministry releases India's first|They contain 15 recommendations.|इनमें 15 सिफारिशें हैं।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
 Twelve states begin mass|The goal is to end the disease by 2027.|लक्ष्य 2027 तक बीमारी खत्म करना है।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
-Visakhapatnam hosts the International Fleet|President Droupadi Murmu reviewed the ships.|राष्ट्रपति द्रौपदी मुर्मू ने जहाज़ों की समीक्षा की।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
+Visakhapatnam hosts the International Fleet|President Droupadi Murmu reviewed the ships. More than 70 countries' navies took part.|राष्ट्रपति द्रौपदी मुर्मू ने जहाज़ों की समीक्षा की। 70 से ज़्यादा देशों की नौसेनाएं शामिल हुईं।|https://www.presidentofindia.gov.in/press_releases/president-india-witnesses-international-fleet-review-visakhapatnam
 French President Emmanuel|It was his fourth visit to India.|यह उनकी चौथी भारत यात्रा थी।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
 S. Jaishankar begins a nine|Eight agreements were signed in Trinidad and Tobago.|त्रिनिदाद और टोबैगो में आठ समझौते हुए।|https://www.examveda.com/current-affair-of-may-2026/
 DRDO flies TARA|A Jaguar aircraft released it.|इसे जगुआर विमान से छोड़ा गया।|https://www.examveda.com/current-affair-of-may-2026/
@@ -163,19 +163,19 @@ A national federation of churches|Cardinal Anthony Poola, the archbishop of Hyde
 A 12th-century Hoysala|It was found at Maniyur and dates from the reign of Vishnuvardhana.|यह मणियूर में मिला और विष्णुवर्धन के शासनकाल का है।|https://www.examveda.com/current-affair-of-may-2026/
 Balangir and Sasaram touch|On that day's list, 97 of the world's 100 hottest cities were in India.|उस दिन की सूची में दुनिया के 100 सबसे गर्म शहरों में 97 भारत के थे।|https://www.examveda.com/current-affair-of-may-2026/
 Oil India reports a new|The find is in the Dandewala field.|यह दांडेवाला क्षेत्र में मिली है।|https://www.examveda.com/current-affair-of-may-2026/
-Assam assembly passes a Uniform|It passed by voice vote, two days after it was introduced.|यह पेश होने के दो दिन बाद ध्वनिमत से पारित हुआ।|https://www.examveda.com/current-affair-of-may-2026/
+Assam assembly passes a Uniform|It is the third state to pass one, after Uttarakhand and Gujarat. The opposition wanted it sent to a select committee.|उत्तराखंड और गुजरात के बाद ऐसा करने वाला यह तीसरा राज्य है। विपक्ष इसे प्रवर समिति को भेजना चाहता था।|https://scroll.in/latest/1093157/assam-passes-uniform-civil-code-bill
 Khammam opens a 1 MW|The plant is at Venkatapuram village.|संयंत्र वेंकटपुरम गांव में है।|https://www.examveda.com/current-affair-of-may-2026/
 Odisha begins a month-long|It is part of a third phase covering 16 states and three union territories.|यह 16 राज्यों और तीन केंद्र शासित प्रदेशों वाले तीसरे चरण का हिस्सा है।|https://www.examveda.com/current-affair-of-may-2026/
 Supreme Court rules that trauma|It asked for faster ambulance and emergency care reforms.|कोर्ट ने एंबुलेंस और आपात सेवा में तेज़ सुधार मांगे।|https://www.examveda.com/current-affair-of-may-2026/
 India's women win Asian Games hockey|Lalremsiami scored the goal, in her 200th international. India's only earlier gold was in 1982.|लालरेमसियामी ने अपने 200वें अंतरराष्ट्रीय मैच में गोल किया। इससे पहले भारत का इकलौता स्वर्ण 1982 में था।|https://www.nationalheraldindia.com/sports/asian-games-2026-india-win-womens-hockey-gold-after-44-years-qualify-for-la-2028
-Gujarat's Uniform Civil Code|Only Uttarakhand had one approved before.|इससे पहले सिर्फ उत्तराखंड को मंज़ूरी मिली थी।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
+Gujarat's Uniform Civil Code gets|It was published in the state gazette on 1 October. The state will announce separately when it takes effect.|यह 1 अक्टूबर को राज्य के राजपत्र में छपा। लागू होने की तारीख राज्य अलग से बताएगा।|https://www.thedailyjagran.com/india/news/gujarat-ucc-president-murmu-approves-bill-polygamy-banned-live-in-rules-introduced-know-what-changes-10331326
 Mahesh Kakde of IISc|He is the fifth Indian to win it, for work on number theory.|संख्या सिद्धांत पर काम के लिए यह पाने वाले वे पांचवें भारतीय हैं।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
 Ladakh clears hill councils|The rule took effect on 19 October.|नियम 19 अक्टूबर से लागू हुआ।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
 Rice conservationist Cheruvayal|He kept over 45 traditional rice varieties alive on his farm.|उन्होंने अपने खेत में धान की 45 से ज़्यादा पारंपरिक किस्में बचाईं।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
 PM Modi opens Leh's|The projects include the 298 km Nimmu-Padum-Darcha road.|इनमें 298 किमी की निम्मू-पदुम-दारचा सड़क शामिल है।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
 INS Samarthak is commissioned|L&T built it, with over 75% Indian content.|इसे L&T ने 75% से ज़्यादा स्वदेशी सामग्री से बनाया।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
 ISRO completes Gaganyaan module|The next step is a flight without crew, carrying the robot Vyommitra.|अगला कदम बिना यात्री की उड़ान है, जिसमें रोबोट व्योममित्र होगी।|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026
-Kalpetta in Wayanad|Chief Justice Surya Kant opened the system by video.|मुख्य न्यायाधीश सूर्यकांत ने वीडियो से इसका उद्घाटन किया।|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026
+Kalpetta in Wayanad|Chief Justice Surya Kant opened the system by video.|मुख्य न्यायाधीश सूर्यकांत ने वीडियो से इसका उद्घाटन किया।
 Pollution control ship ICGS|It is the largest ship in the Coast Guard fleet.|यह तटरक्षक बल का सबसे बड़ा जहाज़ है।|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026
 Foreign direct investment for April|Singapore was the top source, with $12 billion.|सबसे ज़्यादा 12 अरब डॉलर सिंगापुर से आए।|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026
 IIT Madras in Chennai switches|It is the 37th machine built under the national supercomputing programme.|यह राष्ट्रीय सुपरकंप्यूटिंग कार्यक्रम की 37वीं मशीन है।|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026
@@ -193,12 +193,12 @@ Coast Guard inducts ICGS|The ship will be based in Chennai.|जहाज़ च�
 Brazil's Gugu's World|Allan Deberton directed it.|इसका निर्देशन एलन डेबर्टन ने किया।|https://www.handwrittennotes.store/current-affairs/state-pcs
 Japan lends about ₹6,624|The lines have 13 stations and cost about ₹12,015 crore.|इन लाइनों में 13 स्टेशन हैं और लागत करीब ₹12,015 करोड़ है।|https://www.handwrittennotes.store/current-affairs/state-pcs
 President signs the delimitation|The Lok Sabha can now have up to 850 seats. Each state's share stays fixed until 2051.|लोकसभा में अब 850 तक सीटें हो सकती हैं। राज्यों का हिस्सा 2051 तक तय रहेगा।|https://www.handwrittennotes.store/current-affairs/state-pcs
-India signs a C$2.6 billion|Deliveries run from 2027 to 2035.|आपूर्ति 2027 से 2035 तक होगी।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
+India signs a C$2.6 billion|It covers nearly 22 million pounds of uranium between 2027 and 2035.|इसके तहत 2027 से 2035 के बीच करीब 2.2 करोड़ पाउंड यूरेनियम मिलेगा।|https://wnn.world-nuclear.org/articles/cameco-and-india-sign-new-uranium-supply-agreement
 Justice Balbir Singh Chauhan|He replaces Justice Ajai Lamba, who resigned.|वे इस्तीफा देने वाले न्यायमूर्ति अजय लांबा की जगह आए।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
 Cabinet gives Madurai airport|It already had flights to Colombo, Dubai and Abu Dhabi.|यहां से कोलंबो, दुबई और अबू धाबी की उड़ानें पहले से थीं।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
 Visakhapatnam is chosen for|It is meant to help India use its thorium.|इसका मकसद भारत के थोरियम के इस्तेमाल में मदद करना है।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
 Election Commission sets April|Counting was set for 4 May.|मतगणना 4 मई को तय हुई।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
-Finance Minister introduces a ₹1|It is a cushion against oil price shocks.|यह तेल के दाम के झटकों से बचाव के लिए है।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
+Finance Minister introduces a ₹1 lakh crore|It is meant as a buffer against sudden shocks such as the West Asia conflict.|यह पश्चिम एशिया के संघर्ष जैसे अचानक झटकों से बचाव के लिए है।
 Leh and Kargil groups|They also asked for a Public Service Commission and two seats in Parliament.|उन्होंने लोक सेवा आयोग और संसद में दो सीटें भी मांगीं।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
 Singer Asha Bhosle dies|She recorded more than 12,000 songs over seven decades.|उन्होंने सात दशक में 12,000 से ज़्यादा गाने रिकॉर्ड किए।
 RBI cancels the licence|RBI said the bank has enough money to repay all its deposits, and that it would ask the High Court to wind it up.|RBI ने कहा कि बैंक के पास सारी जमा राशि लौटाने लायक पैसा है और वह इसे बंद कराने के लिए हाई कोर्ट जाएगा।|https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx/BS_PressReleaseDisplay.aspx?prid=62621
@@ -247,12 +247,12 @@ NITI Aayog releases a draft|It has two stages, to 2035 and to 2047.|इसके
 Ravi Shankar Prasad is named|Speaker Om Birla chose the members.|सदस्यों का चयन अध्यक्ष ओम बिरला ने किया।|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026
 India's first private medical museum|It is at Ulloor and is called the Museum of Medical Archives.|यह उल्लूर में है और इसका नाम म्यूज़ियम ऑफ मेडिकल आर्काइव्ज़ है।|https://www.examveda.com/current-affair-of-may-2026/
 Railways open a centre|The centre, called CHIRAG, is at Moula-Ali.|चिराग नाम का यह केंद्र मौला-अली में है।|https://www.examveda.com/current-affair-of-may-2026/
-Sikkim is declared fully literate|The mark for full literacy is 95%.|पूर्ण साक्षरता का मानक 95% है।|https://www.examveda.com/current-affair-of-may-2026/
+Sikkim is declared fully literate|The mark for full literacy is 95%.|पूर्ण साक्षरता का मानक 95% है।
 Kerala proposes three days|It came in the Governor's policy address.|यह राज्यपाल के नीतिगत अभिभाषण में आया।|https://www.examveda.com/current-affair-of-may-2026/
 Bihar decides to merge|It covers inspectors, sub-inspectors and deputy superintendents.|इसमें इंस्पेक्टर, सब-इंस्पेक्टर और डीएसपी आते हैं।|https://www.examveda.com/current-affair-of-may-2026/
 India and Japan sign agreements|One paper is a letter of intent on quantum science.|इनमें एक क्वांटम विज्ञान पर आशय पत्र है।|https://www.examveda.com/current-affair-of-may-2026/
 Tarapur nuclear unit 2|The approval followed repairs and safety upgrades.|मंज़ूरी मरम्मत और सुरक्षा सुधार के बाद मिली।|https://www.examveda.com/current-affair-of-may-2026/
-Cabinet clears raising the Supreme|With the Chief Justice, the total goes from 34 to 38.|मुख्य न्यायाधीश को मिलाकर कुल संख्या 34 से 38 होगी।|https://www.examveda.com/current-affair-of-may-2026/
+Cabinet clears raising the Supreme Court|An ordinance notified on 16 May put it into effect.|16 मई को अधिसूचित अध्यादेश से यह लागू हुआ।|https://www.barandbench.com/news/law-policy/president-promulgates-ordinance-to-increase-supreme-court-judge-strength-to-38
 Petroleum Ministry revises|The rates cover fields on land, at sea and in deep water.|दरें ज़मीन, समुद्र और गहरे पानी के क्षेत्रों पर लागू हैं।|https://www.examveda.com/current-affair-of-may-2026/
 Punjab counts 2,787|The count stood at 2,347 a day earlier.|एक दिन पहले तक संख्या 2,347 थी।|https://www.gktoday.in/current-affairs/category/punjab/
 Punjab announces ₹25 crore|Finance Minister Harpal Singh Cheema made the announcement.|घोषणा वित्त मंत्री हरपाल सिंह चीमा ने की।|https://www.gktoday.in/current-affairs/category/punjab/
@@ -340,7 +340,7 @@ PM Modi opens the six-lane Nitish|The bridge links Patna and Vaishali.|पुल
 Royal Challengers Bengaluru beat Gujarat|Gujarat made 155 for 8. Virat Kohli's 75 not out took Bengaluru home with 12 balls left.|गुजरात ने 8 विकेट पर 155 बनाए। विराट कोहली के नाबाद 75 रन से बेंगलुरु 12 गेंद रहते जीता।
 Supreme Court upholds the Election|The court said a deletion over citizenship is not a final finding on it. Such cases go to the Union government.|कोर्ट ने कहा कि नागरिकता पर नाम हटना अंतिम फैसला नहीं है। ऐसे मामले केंद्र सरकार के पास जाएंगे।
 PSLV-C62 fails to put|The source found no published cause for the failure.|स्रोत को विफलता का कोई प्रकाशित कारण नहीं मिला।
-Navi Mumbai is named cleanest|President Droupadi Murmu gave the awards; 4,751 towns and cities took part.|राष्ट्रपति द्रौपदी मुर्मू ने पुरस्कार दिए; 4,751 शहरी निकाय शामिल हुए।
+Navi Mumbai is named cleanest|Indore was placed in a separate category this time, as a mentor to other cities.|इंदौर इस बार दूसरे शहरों के मार्गदर्शक के रूप में अलग श्रेणी में था।|https://www.drishtiias.com/state-pcs-current-affairs/navi-mumbai-tops-swachh-survekshan-2025-26
 Skyroot's Vikram-1 reaches|The four-stage rocket carried four payloads, one of them German.|चार चरणों वाला रॉकेट चार पेलोड ले गया, इनमें एक जर्मन था।
 India's non-fossil power|By November it was 318.48 GW, or 55.9% of all capacity.|नवंबर तक यह 318.48 GW थी, यानी कुल क्षमता का 55.9%।
 Actor-politician C. Joseph Vijay|His TVK has 108 of 234 seats. The Congress, CPI, CPI(M) and VCK back his government.|उनकी TVK के पास 234 में से 108 सीटें हैं। कांग्रेस, CPI, CPI(M) और VCK सरकार को समर्थन दे रही हैं।
@@ -416,3 +416,5 @@ Home Minister Amit Shah opens and starts|An exhibition on the new criminal laws 
 Amit Shah launches the second|It covers 334 blocks along the land border and has ₹6,839 crore up to 2028-29.|यह ज़मीनी सीमा से लगे 334 ब्लॉक में चलेगा; 2028-29 तक ₹6,839 करोड़ का प्रावधान है।|https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9806_20260906_10533201.pdf
 PM Modi opens the last Namo|The full line is 82 km. Meerut Metro shares 23 km of its track.|पूरी लाइन 82 किमी की है। मेरठ मेट्रो इसकी 23 किमी पटरी साझा करती है।
 Manipuri film Boong|It is Lakshmipriya Devi's first film as director, about a young boy named Boong.|यह निर्देशक लक्ष्मीप्रिया देवी की पहली फिल्म है, जो बूंग नाम के एक लड़के की कहानी है।|https://www.outlookindia.com/art-entertainment/boong-wins-bafta-2026-for-best-childrens-film
+PM RAHAT is cleared|The cover lasts seven days from the accident, on any road.|यह सुविधा किसी भी सड़क पर हादसे के बाद सात दिन तक मिलती है।|https://pib.gov.in/PressReleasePage.aspx?PRID=2228172
+Tipra Motha wins a second|It won 24 of the 28 seats and the BJP four.|उसे 28 में से 24 और भाजपा को चार सीटें मिलीं।

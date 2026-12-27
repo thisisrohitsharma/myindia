@@ -41,10 +41,11 @@
   "major": true,
   "title": "India signs a C$2.6 billion uranium supply deal with Canada's Cameco",
   "hi": "भारत ने कनाडा की कैमेको से 2.6 अरब कनाडाई डॉलर का यूरेनियम समझौता किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "url": "https://www.saskatchewan.ca/government/news-and-media/2026/march/02/cameco-to-supply-nearly-3-billion-in-uranium-to-india",
   "added": "2026-12-28",
-  "detail": "Deliveries run from 2027 to 2035.",
-  "detailHi": "आपूर्ति 2027 से 2035 तक होगी।"
+  "detail": "It covers nearly 22 million pounds of uranium between 2027 and 2035.",
+  "detailHi": "इसके तहत 2027 से 2035 के बीच करीब 2.2 करोड़ पाउंड यूरेनियम मिलेगा।",
+  "detailUrl": "https://wnn.world-nuclear.org/articles/cameco-and-india-sign-new-uranium-supply-agreement"
  },
  {
   "id": "0303-1",
@@ -262,10 +263,10 @@
   "major": true,
   "title": "Cabinet extends the Jal Jeevan tap water mission to December 2028",
   "hi": "कैबिनेट ने जल जीवन मिशन दिसंबर 2028 तक बढ़ाया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "url": "https://ddnews.gov.in/en/cabinet-approves-extension-of-jal-jeevan-mission-till-december-2028-outlay-raised-to-rs-8-69-lakh-crore/",
   "added": "2026-12-28",
-  "detail": "The outlay is about ₹8.69 lakh crore.",
-  "detailHi": "इसका खर्च करीब ₹8.69 लाख करोड़ है।"
+  "detail": "The outlay is ₹8.69 lakh crore, of which the Centre gives ₹3.59 lakh crore.",
+  "detailHi": "इसका खर्च ₹8.69 लाख करोड़ है, जिसमें केंद्र ₹3.59 लाख करोड़ देगा।"
  },
  {
   "id": "0310-1",
@@ -433,6 +434,22 @@
   ]
  },
  {
+  "id": "0313-3",
+  "month": 3,
+  "day": 13,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Finance Minister introduces a ₹1 lakh crore Economic Stabilisation Fund",
+  "hi": "वित्त मंत्री ने ₹1 लाख करोड़ का आर्थिक स्थिरीकरण कोष पेश किया",
+  "url": "https://telanganatoday.com/economic-stabilization-fund-to-help-india-tackle-unexpected-crises-sitharaman",
+  "added": "2026-12-27",
+  "detail": "It is meant as a buffer against sudden shocks such as the West Asia conflict.",
+  "detailHi": "यह पश्चिम एशिया के संघर्ष जैसे अचानक झटकों से बचाव के लिए है।"
+ },
+ {
   "id": "0313-1",
   "month": 3,
   "day": 13,
@@ -465,7 +482,7 @@
   ]
  },
  {
-  "id": "0313-3",
+  "id": "0313-4",
   "month": 3,
   "day": 13,
   "states": [
@@ -555,22 +572,6 @@
   "hi": "राजस्थान में दो चूज़ों के साथ संरक्षण केंद्रों में गोडावण की संख्या 70 हुई",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
   "added": "2026-12-28"
- },
- {
-  "id": "0317-2",
-  "month": 3,
-  "day": 17,
-  "states": [
-   "IN"
-  ],
-  "sector": "E",
-  "major": true,
-  "title": "Finance Minister introduces a ₹1 lakh crore Economic Stabilisation Fund",
-  "hi": "वित्त मंत्री ने ₹1 लाख करोड़ का आर्थिक स्थिरीकरण कोष पेश किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-27",
-  "detail": "It is a cushion against oil price shocks.",
-  "detailHi": "यह तेल के दाम के झटकों से बचाव के लिए है।"
  },
  {
   "id": "0317-1",

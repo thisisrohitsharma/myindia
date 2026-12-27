@@ -95,7 +95,7 @@
 1201|IN|K|0|Ormax names Pritam and Pedro the most-watched web series of the year, with 23.5 million viewers|https://telugurise.com/en/ormax-2026-ott-report-new-series|ऑरमैक्स: 2.35 करोड़ दर्शकों के साथ प्रीतम एंड पेड्रो साल की सबसे ज़्यादा देखी गई वेब सीरीज़
 1204|MP|N|1|Four cubs born at Kuno on Cheetah Day take the count to 66, 47 of them born in India|https://www.cavalier.in/cds-ota-current-affairs/2026-12-04/project-cheetah-four-years-66-cheetahs-2026|चीता दिवस पर कूनो में चार शावक जन्मे; कुल 66 चीते, इनमें 47 भारत में जन्मे
 0101|IN|W|1|India takes the BRICS chair from Brazil, for the fourth time|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026|भारत ने ब्राज़ील से ब्रिक्स की अध्यक्षता ली, चौथी बार
-0106|KL|L|1|Kalpetta in Wayanad becomes India's first judicial district with fully paperless courts|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026|वायनाड का कलपेट्टा पूरी तरह पेपरलेस अदालतों वाला भारत का पहला न्यायिक ज़िला बना
+0106|KL|L|1|Kalpetta in Wayanad becomes India's first judicial district with fully paperless courts|https://www.livelaw.in/high-court/kerala-high-court/paperless-court-wayanad-kalpetta-kerala-high-court-cji-surya-kant-517159|वायनाड का कलपेट्टा पूरी तरह पेपरलेस अदालतों वाला भारत का पहला न्यायिक ज़िला बना
 0106|IN|E|0|India puts a provisional anti-dumping duty of $60 to $130 a tonne on low-ash metallurgical coke|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026|भारत ने कम राख वाले मेटलर्जिकल कोक पर 60 से 130 डॉलर प्रति टन अस्थायी एंटी-डंपिंग शुल्क लगाया
 0107|KL/GA|D|0|Pollution control ship ICGS Samudra Pratap, built in Goa, joins the Coast Guard at Kochi|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026|गोवा में बना प्रदूषण नियंत्रण जहाज़ ICGS समुद्र प्रताप कोच्चि में तटरक्षक बल में शामिल
 0107|IN|I|0|Nitin Gadkari says India is the first country to make bio-bitumen commercially|https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026|नितिन गडकरी ने कहा कि भारत व्यावसायिक रूप से बायो-बिटुमेन बनाने वाला पहला देश है
@@ -118,9 +118,9 @@
 0209|IN|L|0|Supreme Court bars stem cell therapy for autism outside approved trials|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|सुप्रीम कोर्ट ने मंज़ूर परीक्षणों के बाहर ऑटिज़्म के लिए स्टेम सेल थेरेपी पर रोक लगाई
 0211|KA|S|0|Sarvam AI of Bengaluru releases its Vision and Bulbul V3 models|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|बेंगलुरु की सर्वम AI ने विज़न और बुलबुल V3 मॉडल जारी किए
 0213|DL|P|1|PM Modi opens Seva Teerth, the new home of his office, and Kartavya Bhavan|https://pib.gov.in/PressReleasePage.aspx?PRID=2227768|प्रधानमंत्री मोदी ने अपने कार्यालय के नए भवन सेवा तीर्थ और कर्तव्य भवन का उद्घाटन किया
-0213|IN|H|1|PM RAHAT is cleared: cashless treatment up to ₹1.5 lakh for road accident victims|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|पीएम राहत मंज़ूर: सड़क हादसे के पीड़ितों को ₹1.5 लाख तक कैशलेस इलाज
+0213|IN|H|1|PM RAHAT is cleared: cashless treatment up to ₹1.5 lakh for road accident victims|https://www.pmindia.gov.in/en/news_updates/pms-first-decisions-from-seva-teerth-reflect-a-spirit-of-seva-and-touch-every-section-of-society|पीएम राहत मंज़ूर: सड़क हादसे के पीड़ितों को ₹1.5 लाख तक कैशलेस इलाज
 0214|IN|H|0|Twelve states begin mass medicine rounds against filariasis|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|बारह राज्यों में फाइलेरिया के खिलाफ सामूहिक दवा अभियान शुरू
-0218|AP|D|1|Visakhapatnam hosts the International Fleet Review and Exercise MILAN|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|विशाखापत्तनम में अंतरराष्ट्रीय बेड़ा समीक्षा और मिलन अभ्यास
+0218|AP|D|1|Visakhapatnam hosts the International Fleet Review and Exercise MILAN|https://www.hcicolombo.gov.in/section/press-releases/international-fleet-review-ifr-and-milan-2026-at-visakhapatnam/|विशाखापत्तनम में अंतरराष्ट्रीय बेड़ा समीक्षा और मिलन अभ्यास
 0218|TN|Y|0|IIT Madras launches Bodhan AI, a not-for-profit for AI in education, in Chennai|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|IIT मद्रास ने चेन्नई में शिक्षा के लिए गैर-लाभकारी बोधन AI शुरू किया
 0220|AS|D|1|Amit Shah launches the second Vibrant Villages Programme in Cachar, for 1,954 border villages|https://pib.gov.in/PressReleasePage.aspx?PRID=2307094|अमित शाह ने कछार में 1,954 सीमावर्ती गांवों के लिए वाइब्रेंट विलेज कार्यक्रम-2 शुरू किया
 0220|CH|C|0|DRDO tests the Gaganyaan drogue parachute on a rocket sled in Chandigarh|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|DRDO ने चंडीगढ़ में रॉकेट स्लेड पर गगनयान के ड्रोग पैराशूट का परीक्षण किया
@@ -135,7 +135,7 @@
 0312|AP|C|0|Visakhapatnam is chosen for a high-energy proton accelerator|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|उच्च ऊर्जा प्रोटॉन त्वरक के लिए विशाखापत्तनम चुना गया
 0315|IN|P|1|Election Commission sets April polls for Assam, Kerala, Tamil Nadu, West Bengal and Puducherry|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|चुनाव आयोग ने असम, केरल, तमिलनाडु, पश्चिम बंगाल और पुडुचेरी में अप्रैल के चुनाव घोषित किए
 0317|LA|P|0|Leh and Kargil groups protest for statehood and Sixth Schedule status|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|राज्य के दर्जे और छठी अनुसूची के लिए लेह और कारगिल के संगठनों का प्रदर्शन
-0317|IN|E|1|Finance Minister introduces a ₹1 lakh crore Economic Stabilisation Fund|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|वित्त मंत्री ने ₹1 लाख करोड़ का आर्थिक स्थिरीकरण कोष पेश किया
+0313|IN|E|1|Finance Minister introduces a ₹1 lakh crore Economic Stabilisation Fund|https://telanganatoday.com/economic-stabilization-fund-to-help-india-tackle-unexpected-crises-sitharaman|वित्त मंत्री ने ₹1 लाख करोड़ का आर्थिक स्थिरीकरण कोष पेश किया
 0320|TS|E|0|Telangana presents a budget with ₹3.01 lakh crore of net spending|https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907|तेलंगाना का ₹3.01 लाख करोड़ के शुद्ध खर्च वाला बजट पेश
 0403|KL|N|0|Varkala joins the UN's 20 Cities Towards Zero Waste|https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026|वर्कला संयुक्त राष्ट्र की "शून्य कचरे की ओर 20 शहर" पहल में शामिल
 0403|IN|E|0|Deadline for the PM-KUSUM farm solar scheme moves to March 2027|https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026|किसानों की सौर योजना पीएम-कुसुम की समय सीमा मार्च 2027 तक बढ़ी
@@ -147,7 +147,7 @@
 0426|IN|W|0|US sanctions waiver for India's Chabahar port terminal in Iran runs out|https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026|ईरान के चाबहार बंदरगाह के भारतीय टर्मिनल की अमेरिकी छूट खत्म
 0427|IN|S|0|NITI Aayog releases a draft plan for digital public infrastructure up to 2047|https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026|नीति आयोग ने 2047 तक के डिजिटल सार्वजनिक ढांचे की योजना का मसौदा जारी किया
 0502|XX|W|0|S. Jaishankar begins a nine-day Caribbean tour|https://www.examveda.com/current-affair-of-may-2026/|एस. जयशंकर का नौ दिन का कैरेबियाई दौरा शुरू
-0505|IN|L|1|Cabinet clears raising the Supreme Court from 33 to 37 judges, besides the Chief Justice|https://www.examveda.com/current-affair-of-may-2026/|कैबिनेट ने मुख्य न्यायाधीश के अलावा सुप्रीम कोर्ट के जज 33 से 37 करने को मंज़ूरी दी
+0505|IN|L|1|Cabinet clears raising the Supreme Court from 33 to 37 judges, besides the Chief Justice|https://newsonair.gov.in/government-increases-judge-strength-of-supreme-court-by-4-to-37/|कैबिनेट ने मुख्य न्यायाधीश के अलावा सुप्रीम कोर्ट के जज 33 से 37 करने को मंज़ूरी दी
 0505|BR|L|0|Bihar decides to merge its separate vigilance cadre into the regular police|https://www.examveda.com/current-affair-of-may-2026/|बिहार ने अलग निगरानी कैडर को नियमित पुलिस में मिलाने का फैसला किया
 0506|IN|C|0|India and Japan sign agreements on quantum science and medical devices|https://www.examveda.com/current-affair-of-may-2026/|भारत और जापान ने क्वांटम विज्ञान और चिकित्सा उपकरणों पर समझौते किए
 0507|OD|D|0|DRDO flies TARA, India's first home-built glide weapon, off the Odisha coast|https://www.examveda.com/current-affair-of-may-2026/|DRDO ने ओडिशा तट पर भारत के पहले स्वदेशी ग्लाइड हथियार तारा का परीक्षण किया
@@ -162,8 +162,8 @@
 0525|KL|H|0|India's first private medical museum opens in Thiruvananthapuram|https://www.examveda.com/current-affair-of-may-2026/|तिरुवनंतपुरम में भारत का पहला निजी चिकित्सा संग्रहालय खुला
 0525|TS|I|0|Railways open a centre for staff data analysis in Hyderabad|https://www.examveda.com/current-affair-of-may-2026/|रेलवे ने हैदराबाद में कर्मचारी डेटा विश्लेषण केंद्र खोला
 0526|IN|L|0|Supreme Court rules that trauma care is part of the right to life|https://www.examveda.com/current-affair-of-may-2026/|सुप्रीम कोर्ट: आपात चिकित्सा जीवन के अधिकार का हिस्सा
-0527|SK|Y|1|Sikkim is declared fully literate, at 99.82%|https://www.examveda.com/current-affair-of-may-2026/|सिक्किम 99.82% के साथ पूर्ण साक्षर घोषित
-0527|AS|L|1|Assam assembly passes a Uniform Civil Code bill|https://www.examveda.com/current-affair-of-may-2026/|असम विधानसभा से समान नागरिक संहिता विधेयक पारित
+0527|SK|Y|1|Sikkim is declared fully literate, at 99.82%|https://eastmojo.com/sikkim/2026/05/27/sikkim-declared-fully-literate-state-under-ullas-programme/|सिक्किम 99.82% के साथ पूर्ण साक्षर घोषित
+0527|AS|L|1|Assam assembly passes a Uniform Civil Code bill|https://newsonair.gov.in/assam-assembly-passes-ucc-bill-becoming-third-state-to-adopt-legislation/|असम विधानसभा से समान नागरिक संहिता विधेयक पारित
 0527|TS|E|0|Khammam opens a 1 MW solar plant run by a women's self-help group|https://www.examveda.com/current-affair-of-may-2026/|खम्मम में महिला स्वयं सहायता समूह का 1 मेगावाट सौर संयंत्र शुरू
 0529|KL|Y|0|Kerala proposes three days of menstrual leave a month for schoolgirls|https://www.examveda.com/current-affair-of-may-2026/|केरल का छात्राओं के लिए महीने में तीन दिन मासिक धर्म अवकाश का प्रस्ताव
 0529|HR|H|0|Haryana starts a Tele-ECG service at 600 government health centres|https://www.handwrittennotes.store/current-affairs/state-pcs|हरियाणा के 600 सरकारी स्वास्थ्य केंद्रों में टेली-ईसीजी सेवा शुरू
@@ -185,12 +185,12 @@
 0618|GA|D|0|Coast Guard takes its first Indian-built hovercraft, made in Goa|https://www.examveda.com/current-affair-of-june-2026/|तटरक्षक बल को गोवा में बना पहला स्वदेशी होवरक्राफ्ट मिला
 0618|DL|E|0|An AI-run warehouse system for food grain is launched in New Delhi|https://www.examveda.com/current-affair-of-june-2026/|नई दिल्ली में अनाज के लिए AI आधारित गोदाम प्रणाली शुरू
 0619|ML|E|0|A large organic spice plant opens at Bhoirymbong in Ri Bhoi|https://www.examveda.com/current-affair-of-june-2026/|री-भोई के भोइरिम्बोंग में बड़ा जैविक मसाला संयंत्र शुरू
-0624|AP|E|1|Jonnagiri gold mine in Kurnool starts commercial production|https://www.examveda.com/current-affair-of-june-2026/|कुरनूल की जोन्नागिरि सोने की खदान में व्यावसायिक उत्पादन शुरू
+0624|AP|E|1|Jonnagiri gold mine in Kurnool starts commercial production|https://telanganatoday.com/andhra-cm-chandrababu-naidu-launches-rs-405-crore-gold-mining-project-in-kurnool|कुरनूल की जोन्नागिरि सोने की खदान में व्यावसायिक उत्पादन शुरू
 0625|HR|W|0|BRICS energy ministers meet in Gurugram|https://www.examveda.com/current-affair-of-june-2026/|गुरुग्राम में ब्रिक्स ऊर्जा मंत्रियों की बैठक
 0625|TN|I|0|Centre clears over ₹500 crore for Chennai's smart traffic system|https://www.examveda.com/current-affair-of-june-2026/|चेन्नई की स्मार्ट यातायात प्रणाली के लिए ₹500 करोड़ से ज़्यादा मंज़ूर
 0625|UP|I|0|Varanasi gets one-stop international connections through Delhi|https://www.examveda.com/current-affair-of-june-2026/|वाराणसी से दिल्ली होकर अंतरराष्ट्रीय उड़ानों की नई सेवा
 0626|AS|E|0|Assam lets small tea growers register for a farmer ID|https://www.examveda.com/current-affair-of-june-2026/|असम में छोटे चाय उत्पादक अब किसान आईडी के लिए पंजीकरण कर सकेंगे
-0629|DL|E|1|Delhi approves an electric vehicle policy to 2030|https://www.examveda.com/current-affair-of-june-2026/|दिल्ली ने 2030 तक की इलेक्ट्रिक वाहन नीति मंज़ूर की
+0629|DL|E|1|Delhi approves an electric vehicle policy to 2030|https://newsonair.gov.in/delhi-cabinet-approves-electric-vehicle-policy/|दिल्ली ने 2030 तक की इलेक्ट्रिक वाहन नीति मंज़ूर की
 0629|IN|I|0|Cabinet adds ₹30,000 crore to the national infrastructure fund|https://www.examveda.com/current-affair-of-june-2026/|कैबिनेट ने राष्ट्रीय अवसंरचना कोष में ₹30,000 करोड़ और जोड़े
 0702|HR|E|1|Maruti Suzuki's Kharkhoda plant in Sonipat is inaugurated with Japan's PM present|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026|सोनीपत में मारुति सुज़ुकी के खरखौदा प्लांट का उद्घाटन, जापान की प्रधानमंत्री भी मौजूद
 0703|AP|C|0|ISRO fires the motor of a new parachute test vehicle at Sriharikota|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026|इसरो ने श्रीहरिकोटा में नए पैराशूट परीक्षण यान की मोटर का परीक्षण किया
@@ -214,7 +214,7 @@
 0804|IN|E|0|Six coal blocks are sold at auction|https://www.examveda.com/current-affair-of-august-2026/|नीलामी में छह कोयला ब्लॉक बिके
 0804|IN|N|0|Supreme Court orders a 10 km mining buffer around protected wetlands|https://www.examveda.com/current-affair-of-august-2026/|सुप्रीम कोर्ट: संरक्षित आर्द्रभूमियों के 10 किमी दायरे में खनन पर रोक
 0805|IN|E|0|RBI says it will license new urban cooperative banks after two decades|https://www.examveda.com/current-affair-of-august-2026/|RBI दो दशक बाद नए शहरी सहकारी बैंकों को लाइसेंस देगा
-0806|OD|D|1|Agni-4 is test-fired from Chandipur in Balasore|https://www.examveda.com/current-affair-of-august-2026/|बालासोर के चांदीपुर से अग्नि-4 का परीक्षण
+0806|OD|D|1|Agni-4 is test-fired from Chandipur in Balasore|https://newsonair.gov.in/india-successfully-test-fires-medium-range-agni-4-ballistic-missile-in-odisha/|बालासोर के चांदीपुर से अग्नि-4 का परीक्षण
 0806|TS|S|0|Microsoft opens its fourth Indian cloud region, in Hyderabad|https://www.examveda.com/current-affair-of-august-2026/|माइक्रोसॉफ्ट ने हैदराबाद में भारत का चौथा क्लाउड केंद्र शुरू किया
 0806|OD|E|0|Coal India wins its first iron ore block, at Gadadharpur in Keonjhar|https://www.examveda.com/current-affair-of-august-2026/|कोल इंडिया को क्योंझर के गदाधरपुर में पहला लौह अयस्क ब्लॉक मिला
 0807|IN|K|0|India marks the 12th National Handloom Day|https://www.examveda.com/current-affair-of-august-2026/|भारत ने 12वां राष्ट्रीय हथकरघा दिवस मनाया
@@ -256,14 +256,14 @@
 0925|OD|I|0|Paradip in Jagatsinghpur is named a mega port|https://www.examveda.com/current-affair-of-september-2026/|जगतसिंहपुर का पारादीप मेगा पोर्ट घोषित
 0925|LD/MH|D|1|About 526 kg of narcotics is seized at sea west of Lakshadweep and taken to Mumbai|https://www.examveda.com/current-affair-of-september-2026/|लक्षद्वीप के पश्चिम में समुद्र से करीब 526 किलो नशीले पदार्थ ज़ब्त, मुंबई लाए गए
 0925|TS|K|0|Hyderabad ends its Ganesh festival with the procession to Hussain Sagar|https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907|हुसैन सागर तक शोभायात्रा के साथ हैदराबाद का गणेश उत्सव समाप्त
-0926|MH|E|1|Maharashtra declares drought in 265 of 358 talukas|https://www.examveda.com/current-affair-of-september-2026/|महाराष्ट्र ने 358 में से 265 तालुका सूखाग्रस्त घोषित किए
+0926|MH|E|1|Maharashtra declares drought in 265 of 358 talukas|https://www.business-standard.com/india-news/maharashtra-declares-drought-in-265-talukas-announces-relief-measures-126092600678_1.html|महाराष्ट्र ने 358 में से 265 तालुका सूखाग्रस्त घोषित किए
 0926|RJ|D|0|Multinational air exercise Tarang Shakti begins in Jodhpur|https://www.examveda.com/current-affair-of-september-2026/|जोधपुर में बहुराष्ट्रीय वायु अभ्यास तरंग शक्ति शुरू
 0928|UP|I|0|Varanasi rail division gets ₹223 crore for Kavach safety equipment|https://www.examveda.com/current-affair-of-september-2026/|वाराणसी रेल मंडल को कवच सुरक्षा के लिए ₹223 करोड़
 0928|AS|N|0|Peafowl are recorded for the first time in Orang National Park, Darrang|https://www.examveda.com/current-affair-of-september-2026/|दरांग के ओरांग राष्ट्रीय उद्यान में पहली बार मोर दर्ज
 0922|JK|C|0|NIT Srinagar's new observatory is the first at any NIT|https://www.scribd.com/document/1100279429/Current-affairs-for-september-2026-pdf|NIT श्रीनगर की नई वेधशाला किसी भी NIT में पहली
 1001|JH|K|0|Jharkhand's Mandar drum gets a GI tag|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|झारखंड के मांदर को GI टैग
 1002|XX|G|1|India's women win Asian Games hockey gold, 1-0 against China|https://www.outlookindia.com/sports/hockey/india-vs-china-ind-vs-chn-gold-medal-44-year-womens-hockey-match-asian-games-2026-match-report|एशियाई खेलों में भारतीय महिला हॉकी टीम ने चीन को 1-0 से हराकर स्वर्ण जीता
-1005|GJ|L|1|Gujarat's Uniform Civil Code gets the President's assent|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|गुजरात की समान नागरिक संहिता को राष्ट्रपति की मंज़ूरी
+0917|GJ|L|1|Gujarat's Uniform Civil Code gets the President's assent|https://www.livelaw.in/news-updates/president-gives-assent-to-gujarats-uniform-civil-code-552901|गुजरात की समान नागरिक संहिता को राष्ट्रपति की मंज़ूरी
 1005|CH|E|0|SEBI starts its investor education project Jagrook at Panjab University, Chandigarh|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|SEBI ने चंडीगढ़ के पंजाब विश्वविद्यालय से निवेशक शिक्षा परियोजना जागरूक शुरू की
 1007|OD|D|0|Coast Guard runs its national sea rescue exercise at Paradip, Jagatsinghpur|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|तटरक्षक बल का राष्ट्रीय समुद्री बचाव अभ्यास जगतसिंहपुर के पारादीप में
 1007|KA|C|0|Mahesh Kakde of IISc Bengaluru wins the 2026 Ramanujan Prize|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|IISc बेंगलुरु के महेश काकडे को 2026 का रामानुजन पुरस्कार
@@ -338,17 +338,17 @@
 0215|XX|W|0|The Munich Security Conference ends; External Affairs Minister S. Jaishankar took part|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|म्यूनिख सुरक्षा सम्मेलन समाप्त; विदेश मंत्री एस. जयशंकर शामिल हुए
 0217|IN|W|0|French President Emmanuel Macron starts a three-day visit to India|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|फ्रांस के राष्ट्रपति इमैनुएल मैक्रों का तीन दिन का भारत दौरा शुरू
 0220|AS/MZ|I|0|A passenger train starts between Silchar in Cachar and Sairang near Aizawl|https://www.gktoday.in/current-affairs/category/mizoram/|कछार के सिलचर और आइज़ोल के पास सायरंग के बीच यात्री ट्रेन शुरू
-0302|IN|E|1|India signs a C$2.6 billion uranium supply deal with Canada's Cameco|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|भारत ने कनाडा की कैमेको से 2.6 अरब कनाडाई डॉलर का यूरेनियम समझौता किया
+0302|IN|E|1|India signs a C$2.6 billion uranium supply deal with Canada's Cameco|https://www.saskatchewan.ca/government/news-and-media/2026/march/02/cameco-to-supply-nearly-3-billion-in-uranium-to-india|भारत ने कनाडा की कैमेको से 2.6 अरब कनाडाई डॉलर का यूरेनियम समझौता किया
 0305|DL|W|0|The Raisina Dialogue opens in New Delhi, running to 7 March|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|नई दिल्ली में रायसीना डायलॉग शुरू, 7 मार्च तक
 0322|IN|N|0|World Water Day is marked|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|विश्व जल दिवस मनाया गया
 0331|NL|E|0|Nagaland is allotted ₹3,880 crore under the Pride of Hills scheme|https://www.gktoday.in/current-affairs/category/nagaland/|प्राइड ऑफ हिल्स योजना में नागालैंड को ₹3,880 करोड़
-0418|TR|P|1|Tipra Motha wins a second term in the Tripura tribal council|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा जनजातीय परिषद में टिपरा मोथा लगातार दूसरी बार जीती
+0417|TR|P|1|Tipra Motha wins a second term in the Tripura tribal council|https://www.indiatodayne.in/tripura/story/tipra-motha-sweeps-ttaadc-polls-wins-24-of-28-seats-bjp-secures-four-1377142-2026-04-17|त्रिपुरा जनजातीय परिषद में टिपरा मोथा लगातार दूसरी बार जीती
 0503|IN|Y|0|NEET-UG is held, nine days before it is cancelled|https://www.bbc.com/news/articles/cwy2gd508n9o|NEET-UG परीक्षा हुई; नौ दिन बाद रद्द कर दी गई
 0513|MZ|E|0|The Centre launches a ₹189.79 crore ginger mission for Mizoram|https://www.gktoday.in/current-affairs/category/mizoram/|केंद्र ने मिज़ोरम के लिए ₹189.79 करोड़ का अदरक मिशन शुरू किया
 0521|WB|G|1|East Bengal win the Indian Super League for the first time, beating Inter Kashi 2-1 in Kolkata|https://www.indiansuperleague.com/news/painted-red-and-gold-east-bengal-won-maiden-isl-title|ईस्ट बंगाल ने कोलकाता में इंटर काशी को 2-1 से हराकर पहली बार इंडियन सुपर लीग जीती
 0529|NL|N|0|A new cascade frog is described from Kiphire district|https://www.gktoday.in/current-affairs/category/nagaland/|किफिरे ज़िले से झरने में रहने वाले मेंढक की नई प्रजाति दर्ज
 0604|TS|S|0|T-Mobile opens a technology centre in Hyderabad|https://www.examveda.com/current-affair-of-june-2026/|टी-मोबाइल ने हैदराबाद में टेक्नोलॉजी सेंटर खोला
-0608|AN|I|1|An airport costing up to ₹13,000 crore is approved for Great Nicobar|https://www.examveda.com/current-affair-of-june-2026/|ग्रेट निकोबार के लिए ₹13,000 करोड़ तक का हवाई अड्डा मंज़ूर
+0608|AN|I|1|An airport costing up to ₹13,000 crore is approved for Great Nicobar|https://www.tribuneindia.com/news/defence/defence-ministry-chooses-greenfield-airport-at-galathea-bay-over-ins-baaz-extension-in-great-nicobar/|ग्रेट निकोबार के लिए ₹13,000 करोड़ तक का हवाई अड्डा मंज़ूर
 0608|WB|H|0|West Bengal joins the Ayushman Bharat health insurance scheme|https://www.examveda.com/current-affair-of-june-2026/|पश्चिम बंगाल आयुष्मान भारत स्वास्थ्य बीमा योजना में शामिल
 0610|GJ|S|0|Meta and Reliance announce a 168 MW data centre in Jamnagar|https://www.examveda.com/current-affair-of-june-2026/|मेटा और रिलायंस ने जामनगर में 168 मेगावाट के डेटा सेंटर की घोषणा की
 0618|OD|C|0|Fossils about 15 million years old are found at Baripada, Mayurbhanj|https://www.examveda.com/current-affair-of-june-2026/|मयूरभंज के बारीपदा में करीब 1.5 करोड़ साल पुराने जीवाश्म मिले
@@ -361,7 +361,7 @@
 0812|AR|N|0|A rare Himalayan bee is recorded in India for the first time, in Tawang|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|तवांग में एक दुर्लभ हिमालयी मधुमक्खी भारत में पहली बार दर्ज
 0814|DL|E|0|Power Grid gets a government award for its internship programme in New Delhi|https://www.examveda.com/current-affair-of-august-2026/|नई दिल्ली में पावर ग्रिड को इंटर्नशिप कार्यक्रम के लिए सरकारी सम्मान
 0817|KA|S|0|QpiAI opens a quantum chip facility in Bengaluru|https://www.examveda.com/current-affair-of-august-2026/|QpiAI ने बेंगलुरु में क्वांटम चिप केंद्र खोला
-0826|DL|Y|1|Delhi launches the Lakshmi Yojana, which pays ₹2,500 a month|https://www.examveda.com/current-affair-of-august-2026/|दिल्ली में ₹2,500 महीने की लक्ष्मी योजना शुरू
+0826|DL|Y|1|Delhi launches the Lakshmi Yojana, which pays ₹2,500 a month|https://yourstory.com/2026/08/delhi-lakshmi-yojana-launch-rs-2500-enterprise-savings|दिल्ली में ₹2,500 महीने की लक्ष्मी योजना शुरू
 0831|PB|S|0|The Green Forge complex opens in Mohali|https://www.examveda.com/current-affair-of-august-2026/|मोहाली में ग्रीन फोर्ज परिसर शुरू
 0902|TR|E|0|Organic rice from Tripura is shipped to Austria and the Netherlands|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा का जैविक चावल ऑस्ट्रिया और नीदरलैंड भेजा गया
 0906|AR|D|0|Indian and Chinese corps commanders meet in Arunachal Pradesh for the first time|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|भारत और चीन के कोर कमांडरों की अरुणाचल प्रदेश में पहली बैठक
@@ -397,7 +397,7 @@
 0615|GJ|E|0|Gujarat unveils a new industrial policy in Gandhinagar|https://www.examveda.com/current-affair-of-june-2026/|गुजरात ने गांधीनगर में नई औद्योगिक नीति जारी की
 0615|TS|Y|0|Telangana starts a breakfast scheme|https://www.examveda.com/current-affair-of-june-2026/|तेलंगाना में नाश्ता योजना शुरू
 0618|IN|Y|0|IIT Delhi leads the IITs in the QS 2027 rankings at 118, ahead of Bombay at 134|https://www.examveda.com/current-affair-of-june-2026/|QS 2027 रैंकिंग में IIT दिल्ली 118वें और IIT बॉम्बे 134वें स्थान पर
-0624|TN|C|1|ISRO test-fires a semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri|https://www.examveda.com/current-affair-of-june-2026/|इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन का परीक्षण किया
+0624|TN|C|1|ISRO test-fires the power head of its semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri|https://www.isro.gov.in/ISRO_EN/ISRO_successfully_conducted_hot_test_of_Semicryogenic_Engine.html|इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन के पावर हेड का परीक्षण किया
 0625|IN|L|0|CBI searches more than 80 places in 16 states in Operation Chakra-VI|https://www.examveda.com/current-affair-of-june-2026/|ऑपरेशन चक्र-6 में सीबीआई की 16 राज्यों में 80 से ज़्यादा जगह तलाशी
 0802|RJ|I|0|Rajsamand gets 347 projects worth ₹491 crore|https://www.examveda.com/current-affair-of-august-2026/|राजसमंद को ₹491 करोड़ की 347 परियोजनाएं
 0804|MP|C|0|An African swine fever vaccine for pigs is announced in Bhopal|https://www.examveda.com/current-affair-of-august-2026/|भोपाल में सूअरों के लिए अफ्रीकन स्वाइन फीवर के टीके की घोषणा
@@ -422,7 +422,7 @@
 0622|GJ|Y|0|Gujarat reserves 20% of some uniformed jobs for former Agniveers|https://www.examveda.com/current-affair-of-june-2026/|गुजरात ने कुछ वर्दीधारी पदों में पूर्व अग्निवीरों के लिए 20% आरक्षण दिया
 0626|IN|W|0|India sends earthquake relief to Venezuela in Operation Amistad|https://www.examveda.com/current-affair-of-june-2026/|भारत ने ऑपरेशन अमिस्ताद में वेनेज़ुएला को भूकंप राहत भेजी
 0704|RJ|I|0|The Viksit UDAN airport scheme is launched in Rajasthan|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026|राजस्थान में विकसित उड़ान हवाई अड्डा योजना शुरू
-0723|OD|D|1|The Kusha long-range air defence missile makes its first flight test|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026|लंबी दूरी की वायु रक्षा मिसाइल कुशा का पहला उड़ान परीक्षण
+0723|OD|D|1|The Kusha long-range air defence missile makes its first flight test|https://newsonair.gov.in/drdo-successfully-conducts-maiden-flight-test-of-surface-to-air-missile-kusha/|लंबी दूरी की वायु रक्षा मिसाइल कुशा का पहला उड़ान परीक्षण
 0730|MH|L|0|Maharashtra's anti-conversion law takes effect|https://www.examveda.com/current-affair-of-august-2026/|महाराष्ट्र का धर्मांतरण विरोधी कानून लागू
 0801|BR|I|0|More tracks are approved between Danapur and Fatuha, near Patna, for ₹976 crore|https://www.examveda.com/current-affair-of-august-2026/|पटना के पास दानापुर-फतुहा के बीच ₹976 करोड़ से अतिरिक्त पटरियां मंज़ूर
 0804|HP|N|0|A Himalayan serow is filmed in Dalhousie, the first seen there in about 20 years|https://www.examveda.com/current-affair-of-august-2026/|डलहौज़ी में हिमालयी सीरो का वीडियो, करीब 20 साल में पहली बार दिखा
@@ -470,7 +470,7 @@
 1214|IN|E|0|Food prices are 9.04% higher than a year ago in November; onions cost more than double|https://teamleaseregtech.com/updates/article/62157/mospi-consumer-price-index-cpi-and-retail-inflation-for-november-2026/|नवंबर में खाद्य वस्तुएं एक साल पहले से 9.04% महंगी; प्याज़ के दाम दोगुने से ज़्यादा
 0305|AS|I|0|Work begins on India's first river lighthouses, on the Brahmaputra in Assam|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|असम में ब्रह्मपुत्र पर भारत के पहले नदी प्रकाश स्तंभों का काम शुरू
 0306|IN|Y|0|Amit Shah unveils Pragati and Vikas, the mascots of Census 2027|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|अमित शाह ने जनगणना 2027 के शुभंकर प्रगति और विकास जारी किए
-0310|IN|Y|1|Cabinet extends the Jal Jeevan tap water mission to December 2028|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|कैबिनेट ने जल जीवन मिशन दिसंबर 2028 तक बढ़ाया
+0310|IN|Y|1|Cabinet extends the Jal Jeevan tap water mission to December 2028|https://ddnews.gov.in/en/cabinet-approves-extension-of-jal-jeevan-mission-till-december-2028-outlay-raised-to-rs-8-69-lakh-crore/|कैबिनेट ने जल जीवन मिशन दिसंबर 2028 तक बढ़ाया
 0311|OD|E|0|Odisha tops NITI Aayog's fiscal health index of 18 major states|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|नीति आयोग के वित्तीय स्वास्थ्य सूचकांक में 18 बड़े राज्यों में ओडिशा सबसे आगे
 0313|CH|Y|0|Chandigarh is declared fully literate, at 99.93%|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|चंडीगढ़ 99.93% के साथ पूर्ण साक्षर घोषित
 0316|RJ|N|0|Two chicks take the captive great Indian bustard flock in Rajasthan to 70|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|राजस्थान में दो चूज़ों के साथ संरक्षण केंद्रों में गोडावण की संख्या 70 हुई

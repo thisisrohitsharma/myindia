@@ -312,10 +312,11 @@
   "major": true,
   "title": "An airport costing up to ₹13,000 crore is approved for Great Nicobar",
   "hi": "ग्रेट निकोबार के लिए ₹13,000 करोड़ तक का हवाई अड्डा मंज़ूर",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.tribuneindia.com/news/defence/defence-ministry-chooses-greenfield-airport-at-galathea-bay-over-ins-baaz-extension-in-great-nicobar/",
   "added": "2026-12-28",
-  "detail": "It is meant for both civilian and military flights, including the Navy's.",
-  "detailHi": "यह नागरिक और सैन्य, दोनों उड़ानों के लिए है, नौसेना सहित।",
+  "detail": "It will serve civil and military flights and replaces a plan to extend the naval airfield INS Baaz.",
+  "detailHi": "यहां नागरिक और सैन्य दोनों उड़ानें होंगी। पहले नौसेना के आईएनएस बाज़ को बढ़ाने की योजना थी।",
+  "detailUrl": "https://www.businesstoday.in/india/story/govt-to-build-rs-13000-crore-airport-at-great-nicobar-instead-of-ins-baaz-expansion-535806-2026-06-09",
   "districts": [
    "AN:Nicobars"
   ]
@@ -972,10 +973,11 @@
   "major": true,
   "title": "Jonnagiri gold mine in Kurnool starts commercial production",
   "hi": "कुरनूल की जोन्नागिरि सोने की खदान में व्यावसायिक उत्पादन शुरू",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://telanganatoday.com/andhra-cm-chandrababu-naidu-launches-rs-405-crore-gold-mining-project-in-kurnool",
   "added": "2026-12-27",
-  "detail": "Geomysore Services runs the mine in Tuggali mandal.",
-  "detailHi": "तुग्गली मंडल की यह खदान जियोमैसूर सर्विसेज़ चलाती है।",
+  "detail": "The ₹405 crore project is expected to give about 400 kg of gold in its first year.",
+  "detailHi": "₹405 करोड़ की इस परियोजना से पहले साल करीब 400 किलो सोना मिलने की उम्मीद है।",
+  "detailUrl": "https://telanganatoday.com/chandrababu-naidu-inaugurates-rs-405-crore-gold-mining-project-in-kurnool",
   "districts": [
    "AP:Kurnool"
   ]
@@ -989,12 +991,13 @@
   ],
   "sector": "C",
   "major": true,
-  "title": "ISRO test-fires a semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri",
-  "hi": "इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन का परीक्षण किया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "ISRO test-fires the power head of its semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri",
+  "hi": "इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन के पावर हेड का परीक्षण किया",
+  "url": "https://www.isro.gov.in/ISRO_EN/ISRO_successfully_conducted_hot_test_of_Semicryogenic_Engine.html",
   "added": "2026-12-28",
-  "detail": "That is 88% of the target. It was the eighth hot test in the series.",
-  "detailHi": "यह लक्ष्य का 88% है। यह श्रृंखला का आठवां परीक्षण था।"
+  "detail": "That is the engine without its thrust chamber. A later test reached the full 200 tonnes.",
+  "detailHi": "यानी थ्रस्ट चैंबर के बिना इंजन। बाद के एक परीक्षण में पूरा 200 टन हासिल हुआ।",
+  "detailUrl": "https://www.isro.gov.in/ISRO_EN/Semicryogenic_Engine_Power_Head_Test.html"
  },
  {
   "id": "0625-1",
@@ -1213,10 +1216,11 @@
   "major": true,
   "title": "Delhi approves an electric vehicle policy to 2030",
   "hi": "दिल्ली ने 2030 तक की इलेक्ट्रिक वाहन नीति मंज़ूर की",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://newsonair.gov.in/delhi-cabinet-approves-electric-vehicle-policy/",
   "added": "2026-12-27",
-  "detail": "It runs from 1 July 2026 to 31 March 2030, with about ₹15,000 crore of investment expected.",
-  "detailHi": "यह 1 जुलाई 2026 से 31 मार्च 2030 तक है, करीब ₹15,000 करोड़ के निवेश का अनुमान है।",
+  "detail": "Electric cars priced up to ₹30 lakh pay no road tax or registration fee.",
+  "detailHi": "₹30 लाख तक की इलेक्ट्रिक कारों पर रोड टैक्स और पंजीकरण शुल्क नहीं लगेगा।",
+  "detailUrl": "https://www.thehansindia.com/amp/news/national/delhi-approves-ev-policy-with-incentives-1091902",
   "districts": [
    "DL:Delhi"
   ]
