@@ -18,3 +18,5 @@ export const steps = [
 export const ev: Series = { label: "Electric cars sold", unit: "", values: [21568,16300,25502,25984,28416,33640,34717,32587,n,35931,32919,n], source: "Vahan via Autocar India; October and November via Flash Finance", url: "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297" };
 export const petrolDelhi = (m: number) => m < 5 ? "₹94.77" : m === 5 ? "₹94.77 to ₹102.12" : "₹102.12";
 export const petrolUrl = "https://asktotalk.com/petrol-price-today/";
+export const food = [["Onion, November", "+117.87%"], ["Garlic, November", "+65.84%"], ["Tomato, November", "-19.23%"], ["Potato, November", "-16.73%"], ["All food, November", "+9.04%"], ["All food, October", "+8.94%"]];
+export const foodUrl = "https://teamleaseregtech.com/updates/article/62157/mospi-consumer-price-index-cpi-and-retail-inflation-for-november-2026/";

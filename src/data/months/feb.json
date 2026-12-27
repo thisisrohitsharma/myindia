@@ -28,7 +28,10 @@
   "title": "US cuts its tariff on Indian goods to 18% under a trade deal announced by President Trump",
   "hi": "राष्ट्रपति ट्रंप के घोषित व्यापार समझौते में अमेरिका ने भारतीय सामान पर शुल्क घटाकर 18% किया",
   "url": "https://www.france24.com/en/live-news/20260202-trump-cuts-india-tariffs-says-modi-will-stop-buying-russian-oil",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The interim framework of 7 February has India buying about $500 billion of US goods over five years.",
+  "detailHi": "7 फरवरी की अंतरिम रूपरेखा में भारत पांच साल में करीब 500 अरब डॉलर का अमेरिकी सामान खरीदेगा।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026"
  },
  {
   "id": "0202-2",
@@ -45,6 +48,26 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0202-3",
+  "month": 2,
+  "day": 2,
+  "states": [
+   "BR",
+   "GJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Patna Bird Sanctuary and Chhari-Dhand join the Ramsar list, taking India to 98 sites",
+  "hi": "पटना पक्षी अभयारण्य और छारी-ढंढ रामसर सूची में, भारत के 98 स्थल",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28",
+  "detail": "India had 26 such sites in 2014.",
+  "detailHi": "2014 में भारत के ऐसे 26 स्थल थे।",
+  "districts": [
+   "BR:Patna"
+  ]
+ },
+ {
   "id": "0203-1",
   "month": 2,
   "day": 3,
@@ -57,6 +80,8 @@
   "hi": "तूतीकोरिन बंदरगाह और SIPCOT ने करीब 2,000 एकड़ के जहाज़ निर्माण केंद्र के लिए कंपनी बनाई",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27",
+  "detail": "The two own half each.",
+  "detailHi": "दोनों की आधी-आधी हिस्सेदारी है।",
   "districts": [
    "TN:Thoothukkudi"
   ]
@@ -73,7 +98,9 @@
   "title": "India sets a one-year minimum import price for Penicillin G, 6-APA and amoxicillin",
   "hi": "पेनिसिलिन G, 6-APA और एमोक्सिसिलिन पर एक साल के लिए न्यूनतम आयात मूल्य तय",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The aim is to curb cheap Chinese imports.",
+  "detailHi": "मकसद सस्ते चीनी आयात को रोकना है।"
  },
  {
   "id": "0203-3",
@@ -148,6 +175,20 @@
   "major": false,
   "title": "The Seychelles president begins a six-day visit and India announces $175 million of support",
   "hi": "सेशेल्स के राष्ट्रपति का छह दिन का दौरा शुरू; भारत ने 17.5 करोड़ डॉलर की मदद घोषित की",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0205-4",
+  "month": 2,
+  "day": 5,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "DRDO flight-tests a solid fuel ducted ramjet from Chandipur",
+  "hi": "DRDO ने चांदीपुर से सॉलिड फ्यूल डक्टेड रैमजेट का परीक्षण किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-28"
  },
@@ -250,7 +291,9 @@
   "title": "Supreme Court bars stem cell therapy for autism outside approved trials",
   "hi": "सुप्रीम कोर्ट ने मंज़ूर परीक्षणों के बाहर ऑटिज़्म के लिए स्टेम सेल थेरेपी पर रोक लगाई",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It told the government to set up a regulator for stem cells.",
+  "detailHi": "उसने सरकार से स्टेम सेल नियामक बनाने को कहा।"
  },
  {
   "id": "0210-1",
@@ -304,6 +347,20 @@
   ]
  },
  {
+  "id": "0212-2",
+  "month": 2,
+  "day": 12,
+  "states": [
+   "AP"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "The foundation is laid for the Amaravati Quantum Centre",
+  "hi": "अमरावती क्वांटम केंद्र की नींव रखी गई",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0213-1",
   "month": 2,
   "day": 13,
@@ -316,6 +373,8 @@
   "hi": "प्रधानमंत्री मोदी ने अपने कार्यालय के नए भवन सेवा तीर्थ और कर्तव्य भवन का उद्घाटन किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27",
+  "detail": "His office moves there from South Block.",
+  "detailHi": "उनका कार्यालय साउथ ब्लॉक से यहां आया।",
   "districts": [
    "DL:Delhi"
   ]
@@ -395,6 +454,25 @@
   "video": "ziwwnV5vd7w",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0216-2",
+  "month": 2,
+  "day": 16,
+  "states": [
+   "AN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Green tribunal upholds the environmental clearance for the Great Nicobar project",
+  "hi": "हरित अधिकरण ने ग्रेट निकोबार परियोजना की पर्यावरण मंज़ूरी बरकरार रखी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28",
+  "detail": "It ordered that coral reefs be protected and moved, and that no sandy beach be lost.",
+  "detailHi": "उसने मूंगा चट्टानों को बचाने और स्थानांतरित करने तथा रेतीले तट न घटने देने का आदेश दिया।",
+  "districts": [
+   "AN:Nicobars"
   ]
  },
  {

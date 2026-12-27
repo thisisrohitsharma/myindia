@@ -28,6 +28,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0601-3",
+  "month": 6,
+  "day": 1,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A desert lizard new to India is found near Gajner in Bikaner",
+  "hi": "बीकानेर के गजनेर के पास भारत के लिए नई रेगिस्तानी छिपकली मिली",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "detail": "It is named Mesalina bishnoi.",
+  "detailHi": "इसका नाम मेसालिना बिश्नोई है।",
+  "districts": [
+   "RJ:Bikaner"
+  ]
+ },
+ {
   "id": "0602-1",
   "month": 6,
   "day": 2,
@@ -39,7 +58,9 @@
   "title": "Ladakh opens 15 common facility centres",
   "hi": "लद्दाख में 15 साझा सुविधा केंद्र खुले",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Diskit, Turtuk and Digger are among the places.",
+  "detailHi": "इनमें दिस्कित, तुरतुक और डिगर शामिल हैं।"
  },
  {
   "id": "0602-2",
@@ -71,6 +92,22 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "0603-2",
+  "month": 6,
+  "day": 3,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet approves widening 191 km of highways in Telangana for ₹7,597 crore",
+  "hi": "कैबिनेट ने तेलंगाना में ₹7,597 करोड़ से 191 किमी राजमार्ग चौड़े करने को मंज़ूरी दी",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "detail": "NH-63 and NH-563 will have four lanes.",
+  "detailHi": "NH-63 और NH-563 चार लेन के होंगे।"
  },
  {
   "id": "0604-1",
@@ -119,6 +156,9 @@
   "hi": "प्रधानमंत्री मोदी ने दमन में नया हवाई टर्मिनल और नमो अस्पताल शुरू किया",
   "url": "https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/",
   "added": "2026-12-27",
+  "detail": "The projects announced that day came to about ₹2,970 crore. A fashion institute campus is also to be built.",
+  "detailHi": "उस दिन की परियोजनाएं करीब ₹2,970 करोड़ की थीं। फैशन संस्थान NIFT का परिसर भी बनेगा।",
+  "detailUrl": "https://www.socialnews.xyz/2026/06/05/pm-modi-launches-major-healthcare-infra-projects-in-daman-lead",
   "districts": [
    "DN:Daman"
   ]
@@ -173,6 +213,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0605-5",
+  "month": 6,
+  "day": 5,
+  "states": [
+   "LD"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A coral colony of about 4,250 square metres is recorded near Kadmat island",
+  "hi": "कदमत द्वीप के पास करीब 4,250 वर्ग मीटर की मूंगा बस्ती दर्ज",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
+ },
+ {
   "id": "0606-1",
   "month": 6,
   "day": 6,
@@ -202,6 +259,23 @@
   "hi": "कॉर्बेट एफसी ने उत्तराखंड राज्य फुटबॉल लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0606-3",
+  "month": 6,
+  "day": 6,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A caracal is caught on camera in Kuno after several decades",
+  "hi": "कूनो में कई दशकों बाद कैराकल कैमरे में कैद",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "MP:Sheopur"
+  ]
  },
  {
   "id": "0607-1",
@@ -303,6 +377,8 @@
   "hi": "अहमदाबाद मेट्रो फेज़ 2A मंज़ूर: ₹2,169 करोड़ में 6 किमी",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "The line will run from Koteshwar Road to the airport.",
+  "detailHi": "लाइन कोटेश्वर रोड से हवाई अड्डे तक जाएगी।",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -389,7 +465,9 @@
   "title": "Assam and Nagaland agree to explore oil and gas in their disputed border belt",
   "hi": "असम और नागालैंड विवादित सीमा पट्टी में तेल-गैस खोज पर सहमत",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The agreement covers six disputed fields and more than 1,000 square km.",
+  "detailHi": "समझौते में छह विवादित क्षेत्र और 1,000 वर्ग किमी से ज़्यादा इलाका है।"
  },
  {
   "id": "0611-2",
@@ -483,6 +561,23 @@
   "hi": "प्रधानमंत्री मोदी फ्रांस और स्लोवाकिया रवाना, G7 सम्मेलन भी कार्यक्रम में",
   "url": "https://www.mea.gov.in/prime-minister-visits",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0613-3",
+  "month": 6,
+  "day": 13,
+  "states": [
+   "MP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Indore's Malwi potato is among 12 Madhya Pradesh products to get a GI tag",
+  "hi": "इंदौर के मालवी आलू सहित मध्य प्रदेश के 12 उत्पादों को GI टैग",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "MP:Indore"
+  ]
  },
  {
   "id": "0614-1",
@@ -683,6 +778,8 @@
   "hi": "री-भोई के भोइरिम्बोंग में बड़ा जैविक मसाला संयंत्र शुरू",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "It can handle 10,346 tonnes a year. Nirmala Sitharaman opened it.",
+  "detailHi": "इसकी क्षमता सालाना 10,346 टन है। निर्मला सीतारमण ने उद्घाटन किया।",
   "districts": [
    "ML:Ribhoi"
   ]
@@ -700,8 +797,8 @@
   "hi": "अहमदाबाद में एवीसी वॉलीबॉल कप शुरू; भारत ने आगे कांस्य जीता",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
-  "detail": "The event ran to 28 June. India beat Bahrain 3-1 for third place.",
-  "detailHi": "प्रतियोगिता 28 जून तक चली। भारत ने बहरीन को 3-1 से हराकर तीसरा स्थान पाया।",
+  "detail": "India beat Bahrain 3-1 for third place. Another source names Gandhinagar as the host city.",
+  "detailHi": "भारत ने बहरीन को 3-1 से हराकर तीसरा स्थान पाया। एक और स्रोत मेज़बान शहर गांधीनगर बताता है।",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -756,6 +853,34 @@
   "districts": [
    "UP:Lucknow"
   ]
+ },
+ {
+  "id": "0622-2",
+  "month": 6,
+  "day": 22,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Haldia becomes India's 41st seaport immigration post",
+  "hi": "हल्दिया भारत का 41वां बंदरगाह इमिग्रेशन केंद्र बना",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0622-3",
+  "month": 6,
+  "day": 22,
+  "states": [
+   "GJ"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Gujarat reserves 20% of some uniformed jobs for former Agniveers",
+  "hi": "गुजरात ने कुछ वर्दीधारी पदों में पूर्व अग्निवीरों के लिए 20% आरक्षण दिया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0623-1",
@@ -916,6 +1041,22 @@
   ]
  },
  {
+  "id": "0626-3",
+  "month": 6,
+  "day": 26,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India sends earthquake relief to Venezuela in Operation Amistad",
+  "hi": "भारत ने ऑपरेशन अमिस्ताद में वेनेज़ुएला को भूकंप राहत भेजी",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "detail": "Two Air Force C-17 aircraft carried the material.",
+  "detailHi": "वायु सेना के दो C-17 विमान सामग्री ले गए।"
+ },
+ {
   "id": "0627-1",
   "month": 6,
   "day": 27,
@@ -1024,7 +1165,10 @@
   "title": "Cabinet adds ₹30,000 crore to the national infrastructure fund",
   "hi": "कैबिनेट ने राष्ट्रीय अवसंरचना कोष में ₹30,000 करोड़ और जोड़े",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The government's total commitment is now ₹60,000 crore.",
+  "detailHi": "सरकार की कुल प्रतिबद्धता अब ₹60,000 करोड़ है।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026"
  },
  {
   "id": "0630-1",

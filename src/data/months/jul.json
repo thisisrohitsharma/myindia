@@ -11,7 +11,10 @@
   "title": "VB-G RAM G replaces the MGNREGA rural jobs law",
   "hi": "मनरेगा की जगह VB-G RAM G ग्रामीण रोज़गार कानून लागू",
   "url": "https://www.ndtv.com/business-news/mgnrega-rural-work-guarantee-viksit-bharat-g-ram-g-yojana-state-wise-village-wage-rates-11710370",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The new law guarantees 125 days of work, up from 100.",
+  "detailHi": "नए कानून में 100 की जगह 125 दिन के काम की गारंटी है।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026"
  },
  {
   "id": "0701-2",
@@ -40,6 +43,8 @@
   "hi": "सोनीपत में मारुति सुज़ुकी के खरखौदा प्लांट का उद्घाटन, जापान की प्रधानमंत्री भी मौजूद",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
   "added": "2026-12-27",
+  "detail": "It can make 5 lakh vehicles a year, and up to 10 lakh later.",
+  "detailHi": "यहां साल में 5 लाख गाड़ियां बन सकती हैं, आगे 10 लाख तक।",
   "districts": [
    "HR:Sonipat"
   ]
@@ -133,6 +138,22 @@
   "hi": "माकपा सांसद जॉन ब्रिटास ने राम मंदिर ट्रस्ट को RTI के दायरे में लाने की मांग की",
   "url": "https://www.deccanchronicle.com/nation/cpm-urges-centre-to-bring-ram-trust-under-rti-1968624",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0704-3",
+  "month": 7,
+  "day": 4,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "The Viksit UDAN airport scheme is launched in Rajasthan",
+  "hi": "राजस्थान में विकसित उड़ान हवाई अड्डा योजना शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "added": "2026-12-28",
+  "detail": "It has ₹28,840 crore over ten years for about 100 airports and 200 helipads.",
+  "detailHi": "दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।"
  },
  {
   "id": "0705-1",
@@ -316,6 +337,8 @@
   "hi": "स्टेल्थ फ्रिगेट INS महेंद्रगिरि विशाखापत्तनम में पूर्वी बेड़े में शामिल",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
   "added": "2026-12-27",
+  "detail": "It is the sixth ship of Project 17A, built by Mazagon Dock.",
+  "detailHi": "यह प्रोजेक्ट 17A का छठा जहाज़ है, जिसे मझगांव डॉक ने बनाया।",
   "districts": [
    "AP:Visakhapatnam"
   ]
@@ -408,7 +431,9 @@
   "title": "Cabinet clears Semicon 2.0, worth ₹1.27 lakh crore",
   "hi": "कैबिनेट ने ₹1.27 लाख करोड़ का सेमीकॉन 2.0 मंज़ूर किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "A ₹62,500 crore scheme for making mobile phones was cleared the same day.",
+  "detailHi": "उसी दिन मोबाइल फोन बनाने की ₹62,500 करोड़ की योजना भी मंज़ूर हुई।"
  },
  {
   "id": "0716-1",
@@ -422,7 +447,9 @@
   "title": "Supreme Court sets aside 27 Gauhati High Court rulings on citizenship tribunals",
   "hi": "सुप्रीम कोर्ट ने नागरिकता न्यायाधिकरणों पर गुवाहाटी हाई कोर्ट के 27 फैसले रद्द किए",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The cases go back for fresh hearings.",
+  "detailHi": "इन मामलों की फिर से सुनवाई होगी।"
  },
  {
   "id": "0717-1",
@@ -437,6 +464,8 @@
   "hi": "जींद-सोनीपत लाइन पर भारत की पहली हाइड्रोजन ट्रेन शुरू",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
   "added": "2026-12-27",
+  "detail": "The train has 10 coaches and a top speed of 75 km/h.",
+  "detailHi": "ट्रेन में 10 डिब्बे हैं और अधिकतम रफ्तार 75 किमी प्रति घंटा है।",
   "districts": [
    "HR:Jind",
    "HR:Sonipat"
@@ -455,6 +484,8 @@
   "hi": "आंध्र प्रदेश ने विशाखापत्तनम में पीएम-सेतु कौशल केंद्र शुरू किए, ऐसा करने वाला पहला राज्य",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
   "added": "2026-12-27",
+  "detail": "The scheme aims to upgrade 1,000 training institutes and train 20 lakh young people in five years.",
+  "detailHi": "लक्ष्य पांच साल में 1,000 आईटीआई सुधारना और 20 लाख युवाओं को प्रशिक्षण देना है।",
   "districts": [
    "AP:Visakhapatnam"
   ]
@@ -694,6 +725,22 @@
   ]
  },
  {
+  "id": "0723-4",
+  "month": 7,
+  "day": 23,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "The Kusha long-range air defence missile makes its first flight test",
+  "hi": "लंबी दूरी की वायु रक्षा मिसाइल कुशा का पहला उड़ान परीक्षण",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "added": "2026-12-28",
+  "detail": "It was fired from Abdul Kalam Island and hit a simulated fast, high-flying target.",
+  "detailHi": "इसे अब्दुल कलाम द्वीप से दागा गया और इसने तेज़, ऊंचे काल्पनिक लक्ष्य को भेदा।"
+ },
+ {
   "id": "0723-1",
   "month": 7,
   "day": 23,
@@ -765,6 +812,9 @@
   "hi": "सारनाथ यूनेस्को विश्व धरोहर सूची में शामिल",
   "url": "https://apnews.com/article/unesco-world-heritage-okefenokee-tidal-flats-3a531f2704d4806b3013c22c23247246",
   "added": "2026-12-27",
+  "detail": "It is India's 45th World Heritage Site.",
+  "detailHi": "यह भारत का 45वां विश्व धरोहर स्थल है।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
   "districts": [
    "UP:Varanasi"
   ]
@@ -869,6 +919,20 @@
   "hi": "₹35,715 करोड़ के बड़े कर्ज़ बट्टे खाते में डालने वाले बैंक ऑफ बड़ौदा ने RTI में नाम बताने से मना किया",
   "url": "https://nagalandpost.com/bob-writes-off-rs-35715-cr-in-big-loans/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0730-3",
+  "month": 7,
+  "day": 30,
+  "states": [
+   "MH"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Maharashtra's anti-conversion law takes effect",
+  "hi": "महाराष्ट्र का धर्मांतरण विरोधी कानून लागू",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0731-1",

@@ -153,3 +153,9 @@ Hollongi|AR|Papum Pare
 Konark|OD|Puri
 Tezu|AR|Lohit
 Tawang|AR|Tawang
+Gangtok|SK|East Sikkim
+Dalhousie|HP|Chamba
+Kailaras|MP|Morena
+Zanskar|LA|Kargil
+Bhiwandi|MH|Thane
+Sabarmati|GJ|Ahmedabad

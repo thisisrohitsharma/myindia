@@ -1,10 +1,10 @@
 # Work sheet
 
-718 events on 355 days, as of 28 December 2026. 18 of 35 steps are done.
+778 events on 358 days, as of 28 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 718 of 718 |
+| 1 | Event text in Hindi for every entry | Done | 778 of 778 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -18,12 +18,12 @@
 | 12 | Union Budget and tax calculator | Partly | Six ministries. The rest of the ministry list is open |
 | 13 | Gold, inflation, UPI, Nifty by month | Done |  |
 | 14 | Petrol and diesel in four metros | Done |  |
-| 15 | Onion, tomato, 22K gold | To do | No monthly series found yet |
+| 15 | Onion, tomato, 22K gold | Partly | Change on the year for November. No monthly rupee series found |
 | 16 | Sensex and daily closes | Partly | Sensex closes for every trading day to 19 October |
 | 17 | IPOs, unicorns, electric cars | Done |  |
 | 18 | Cricket: series, champions | Done | Match-by-match scores are open |
 | 19 | Asian Games and Commonwealth Games golds | Done | All 34 |
-| 20 | ISL, Pro Kabaddi, tennis | Partly | ISL added. No confirmed Pro Kabaddi or tennis result |
+| 20 | ISL, Pro Kabaddi, tennis | Partly | ISL added. Pro Kabaddi season 13 has no result yet |
 | 21 | State football leagues | Partly | Five states |
 | 22 | Esports beyond BGMI | To do |  |
 | 23 | Films, IIFA, National Awards, web series | Done | Filmfare and language-wise box office are open |
@@ -34,8 +34,8 @@
 | 28 | Cheetahs | Done | Tiger census not found |
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
-| 31 | District maps and district news | Partly | Every state has a district map. 182 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 18 of 718 |
+| 31 | District maps and district news | Partly | Every state has a district map. 189 of 724 districts have an entry |
+| 32 | Two-line summaries for each event | Partly | 89 of 778 |
 | 33 | Videos | Partly | 9 of a target of 24. Playback not tested from the build machine |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -47,38 +47,38 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | State or territory | Events | Districts with entries |
 |---|---|---|
 | Dadra and Nagar Haveli and Daman and Diu | 2 | 1 of 3 |
-| Lakshadweep | 4 | 1 of 1 |
-| Andaman and Nicobar Islands | 6 | 2 of 3 |
-| Chandigarh | 6 | 1 of 1 |
+| Andaman and Nicobar Islands | 7 | 2 of 3 |
+| Chandigarh | 7 | 1 of 1 |
 | Meghalaya | 7 | 4 of 11 |
 | Puducherry | 7 | 1 of 4 |
-| Punjab | 7 | 3 of 22 |
-| Sikkim | 7 | 2 of 4 |
+| Lakshadweep | 8 | 1 of 1 |
 | Jharkhand | 10 | 7 of 24 |
 | Manipur | 10 | 2 of 16 |
 | Goa | 11 | 2 of 2 |
 | Nagaland | 11 | 4 of 11 |
-| Haryana | 12 | 4 of 22 |
-| Uttarakhand | 12 | 5 of 13 |
-| Bihar | 13 | 7 of 38 |
-| Ladakh | 13 | 2 of 2 |
 | Mizoram | 13 | 3 of 10 |
+| Sikkim | 13 | 2 of 4 |
 | Tripura | 13 | 2 of 8 |
+| Uttarakhand | 13 | 5 of 13 |
 | Arunachal Pradesh | 14 | 3 of 25 |
 | Chhattisgarh | 14 | 6 of 27 |
-| Himachal Pradesh | 15 | 3 of 12 |
-| Jammu and Kashmir | 16 | 6 of 22 |
-| Telangana | 16 | 2 of 33 |
-| West Bengal | 17 | 5 of 23 |
-| Madhya Pradesh | 18 | 11 of 52 |
-| Karnataka | 20 | 7 of 30 |
-| Andhra Pradesh | 21 | 8 of 13 |
-| Odisha | 21 | 11 of 30 |
-| Rajasthan | 21 | 13 of 33 |
+| Haryana | 14 | 4 of 22 |
+| Bihar | 15 | 7 of 38 |
+| Ladakh | 15 | 2 of 2 |
+| Himachal Pradesh | 16 | 4 of 12 |
+| Jammu and Kashmir | 17 | 6 of 22 |
+| West Bengal | 18 | 5 of 23 |
+| Telangana | 19 | 3 of 33 |
+| Punjab | 20 | 6 of 22 |
+| Andhra Pradesh | 22 | 8 of 13 |
 | Kerala | 22 | 6 of 14 |
-| Uttar Pradesh | 25 | 11 of 75 |
-| Maharashtra | 26 | 8 of 35 |
+| Madhya Pradesh | 22 | 12 of 52 |
+| Odisha | 23 | 11 of 30 |
+| Rajasthan | 23 | 13 of 33 |
+| Karnataka | 24 | 8 of 30 |
+| Uttar Pradesh | 26 | 11 of 75 |
 | Assam | 27 | 9 of 33 |
-| Gujarat | 29 | 9 of 34 |
+| Maharashtra | 28 | 8 of 35 |
 | Tamil Nadu | 30 | 10 of 37 |
-| Delhi | 49 | 1 of 1 |
+| Gujarat | 32 | 9 of 34 |
+| Delhi | 51 | 1 of 1 |

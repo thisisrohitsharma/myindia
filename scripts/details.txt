@@ -1,4 +1,5 @@
 # Start of an event's English title | second line in English | second line in Hindi
+# Optional fourth part: the source link, when it is not the event's own.
 # Only facts that the event's own source, or a sourced table on this site, supports.
 Lok Sabha passes the delimitation amendment by 363|The Rajya Sabha followed on 3 December by 177 votes to 65.|राज्यसभा ने 3 दिसंबर को 65 के मुकाबले 177 मतों से पारित किया।
 Bill to redraw seats and bring in|It got 298 votes for and 230 against, short of the two-thirds a constitutional change needs.|पक्ष में 298 और विपक्ष में 230 मत पड़े, जो संविधान संशोधन के लिए ज़रूरी दो-तिहाई से कम थे।
@@ -13,8 +14,79 @@ India counts 718 snow leopards|Uttarakhand has 124, Himachal Pradesh 51, Arunach
 Phone shipments for July to September|Omdia counts 3.58 crore phones, down 26%, with 67 lakh of them from Samsung.|ओम्डिया के अनुसार 3.58 करोड़ फोन बिके, 26% कम; इनमें 67 लाख सैमसंग के थे।
 Dhurandhar takes 12 prizes|Ranveer Singh won best actor, Aneet Padda best actress for Saiyaara and Aditya Dhar best director.|रणवीर सिंह सर्वश्रेष्ठ अभिनेता, सैयारा के लिए अनीत पड्डा सर्वश्रेष्ठ अभिनेत्री और आदित्य धर सर्वश्रेष्ठ निर्देशक रहे।
 Ormax names Pritam and Pedro|Made In India: A Titan Story was second with 16.7 million and Chiraiya third with 16.3 million.|मेड इन इंडिया: अ टाइटन स्टोरी 1.67 करोड़ के साथ दूसरे और चिरैया 1.63 करोड़ के साथ तीसरे स्थान पर रही।
-The AVC volleyball cup opens|The event ran to 28 June. India beat Bahrain 3-1 for third place.|प्रतियोगिता 28 जून तक चली। भारत ने बहरीन को 3-1 से हराकर तीसरा स्थान पाया।
+The AVC volleyball cup opens|India beat Bahrain 3-1 for third place. Another source names Gandhinagar as the host city.|भारत ने बहरीन को 3-1 से हराकर तीसरा स्थान पाया। एक और स्रोत मेज़बान शहर गांधीनगर बताता है।
 Asian Development Bank releases the first|The full loan is $108 million.|पूरा कर्ज़ 10.8 करोड़ डॉलर का है।
 Arunachal's first toy train|Chief Minister Pema Khandu opened the train, called the Lohit Express, at Tezu Botanical Park.|मुख्यमंत्री पेमा खांडू ने तेजू बॉटनिकल पार्क में लोहित एक्सप्रेस नाम की ट्रेन शुरू की।
 Mizoram moves benefit payments|Chief Minister Lalduhoma launched four systems, including e-Budget and full direct benefit transfer.|मुख्यमंत्री लालदुहोमा ने चार प्रणालियां शुरू कीं, जिनमें ई-बजट और पूरा प्रत्यक्ष लाभ अंतरण शामिल है।
 The 27th Hornbill Festival|The venue is about 12 km south of Kohima, and the festival runs to 10 December.|आयोजन स्थल कोहिमा से करीब 12 किमी दक्षिण में है और महोत्सव 10 दिसंबर तक है।
+A hatchery for ornamental sea fish opens at Kavaratti|It was set up by the marine fisheries institute CMFRI in Kochi.|इसे कोच्चि के समुद्री मत्स्य संस्थान CMFRI ने बनाया है।
+Patna Bird Sanctuary and Chhari-Dhand join the Ramsar list, |India had 26 such sites in 2014.|2014 में भारत के ऐसे 26 स्थल थे।
+Green tribunal upholds the environmental clearance for the G|It ordered that coral reefs be protected and moved, and that no sandy beach be lost.|उसने मूंगा चट्टानों को बचाने और स्थानांतरित करने तथा रेतीले तट न घटने देने का आदेश दिया।
+A desert lizard new to India is found near Gajner in Bikaner|It is named Mesalina bishnoi.|इसका नाम मेसालिना बिश्नोई है।
+Cabinet approves widening 191 km of highways in Telangana fo|NH-63 and NH-563 will have four lanes.|NH-63 और NH-563 चार लेन के होंगे।
+India sends earthquake relief to Venezuela in Operation Amis|Two Air Force C-17 aircraft carried the material.|वायु सेना के दो C-17 विमान सामग्री ले गए।
+The Viksit UDAN airport scheme is launched in Rajasthan|It has ₹28,840 crore over ten years for about 100 airports and 200 helipads.|दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।
+The Kusha long-range air defence missile makes its first fli|It was fired from Abdul Kalam Island and hit a simulated fast, high-flying target.|इसे अब्दुल कलाम द्वीप से दागा गया और इसने तेज़, ऊंचे काल्पनिक लक्ष्य को भेदा।
+More tracks are approved between Danapur and Fatuha, near Pa|The section is 29 km long.|यह हिस्सा 29 किमी लंबा है।
+Ladakh approves India's first guided high-altitude wildlife |The trails are for snow leopards and birds, in Hemis, Changthang, Nubra and other areas.|हेमिस, चांगथांग, नुब्रा और अन्य इलाकों में हिम तेंदुए और पक्षियों के रास्ते हैं।
+A 56 km rail section from Kailaras in Morena to Birpur opens|The Gwalior-Kailaras train now runs on to Birpur.|ग्वालियर-कैलारस ट्रेन अब बीरपुर तक जाती है।
+Gollalagudi temple in Mulugu becomes a monument of national |Telangana now has 10 centrally protected monuments.|तेलंगाना में अब 10 केंद्रीय संरक्षित स्मारक हैं।
+An 11 km stretch of the Indore Metro opens|It runs from Super Corridor-3 to Malviya Nagar Chauraha.|यह सुपर कॉरिडोर-3 से मालवीय नगर चौराहे तक है।
+Srinagar hosts the first International Film Festival of Jamm|It ran for four days at the SKICC centre.|यह SKICC में चार दिन चला।
+Farmers in Punjab and Haryana get the first direct payments |More than 2,500 smallholders shared over ₹2.9 crore.|2,500 से ज़्यादा छोटे किसानों को ₹2.9 करोड़ से ज़्यादा मिले।
+Maruti Suzuki starts a green hydrogen pilot plant at Manesar|Its capacity is 300 kW.|इसकी क्षमता 300 kW है।
+India's first LNG-powered train is flagged off from Sabarmat|It runs on both diesel and LNG.|यह डीज़ल और LNG दोनों से चलती है।
+Dushyant Kumar Gautam takes office as governor of Sikkim|His predecessor, Om Prakash Mathur, moved to Kerala.|उनसे पहले के राज्यपाल ओम प्रकाश माथुर केरल गए।
+Chandigarh Police receive the President's Colour|It marked 60 years since Chandigarh became a union territory.|यह चंडीगढ़ के केंद्र शासित प्रदेश बनने के 60 साल पर हुआ।
+Bathinda tests a digital address system for homes in one war|The first phase covers 2,021 properties.|पहले चरण में 2,021 संपत्तियां हैं।
+Chennai group REACH wins the Kochon Prize for its work on tu|It is the first Indian civil society group to win.|यह जीतने वाली पहली भारतीय सामाजिक संस्था है।
+Bengaluru start-up Pranos Fusion shows a small fusion test m|It is described as India's first privately developed compact tokamak.|इसे निजी क्षेत्र में बना भारत का पहला छोटा टोकामक बताया गया है।
+Sikkim says it ranks 17th of 36 in putting the new criminal |Its score was 81.46, against a national average of 77.40.|उसका अंक 81.46 रहा, राष्ट्रीय औसत 77.40 है।
+Punjab launches a smart ration card scheme in Moga|It aims to reach 10 lakh people.|लक्ष्य 10 लाख लोगों तक पहुंचना है।
+Former Punjab chief minister Amarinder Singh rejoins the Con|He had left the party in 2021.|उन्होंने 2021 में पार्टी छोड़ी थी।
+Punjab opens 40 more public service centres in 15 districts|The state now has 585.|राज्य में अब 585 केंद्र हैं।
+Gagan Narang is elected unopposed as head of the Indian Olym|He succeeds P. T. Usha for the 2026-2030 term.|वे 2026-2030 के लिए पी. टी. उषा की जगह लेंगे।
+Punjab finishes seventh at the Khelo India Youth Games in Te|Thirteen of the medals were gold.|इनमें 13 स्वर्ण हैं।
+PM Modi ends a two-day meeting of state chief secretaries in|He asked for a wide campaign against drug addiction and district plans for exports.|उन्होंने नशे के खिलाफ व्यापक अभियान और निर्यात के लिए ज़िला योजनाओं पर ज़ोर दिया।
+Food prices are 9.04% higher than a year ago in November; on|Onion prices rose 117.87% while tomatoes fell 19.23%.|प्याज़ 117.87% महंगा और टमाटर 19.23% सस्ता हुआ।
+Ladakh opens 15 common|Diskit, Turtuk and Digger are among the places.|इनमें दिस्कित, तुरतुक और डिगर शामिल हैं।|https://www.examveda.com/current-affair-of-june-2026/
+PM Modi opens a new airport terminal and the NAMO|The projects announced that day came to about ₹2,970 crore. A fashion institute campus is also to be built.|उस दिन की परियोजनाएं करीब ₹2,970 करोड़ की थीं। फैशन संस्थान NIFT का परिसर भी बनेगा।|https://www.socialnews.xyz/2026/06/05/pm-modi-launches-major-healthcare-infra-projects-in-daman-lead
+Ahmedabad Metro phase 2A|The line will run from Koteshwar Road to the airport.|लाइन कोटेश्वर रोड से हवाई अड्डे तक जाएगी।|https://www.examveda.com/current-affair-of-june-2026/
+Assam and Nagaland agree to explore|The agreement covers six disputed fields and more than 1,000 square km.|समझौते में छह विवादित क्षेत्र और 1,000 वर्ग किमी से ज़्यादा इलाका है।|https://www.examveda.com/current-affair-of-june-2026/
+A large organic spice plant opens|It can handle 10,346 tonnes a year. Nirmala Sitharaman opened it.|इसकी क्षमता सालाना 10,346 टन है। निर्मला सीतारमण ने उद्घाटन किया।|https://www.examveda.com/current-affair-of-june-2026/
+VB-G RAM G replaces|The new law guarantees 125 days of work, up from 100.|नए कानून में 100 की जगह 125 दिन के काम की गारंटी है।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Maruti Suzuki's Kharkhoda plant|It can make 5 lakh vehicles a year, and up to 10 lakh later.|यहां साल में 5 लाख गाड़ियां बन सकती हैं, आगे 10 लाख तक।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Stealth frigate INS Mahendragiri|It is the sixth ship of Project 17A, built by Mazagon Dock.|यह प्रोजेक्ट 17A का छठा जहाज़ है, जिसे मझगांव डॉक ने बनाया।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Cabinet clears Semicon 2.0|A ₹62,500 crore scheme for making mobile phones was cleared the same day.|उसी दिन मोबाइल फोन बनाने की ₹62,500 करोड़ की योजना भी मंज़ूर हुई।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+India's first hydrogen train|The train has 10 coaches and a top speed of 75 km/h.|ट्रेन में 10 डिब्बे हैं और अधिकतम रफ्तार 75 किमी प्रति घंटा है।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Andhra Pradesh starts PM-SETU|The scheme aims to upgrade 1,000 training institutes and train 20 lakh young people in five years.|लक्ष्य पांच साल में 1,000 आईटीआई सुधारना और 20 लाख युवाओं को प्रशिक्षण देना है।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Sarnath joins the UNESCO|It is India's 45th World Heritage Site.|यह भारत का 45वां विश्व धरोहर स्थल है।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Supreme Court sets aside 27 Gauhati|The cases go back for fresh hearings.|इन मामलों की फिर से सुनवाई होगी।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Cabinet adds ₹30,000 crore|The government's total commitment is now ₹60,000 crore.|सरकार की कुल प्रतिबद्धता अब ₹60,000 करोड़ है।|https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026
+Coal India wins its first iron ore|The block was still at the preferred bidder stage.|कंपनी अभी पसंदीदा बोलीदाता के चरण में थी।|https://www.examveda.com/current-affair-of-august-2026/
+Microsoft opens its fourth|The other three are in Pune, Chennai and Mumbai.|बाकी तीन पुणे, चेन्नई और मुंबई में हैं।|https://www.examveda.com/current-affair-of-august-2026/
+Supreme Court orders a 10 km|It widens a rule made for the Asan wetland in Uttarakhand.|यह उत्तराखंड की आसन आर्द्रभूमि के नियम को पूरे देश पर लागू करता है।|https://www.examveda.com/current-affair-of-august-2026/
+Gujarat starts a plastic waste|The project costs ₹2.94 crore.|परियोजना ₹2.94 करोड़ की है।|https://www.examveda.com/current-affair-of-august-2026/
+Glaw Lake becomes|The lake is in Kamlang Tiger Reserve in Lohit district.|झील लोहित ज़िले के कमलांग टाइगर रिज़र्व में है।|https://www.examveda.com/current-affair-of-august-2026/
+Nine-judge Supreme Court bench|The judgment runs to 489 pages.|फैसला 489 पन्नों का है।|https://www.examveda.com/current-affair-of-august-2026/
+Gujarati composer Gaurang Vyas|He wrote music for more than 100 films.|उन्होंने 100 से ज़्यादा फिल्मों में संगीत दिया।|https://www.examveda.com/current-affair-of-september-2026/
+The Rishikesh-Karnaprayag railway completes|The 125 km line costs ₹37,000 crore and is due in December 2029.|125 किमी की लाइन ₹37,000 करोड़ की है और दिसंबर 2029 तक पूरी होनी है।|https://www.examveda.com/current-affair-of-september-2026/
+Five baby orangutans|Three males and two females were moved to Nandankanan Zoo.|तीन नर और दो मादा नंदनकानन चिड़ियाघर भेजे गए।|https://www.examveda.com/current-affair-of-september-2026/
+Home Ministry proposes a special|The proposal is for a new Chapter K under Article 371.|प्रस्ताव अनुच्छेद 371 के तहत नए अध्याय K का है।|https://www.examveda.com/current-affair-of-september-2026/
+Madurai's Meenakshi temple|The last such ceremony was in April 2009.|पिछली बार यह अप्रैल 2009 में हुआ था।|https://www.examveda.com/current-affair-of-september-2026/
+Maharashtra declares drought|The talukas cover about 74% of the state. Rain was 18.8% short from 1 June to 18 September.|ये तालुका राज्य के करीब 74% हिस्से में हैं। 1 जून से 18 सितंबर तक बारिश 18.8% कम रही।|https://www.examveda.com/current-affair-of-september-2026/
+Varanasi rail division|The work covers 614.75 km of route.|काम 614.75 किमी मार्ग पर होगा।|https://www.examveda.com/current-affair-of-september-2026/
+Delhi's old Town Hall|The complex covers about 12,180 square metres.|परिसर करीब 12,180 वर्ग मीटर का है।|https://www.examveda.com/current-affair-of-september-2026/
+Delhi moves to stage three|This stage usually applies when the index is between 401 and 450.|यह चरण आम तौर पर सूचकांक 401 से 450 होने पर लागू होता है।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+An Air Force IL-76 lands|The Air Force called it the highest landing yet by this type of aircraft.|वायु सेना ने इसे इस विमान की अब तक की सबसे ऊंची लैंडिंग बताया।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+Anuj Shrivatri becomes|He is 22 and the first grandmaster from Madhya Pradesh. He won the event in the Philippines.|वे 22 साल के हैं और मध्य प्रदेश के पहले ग्रैंडमास्टर हैं। प्रतियोगिता फिलीपींस में थी।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+Cyclone Murasu crosses|India gave the storm its name, a Tamil word for drum.|तूफान को यह नाम भारत ने दिया, जो ढोल के लिए तमिल शब्द है।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+Deep-sea submersible MATSYA-6000|The trials checked how it floats, stays steady under water and takes on ballast.|परीक्षण में तैरने, पानी के भीतर स्थिरता और बैलास्ट की जांच हुई।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+ISRO tests an upgraded PSLV|The work follows the PSLV failures of May 2025 and January 2026.|यह मई 2025 और जनवरी 2026 की PSLV विफलताओं के बाद का काम है।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+Bengaluru's Astrome gets|The money comes from the government's research and innovation fund.|पैसा सरकार के अनुसंधान और नवाचार कोष से है।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+Malkangiri opens 28|The hostels cost ₹55 crore, part of ₹161 crore of projects.|छात्रावास ₹55 करोड़ के हैं, जो ₹161 करोड़ की परियोजनाओं का हिस्सा हैं।|https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026
+US cuts its tariff on Indian|The interim framework of 7 February has India buying about $500 billion of US goods over five years.|7 फरवरी की अंतरिम रूपरेखा में भारत पांच साल में करीब 500 अरब डॉलर का अमेरिकी सामान खरीदेगा।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
+PM Modi opens Seva Teerth|His office moves there from South Block.|उनका कार्यालय साउथ ब्लॉक से यहां आया।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
+Thoothukudi port and SIPCOT|The two own half each.|दोनों की आधी-आधी हिस्सेदारी है।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
+India sets a one-year minimum|The aim is to curb cheap Chinese imports.|मकसद सस्ते चीनी आयात को रोकना है।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026
+Supreme Court bars stem cell|It told the government to set up a regulator for stem cells.|उसने सरकार से स्टेम सेल नियामक बनाने को कहा।|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026

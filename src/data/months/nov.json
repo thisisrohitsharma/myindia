@@ -17,6 +17,42 @@
   ]
  },
  {
+  "id": "1101-2",
+  "month": 11,
+  "day": 1,
+  "states": [
+   "CH"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Chandigarh Police receive the President's Colour",
+  "hi": "चंडीगढ़ पुलिस को राष्ट्रपति का निशान",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "detail": "It marked 60 years since Chandigarh became a union territory.",
+  "detailHi": "यह चंडीगढ़ के केंद्र शासित प्रदेश बनने के 60 साल पर हुआ।",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "1101-3",
+  "month": 11,
+  "day": 1,
+  "states": [
+   "LD"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Lakshadweep marks its 70th formation day at Kavaratti",
+  "hi": "लक्षद्वीप ने कवरत्ती में 70वां स्थापना दिवस मनाया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
+ },
+ {
   "id": "1102-1",
   "month": 11,
   "day": 2,
@@ -51,6 +87,23 @@
   ]
  },
  {
+  "id": "1102-3",
+  "month": 11,
+  "day": 2,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Uttar Pradesh's first Vande Bharat sleeper begins regular trips from Varanasi to New Delhi",
+  "hi": "उत्तर प्रदेश की पहली वंदे भारत स्लीपर वाराणसी से नई दिल्ली नियमित चलने लगी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "districts": [
+   "UP:Varanasi"
+  ]
+ },
+ {
   "id": "1103-1",
   "month": 11,
   "day": 3,
@@ -63,6 +116,8 @@
   "hi": "चक्रवात मुरासु प्रकाशम के ओंगोल के पास तट से गुज़रा",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "India gave the storm its name, a Tamil word for drum.",
+  "detailHi": "तूफान को यह नाम भारत ने दिया, जो ढोल के लिए तमिल शब्द है।",
   "districts": [
    "AP:Prakasam"
   ]
@@ -82,6 +137,25 @@
   "added": "2026-12-27",
   "districts": [
    "AN:South Andaman"
+  ]
+ },
+ {
+  "id": "1103-3",
+  "month": 11,
+  "day": 3,
+  "states": [
+   "PB"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Bathinda tests a digital address system for homes in one ward",
+  "hi": "बठिंडा के एक वार्ड में घरों की डिजिटल पता प्रणाली का परीक्षण",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28",
+  "detail": "The first phase covers 2,021 properties.",
+  "detailHi": "पहले चरण में 2,021 संपत्तियां हैं।",
+  "districts": [
+   "PB:Bathinda"
   ]
  },
  {
@@ -155,6 +229,22 @@
   ]
  },
  {
+  "id": "1105-4",
+  "month": 11,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Chennai group REACH wins the Kochon Prize for its work on tuberculosis",
+  "hi": "चेन्नई की संस्था REACH को टीबी पर काम के लिए कोचोन पुरस्कार",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "detail": "It is the first Indian civil society group to win.",
+  "detailHi": "यह जीतने वाली पहली भारतीय सामाजिक संस्था है।"
+ },
+ {
   "id": "1106-1",
   "month": 11,
   "day": 6,
@@ -167,6 +257,8 @@
   "hi": "गहरे समुद्र की पनडुब्बी मत्स्य-6000 के बिना चालक दल के परीक्षण तिरुवल्लूर के कट्टुपल्ली में पूरे",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "The trials checked how it floats, stays steady under water and takes on ballast.",
+  "detailHi": "परीक्षण में तैरने, पानी के भीतर स्थिरता और बैलास्ट की जांच हुई।",
   "districts": [
    "TN:Thiruvallur"
   ]
@@ -184,6 +276,8 @@
   "hi": "AQI 380 के पास पहुंचने पर दिल्ली में प्रदूषण के तीसरे चरण की पाबंदियां",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "This stage usually applies when the index is between 401 and 450.",
+  "detailHi": "यह चरण आम तौर पर सूचकांक 401 से 450 होने पर लागू होता है।",
   "districts": [
    "DL:Delhi"
   ]
@@ -203,6 +297,37 @@
   "added": "2026-12-28"
  },
  {
+  "id": "1106-4",
+  "month": 11,
+  "day": 6,
+  "states": [
+   "PB"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Punjab counts 2,787 farm fires between 15 September and 5 November",
+  "hi": "पंजाब में 15 सितंबर से 5 नवंबर के बीच पराली जलाने की 2,787 घटनाएं",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "1106-5",
+  "month": 11,
+  "day": 6,
+  "states": [
+   "SK"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Sikkim launches a planning institute, the Institute for Transforming Sikkim, in Gangtok",
+  "hi": "सिक्किम ने गंगटोक में योजना संस्था इंस्टीट्यूट फॉर ट्रांसफॉर्मिंग सिक्किम शुरू की",
+  "url": "https://nenews.in/politics/sikkim-cm-launches-logo-website-of-institute-for-transforming-sikkim/70231/",
+  "added": "2026-12-28",
+  "districts": [
+   "SK:East Sikkim"
+  ]
+ },
+ {
   "id": "1107-1",
   "month": 11,
   "day": 7,
@@ -215,6 +340,8 @@
   "hi": "वायुसेना का IL-76 लेह ज़िले के न्योमा में 13,629 फुट पर उतरा",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "The Air Force called it the highest landing yet by this type of aircraft.",
+  "detailHi": "वायु सेना ने इसे इस विमान की अब तक की सबसे ऊंची लैंडिंग बताया।",
   "districts": [
    "LA:Leh"
   ]
@@ -231,7 +358,9 @@
   "title": "Anuj Shrivatri becomes India's 100th chess grandmaster",
   "hi": "अनुज श्रीवात्री भारत के 100वें शतरंज ग्रैंडमास्टर बने",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He is 22 and the first grandmaster from Madhya Pradesh. He won the event in the Philippines.",
+  "detailHi": "वे 22 साल के हैं और मध्य प्रदेश के पहले ग्रैंडमास्टर हैं। प्रतियोगिता फिलीपींस में थी।"
  },
  {
   "id": "1109-1",
@@ -246,6 +375,25 @@
   "hi": "इलेक्ट्रिक कारों की बिक्री पहली बार एक साल में 3 लाख के पार",
   "url": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1109-2",
+  "month": 11,
+  "day": 9,
+  "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Bengaluru start-up Pranos Fusion shows a small fusion test machine",
+  "hi": "बेंगलुरु की प्रानोस फ्यूज़न ने छोटी फ्यूज़न परीक्षण मशीन दिखाई",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "detail": "It is described as India's first privately developed compact tokamak.",
+  "detailHi": "इसे निजी क्षेत्र में बना भारत का पहला छोटा टोकामक बताया गया है।",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "1110-1",
@@ -354,6 +502,23 @@
   ]
  },
  {
+  "id": "1111-5",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "PB"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Punjab opens 1,000 more village sports grounds, at an event in Fatehgarh Sahib",
+  "hi": "पंजाब ने फतेहगढ़ साहिब के कार्यक्रम में गांवों के 1,000 और खेल मैदान शुरू किए",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28",
+  "districts": [
+   "PB:Fatehgarh Sahib"
+  ]
+ },
+ {
   "id": "1112-1",
   "month": 11,
   "day": 12,
@@ -366,6 +531,8 @@
   "hi": "इसरो ने श्रीहरिकोटा में PSLV के उन्नत तीसरे चरण का परीक्षण किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "The work follows the PSLV failures of May 2025 and January 2026.",
+  "detailHi": "यह मई 2025 और जनवरी 2026 की PSLV विफलताओं के बाद का काम है।",
   "districts": [
    "AP:S.P.S. Nellore"
   ]
@@ -383,7 +550,28 @@
   "hi": "बेंगलुरु की एस्ट्रोम को AI आधारित उपग्रह परियोजना के लिए ₹64 करोड़",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "The money comes from the government's research and innovation fund.",
+  "detailHi": "पैसा सरकार के अनुसंधान और नवाचार कोष से है।",
   "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
+  "id": "1112-3",
+  "month": 11,
+  "day": 12,
+  "states": [
+   "LD",
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Fly91 is due to begin flights between Bengaluru and Agatti",
+  "hi": "फ्लाई91 की बेंगलुरु-अगत्ती उड़ानें शुरू होने वाली",
+  "url": "https://en.wikipedia.org/wiki/Agatti_Airport",
+  "added": "2026-12-28",
+  "districts": [
+   "LD:Lakshadweep",
    "KA:Bengaluru Urban"
   ]
  },
@@ -482,6 +670,8 @@
   "hi": "मलकानगिरी में 28 आदिवासी छात्रावास खुले",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27",
+  "detail": "The hostels cost ₹55 crore, part of ₹161 crore of projects.",
+  "detailHi": "छात्रावास ₹55 करोड़ के हैं, जो ₹161 करोड़ की परियोजनाओं का हिस्सा हैं।",
   "districts": [
    "OD:Malkangiri"
   ]
@@ -499,6 +689,40 @@
   "hi": "प्रधानमंत्री मोदी आसियान-भारत, पूर्वी एशिया और क्वाड सम्मेलनों के लिए मनीला पहुंचे",
   "url": "https://www.mea.gov.in/prime-minister-visits",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1116-2",
+  "month": 11,
+  "day": 16,
+  "states": [
+   "SK"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Gangtok hosts the junior national badminton championships",
+  "hi": "गंगटोक में जूनियर राष्ट्रीय बैडमिंटन चैंपियनशिप",
+  "url": "https://www.uniindia.com/sports/sports-sikkim-badminton-championship-cm/247277",
+  "added": "2026-12-28",
+  "districts": [
+   "SK:East Sikkim"
+  ]
+ },
+ {
+  "id": "1116-3",
+  "month": 11,
+  "day": 16,
+  "states": [
+   "SK"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "A 14-bed intensive care unit opens at Gangtok's STNM Hospital",
+  "hi": "गंगटोक के STNM अस्पताल में 14 बिस्तरों का आईसीयू शुरू",
+  "url": "https://nenews.in/politics/cm-tamang-inaugurates-14-bedded-micu-at-sikkims-stnm-hospital/71088/",
+  "added": "2026-12-28",
+  "districts": [
+   "SK:East Sikkim"
+  ]
  },
  {
   "id": "1117-3",
@@ -775,6 +999,22 @@
   ]
  },
  {
+  "id": "1124-2",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "SK"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Sikkim says it ranks 17th of 36 in putting the new criminal laws into practice",
+  "hi": "सिक्किम के अनुसार नए आपराधिक कानून लागू करने में वह 36 में 17वें स्थान पर",
+  "url": "https://northeasttoday.in/northeast/sikkim-ranks-17th-nationally-3rd-in-northeast-in-implementation-of-new-criminal-laws-cm-prem-singh-tamang/",
+  "added": "2026-12-28",
+  "detail": "Its score was 81.46, against a national average of 77.40.",
+  "detailHi": "उसका अंक 81.46 रहा, राष्ट्रीय औसत 77.40 है।"
+ },
+ {
   "id": "1125-1",
   "month": 11,
   "day": 25,
@@ -875,6 +1115,39 @@
   "districts": [
    "UK:Rudraprayag"
   ]
+ },
+ {
+  "id": "1127-3",
+  "month": 11,
+  "day": 27,
+  "states": [
+   "PB"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Punjab launches a smart ration card scheme in Moga",
+  "hi": "पंजाब ने मोगा में स्मार्ट राशन कार्ड योजना शुरू की",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28",
+  "detail": "It aims to reach 10 lakh people.",
+  "detailHi": "लक्ष्य 10 लाख लोगों तक पहुंचना है।",
+  "districts": [
+   "PB:Moga"
+  ]
+ },
+ {
+  "id": "1127-4",
+  "month": 11,
+  "day": 27,
+  "states": [
+   "PB"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Punjab begins a clean-up drive in 166 towns and cities",
+  "hi": "पंजाब ने 166 शहरी निकायों में सफाई अभियान शुरू किया",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28"
  },
  {
   "id": "1128-1",

@@ -188,6 +188,26 @@
   ]
  },
  {
+  "id": "1204-5",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "PB",
+   "DL"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Former Punjab chief minister Amarinder Singh rejoins the Congress",
+  "hi": "पंजाब के पूर्व मुख्यमंत्री अमरिंदर सिंह कांग्रेस में लौटे",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28",
+  "detail": "He had left the party in 2021.",
+  "detailHi": "उन्होंने 2021 में पार्टी छोड़ी थी।",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "1204-4",
   "month": 12,
   "day": 4,
@@ -205,6 +225,38 @@
   ]
  },
  {
+  "id": "1204-6",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "PB"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Punjab opens 40 more public service centres in 15 districts",
+  "hi": "पंजाब ने 15 ज़िलों में 40 और सेवा केंद्र खोले",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28",
+  "detail": "The state now has 585.",
+  "detailHi": "राज्य में अब 585 केंद्र हैं।"
+ },
+ {
+  "id": "1205-1",
+  "month": 12,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "Gagan Narang is elected unopposed as head of the Indian Olympic Association",
+  "hi": "गगन नारंग निर्विरोध भारतीय ओलंपिक संघ के अध्यक्ष चुने गए",
+  "url": "https://currentaffairs.bankexamstoday.com/2026/12/current-affairs-one-liner-5th-december.html",
+  "added": "2026-12-28",
+  "detail": "He succeeds P. T. Usha for the 2026-2030 term.",
+  "detailHi": "वे 2026-2030 के लिए पी. टी. उषा की जगह लेंगे।"
+ },
+ {
   "id": "1206-1",
   "month": 12,
   "day": 6,
@@ -217,6 +269,20 @@
   "hi": "लद्दाख पर्वतीय परिषद चुनाव में कांग्रेस ने 50 सीटें और आठ में से पांच परिषदें जीतीं",
   "url": "https://www.newindianexpress.com/amp/story/india/2026/Dec/06/ladakh-hill-council-polls-major-blow-to-bjp-as-congress-bags-50-seats-sweeps-5-out-of-8-councils-2",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1206-2",
+  "month": 12,
+  "day": 6,
+  "states": [
+   "PB"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Punjab announces ₹25 crore for a Guru Ravidas museum",
+  "hi": "पंजाब ने गुरु रविदास संग्रहालय के लिए ₹25 करोड़ घोषित किए",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28"
  },
  {
   "id": "1207-1",
@@ -528,6 +594,22 @@
   "districts": [
    "CG:Raipur"
   ]
+ },
+ {
+  "id": "1214-4",
+  "month": 12,
+  "day": 14,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Food prices are 9.04% higher than a year ago in November; onions cost more than double",
+  "hi": "नवंबर में खाद्य वस्तुएं एक साल पहले से 9.04% महंगी; प्याज़ के दाम दोगुने से ज़्यादा",
+  "url": "https://teamleaseregtech.com/updates/article/62157/mospi-consumer-price-index-cpi-and-retail-inflation-for-november-2026/",
+  "added": "2026-12-28",
+  "detail": "Onion prices rose 117.87% while tomatoes fell 19.23%.",
+  "detailHi": "प्याज़ 117.87% महंगा और टमाटर 19.23% सस्ता हुआ।"
  },
  {
   "id": "1215-1",
@@ -864,6 +946,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1222-3",
+  "month": 12,
+  "day": 22,
+  "states": [
+   "PB",
+   "TS"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Punjab finishes seventh at the Khelo India Youth Games in Telangana with 46 medals",
+  "hi": "तेलंगाना के खेलो इंडिया यूथ गेम्स में पंजाब 46 पदकों के साथ सातवें स्थान पर",
+  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "added": "2026-12-28",
+  "detail": "Thirteen of the medals were gold.",
+  "detailHi": "इनमें 13 स्वर्ण हैं।"
+ },
+ {
   "id": "1223-1",
   "month": 12,
   "day": 23,
@@ -937,6 +1036,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1225-1",
+  "month": 12,
+  "day": 25,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "PM Modi sends Christmas greetings on Christmas Day",
+  "hi": "प्रधानमंत्री मोदी ने क्रिसमस की शुभकामनाएं दीं",
+  "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355140&reg=48&lang=2",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1226-1",
   "month": 12,
   "day": 26,
@@ -1000,6 +1113,42 @@
   "districts": [
    "KA:Mysuru",
    "KA:Bengaluru Urban"
+  ]
+ },
+ {
+  "id": "1227-3",
+  "month": 12,
+  "day": 27,
+  "states": [
+   "SK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "A new Buddhist temple, Denjong Dolma Lhakhang, is consecrated in Gangtok",
+  "hi": "गंगटोक में नए बौद्ध मंदिर डेनजोंग डोल्मा ल्हाखांग की प्राण प्रतिष्ठा",
+  "url": "https://www.thehansindia.com/news/national/denjong-dolma-lhakhang-consecrated-in-gangtok-1156460",
+  "added": "2026-12-28",
+  "districts": [
+   "SK:East Sikkim"
+  ]
+ },
+ {
+  "id": "1227-4",
+  "month": 12,
+  "day": 27,
+  "states": [
+   "DL"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "PM Modi ends a two-day meeting of state chief secretaries in New Delhi",
+  "hi": "प्रधानमंत्री मोदी की राज्यों के मुख्य सचिवों के साथ दो दिन की बैठक नई दिल्ली में समाप्त",
+  "url": "https://blog.perivis.com/2026/12/27/pm-chairs-sixth-national-conference-of-chief-secretaries-in-new-delhi/",
+  "added": "2026-12-28",
+  "detail": "He asked for a wide campaign against drug addiction and district plans for exports.",
+  "detailHi": "उन्होंने नशे के खिलाफ व्यापक अभियान और निर्यात के लिए ज़िला योजनाओं पर ज़ोर दिया।",
+  "districts": [
+   "DL:Delhi"
   ]
  },
  {

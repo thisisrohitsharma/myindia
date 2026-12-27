@@ -40,8 +40,9 @@ for e in ev:
     if e['title'] in late:e['added']='2026-12-28'
 for l in open('details.txt',encoding='utf8'):
     if l[0]=='#' or not l.strip():continue
-    a,b,c=l.rstrip('\n').split('|');m=[e for e in ev if e['title'].startswith(a)]
-    assert len(m)==1,('details.txt',a,len(m));m[0]['detail'],m[0]['detailHi']=b,c
+    a,b,c,*du=l.rstrip('\n').split('|');m=[e for e in ev if e['title'].startswith(a)]
+    assert len(m)==1,('details.txt',a,len(m));assert 'detail' not in m[0],a;m[0]['detail'],m[0]['detailHi']=b,c
+    if du and du[0]!=m[0]['url']:m[0]['detailUrl']=du[0]
 ev.sort(key=lambda e:(e['month'],e['day'] or 99,not e['major']))
 os.makedirs(D+'months',exist_ok=True)
 for m,n in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split(),1): w(D+f'months/{n}.json',[e for e in ev if e['month']==m],1)

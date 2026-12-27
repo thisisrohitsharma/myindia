@@ -45,6 +45,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0801-4",
+  "month": 8,
+  "day": 1,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "More tracks are approved between Danapur and Fatuha, near Patna, for ₹976 crore",
+  "hi": "पटना के पास दानापुर-फतुहा के बीच ₹976 करोड़ से अतिरिक्त पटरियां मंज़ूर",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "detail": "The section is 29 km long.",
+  "detailHi": "यह हिस्सा 29 किमी लंबा है।",
+  "districts": [
+   "BR:Patna"
+  ]
+ },
+ {
   "id": "0802-1",
   "month": 8,
   "day": 2,
@@ -87,7 +106,10 @@
   "title": "Glaw Lake becomes Arunachal's first Ramsar wetland, India's 101st",
   "hi": "ग्लॉ झील अरुणाचल का पहला और भारत का 101वां रामसर स्थल बनी",
   "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The lake is in Kamlang Tiger Reserve in Lohit district.",
+  "detailHi": "झील लोहित ज़िले के कमलांग टाइगर रिज़र्व में है।",
+  "detailUrl": "https://www.examveda.com/current-affair-of-august-2026/"
  },
  {
   "id": "0803-1",
@@ -132,7 +154,9 @@
   "title": "Supreme Court orders a 10 km mining buffer around protected wetlands",
   "hi": "सुप्रीम कोर्ट: संरक्षित आर्द्रभूमियों के 10 किमी दायरे में खनन पर रोक",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It widens a rule made for the Asan wetland in Uttarakhand.",
+  "detailHi": "यह उत्तराखंड की आसन आर्द्रभूमि के नियम को पूरे देश पर लागू करता है।"
  },
  {
   "id": "0804-3",
@@ -149,6 +173,23 @@
   "added": "2026-12-28",
   "districts": [
    "MP:Bhopal"
+  ]
+ },
+ {
+  "id": "0804-4",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "HP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A Himalayan serow is filmed in Dalhousie, the first seen there in about 20 years",
+  "hi": "डलहौज़ी में हिमालयी सीरो का वीडियो, करीब 20 साल में पहली बार दिखा",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "HP:Chamba"
   ]
  },
  {
@@ -197,6 +238,20 @@
   ]
  },
  {
+  "id": "0806-4",
+  "month": 8,
+  "day": 6,
+  "states": [
+   "PB"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Punjab ranks first in NITI Aayog's school education index, ahead of Kerala",
+  "hi": "नीति आयोग के स्कूली शिक्षा सूचकांक में पंजाब पहले स्थान पर, केरल से आगे",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0806-2",
   "month": 8,
   "day": 6,
@@ -209,6 +264,8 @@
   "hi": "माइक्रोसॉफ्ट ने हैदराबाद में भारत का चौथा क्लाउड केंद्र शुरू किया",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The other three are in Pune, Chennai and Mumbai.",
+  "detailHi": "बाकी तीन पुणे, चेन्नई और मुंबई में हैं।",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -226,9 +283,27 @@
   "hi": "कोल इंडिया को क्योंझर के गदाधरपुर में पहला लौह अयस्क ब्लॉक मिला",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The block was still at the preferred bidder stage.",
+  "detailHi": "कंपनी अभी पसंदीदा बोलीदाता के चरण में थी।",
   "districts": [
    "OD:Kendujhar"
   ]
+ },
+ {
+  "id": "0806-5",
+  "month": 8,
+  "day": 6,
+  "states": [
+   "LA"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Ladakh approves India's first guided high-altitude wildlife safari",
+  "hi": "लद्दाख ने भारत की पहली ऊंचाई वाली गाइडेड वन्यजीव सफारी को मंज़ूरी दी",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "detail": "The trails are for snow leopards and birds, in Hemis, Changthang, Nubra and other areas.",
+  "detailHi": "हेमिस, चांगथांग, नुब्रा और अन्य इलाकों में हिम तेंदुए और पक्षियों के रास्ते हैं।"
  },
  {
   "id": "0807-1",
@@ -340,6 +415,8 @@
   "hi": "गुजरात ने नलसरोवर पक्षी अभयारण्य के आसपास प्लास्टिक कचरा परियोजना शुरू की",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The project costs ₹2.94 crore.",
+  "detailHi": "परियोजना ₹2.94 करोड़ की है।",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -467,6 +544,20 @@
   ]
  },
  {
+  "id": "0816-1",
+  "month": 8,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "A two-day official visit between India and Armenia begins",
+  "hi": "भारत और आर्मेनिया के बीच दो दिन का आधिकारिक दौरा शुरू",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0817-1",
   "month": 8,
   "day": 17,
@@ -501,6 +592,20 @@
   ]
  },
  {
+  "id": "0817-3",
+  "month": 8,
+  "day": 17,
+  "states": [
+   "KA"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Karnataka bans imitation paneer for a year",
+  "hi": "कर्नाटक में नकली पनीर पर एक साल की रोक",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0818-1",
   "month": 8,
   "day": 18,
@@ -515,6 +620,25 @@
   "added": "2026-12-27",
   "districts": [
    "BR:Patna"
+  ]
+ },
+ {
+  "id": "0818-2",
+  "month": 8,
+  "day": 18,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A 56 km rail section from Kailaras in Morena to Birpur opens",
+  "hi": "मुरैना के कैलारस से बीरपुर तक 56 किमी रेल खंड शुरू",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "detail": "The Gwalior-Kailaras train now runs on to Birpur.",
+  "detailHi": "ग्वालियर-कैलारस ट्रेन अब बीरपुर तक जाती है।",
+  "districts": [
+   "MP:Morena"
   ]
  },
  {
@@ -560,7 +684,9 @@
   "title": "Nine-judge Supreme Court bench settles the meaning of \"industry\" by five votes to four",
   "hi": "सुप्रीम कोर्ट की नौ जजों की पीठ ने 5-4 से \"उद्योग\" का अर्थ तय किया",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The judgment runs to 489 pages.",
+  "detailHi": "फैसला 489 पन्नों का है।"
  },
  {
   "id": "0820-1",

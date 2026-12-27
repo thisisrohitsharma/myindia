@@ -34,6 +34,25 @@
   ]
  },
  {
+  "id": "0901-3",
+  "month": 9,
+  "day": 1,
+  "states": [
+   "TS"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Gollalagudi temple in Mulugu becomes a monument of national importance",
+  "hi": "मुलुगु का गोल्लालागुडी मंदिर राष्ट्रीय महत्व का स्मारक बना",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "detail": "Telangana now has 10 centrally protected monuments.",
+  "detailHi": "तेलंगाना में अब 10 केंद्रीय संरक्षित स्मारक हैं।",
+  "districts": [
+   "TS:Mulugu"
+  ]
+ },
+ {
   "id": "0902-1",
   "month": 9,
   "day": 2,
@@ -60,6 +79,8 @@
   "hi": "गुजराती संगीतकार गौरांग व्यास का अहमदाबाद में 87 साल की उम्र में निधन",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "He wrote music for more than 100 films.",
+  "detailHi": "उन्होंने 100 से ज़्यादा फिल्मों में संगीत दिया।",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -144,6 +165,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0905-3",
+  "month": 9,
+  "day": 5,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "An 11 km stretch of the Indore Metro opens",
+  "hi": "इंदौर मेट्रो का 11 किमी हिस्सा शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "detail": "It runs from Super Corridor-3 to Malviya Nagar Chauraha.",
+  "detailHi": "यह सुपर कॉरिडोर-3 से मालवीय नगर चौराहे तक है।",
+  "districts": [
+   "MP:Indore"
+  ]
+ },
+ {
   "id": "0906-1",
   "month": 9,
   "day": 6,
@@ -206,6 +246,26 @@
   ]
  },
  {
+  "id": "0907-3",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "JK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Srinagar hosts the first International Film Festival of Jammu and Kashmir",
+  "hi": "श्रीनगर में जम्मू-कश्मीर का पहला अंतरराष्ट्रीय फिल्म महोत्सव",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "detail": "It ran for four days at the SKICC centre.",
+  "detailHi": "यह SKICC में चार दिन चला।",
+  "districts": [
+   "JK:Srinagar",
+   "JK:Jammu"
+  ]
+ },
+ {
   "id": "0908-1",
   "month": 9,
   "day": 8,
@@ -218,6 +278,9 @@
   "hi": "बालासोर के जंगल में पांच ओरंगउटान शावक मिले, तस्करी की जांच शुरू",
   "url": "https://www.bbc.com/news/articles/cvgynv90599o",
   "added": "2026-12-27",
+  "detail": "Three males and two females were moved to Nandankanan Zoo.",
+  "detailHi": "तीन नर और दो मादा नंदनकानन चिड़ियाघर भेजे गए।",
+  "detailUrl": "https://www.examveda.com/current-affair-of-september-2026/",
   "districts": [
    "OD:Balasore"
   ]
@@ -265,7 +328,9 @@
   "title": "Home Ministry proposes a special constitutional chapter and an elected body for Ladakh",
   "hi": "गृह मंत्रालय ने लद्दाख के लिए विशेष संवैधानिक प्रावधान और निर्वाचित निकाय का प्रस्ताव दिया",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The proposal is for a new Chapter K under Article 371.",
+  "detailHi": "प्रस्ताव अनुच्छेद 371 के तहत नए अध्याय K का है।"
  },
  {
   "id": "0909-2",
@@ -344,6 +409,8 @@
   "hi": "ऋषिकेश-कर्णप्रयाग रेल लाइन की 41वीं सुरंग आर-पार",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The 125 km line costs ₹37,000 crore and is due in December 2029.",
+  "detailHi": "125 किमी की लाइन ₹37,000 करोड़ की है और दिसंबर 2029 तक पूरी होनी है।",
   "districts": [
    "UK:Rudraprayag"
   ]
@@ -471,6 +538,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0915-3",
+  "month": 9,
+  "day": 15,
+  "states": [
+   "LA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Kumik in Zanskar is declared Ladakh's first heritage village",
+  "hi": "ज़ंस्कार का कुमिक लद्दाख का पहला विरासत गांव घोषित",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "LA:Kargil"
+  ]
+ },
+ {
   "id": "0916-1",
   "month": 9,
   "day": 16,
@@ -502,6 +586,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0916-3",
+  "month": 9,
+  "day": 16,
+  "states": [
+   "PB",
+   "HR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Farmers in Punjab and Haryana get the first direct payments for soil carbon credits",
+  "hi": "पंजाब और हरियाणा के किसानों को मिट्टी के कार्बन क्रेडिट का पहला सीधा भुगतान",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "detail": "More than 2,500 smallholders shared over ₹2.9 crore.",
+  "detailHi": "2,500 से ज़्यादा छोटे किसानों को ₹2.9 करोड़ से ज़्यादा मिले।"
+ },
+ {
   "id": "0917-1",
   "month": 9,
   "day": 17,
@@ -514,6 +615,8 @@
   "hi": "मदुरै के मीनाक्षी मंदिर में 17 साल बाद महाकुंभाभिषेक",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The last such ceremony was in April 2009.",
+  "detailHi": "पिछली बार यह अप्रैल 2009 में हुआ था।",
   "districts": [
    "TN:Madurai"
   ]
@@ -567,6 +670,24 @@
   ]
  },
  {
+  "id": "0918-3",
+  "month": 9,
+  "day": 18,
+  "states": [
+   "KA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Karnataka makes Tulu an additional administrative language for Dakshina Kannada and Udupi",
+  "hi": "कर्नाटक ने दक्षिण कन्नड़ और उडुपी के लिए तुलु को अतिरिक्त प्रशासनिक भाषा बनाया",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "KA:Udupi",
+   "KA:Dakshina Kannada"
+  ]
+ },
+ {
   "id": "0919-1",
   "month": 9,
   "day": 19,
@@ -613,6 +734,8 @@
   "hi": "चांदनी चौक का पुराना टाउन हॉल विरासत केंद्र बनेगा",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The complex covers about 12,180 square metres.",
+  "detailHi": "परिसर करीब 12,180 वर्ग मीटर का है।",
   "districts": [
    "DL:Delhi"
   ]
@@ -752,6 +875,25 @@
   ]
  },
  {
+  "id": "0924-3",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "HR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Maruti Suzuki starts a green hydrogen pilot plant at Manesar",
+  "hi": "मारुति सुज़ुकी ने मानेसर में ग्रीन हाइड्रोजन का पायलट संयंत्र शुरू किया",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "detail": "Its capacity is 300 kW.",
+  "detailHi": "इसकी क्षमता 300 kW है।",
+  "districts": [
+   "HR:Gurugram"
+  ]
+ },
+ {
   "id": "0925-2",
   "month": 9,
   "day": 25,
@@ -816,7 +958,9 @@
   "title": "Maharashtra declares drought in 265 of 358 talukas",
   "hi": "महाराष्ट्र ने 358 में से 265 तालुका सूखाग्रस्त घोषित किए",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The talukas cover about 74% of the state. Rain was 18.8% short from 1 June to 18 September.",
+  "detailHi": "ये तालुका राज्य के करीब 74% हिस्से में हैं। 1 जून से 18 सितंबर तक बारिश 18.8% कम रही।"
  },
  {
   "id": "0926-2",
@@ -853,6 +997,25 @@
   ]
  },
  {
+  "id": "0927-3",
+  "month": 9,
+  "day": 27,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "India's first LNG-powered train is flagged off from Sabarmati, Ahmedabad",
+  "hi": "भारत की पहली LNG ट्रेन अहमदाबाद के साबरमती से रवाना",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "detail": "It runs on both diesel and LNG.",
+  "detailHi": "यह डीज़ल और LNG दोनों से चलती है।",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
+ },
+ {
   "id": "0927-2",
   "month": 9,
   "day": 27,
@@ -879,6 +1042,8 @@
   "hi": "वाराणसी रेल मंडल को कवच सुरक्षा के लिए ₹223 करोड़",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The work covers 614.75 km of route.",
+  "detailHi": "काम 614.75 किमी मार्ग पर होगा।",
   "districts": [
    "UP:Varanasi"
   ]
@@ -901,6 +1066,24 @@
   ]
  },
  {
+  "id": "0928-3",
+  "month": 9,
+  "day": 28,
+  "states": [
+   "MH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "The first steel bridge of the Mumbai-Ahmedabad bullet train is launched at Bhiwandi",
+  "hi": "मुंबई-अहमदाबाद बुलेट ट्रेन का पहला स्टील पुल भिवंडी में लगाया गया",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "MH:Mumbai",
+   "MH:Thane"
+  ]
+ },
+ {
   "id": "0929-1",
   "month": 9,
   "day": 29,
@@ -913,6 +1096,23 @@
   "hi": "30 जून से मानसून में हिमाचल में 153 मौतें; नुकसान ₹3,220 करोड़ आंका गया",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0929-2",
+  "month": 9,
+  "day": 29,
+  "states": [
+   "UK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Work begins on a glacial lake warning system at Vasundhara Tal, Chamoli",
+  "hi": "चमोली के वसुंधरा ताल में हिमनद झील चेतावनी प्रणाली का काम शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "UK:Chamoli"
+  ]
  },
  {
   "id": "0930-1",
