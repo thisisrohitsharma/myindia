@@ -16,8 +16,9 @@ for x in N.split(';'):
     S.append(dict(code=c,name=n,hi=h,slug=re.sub('[^a-z]+','-',n.lower()),ut=c in UT,cm=cm.get(c)))
     G[c]=geo[n]
 codes=set(G)|{'IN','XX'}
-TIMES={('0201','E'):'11:00',('0718','C'):'12:05'}
-VID={('0718','C'):'gVAKo2iaqnA',('0328','I'):'HdkMlFBeLKI',('0216','S'):'ziwwnV5vd7w',('0912','W'):'IiCojpN2d9Y'}
+TIMES={('0201','E'):'11:00',('0718','C'):'12:05',('1030','C'):'23:51'}
+VID={('0718','C'):'gVAKo2iaqnA',('0328','I'):'HdkMlFBeLKI',('0216','S'):'ziwwnV5vd7w',('0912','W'):'IiCojpN2d9Y',('1030','C'):'zRS0t0FJxNo'}
+VURL={'6VKFINk0pr0':'URRaOe2HuiQ','5fOWrGtaT0M':'5fOWrGtaT0M'}
 ev=[];seen={}
 HI=[l.rstrip('\n').split('|',1) for l in open('hindi.txt',encoding='utf8') if l.strip()];hn=0
 for f in ('events.txt','extra-events.txt','new-events.txt'):
@@ -32,6 +33,7 @@ for f in ('events.txt','extra-events.txt','new-events.txt'):
         e=dict(id=f'{d}-{k}',month=int(d[:2]),day=int(d[2:]) or None,states=s.split('/'),sector=c,major=x=='1',title=t,hi=hi,url=u,added='2026-12-27')
         if (d,c) in TIMES:e['time']=TIMES[d,c]
         if (d,c) in VID:e['video']=VID[d,c]
+        if u.startswith('https://www.youtube.com/watch?v='):e['video']=VURL.get(u.split('=')[1],u.split('=')[1])
         ev.append(e)
 ev.sort(key=lambda e:(e['month'],e['day'] or 99,not e['major']))
 os.makedirs(D+'months',exist_ok=True)

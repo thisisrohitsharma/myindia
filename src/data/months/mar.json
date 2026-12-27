@@ -70,6 +70,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0306-1",
+  "month": 3,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "UPSC recommends 958 candidates for the civil services; Anuj Agnihotri ranks first",
+  "hi": "UPSC ने सिविल सेवा के लिए 958 उम्मीदवार चुने; अनुज अग्निहोत्री पहले स्थान पर",
+  "url": "https://www.latestly.com/socially/india/news/upsc-cse-2025-final-result-out-at-upsc-gov-in-anuj-agnihotri-bags-air-1-958-candidates-shortlisted-for-ias-ips-and-ifs-7344056.html",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0307-2",
   "month": 3,
   "day": 7,
@@ -193,6 +207,62 @@
   "title": "Lok Sabha votes down a no-confidence motion against Speaker Om Birla",
   "hi": "लोकसभा ने अध्यक्ष ओम बिरला के खिलाफ अविश्वास प्रस्ताव गिराया",
   "url": "https://www.thehindu.com/news/national/parliament-budget-session-march-11-2026-rajya-sabha-lok-sabha-speaker-om-birla-no-confidence-motion/article70729683.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0311-4",
+  "month": 3,
+  "day": 11,
+  "states": [
+   "KL"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "PM Modi launches projects worth more than ₹10,000 crore at Ernakulam",
+  "hi": "प्रधानमंत्री मोदी ने एर्नाकुलम में ₹10,000 करोड़ से ज़्यादा की परियोजनाएं शुरू कीं",
+  "url": "https://www.indiatvnews.com/news/india/pm-modi-kerala-and-tamil-nadu-visit-live-updates-projects-worth-rs-16-450-crore-launch-kerala-ernakulam-election-rally-tiruchirappalli-2026-03-11-1033348",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0311-5",
+  "month": 3,
+  "day": 11,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Tiruchirappalli is on the PM's schedule for projects of about ₹5,650 crore",
+  "hi": "प्रधानमंत्री के कार्यक्रम में तिरुचिरापल्ली की करीब ₹5,650 करोड़ की परियोजनाएं",
+  "url": "https://ddnews.gov.in/en/pm-modi-to-visit-kerala-and-tamil-nadu-on-march-11-launch-projects-worth-around-rs-16450-crore/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0313-1",
+  "month": 3,
+  "day": 13,
+  "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Vinai Kumar Saxena takes office as lieutenant governor of Ladakh",
+  "hi": "विनय कुमार सक्सेना ने लद्दाख के उपराज्यपाल का पद संभाला",
+  "url": "https://en.wikipedia.org/wiki/Governor_(India)",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0313-2",
+  "month": 3,
+  "day": 13,
+  "states": [
+   "AS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Kokrajhar and Guwahati are on the PM's two-day Assam schedule, with a rail coach factory and bridges",
+  "hi": "प्रधानमंत्री के दो दिन के असम कार्यक्रम में कोकराझार और गुवाहाटी; रेल कोच फैक्ट्री और पुल शामिल",
+  "url": "https://www.newsonair.gov.in/pm-modi-to-visit-assam-launches-and-inaugurates-multiple-projects",
   "added": "2026-12-27"
  },
  {
@@ -432,6 +502,20 @@
   "title": "Government declares the Maoist insurgency over; remaining commanders say they will fight on",
   "hi": "सरकार ने माओवादी उग्रवाद खत्म घोषित किया; बचे कमांडरों ने लड़ाई जारी रखने की बात कही",
   "url": "https://www.france24.com/en/live-news/20260330-india-declares-victory-over-maoist-insurgency",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0331-2",
+  "month": 3,
+  "day": 31,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi launches projects worth about ₹20,000 crore at Vav-Tharad in north Gujarat",
+  "hi": "प्रधानमंत्री मोदी ने उत्तर गुजरात के वाव-थराद में करीब ₹20,000 करोड़ की परियोजनाएं शुरू कीं",
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-and-dedicates-to-the-nation-development-projects-worth-more-than-%E2%82%B920000-crore-in-vav-tharadgujarat/?comment=disable",
   "added": "2026-12-27"
  },
  {

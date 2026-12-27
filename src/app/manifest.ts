@@ -1,0 +1,2 @@
+import type { MetadataRoute } from "next"; import { base as b } from "@/data/site"; export const dynamic = "force-static";
+export default function manifest(): MetadataRoute.Manifest { return { name: "India 2026", short_name: "India 2026", description: "A sourced, searchable record of India in 2026.", start_url: `${b}/`, scope: `${b}/`, display: "standalone", background_color: "#07090e", theme_color: "#07090e", icons: [192, 512].map(n => ({ src: `${b}/icon-${n}.png`, sizes: `${n}x${n}`, type: "image/png" })) }; }

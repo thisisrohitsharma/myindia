@@ -28,6 +28,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0103-1",
+  "month": 1,
+  "day": 3,
+  "states": [
+   "AN"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "Home Minister Amit Shah opens and starts projects worth ₹373 crore at Sri Vijaya Puram",
+  "hi": "गृह मंत्री अमित शाह ने श्री विजयपुरम में ₹373 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
+  "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0105-1",
   "month": 1,
   "day": 5,
@@ -112,6 +126,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0117-2",
+  "month": 1,
+  "day": 17,
+  "states": [
+   "DL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Delhi's air hits 545 on the US index, the worst day of the year among seven metros",
+  "hi": "दिल्ली की हवा अमेरिकी सूचकांक पर 545 पहुंची; सात महानगरों में साल का सबसे खराब दिन",
+  "url": "https://www.aqi.in/blog/in/india-7-metro-cities-air-quality-298-day-analysis-data-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0119-1",
   "month": 1,
   "day": 19,
@@ -165,6 +193,20 @@
   "title": "Two people die in clashes in Kokrajhar; mobile internet is suspended",
   "hi": "कोकराझार में झड़पों में दो की मौत; मोबाइल इंटरनेट बंद",
   "url": "https://www.news18.com/india/two-killed-in-assams-kokrajhar-as-violence-erupts-after-youths-murder-mobile-internet-suspended-ws-l-9844018.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0120-2",
+  "month": 1,
+  "day": 20,
+  "states": [
+   "LA"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Leh hosts the Khelo India Winter Games, 20 to 26 January, with 438 players",
+  "hi": "लेह में 20 से 26 जनवरी तक खेलो इंडिया शीतकालीन खेल, 438 खिलाड़ी",
+  "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
   "added": "2026-12-27"
  },
  {
@@ -238,6 +280,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0125-1",
+  "month": 1,
+  "day": 25,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": true,
+  "title": "Padma Awards go to 131 people, with Dharmendra and V. S. Achuthanandan among five Padma Vibhushan names",
+  "hi": "131 पद्म पुरस्कार घोषित; पांच पद्म विभूषण में धर्मेंद्र और वी. एस. अच्युतानंदन के नाम",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2218547",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0126-1",
   "month": 1,
   "day": 26,
@@ -250,6 +306,21 @@
   "hi": "UGC के 2026 समता नियमों पर कई राज्यों में छात्रों का विरोध फैला",
   "url": "https://www.indiatoday.in/education-today/news/story/ugc-bill-protest-live-updates-equity-regulations-row-guidelines-2858313-2026-01-27",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0126-2",
+  "month": 1,
+  "day": 26,
+  "states": [
+   "DL"
+  ],
+  "sector": "K",
+  "major": true,
+  "title": "India marks its 77th Republic Day with the parade on Kartavya Path",
+  "hi": "कर्तव्य पथ पर परेड के साथ भारत का 77वां गणतंत्र दिवस",
+  "url": "https://www.youtube.com/watch?v=6VKFINk0pr0",
+  "added": "2026-12-27",
+  "video": "URRaOe2HuiQ"
  },
  {
   "id": "0127-1",

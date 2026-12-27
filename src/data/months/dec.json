@@ -28,6 +28,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1201-3",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Ormax names Pritam and Pedro the most-watched web series of the year, with 23.5 million viewers",
+  "hi": "ऑरमैक्स: 2.35 करोड़ दर्शकों के साथ प्रीतम एंड पेड्रो साल की सबसे ज़्यादा देखी गई वेब सीरीज़",
+  "url": "https://telugurise.com/en/ormax-2026-ott-report-new-series",
+  "added": "2026-12-27"
+ },
+ {
   "id": "1202-1",
   "month": 12,
   "day": 2,
@@ -95,6 +109,20 @@
   "title": "Suspected fake liquor kills at least 25; 36 others in hospital",
   "hi": "नकली शराब के शक में कम से कम 25 की मौत; 36 अन्य अस्पताल में",
   "url": "https://www.reuters.com/world/india/least-15-dead-indias-odisha-suspected-fake-liquor-2026-12-04/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1204-3",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "Four cubs born at Kuno on Cheetah Day take the count to 66, 47 of them born in India",
+  "hi": "चीता दिवस पर कूनो में चार शावक जन्मे; कुल 66 चीते, इनमें 47 भारत में जन्मे",
+  "url": "https://www.cavalier.in/cds-ota-current-affairs/2026-12-04/project-cheetah-four-years-66-cheetahs-2026",
   "added": "2026-12-27"
  },
  {

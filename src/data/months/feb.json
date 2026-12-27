@@ -226,6 +226,104 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0226-1",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "MZ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Mizoram presents a budget of about ₹17,470 crore for 2026-27",
+  "hi": "मिज़ोरम का 2026-27 का करीब ₹17,470 करोड़ का बजट पेश",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0226-2",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "MZ"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Mizoram passes a bill that seats its state university at Lunglei",
+  "hi": "मिज़ोरम में राज्य विश्वविद्यालय का मुख्यालय लुंगलेई करने वाला विधेयक पारित",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0226-3",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "ML"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "Shillong hosts the sixth India-Japan Intellectual Conclave",
+  "hi": "शिलांग में छठा भारत-जापान बौद्धिक सम्मेलन",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0226-4",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "TR"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Tripura opens the T-Nest startup incubation hub at Hapania, Agartala",
+  "hi": "त्रिपुरा ने अगरतला के हापानिया में टी-नेस्ट स्टार्टअप केंद्र खोला",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0226-5",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The first North East Festival of Rice begins in Dimapur",
+  "hi": "दीमापुर में पहला नॉर्थ ईस्ट चावल महोत्सव शुरू",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0226-6",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "AR"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Arunachal opens a literacy and numeracy centre at Doimukh",
+  "hi": "अरुणाचल ने दोईमुख में साक्षरता और गणना केंद्र खोला",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0226-7",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "AS"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Assam launches the Nijut Babu and Jibon Prerona schemes for students",
+  "hi": "असम ने छात्रों के लिए निजुत बाबू और जीवन प्रेरणा योजनाएं शुरू कीं",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0227-1",
   "month": 2,
   "day": 27,
@@ -268,6 +366,34 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0228-4",
+  "month": 2,
+  "day": 28,
+  "states": [
+   "GJ"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Micron's chip assembly and test plant in Sanand is due to be opened by the PM",
+  "hi": "साणंद में माइक्रोन के चिप असेंबली और टेस्ट प्लांट का प्रधानमंत्री के हाथों उद्घाटन तय",
+  "url": "https://www.newsonair.gov.in/page/274/?cat=state",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0228-3",
+  "month": 2,
+  "day": 28,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Ajmer is on the PM's schedule for projects worth over ₹16,680 crore",
+  "hi": "प्रधानमंत्री के कार्यक्रम में अजमेर की ₹16,680 करोड़ से ज़्यादा की परियोजनाएं",
+  "url": "https://www.newsonair.gov.in/page/274/?cat=state",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0200-1",
   "month": 2,
   "day": null,
@@ -279,6 +405,20 @@
   "title": "AI cloud company Neysa turns unicorn at $1.4 billion in a Blackstone-led deal",
   "hi": "AI क्लाउड कंपनी नेसा ब्लैकस्टोन की अगुवाई वाले सौदे में 1.4 अरब डॉलर पर यूनिकॉर्न बनी",
   "url": "https://yourstory.com/ai-story/ai-cloud-firm-neysa-1-bilion-capital-raise-backed-by-blackstone",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0200-2",
+  "month": 2,
+  "day": null,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Nine cheetahs arrive from Botswana to widen the gene pool of Project Cheetah",
+  "hi": "प्रोजेक्ट चीता के लिए बोत्सवाना से नौ चीते आए",
+  "url": "https://www.shankariasparliament.com/current-affairs/articles/indias-cheetah-population-in-2026",
   "added": "2026-12-27"
  }
 ]

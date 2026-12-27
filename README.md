@@ -18,6 +18,19 @@ Upload the contents of `out/` to any static host. For a subfolder such as `/indi
 
 **GitHub Pages:** in Settings, Pages, set Source to "GitHub Actions". Then open Actions, "Deploy to GitHub Pages", Run workflow. The site appears at `https://thisisrohitsharma.github.io/myindia/`.
 
+## Add the Prime Minister's photo
+
+1. Pick a photo you may use, for example an official one with its terms of use.
+2. Save it as `public/img/pm.jpg` (`.webp` and `.png` also work). A portrait shape fits best.
+3. Write the credit line in `public/img/pm-credit.txt`.
+4. Push, or run `npm run build`. The photo appears on the home page and the PM visits page.
+
+## Site address
+
+Vercel fills in the address for the sitemap and share image by itself. On another host, build with `NEXT_PUBLIC_SITE_URL=https://your-site.in npm run build`.
+
+What is done and what is open: see [WORKPLAN.md](WORKPLAN.md).
+
 ## Add or fix an event
 
 Add a line to `scripts/new-events.txt`:

@@ -84,6 +84,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1011-1",
+  "month": 10,
+  "day": 11,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens projects worth ₹13,000 crore in Tamil Nadu, across roads, rail and ports",
+  "hi": "प्रधानमंत्री मोदी ने तमिलनाडु में सड़क, रेल और बंदरगाह की ₹13,000 करोड़ की परियोजनाएं शुरू कीं",
+  "url": "https://www.nationpress.com/national/modi-launches-indian-rupee13000-crore-projects-in-tamil-nadu",
+  "added": "2026-12-27"
+ },
+ {
   "id": "1012-1",
   "month": 10,
   "day": 12,
@@ -333,7 +347,9 @@
   "title": "GSLV-F18 launches the NVS-03 navigation satellite",
   "hi": "GSLV-F18 ने नेविगेशन उपग्रह NVS-03 पहुंचाया",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "time": "23:51",
+  "video": "zRS0t0FJxNo"
  },
  {
   "id": "1030-4",

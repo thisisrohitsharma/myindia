@@ -84,6 +84,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0605-4",
+  "month": 6,
+  "day": 5,
+  "states": [
+   "ML"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Nongkseh SCC win the Meghalaya State League",
+  "hi": "नोंगक्सेह एससीसी ने मेघालय राज्य लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0606-1",
   "month": 6,
   "day": 6,
@@ -95,6 +109,20 @@
   "title": "Youth protest begins at Jantar Mantar seeking the education minister's resignation over NEET",
   "hi": "NEET पर शिक्षा मंत्री के इस्तीफे की मांग को लेकर जंतर-मंतर पर युवाओं का प्रदर्शन शुरू",
   "url": "https://www.reuters.com/world/india/indias-cockroach-youth-movement-founder-arrives-new-delhi-protest-modi-2026-06-06/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0606-2",
+  "month": 6,
+  "day": 6,
+  "states": [
+   "UK"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Corbett FC win the Uttarakhand State Football League",
+  "hi": "कॉर्बेट एफसी ने उत्तराखंड राज्य फुटबॉल लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-27"
  },
  {
@@ -123,6 +151,20 @@
   "title": "India complete an innings win over Afghanistan in their only Test, their largest by that margin",
   "hi": "भारत ने एकमात्र टेस्ट में अफगानिस्तान को पारी से हराया; पारी के अंतर से उसकी सबसे बड़ी जीत",
   "url": "https://en.wikipedia.org/wiki/Afghan_cricket_team_in_India_in_2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0609-1",
+  "month": 6,
+  "day": 9,
+  "states": [
+   "UK"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Uttarakhand towns vote for 21 urban seats, with turnout at 76.36%",
+  "hi": "उत्तराखंड के शहरी निकायों की 21 सीटों पर मतदान, 76.36% मतदान",
+  "url": "https://en.wikipedia.org/wiki/2026_Uttarakhand_local_elections",
   "added": "2026-12-27"
  },
  {

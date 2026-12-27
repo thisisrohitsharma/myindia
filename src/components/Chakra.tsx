@@ -1,0 +1,2 @@
+/* Ashoka Chakra: 24 spokes, drawn from scratch. */
+export default function Chakra() { return <svg viewBox="-100 -100 200 200" fill="currentColor" aria-hidden><circle r="90" fill="none" stroke="currentColor" strokeWidth="9" /><circle r="15" />{Array.from({ length: 24 }, (_, i) => <g key={i} transform={`rotate(${i * 15})`}><path d="M0-86L2.6-50 0-13-2.6-50z" /><circle cy="-83" r="3.4" transform="rotate(7.5)" /></g>)}</svg>; }

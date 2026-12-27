@@ -127,6 +127,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0915-2",
+  "month": 9,
+  "day": 15,
+  "states": [
+   "AN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Dinesh Sharma takes office as lieutenant governor of the Andaman and Nicobar Islands",
+  "hi": "दिनेश शर्मा ने अंडमान और निकोबार के उपराज्यपाल का पद संभाला",
+  "url": "https://en.wikipedia.org/wiki/Governor_(India)",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0918-1",
   "month": 9,
   "day": 18,
@@ -166,6 +180,20 @@
   "title": "National Film Awards are presented outside Delhi for the first time, at Ekta Nagar",
   "hi": "राष्ट्रीय फिल्म पुरस्कार पहली बार दिल्ली से बाहर, एकता नगर में दिए गए",
   "url": "https://vviptimes.com/72nd-national-film-awards-2026-winners-list-kartik-aaryan-mammootty-article-370/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0922-2",
+  "month": 9,
+  "day": 22,
+  "states": [
+   "UK"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Uttarakhand holds a second round of town elections for 26 seats",
+  "hi": "उत्तराखंड में 26 शहरी सीटों पर दूसरे दौर के निकाय चुनाव",
+  "url": "https://en.wikipedia.org/wiki/2026_Uttarakhand_local_elections",
   "added": "2026-12-27"
  },
  {

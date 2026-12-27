@@ -42,6 +42,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0405-1",
+  "month": 4,
+  "day": 5,
+  "states": [
+   "MN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Eastern Sporting Union win the Manipur State League football title",
+  "hi": "ईस्टर्न स्पोर्टिंग यूनियन ने मणिपुर राज्य फुटबॉल लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0406-1",
   "month": 4,
   "day": 6,
@@ -459,6 +473,20 @@
   "title": "India placed 157th of 180 in the World Press Freedom Index, down from 151st",
   "hi": "विश्व प्रेस स्वतंत्रता सूचकांक में भारत 180 में 157वें स्थान पर, पहले 151वां था",
   "url": "https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0430-3",
+  "month": 4,
+  "day": 30,
+  "states": [
+   "RJ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Zinc Football Academy win Rajasthan's R-League",
+  "hi": "ज़िंक फुटबॉल अकादमी ने राजस्थान की आर-लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-27"
  },
  {
