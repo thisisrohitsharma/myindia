@@ -67,3 +67,7 @@ footer.ft{position:relative;overflow:hidden;background:#161f33;padding-bottom:54
 .td{margin:14px 0 0;padding-inline-start:20px;display:grid;gap:8px}
 @media(min-width:1001px) and (max-width:1180px){.top .w{gap:14px}.top nav{gap:13px;font-size:14px}.top kbd{display:none}.top select.ib{max-width:112px}}
 @media(min-width:1001px) and (max-width:1080px){.top .w{gap:10px}.top nav{gap:10px;font-size:13px}.top select.ib{max-width:100px}}
+::selection{background:var(--saf);color:var(--on)}
+@media(pointer:coarse){.ev .m a{padding:8px 0}.ev summary{padding:10px 0}.more a,.places a{padding:12px 0}}
+@media(hover:none){.dg a:hover,.strip a:hover{box-shadow:none}.links a:hover{color:inherit}.months a:hover{border-color:var(--line)}.months a[aria-current]{border-color:var(--saf)}}
+@media(max-width:380px){.w{padding:0 12px}.months{grid-template-columns:repeat(3,1fr)}.mg{gap:20px 12px}.bot a,.bot button{font-size:11px}}

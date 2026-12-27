@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 823 events on 359 days, 417 with a second line. 342 events, 25 of them big, still link to exam-preparation sites.
+- State: 843 events on 361 days, 436 with a second line. 317 events, none of them big, still link to exam-preparation sites (310 to examveda.com, handwrittennotes.store or gktoday.in).
 
 ## Rules
 
@@ -37,7 +37,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 ## What to do, in this order
 
-1. The 25 big events listed below.
+1. Done: the 25 big events.
 2. After 31 December: events for 28 to 31 December, which are still empty.
 3. The other events that link to exam-preparation sites, big states first.
 4. Second lines for big events that have none.
@@ -52,28 +52,8 @@ Stop after three rounds a day, to spare the plan's usage limits. Tell Rohit once
 
 ## Big events still to check
 
-1. 1/1: India takes the BRICS chair from Brazil, for the fourth time
-2. 15/1: Army Day parade is held in Jaipur, the first outside a cantonment
-3. 15/3: Election Commission sets April polls for Assam, Kerala, Tamil Nadu, West Bengal and Puducherry
-4. 14/4: PM Modi opens the Delhi-Dehradun corridor
-5. 22/5: Balangir and Sasaram touch 48°C and Varanasi 47°C as India has 97 of the world's 100 hottest cities
-6. 11/6: Assam and Nagaland agree to explore oil and gas in their disputed border belt
-7. 2/7: Maruti Suzuki's Kharkhoda plant in Sonipat is inaugurated with Japan's PM present
-8. 7/7: CG Semi opens a chip packaging plant at Sanand
-9. 11/7: Stealth frigate INS Mahendragiri joins the Eastern Fleet at Visakhapatnam
-10. 26/7: Nandan Nilekani is asked to lead a six-member task force on exam reform
-11. 6/8: Punjab ranks first in NITI Aayog's school education index, ahead of Kerala
-12. 9/9: Home Ministry proposes a special constitutional chapter and an elected body for Ladakh
-13. 25/9: About 526 kg of narcotics is seized at sea west of Lakshadweep and taken to Mumbai
-14. 27/9: India's first LNG-powered train is flagged off from Sabarmati, Ahmedabad
-15. 11/10: Lakshadweep is declared fully literate
-16. 15/10: PM Modi opens Leh's new airport terminal and projects worth about ₹3,350 crore by video link
-17. 6/11: Deep-sea submersible MATSYA-6000 finishes trials without crew at Kattupalli, Thiruvallur
-18. 8/11: Anuj Shrivatri becomes India's 100th chess grandmaster
-19. 14/11: India win the Under-19 Asia Cup in Oman, beating Pakistan by one wicket
-20. 17/11: India beat Pakistan 2-1 to win the SAFF Championship in men's football
-21. 20/11: The 57th International Film Festival of India opens in Goa
-22. 23/11: India and Nepal flag off the Ayodhya-Janakpur Saryu-Kamala Express
-23. 25/11: A ₹2,014 crore airport at Doloo in Cachar is approved
-24. 4/12: Four cubs born at Kuno on Cheetah Day take the count to 66, 47 of them born in India
-25. 12/12: The first fully Indian-made AK-203 rifle is handed over at Korwa, Amethi
+None. All 25 that were listed here were checked against ministry, broadcaster or newspaper pages on 28 December 2026. See REPORT.md for what changed.
+
+## Tests on the session of 28 December
+
+That session had no installed node packages and no Chrome, and installing them needs Rohit's yes. So `npm ci`, `npm run build` and `python3 scripts/test-site.py` were not run, and the work was pushed to the branch `claude/rounds-2026-12-28`, not to `main`. `generate.py` was run with the committed `src/data/world.json` in place of its one node step, then `check-data.mjs` and `report.py`. Run the full list above on that branch before merging it.
