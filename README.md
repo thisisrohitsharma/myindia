@@ -16,7 +16,9 @@ Upload the contents of `out/` to any static host. For a subfolder such as `/indi
 
 **Vercel:** import this repository at vercel.com and press Deploy. No settings need changing.
 
-**GitHub Pages:** in Settings, Pages, set Source to "GitHub Actions". Then open Actions, "Deploy to GitHub Pages", Run workflow. The site appears at `https://thisisrohitsharma.github.io/myindia/`.
+**Live site:** https://myindia-seven.vercel.app. Vercel rebuilds it after every push to `main`.
+
+**GitHub Pages (not in use):** in Settings, Pages, set Source to "GitHub Actions". Then open Actions, "Deploy to GitHub Pages", Run workflow. The site appears at `https://thisisrohitsharma.github.io/myindia/`.
 
 ## Add the Prime Minister's photo
 

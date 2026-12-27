@@ -65,3 +65,5 @@ footer.ft{position:relative;overflow:hidden;background:#161f33;padding-bottom:54
 .ev .dt{color:var(--mut);margin:4px 0 0;font-size:.95rem}
 .votes{display:grid;gap:22px;max-width:760px;margin-bottom:12px}.vb{position:relative;height:18px;background:var(--bar2);border-radius:4px;overflow:hidden;margin:8px 0}.vb i{display:block;height:100%;background:var(--bar)}.vb b{position:absolute;left:66.667%;top:0;bottom:0;width:2px;background:var(--ink,#fff)}
 .td{margin:14px 0 0;padding-inline-start:20px;display:grid;gap:8px}
+@media(min-width:1001px) and (max-width:1180px){.top .w{gap:14px}.top nav{gap:13px;font-size:14px}.top kbd{display:none}.top select.ib{max-width:112px}}
+@media(min-width:1001px) and (max-width:1080px){.top .w{gap:10px}.top nav{gap:10px;font-size:13px}.top select.ib{max-width:100px}}

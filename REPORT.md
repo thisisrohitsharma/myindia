@@ -33,7 +33,7 @@ Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had 
 ## What this round added
 
 - A second line of detail on 93 more events.
-- A test of the GitHub Pages build from a clean copy of the code. It builds and runs under /myindia/. The site itself has not been published.
+- A test of the GitHub Pages build from a clean copy of the code. It builds and runs under /myindia/. The site is live on Vercel at https://myindia-seven.vercel.app.
 
 ## How far to trust it
 
