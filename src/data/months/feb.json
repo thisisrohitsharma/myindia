@@ -1,0 +1,284 @@
+[
+ {
+  "id": "0201-1",
+  "month": 2,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Union Budget 2026-27: ₹53.5 lakh crore spending, 4.3% deficit target, no change in income tax slabs",
+  "hi": "केंद्रीय बजट 2026-27: ₹53.5 लाख करोड़ खर्च, 4.3% घाटे का लक्ष्य, आयकर स्लैब में बदलाव नहीं",
+  "url": "https://scroll.in/latest/1090413/scroll_in",
+  "added": "2026-12-27",
+  "time": "11:00"
+ },
+ {
+  "id": "0202-1",
+  "month": 2,
+  "day": 2,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": true,
+  "title": "US cuts its tariff on Indian goods to 18% under a trade deal announced by President Trump",
+  "hi": "राष्ट्रपति ट्रंप के घोषित व्यापार समझौते में अमेरिका ने भारतीय सामान पर शुल्क घटाकर 18% किया",
+  "url": "https://www.france24.com/en/live-news/20260202-trump-cuts-india-tariffs-says-modi-will-stop-buying-russian-oil",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0204-1",
+  "month": 2,
+  "day": 4,
+  "states": [
+   "MN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Yumnam Khemchand Singh sworn in as chief minister hours after President's rule ends",
+  "hi": "राष्ट्रपति शासन हटने के कुछ घंटे बाद युमनाम खेमचंद सिंह मणिपुर के मुख्यमंत्री बने",
+  "url": "https://www.livemint.com/news/india/manipur-gets-new-cm-yumnam-khemchand-singh-takes-oath-hours-after-president-s-rule-lifted-11770207668044.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0205-1",
+  "month": 2,
+  "day": 5,
+  "states": [
+   "ML"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Blast in an illegal coal mine in East Jaintia Hills kills 18",
+  "hi": "पूर्वी जयंतिया हिल्स की अवैध कोयला खदान में धमाका, 18 की मौत",
+  "url": "https://www.aljazeera.com/news/2026/2/5/india-coal-mine-blast-leaves-18-dead-others-feared-trapped",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0205-2",
+  "month": 2,
+  "day": 5,
+  "states": [
+   "GJ"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "Royal Challengers Bengaluru beat Delhi Capitals in Vadodara for their second Women's Premier League title",
+  "hi": "वडोदरा में दिल्ली कैपिटल्स को हराकर रॉयल चैलेंजर्स बेंगलुरु ने दूसरा महिला प्रीमियर लीग खिताब जीता",
+  "url": "https://thecricscope.com/cricket-statistics/wpl-winners-list/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0207-1",
+  "month": 2,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "The men's T20 World Cup opens with 20 teams in India and Sri Lanka",
+  "hi": "भारत और श्रीलंका में 20 टीमों के साथ पुरुष टी20 विश्व कप शुरू",
+  "url": "https://en.wikipedia.org/wiki/2026_Men%27s_T20_World_Cup",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0207-2",
+  "month": 2,
+  "day": 7,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "PM Modi begins a two-day visit to Malaysia",
+  "hi": "प्रधानमंत्री मोदी का मलेशिया का दो दिन का दौरा शुरू",
+  "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0210-1",
+  "month": 2,
+  "day": 10,
+  "states": [
+   "RJ"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Car and truck collide in Dausa; six dead",
+  "hi": "दौसा में कार और ट्रक की टक्कर, छह की मौत",
+  "url": "https://www.thehindu.com/news/national/rajasthan/several-killed-road-crash-in-rajasthan-dausa/article70618381.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0212-1",
+  "month": 2,
+  "day": 12,
+  "states": [
+   "GJ"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "NewSpace India opens an office at GIFT City to sell launch and satellite services abroad",
+  "hi": "न्यूस्पेस इंडिया ने विदेश में प्रक्षेपण और उपग्रह सेवाएं बेचने के लिए GIFT सिटी में दफ्तर खोला",
+  "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0216-1",
+  "month": 2,
+  "day": 16,
+  "states": [
+   "DL"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "India AI Impact Summit runs at Bharat Mandapam from 16 to 20 February",
+  "hi": "भारत मंडपम में 16 से 20 फरवरी तक इंडिया AI इम्पैक्ट समिट",
+  "url": "https://www.bbc.com/news/articles/ceqvjgrvpn3o",
+  "added": "2026-12-27",
+  "video": "ziwwnV5vd7w"
+ },
+ {
+  "id": "0217-1",
+  "month": 2,
+  "day": 17,
+  "states": [
+   "JH"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Mob kills a woman and her baby in Kudsai over a witchcraft allegation",
+  "hi": "कुडसाई में जादू-टोने के आरोप में भीड़ ने एक महिला और उसके बच्चे की हत्या की",
+  "url": "https://www.bbc.com/news/articles/c98q93gdy3do",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0217-2",
+  "month": 2,
+  "day": 17,
+  "states": [
+   "PB"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Bullock cart races return as the Qila Raipur rural games run from 17 to 19 February",
+  "hi": "17 से 19 फरवरी के किला रायपुर ग्रामीण खेलों में बैलगाड़ी दौड़ की वापसी",
+  "url": "https://en.wikipedia.org/wiki/Qila_Raipur_Sports_Festival",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0219-1",
+  "month": 2,
+  "day": 19,
+  "states": [
+   "GA"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court orders an inquiry after an order goes missing from the Goa tiger reserve file",
+  "hi": "गोवा टाइगर रिज़र्व की फाइल से आदेश गायब मिलने पर सुप्रीम कोर्ट ने जांच के आदेश दिए",
+  "url": "https://www.heraldgoa.in/goa/goa-tiger-reserve-case-sc-flags-deliberate-lapse-orders-inquiry/465069/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0221-1",
+  "month": 2,
+  "day": 21,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India and Brazil agree to work together on critical minerals and rare earths",
+  "hi": "भारत और ब्राज़ील अहम खनिजों और रेयर अर्थ पर साथ काम करने को राज़ी",
+  "url": "https://www.aljazeera.com/news/2026/2/21/india-brazil-sign-critical-minerals-deal-as-partners-seek-trade-growth",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0223-1",
+  "month": 2,
+  "day": 23,
+  "states": [
+   "JH"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Air ambulance crashes in forest after leaving Ranchi; all seven on board die",
+  "hi": "रांची से उड़ी एयर एंबुलेंस जंगल में गिरी; सवार सभी सात की मौत",
+  "url": "https://apnews.com/article/air-ambulance-crash-india-8150d7a9539795a00878aa28867ef031",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0225-1",
+  "month": 2,
+  "day": 25,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "PM Modi arrives in Israel for a two-day visit",
+  "hi": "प्रधानमंत्री मोदी दो दिन के दौरे पर इज़राइल पहुंचे",
+  "url": "https://www.thestatesman.com/india/pm-modi-receives-guard-of-honour-during-state-visit-to-israel-1503562775.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0227-1",
+  "month": 2,
+  "day": 27,
+  "states": [
+   "DL"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Court discharges Arvind Kejriwal, Manish Sisodia and others in the liquor policy case",
+  "hi": "शराब नीति मामले में अदालत ने अरविंद केजरीवाल, मनीष सिसोदिया और अन्य को आरोपमुक्त किया",
+  "url": "https://www.deccanherald.com/india/delhi-liquor-policy-case-all-accused-including-arvind-kejriwal-and-manish-sisodia-discharged-as-court-rejects-cbi-chargesheet-3913721",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0228-1",
+  "month": 2,
+  "day": 28,
+  "states": [
+   "AP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Fireworks unit explodes in Vetlapalem, Kakinada district; 21 dead",
+  "hi": "काकीनाडा ज़िले के वेटलापालेम में पटाखा यूनिट में धमाका; 21 की मौत",
+  "url": "https://www.deccanherald.com/india/andhra-pradesh/at-least-21-people-dead-in-andhra-pradeshs-kakinada-fireworks-factory-blast-3915302",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0228-2",
+  "month": 2,
+  "day": 28,
+  "states": [
+   "JK"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "Jammu and Kashmir win the Ranji Trophy for the first time",
+  "hi": "जम्मू-कश्मीर ने पहली बार रणजी ट्रॉफी जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ranji_Trophy",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0200-1",
+  "month": 2,
+  "day": null,
+  "states": [
+   "MH"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "AI cloud company Neysa turns unicorn at $1.4 billion in a Blackstone-led deal",
+  "hi": "AI क्लाउड कंपनी नेसा ब्लैकस्टोन की अगुवाई वाले सौदे में 1.4 अरब डॉलर पर यूनिकॉर्न बनी",
+  "url": "https://yourstory.com/ai-story/ai-cloud-firm-neysa-1-bilion-capital-raise-backed-by-blackstone",
+  "added": "2026-12-27"
+ }
+]

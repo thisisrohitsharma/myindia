@@ -1,0 +1,3 @@
+import { events } from "@/data"; import { MONTHS } from "@/data/labels"; import { EventList } from "@/components/Events"; import { L, Month } from "@/components/i18n";
+export const metadata = { title: "Big moments" };
+export default function P() { const ev = events.filter(e => e.major); return <div className="w"><h1><L en="Big moments" hi="बड़े पल" /></h1><p className="mut prose" style={{ marginTop: 10 }}>{ev.length} entries that this archive marks as major, in date order. The choice is editorial, not a ranking.</p>{MONTHS.map((x, i) => <section key={x}><h2 style={{ marginBottom: 10 }}><Month m={i + 1} /></h2><EventList items={ev.filter(e => e.month === i + 1)} /></section>)}</div>; }

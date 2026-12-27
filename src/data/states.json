@@ -1,0 +1,445 @@
+[
+ {
+  "code": "AP",
+  "name": "Andhra Pradesh",
+  "hi": "आंध्र प्रदेश",
+  "slug": "andhra-pradesh",
+  "ut": false,
+  "cm": {
+   "name": "N. Chandrababu Naidu",
+   "party": "TDP",
+   "since": "12 Jun 2024",
+   "new": false
+  }
+ },
+ {
+  "code": "AR",
+  "name": "Arunachal Pradesh",
+  "hi": "अरुणाचल प्रदेश",
+  "slug": "arunachal-pradesh",
+  "ut": false,
+  "cm": {
+   "name": "Pema Khandu",
+   "party": "BJP",
+   "since": "17 Jul 2016",
+   "new": false
+  }
+ },
+ {
+  "code": "AS",
+  "name": "Assam",
+  "hi": "असम",
+  "slug": "assam",
+  "ut": false,
+  "cm": {
+   "name": "Himanta Biswa Sarma",
+   "party": "BJP",
+   "since": "10 May 2021",
+   "new": false
+  }
+ },
+ {
+  "code": "BR",
+  "name": "Bihar",
+  "hi": "बिहार",
+  "slug": "bihar",
+  "ut": false,
+  "cm": {
+   "name": "Samrat Choudhary",
+   "party": "BJP",
+   "since": "15 Apr 2026",
+   "new": true
+  }
+ },
+ {
+  "code": "CG",
+  "name": "Chhattisgarh",
+  "hi": "छत्तीसगढ़",
+  "slug": "chhattisgarh",
+  "ut": false,
+  "cm": {
+   "name": "Vishnu Deo Sai",
+   "party": "BJP",
+   "since": "13 Dec 2023",
+   "new": false
+  }
+ },
+ {
+  "code": "GA",
+  "name": "Goa",
+  "hi": "गोवा",
+  "slug": "goa",
+  "ut": false,
+  "cm": {
+   "name": "Pramod Sawant",
+   "party": "BJP",
+   "since": "19 Mar 2019",
+   "new": false
+  }
+ },
+ {
+  "code": "GJ",
+  "name": "Gujarat",
+  "hi": "गुजरात",
+  "slug": "gujarat",
+  "ut": false,
+  "cm": {
+   "name": "Bhupendra Patel",
+   "party": "BJP",
+   "since": "13 Sep 2021",
+   "new": false
+  }
+ },
+ {
+  "code": "HR",
+  "name": "Haryana",
+  "hi": "हरियाणा",
+  "slug": "haryana",
+  "ut": false,
+  "cm": {
+   "name": "Nayab Singh Saini",
+   "party": "BJP",
+   "since": "12 Mar 2024",
+   "new": false
+  }
+ },
+ {
+  "code": "HP",
+  "name": "Himachal Pradesh",
+  "hi": "हिमाचल प्रदेश",
+  "slug": "himachal-pradesh",
+  "ut": false,
+  "cm": {
+   "name": "Sukhvinder Singh Sukhu",
+   "party": "INC",
+   "since": "11 Dec 2022",
+   "new": false
+  }
+ },
+ {
+  "code": "JH",
+  "name": "Jharkhand",
+  "hi": "झारखंड",
+  "slug": "jharkhand",
+  "ut": false,
+  "cm": {
+   "name": "Hemant Soren",
+   "party": "JMM",
+   "since": "4 Jul 2024",
+   "new": false
+  }
+ },
+ {
+  "code": "KA",
+  "name": "Karnataka",
+  "hi": "कर्नाटक",
+  "slug": "karnataka",
+  "ut": false,
+  "cm": {
+   "name": "D. K. Shivakumar",
+   "party": "INC",
+   "since": "3 Jun 2026",
+   "new": true
+  }
+ },
+ {
+  "code": "KL",
+  "name": "Kerala",
+  "hi": "केरल",
+  "slug": "kerala",
+  "ut": false,
+  "cm": {
+   "name": "V. D. Satheesan",
+   "party": "INC",
+   "since": "18 May 2026",
+   "new": true
+  }
+ },
+ {
+  "code": "MP",
+  "name": "Madhya Pradesh",
+  "hi": "मध्य प्रदेश",
+  "slug": "madhya-pradesh",
+  "ut": false,
+  "cm": {
+   "name": "Mohan Yadav",
+   "party": "BJP",
+   "since": "13 Dec 2023",
+   "new": false
+  }
+ },
+ {
+  "code": "MH",
+  "name": "Maharashtra",
+  "hi": "महाराष्ट्र",
+  "slug": "maharashtra",
+  "ut": false,
+  "cm": {
+   "name": "Devendra Fadnavis",
+   "party": "BJP",
+   "since": "5 Dec 2024",
+   "new": false
+  }
+ },
+ {
+  "code": "MN",
+  "name": "Manipur",
+  "hi": "मणिपुर",
+  "slug": "manipur",
+  "ut": false,
+  "cm": {
+   "name": "Yumnam Khemchand Singh",
+   "party": "BJP",
+   "since": "4 Feb 2026",
+   "new": true
+  }
+ },
+ {
+  "code": "ML",
+  "name": "Meghalaya",
+  "hi": "मेघालय",
+  "slug": "meghalaya",
+  "ut": false,
+  "cm": {
+   "name": "Conrad K. Sangma",
+   "party": "NPP",
+   "since": "6 Mar 2018",
+   "new": false
+  }
+ },
+ {
+  "code": "MZ",
+  "name": "Mizoram",
+  "hi": "मिज़ोरम",
+  "slug": "mizoram",
+  "ut": false,
+  "cm": {
+   "name": "Lalduhoma",
+   "party": "ZPM",
+   "since": "8 Dec 2023",
+   "new": false
+  }
+ },
+ {
+  "code": "NL",
+  "name": "Nagaland",
+  "hi": "नागालैंड",
+  "slug": "nagaland",
+  "ut": false,
+  "cm": {
+   "name": "Neiphiu Rio",
+   "party": "NPF",
+   "since": "8 Mar 2018",
+   "new": false
+  }
+ },
+ {
+  "code": "OD",
+  "name": "Odisha",
+  "hi": "ओडिशा",
+  "slug": "odisha",
+  "ut": false,
+  "cm": {
+   "name": "Mohan Charan Majhi",
+   "party": "BJP",
+   "since": "12 Jun 2024",
+   "new": false
+  }
+ },
+ {
+  "code": "PB",
+  "name": "Punjab",
+  "hi": "पंजाब",
+  "slug": "punjab",
+  "ut": false,
+  "cm": {
+   "name": "Bhagwant Mann",
+   "party": "AAP",
+   "since": "16 Mar 2022",
+   "new": false
+  }
+ },
+ {
+  "code": "RJ",
+  "name": "Rajasthan",
+  "hi": "राजस्थान",
+  "slug": "rajasthan",
+  "ut": false,
+  "cm": {
+   "name": "Bhajan Lal Sharma",
+   "party": "BJP",
+   "since": "15 Dec 2023",
+   "new": false
+  }
+ },
+ {
+  "code": "SK",
+  "name": "Sikkim",
+  "hi": "सिक्किम",
+  "slug": "sikkim",
+  "ut": false,
+  "cm": {
+   "name": "Prem Singh Tamang",
+   "party": "SKM",
+   "since": "27 May 2019",
+   "new": false
+  }
+ },
+ {
+  "code": "TN",
+  "name": "Tamil Nadu",
+  "hi": "तमिलनाडु",
+  "slug": "tamil-nadu",
+  "ut": false,
+  "cm": {
+   "name": "C. Joseph Vijay",
+   "party": "TVK",
+   "since": "10 May 2026",
+   "new": true
+  }
+ },
+ {
+  "code": "TS",
+  "name": "Telangana",
+  "hi": "तेलंगाना",
+  "slug": "telangana",
+  "ut": false,
+  "cm": {
+   "name": "A. Revanth Reddy",
+   "party": "INC",
+   "since": "7 Dec 2023",
+   "new": false
+  }
+ },
+ {
+  "code": "TR",
+  "name": "Tripura",
+  "hi": "त्रिपुरा",
+  "slug": "tripura",
+  "ut": false,
+  "cm": {
+   "name": "Manik Saha",
+   "party": "BJP",
+   "since": "15 May 2022",
+   "new": false
+  }
+ },
+ {
+  "code": "UP",
+  "name": "Uttar Pradesh",
+  "hi": "उत्तर प्रदेश",
+  "slug": "uttar-pradesh",
+  "ut": false,
+  "cm": {
+   "name": "Yogi Adityanath",
+   "party": "BJP",
+   "since": "19 Mar 2017",
+   "new": false
+  }
+ },
+ {
+  "code": "UK",
+  "name": "Uttarakhand",
+  "hi": "उत्तराखंड",
+  "slug": "uttarakhand",
+  "ut": false,
+  "cm": {
+   "name": "Pushkar Singh Dhami",
+   "party": "BJP",
+   "since": "4 Jul 2021",
+   "new": false
+  }
+ },
+ {
+  "code": "WB",
+  "name": "West Bengal",
+  "hi": "पश्चिम बंगाल",
+  "slug": "west-bengal",
+  "ut": false,
+  "cm": {
+   "name": "Suvendu Adhikari",
+   "party": "BJP",
+   "since": "9 May 2026",
+   "new": true
+  }
+ },
+ {
+  "code": "AN",
+  "name": "Andaman and Nicobar Islands",
+  "hi": "अंडमान और निकोबार",
+  "slug": "andaman-and-nicobar-islands",
+  "ut": true,
+  "cm": null
+ },
+ {
+  "code": "CH",
+  "name": "Chandigarh",
+  "hi": "चंडीगढ़",
+  "slug": "chandigarh",
+  "ut": true,
+  "cm": null
+ },
+ {
+  "code": "DN",
+  "name": "Dadra and Nagar Haveli and Daman and Diu",
+  "hi": "दादरा नगर हवेली और दमन दीव",
+  "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+  "ut": true,
+  "cm": null
+ },
+ {
+  "code": "DL",
+  "name": "Delhi",
+  "hi": "दिल्ली",
+  "slug": "delhi",
+  "ut": true,
+  "cm": {
+   "name": "Rekha Gupta",
+   "party": "BJP",
+   "since": "20 Feb 2025",
+   "new": false
+  }
+ },
+ {
+  "code": "JK",
+  "name": "Jammu and Kashmir",
+  "hi": "जम्मू और कश्मीर",
+  "slug": "jammu-and-kashmir",
+  "ut": true,
+  "cm": {
+   "name": "Omar Abdullah",
+   "party": "JKNC",
+   "since": "16 Oct 2024",
+   "new": false
+  }
+ },
+ {
+  "code": "LA",
+  "name": "Ladakh",
+  "hi": "लद्दाख",
+  "slug": "ladakh",
+  "ut": true,
+  "cm": null
+ },
+ {
+  "code": "LD",
+  "name": "Lakshadweep",
+  "hi": "लक्षद्वीप",
+  "slug": "lakshadweep",
+  "ut": true,
+  "cm": null
+ },
+ {
+  "code": "PY",
+  "name": "Puducherry",
+  "hi": "पुडुचेरी",
+  "slug": "puducherry",
+  "ut": true,
+  "cm": {
+   "name": "N. Rangaswamy",
+   "party": "AINRC",
+   "since": "7 May 2021",
+   "new": false
+  }
+ }
+]

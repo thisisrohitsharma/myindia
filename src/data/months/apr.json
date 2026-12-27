@@ -1,0 +1,492 @@
+[
+ {
+  "id": "0401-1",
+  "month": 4,
+  "day": 1,
+  "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Protesters in Malda surround seven judicial officers for hours over deleted voter names",
+  "hi": "मालदा में मतदाता सूची से नाम कटने पर प्रदर्शनकारियों ने सात न्यायिक अधिकारियों को घंटों घेरा",
+  "url": "https://theprint.in/india/voter-name-deletion-judicial-officers-rescued-after-protesters-gheraoed-them-for-hours-in-bengal/2894754/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0402-1",
+  "month": 4,
+  "day": 2,
+  "states": [
+   "LA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "ISRO runs Mission MITRA in Leh to study crews in thin air, cold and isolation",
+  "hi": "इसरो ने लेह में मिशन मित्र चलाया: पतली हवा, ठंड और अकेलेपन में दल का अध्ययन",
+  "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0404-1",
+  "month": 4,
+  "day": 4,
+  "states": [
+   "MP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Four-storey hotel comes down in Anuppur, killing one and trapping others",
+  "hi": "अनूपपुर में चार मंज़िला होटल गिरा, एक की मौत और कई दबे",
+  "url": "https://www.indiatoday.in/india/story/madhya-pradesh-four-storey-hotel-collapses-in-anuppur-kotma-several-feared-trapped-injured-2891643-2026-04-04",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0406-1",
+  "month": 4,
+  "day": 6,
+  "states": [
+   "TN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Court sentences the nine Sathankulam policemen to death",
+  "hi": "अदालत ने सथानकुलम मामले के नौ पुलिसकर्मियों को मौत की सज़ा सुनाई",
+  "url": "https://www.ndtv.com/india-news/tamil-nadu-sathankulam-9-tamil-nadu-cops-get-death-sentence-over-father-son-custodial-torture-case-11318637",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0406-2",
+  "month": 4,
+  "day": 6,
+  "states": [
+   "TS"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Telangana makes cancer a notifiable disease with a one-month reporting window",
+  "hi": "तेलंगाना में कैंसर अधिसूचित बीमारी; एक महीने में सूचना देनी होगी",
+  "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-cancer-a-notifiable-disease-mandates-one-month-reporting-timeline/article70834453.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0407-1",
+  "month": 4,
+  "day": 7,
+  "states": [
+   "MN"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Bomb kills two children in Bishnupur; two more people die in the protests that follow",
+  "hi": "बिष्णुपुर में बम से दो बच्चों की मौत; बाद के विरोध में दो और लोग मारे गए",
+  "url": "https://www.news18.com/india/4-killed-several-injured-why-violence-is-flaring-again-in-manipur-explained-ws-l-10019795.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0408-1",
+  "month": 4,
+  "day": 8,
+  "states": [
+   "OD"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Clashes over a bauxite project in Rayagada leave about 60 injured, many of them police",
+  "hi": "रायगड़ा में बॉक्साइट परियोजना पर झड़प, करीब 60 घायल, इनमें कई पुलिसकर्मी",
+  "url": "https://indianexpress.com/article/india/odisha-rayagada-violence-sijimali-bauxite-mine-protest-police-injured-kashipur-10623458/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0409-1",
+  "month": 4,
+  "day": 9,
+  "states": [
+   "AS"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Assam votes; the BJP wins 82 of 126 seats when results come on 4 May",
+  "hi": "असम में मतदान; 4 मई के नतीजों में भाजपा ने 126 में से 82 सीटें जीतीं",
+  "url": "https://en.wikipedia.org/wiki/2026_Assam_Legislative_Assembly_election",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0409-2",
+  "month": 4,
+  "day": 9,
+  "states": [
+   "KL"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Kerala votes; the Congress-led UDF wins 102 of 140 seats when results come on 4 May",
+  "hi": "केरल में मतदान; 4 मई के नतीजों में कांग्रेस की अगुवाई वाले UDF ने 140 में से 102 सीटें जीतीं",
+  "url": "https://frontline.thehindu.com/politics/kerala-assembly-election-udf-comeback-ldf-congress-bjp/article70942174.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0409-3",
+  "month": 4,
+  "day": 9,
+  "states": [
+   "PY"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Puducherry votes; N. Rangaswamy returns as chief minister in May",
+  "hi": "पुडुचेरी में मतदान; मई में एन. रंगास्वामी फिर मुख्यमंत्री बने",
+  "url": "https://lotusarise.com/chief-ministers-of-india-list/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0410-1",
+  "month": 4,
+  "day": 10,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Boat overturns on the Yamuna near Mathura; at least 10 drown",
+  "hi": "मथुरा के पास यमुना में नाव पलटी; कम से कम 10 डूबे",
+  "url": "https://www.indiatoday.in/india/story/yamuna-river-boat-capsizes-keshighat-vrindavan-mathura-pilgrims-dead-chief-minister-yogi-adityanath-cognisance-2894405-2026-04-10",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0410-2",
+  "month": 4,
+  "day": 10,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Second Gaganyaan air-drop test checks the crew module's parachutes",
+  "hi": "गगनयान के दूसरे एयर-ड्रॉप परीक्षण में क्रू मॉड्यूल के पैराशूट जांचे गए",
+  "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0411-2",
+  "month": 4,
+  "day": 11,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Bus rams two trucks in Katihar; 13 dead, 30 injured",
+  "hi": "कटिहार में बस दो ट्रकों से टकराई; 13 की मौत, 30 घायल",
+  "url": "https://www.hindustantimes.com/india-news/13-dead-30-injured-in-major-collision-involving-bus-truck-in-bihar-katihar-101775925779975.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0411-1",
+  "month": 4,
+  "day": 11,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "LPG tanker Jag Vikram, bound for Mumbai, is the first Indian ship through Hormuz since the ceasefire",
+  "hi": "युद्धविराम के बाद होर्मुज़ से निकलने वाला पहला भारतीय जहाज़ बना मुंबई आ रहा LPG टैंकर जग विक्रम",
+  "url": "https://www.hindustantimes.com/cities/mumbai-news/1st-indian-vessel-crosses-hormuz-strait-after-us-iran-ceasefire-101775935854648.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0413-1",
+  "month": 4,
+  "day": 13,
+  "states": [
+   "MH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Cement mixer hits a van in Thane district, killing 11",
+  "hi": "ठाणे ज़िले में सीमेंट मिक्सर ने वैन को टक्कर मारी, 11 की मौत",
+  "url": "https://indianexpress.com/article/cities/mumbai/thane-road-accident-cement-truck-eco-van-11-dead-10634308/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0414-1",
+  "month": 4,
+  "day": 14,
+  "states": [
+   "BR"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Nitish Kumar resigns as Bihar CM; Samrat Choudhary succeeds him",
+  "hi": "नीतीश कुमार ने बिहार के मुख्यमंत्री पद से इस्तीफा दिया; सम्राट चौधरी नए मुख्यमंत्री",
+  "url": "https://www.indiatoday.in/elections/story/nitish-kumar-resigns-as-bihar-chief-minister-2895968-2026-04-14",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0414-3",
+  "month": 4,
+  "day": 14,
+  "states": [
+   "CG"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Boiler blast at a power plant in Sakti district kills 13 workers",
+  "hi": "सक्ती ज़िले के बिजलीघर में बॉयलर फटा, 13 मज़दूरों की मौत",
+  "url": "https://www.theweek.in/wire-updates/business/2026/04/14/13-killed-21-injured-in-massive-boiler-explosion-at-vedanta-power-plant-in-chhattisgarh.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0414-2",
+  "month": 4,
+  "day": 14,
+  "states": [
+   "MN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Eighteen hurt as protests over the deaths of two children turn violent",
+  "hi": "दो बच्चों की मौत पर विरोध हिंसक हुआ, 18 घायल",
+  "url": "https://www.ndtv.com/india-news/18-injured-in-protest-against-killing-of-2-children-in-manipur-bomb-attack-11357791",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0414-4",
+  "month": 4,
+  "day": 14,
+  "states": [
+   "UP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "State raises minimum wages after worker protests in Noida",
+  "hi": "नोएडा में मज़दूरों के विरोध के बाद राज्य ने न्यूनतम मज़दूरी बढ़ाई",
+  "url": "https://www.cnbctv18.com/india/up-approves-revised-minimum-wages-across-categories-after-noida-workers-unrest-ws-l-19886337.htm",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0415-1",
+  "month": 4,
+  "day": 15,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "CBSE Class 10 results are declared",
+  "hi": "CBSE कक्षा 10 के नतीजे घोषित",
+  "url": "https://www.merishiksha.org/news/exam-news-updates-may-neet-jee-cuet-upsc-cbse",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0416-1",
+  "month": 4,
+  "day": 16,
+  "states": [
+   "TR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Two booths are set to vote again in the Tripura tribal council election",
+  "hi": "त्रिपुरा जनजातीय परिषद चुनाव में दो बूथों पर दोबारा मतदान तय",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/shillong-2.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0417-1",
+  "month": 4,
+  "day": 17,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Bill to redraw seats and bring in women's quota falls short of two-thirds in the Lok Sabha",
+  "hi": "सीटों के परिसीमन और महिला आरक्षण का विधेयक लोकसभा में दो-तिहाई बहुमत नहीं पा सका",
+  "url": "https://www.indiatoday.in/india/story/bills-to-fast-track-womens-quota-carry-out-delimitation-without-new-census-defeated-in-lok-sabha-2897883-2026-04-17",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0418-1",
+  "month": 4,
+  "day": 18,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Budget Session ends with nine bills passed and the delimitation amendment defeated",
+  "hi": "बजट सत्र खत्म: नौ विधेयक पारित, परिसीमन संशोधन गिरा",
+  "url": "https://prsindia.org/sessiontrack/budget-session-2026/session-wrap",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0418-2",
+  "month": 4,
+  "day": 18,
+  "states": [
+   "GA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Sadhvi Sail of Goa is crowned Femina Miss India 2026",
+  "hi": "गोवा की साध्वी सैल बनीं फेमिना मिस इंडिया 2026",
+  "url": "https://en.wikipedia.org/wiki/Femina_Miss_India_2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0419-1",
+  "month": 4,
+  "day": 19,
+  "states": [
+   "TN"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Firecracker factory explosion near Virudhunagar kills at least 23",
+  "hi": "विरुधुनगर के पास पटाखा फैक्ट्री में धमाका, कम से कम 23 की मौत",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu/virudhunagar-fireworks-factory-explosion-tamil-nadu-death-toll-updates/article70880724.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0420-1",
+  "month": 4,
+  "day": 20,
+  "states": [
+   "JK"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Bus leaves the road in Udhampur and falls into a gorge; 21 dead, 45 injured",
+  "hi": "उधमपुर में बस सड़क से फिसलकर खाई में गिरी; 21 की मौत, 45 घायल",
+  "url": "https://www.aljazeera.com/news/2026/4/20/at-least-21-killed-as-bus-skids-off-kashmir-road-into-gorge",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0421-1",
+  "month": 4,
+  "day": 21,
+  "states": [
+   "KL"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Fireworks unit blast in Thrissur before the Pooram kills at least 13",
+  "hi": "पूरम से पहले त्रिशूर की पटाखा यूनिट में धमाका, कम से कम 13 की मौत",
+  "url": "https://www.thehindu.com/news/national/kerala/several-injured-in-blast-at-fireworks-unit-in-keralas-thrissur-ahead-of-pooram/article70888297.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0421-2",
+  "month": 4,
+  "day": 21,
+  "states": [
+   "MZ"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Aizawl is due to elect its municipal corporation, with counting on 27 April",
+  "hi": "आइज़ोल नगर निगम के लिए मतदान तय, गिनती 27 अप्रैल को",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/shillong-2.pdf",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0423-1",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "TN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Tamil Nadu votes with 85.1% turnout; Vijay's TVK finishes first with 108 of 234 seats",
+  "hi": "तमिलनाडु में 85.1% मतदान; विजय की TVK 234 में से 108 सीटों के साथ सबसे आगे",
+  "url": "https://www.bbc.com/news/articles/c8xwjx54zggo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0428-1",
+  "month": 4,
+  "day": 28,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": true,
+  "title": "India and New Zealand sign a free trade agreement",
+  "hi": "भारत और न्यूज़ीलैंड ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+  "url": "https://www.1news.co.nz/2026/04/28/new-zealand-and-india-sign-landmark-free-trade-agreement/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0429-1",
+  "month": 4,
+  "day": 29,
+  "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "West Bengal finishes voting; the BJP wins the state for the first time with 208 of 294 seats",
+  "hi": "पश्चिम बंगाल में मतदान पूरा; भाजपा ने 294 में से 208 सीटें जीतकर पहली बार राज्य जीता",
+  "url": "https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0430-1",
+  "month": 4,
+  "day": 30,
+  "states": [
+   "MP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Tourist boat capsizes on the Bargi Dam; 13 dead",
+  "hi": "बरगी बांध पर पर्यटकों की नाव पलटी; 13 की मौत",
+  "url": "https://www.thehindu.com/news/national/madhya-pradesh/mp-boat-tragedy-government-forms-judicial-probe-panel-to-submit-report-in-three-months/article70964272.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0430-2",
+  "month": 4,
+  "day": 30,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "India placed 157th of 180 in the World Press Freedom Index, down from 151st",
+  "hi": "विश्व प्रेस स्वतंत्रता सूचकांक में भारत 180 में 157वें स्थान पर, पहले 151वां था",
+  "url": "https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0400-1",
+  "month": 4,
+  "day": null,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Digital lender KreditBee raises $280 million at a $1.5 billion valuation",
+  "hi": "डिजिटल कर्ज़ कंपनी क्रेडिटबी ने 1.5 अरब डॉलर के मूल्यांकन पर 28 करोड़ डॉलर जुटाए",
+  "url": "https://yourstory.com/2026/04/funding-kreditbee-280-million-15-billion-valuation",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0400-2",
+  "month": 4,
+  "day": null,
+  "states": [
+   "AR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "New species of beetles are found in Arunachal Pradesh",
+  "hi": "अरुणाचल प्रदेश में भृंग की नई प्रजातियां मिलीं",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/shillong.pdf",
+  "added": "2026-12-27"
+ }
+]

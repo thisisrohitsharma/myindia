@@ -1,0 +1,20 @@
+import { AdditiveBlending, BufferAttribute, BufferGeometry, BoxGeometry, Color, Group, InstancedMesh, MeshBasicMaterial, NormalBlending, Object3D, PerspectiveCamera, Points, PointsMaterial, Scene, WebGLRenderer } from "three";
+import geo from "@/data/geo.json";
+import type { RingDay } from "./Ring";
+export default function start(cv: HTMLCanvasElement, days: RingDay[]) {
+  const r = new WebGLRenderer({ canvas: cv, alpha: true, antialias: true, powerPreference: "low-power" }); r.setPixelRatio(Math.min(devicePixelRatio, 2));
+  const sc = new Scene(), cam = new PerspectiveCamera(34, 1, .1, 60), g = new Group(); sc.add(g); cam.position.set(0, 6.4, 9.6); cam.lookAt(0, .35, 0);
+  const mat = new MeshBasicMaterial(), bars = new InstancedMesh(new BoxGeometry(.034, 1, .07), mat, 365), o = new Object3D();
+  days.forEach((d, i) => { const a = i / 365 * 2 * Math.PI, h = .05 + d.n * .23; o.position.set(Math.sin(a) * 3.15, h / 2, -Math.cos(a) * 3.15); o.rotation.y = -a; o.scale.set(1, h, 1); o.updateMatrix(); bars.setMatrixAt(i, o.matrix); }); g.add(bars);
+  /* India as points: a grid sampled inside the state outlines */
+  const P: number[] = [], rings = Object.values(geo as Record<string, number[][]>).flat(); const inside = (q: number[], x: number, y: number) => { let c = false; for (let i = 0, j = q.length - 2; i < q.length; j = i, i += 2) if ((q[i + 1] > y) !== (q[j + 1] > y) && x < (q[j] - q[i]) * (y - q[i + 1]) / (q[j + 1] - q[i + 1]) + q[i]) c = !c; return c; };
+  for (let y = 0; y < 1100; y += 13) for (let x = (y / 13 % 2) * 6.5; x < 1000; x += 13) if (rings.some(q => inside(q, x, y))) P.push((x - 480) / 210, .12 + Math.sin(x * .021) * Math.cos(y * .017) * .07, (y - 560) / 210);
+  const bg = new BufferGeometry(); bg.setAttribute("position", new BufferAttribute(new Float32Array(P), 3)); const pm = new PointsMaterial({ size: .056, transparent: true }); g.add(new Points(bg, pm));
+  const css = (v: string) => new Color(getComputedStyle(document.documentElement).getPropertyValue(v).trim()); const paint = () => { const s = css("--saf"), m = css("--mut"), l = css("--line"); days.forEach((d, i) => bars.setColorAt(i, d.x ? s : d.n ? m : l)); bars.instanceColor!.needsUpdate = true; const lt = document.documentElement.dataset.theme === "light"; pm.color.copy(css("--grn")); pm.blending = lt ? NormalBlending : AdditiveBlending; pm.needsUpdate = true; }; paint();
+  const mo = new MutationObserver(paint); mo.observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+  let ry = 0, vis = true, id = 0, drag: number | null = null, last = performance.now(); const size = () => { const w = cv.clientWidth, h = cv.clientHeight; if (w) { r.setSize(w, h, false); cam.aspect = w / h; cam.updateProjectionMatrix(); } }; const ro = new ResizeObserver(size); ro.observe(cv); size();
+  const loop = (t: number) => { id = 0; const dt = Math.min(50, t - last); last = t; if (drag === null) ry += dt * .00009; g.rotation.y = ry; r.render(sc, cam); if (vis && !document.hidden) id = requestAnimationFrame(loop); }; const wake = () => { if (!id && vis && !document.hidden) { last = performance.now(); id = requestAnimationFrame(loop); } };
+  const io = new IntersectionObserver(e => { vis = e[0].isIntersecting; wake(); }); io.observe(cv); document.addEventListener("visibilitychange", wake);
+  const dn = (e: PointerEvent) => { drag = e.clientX; cv.setPointerCapture(e.pointerId); }, mv = (e: PointerEvent) => { if (drag !== null) { ry += (e.clientX - drag) * .006; drag = e.clientX; } }, up = () => { drag = null; }; cv.addEventListener("pointerdown", dn); cv.addEventListener("pointermove", mv); cv.addEventListener("pointerup", up); cv.addEventListener("pointercancel", up); wake();
+  return () => { cancelAnimationFrame(id); vis = false; io.disconnect(); ro.disconnect(); mo.disconnect(); document.removeEventListener("visibilitychange", wake); cv.removeEventListener("pointerdown", dn); cv.removeEventListener("pointermove", mv); cv.removeEventListener("pointerup", up); r.dispose(); };
+}

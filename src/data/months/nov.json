@@ -1,0 +1,373 @@
+[
+ {
+  "id": "1101-1",
+  "month": 11,
+  "day": 1,
+  "states": [
+   "MP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Four workers suffocate in a hotel waste tank in Ujjain",
+  "hi": "उज्जैन में होटल के अपशिष्ट टैंक में दम घुटने से चार मज़दूरों की मौत",
+  "url": "https://indianexpress.com/article/india/ujjain-hote-deaths-suffocation-cleaning-waste-chamber-10945636/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1102-1",
+  "month": 11,
+  "day": 2,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Trailer and van collide in Kushinagar; six dead",
+  "hi": "कुशीनगर में ट्रेलर और वैन की टक्कर; छह की मौत",
+  "url": "https://timesofindia.indiatimes.com/city/lucknow/6-killed-2-injured-as-trailer-collides-head-on-with-van-in-up-gas-cutters-used-to-rescue-trapped-occupants/articleshow/135446015.cms",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1102-2",
+  "month": 11,
+  "day": 2,
+  "states": [
+   "RJ"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Vehicle touches a high-voltage line in Jhunjhunu; eight electrocuted",
+  "hi": "झुंझुनूं में वाहन हाई-वोल्टेज लाइन से छुआ; करंट से आठ की मौत",
+  "url": "https://english.news.cn/20261102/0a5788a4c490493781903b35adfa486a/c.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1104-1",
+  "month": 11,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "US sanctions Indian firms and individuals over links to Iran",
+  "hi": "ईरान से संबंधों पर अमेरिका ने भारतीय कंपनियों और लोगों पर प्रतिबंध लगाए",
+  "url": "https://www.reuters.com/world/india/us-slaps-sanctions-indian-turkish-firms-people-aiding-iran-2026-11-04/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1105-1",
+  "month": 11,
+  "day": 5,
+  "states": [
+   "JH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Truck hits a roadside group in Khunti; four women and three children die",
+  "hi": "खूंटी में सड़क किनारे खड़े लोगों को ट्रक ने कुचला; चार महिलाओं और तीन बच्चों की मौत",
+  "url": "https://indianexpress.com/article/india/jharkhand-khunti-accident-truck-scooterist-7-dead-women-infant-10953055/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1105-2",
+  "month": 11,
+  "day": 5,
+  "states": [
+   "DL"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Building collapse in old Delhi kills six",
+  "hi": "पुरानी दिल्ली में इमारत गिरी, छह की मौत",
+  "url": "https://www.ndtv.com/india-news/old-delhi-building-collapse-news-death-count-in-delhi-building-collapse-rises-to-6-all-victims-identified-12297612",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1105-3",
+  "month": 11,
+  "day": 5,
+  "states": [
+   "AR",
+   "MZ",
+   "OD",
+   "SK",
+   "CH",
+   "DN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Election Commission orders a summary revision of voter rolls in four states and two union territories",
+  "hi": "चुनाव आयोग ने चार राज्यों और दो केंद्र शासित प्रदेशों में मतदाता सूची के संक्षिप्त पुनरीक्षण का आदेश दिया",
+  "url": "https://www.newsgram.com/mizoram/2026/11/05/special-summary-revision-eci",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1109-1",
+  "month": 11,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Electric car sales pass 3 lakh in a calendar year for the first time",
+  "hi": "इलेक्ट्रिक कारों की बिक्री पहली बार एक साल में 3 लाख के पार",
+  "url": "https://www.autocarindia.com/car-news/annual-ev-sales-cross-3-lakh-mark-for-the-first-time-in-2026-441297",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1111-4",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "MH",
+   "GJ",
+   "AP"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "Navi Mumbai is named cleanest city, ending Indore's eight-year run; Surat and Vijayawada follow",
+  "hi": "नवी मुंबई सबसे साफ शहर, इंदौर का आठ साल का सिलसिला टूटा; सूरत और विजयवाड़ा अगले स्थानों पर",
+  "url": "https://utkarsh.com/current-affairs/national/award-n-honour/cleanest-cities-in-india",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1111-1",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Kolkata-Sairang Express derails near Digaru",
+  "hi": "दिगारू के पास कोलकाता-सायरंग एक्सप्रेस पटरी से उतरी",
+  "url": "https://www.ndtv.com/india-news/several-injured-after-6-coaches-of-kolkata-sairang-express-derail-in-assam-12310632/amp/1",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1111-2",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "JK"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Three CRPF personnel injured in an attack on a Kulgam checkpoint",
+  "hi": "कुलगाम चौकी पर हमले में तीन CRPF जवान घायल",
+  "url": "https://www.thehindu.com/news/national/kulgam-jammu-kashmir-crpf-attack-updates-november-11-2026/article71689037.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1111-3",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "RJ"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Four members of a family drown in a Bikaner water tank",
+  "hi": "बीकानेर में पानी की टंकी में डूबकर एक परिवार के चार लोगों की मौत",
+  "url": "https://www.hindustantimes.com/india-news/14yearold-falls-into-bikaner-water-tank-while-fetching-water-3-jump-in-to-rescue-her-all-4-drown-101794393596209-amp.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1113-2",
+  "month": 11,
+  "day": 13,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Bus and truck collide near Kaziranga; 24 dead",
+  "hi": "काज़ीरंगा के पास बस और ट्रक की टक्कर; 24 की मौत",
+  "url": "https://www.bbc.com/news/articles/c6r7g5lp1zrxo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1113-1",
+  "month": 11,
+  "day": 13,
+  "states": [
+   "MN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Woman killed and two men injured in a gun attack in Kangpokpi",
+  "hi": "कांगपोकपी में गोलीबारी में महिला की मौत, दो पुरुष घायल",
+  "url": "https://www.dnaindia.com/india/report-manipur-firing-woman-killed-two-men-wounded-in-gun-attack-at-kangpokpi-village-3223980/amp",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1116-1",
+  "month": 11,
+  "day": 16,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "PM Modi reaches Manila for the ASEAN-India, East Asia and Quad summits",
+  "hi": "प्रधानमंत्री मोदी आसियान-भारत, पूर्वी एशिया और क्वाड सम्मेलनों के लिए मनीला पहुंचे",
+  "url": "https://www.mea.gov.in/prime-minister-visits",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1117-1",
+  "month": 11,
+  "day": 17,
+  "states": [
+   "UK"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Bus falls into a ravine in Tehri; eight dead, 26 injured",
+  "hi": "टिहरी में बस खाई में गिरी; आठ की मौत, 26 घायल",
+  "url": "https://timesofindia.indiatimes.com/city/dehradun/bus-plunges-into-100-metre-deep-gorge-in-uttarakhand-20-passengers-rescued/articleshow/135907146.cms",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1117-2",
+  "month": 11,
+  "day": 17,
+  "states": [
+   "ML"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "BSF jawan who strayed across the Bangladesh border is returned the same day",
+  "hi": "भटककर बांग्लादेश सीमा पार गया BSF जवान उसी दिन लौटाया गया",
+  "url": "https://www.dnaindia.com/world/report-india-bangladesh-border-tension-escalates-bsf-jawan-captured-detained-by-bgb-3224239/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1118-1",
+  "month": 11,
+  "day": 18,
+  "states": [
+   "JK"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Suspect in the Kulgam attack killed in an encounter",
+  "hi": "कुलगाम हमले का संदिग्ध मुठभेड़ में मारा गया",
+  "url": "https://www.ndtv.com/india-news/lashkar-terrorist-lateef-bhat-killed-in-j-k-encounter-he-was-hiding-inside-mosque-12342224/amp/1",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1121-1",
+  "month": 11,
+  "day": 21,
+  "states": [
+   "MN"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Adulterated alcohol kills at least 11 and hospitalises more than 180",
+  "hi": "मिलावटी शराब से कम से कम 11 की मौत, 180 से ज़्यादा अस्पताल में",
+  "url": "https://www.reuters.com/world/india/least-11-die-after-drinking-adulterated-alcohol-indias-manipur-state-2026-11-21/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1124-1",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "KL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Student carrying a gun accidentally shoots a classmate near Thrithala",
+  "hi": "थ्रिथला के पास बंदूक लाए छात्र से गलती से सहपाठी को गोली लगी",
+  "url": "https://www.ndtv.com/india-news/kerala-student-carrying-gun-to-show-off-accidentally-shoots-classmate-12372885",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1128-1",
+  "month": 11,
+  "day": 28,
+  "states": [
+   "TN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "CRPF takes over security at Thiruparankundram hill after a Supreme Court order on lamp lighting",
+  "hi": "दीप जलाने पर सुप्रीम कोर्ट के आदेश के बाद तिरुपरनकुंद्रम पहाड़ी की सुरक्षा CRPF ने संभाली",
+  "url": "https://www.indiatoday.in/india/tamil-nadu/story/deepathoon-row-crpf-thirupparankundram-deployment-supreme-court-order-madurai-hill-security-ptag-3048852-2026-11-28",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1129-1",
+  "month": 11,
+  "day": 29,
+  "states": [
+   "JH"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Speeding SUV hits a heavy vehicle in Ramgarh; 13 of one family die",
+  "hi": "रामगढ़ में तेज़ रफ्तार SUV भारी वाहन से टकराई; एक ही परिवार के 13 की मौत",
+  "url": "https://www.independent.co.uk/asia/india/jharkhand-car-accident-suv-temple-b3093425.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1130-1",
+  "month": 11,
+  "day": 30,
+  "states": [
+   "MP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Stone-laden truck topples onto a bus in Satna; 26 dead, 12 injured",
+  "hi": "सतना में पत्थर से लदा ट्रक बस पर पलटा; 26 की मौत, 12 घायल",
+  "url": "https://indianexpress.com/article/india/two-cops-anganwadi-workers-among-26-killed-after-stone-laden-dumper-crushes-bus-in-madhya-pradesh-10985156/lite/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1100-1",
+  "month": 11,
+  "day": null,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Sensex rallies about 14% in one month as foreign money returns",
+  "hi": "विदेशी पैसा लौटने से सेंसेक्स एक महीने में करीब 14% चढ़ा",
+  "url": "https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1100-2",
+  "month": 11,
+  "day": null,
+  "states": [
+   "HP"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "High Court upholds tribal status for the Hatti community of Sirmaur",
+  "hi": "हाई कोर्ट ने सिरमौर के हाटी समुदाय का जनजातीय दर्जा बरकरार रखा",
+  "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1100-3",
+  "month": 11,
+  "day": null,
+  "states": [
+   "HP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Himachal assembly passes an investment bill that reserves 80% of covered jobs for locals",
+  "hi": "हिमाचल विधानसभा से निवेश विधेयक पारित; दायरे की 80% नौकरियां स्थानीय लोगों के लिए",
+  "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
+  "added": "2026-12-27"
+ }
+]

@@ -1,0 +1,343 @@
+[
+ {
+  "id": "0504-1",
+  "month": 5,
+  "day": 4,
+  "states": [
+   "WB",
+   "TN",
+   "KL",
+   "AS",
+   "PY"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Counting day: results declared for the April assembly elections",
+  "hi": "मतगणना: अप्रैल के विधानसभा चुनावों के नतीजे घोषित",
+  "url": "https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0509-1",
+  "month": 5,
+  "day": 9,
+  "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Suvendu Adhikari sworn in as West Bengal's first BJP chief minister",
+  "hi": "शुभेंदु अधिकारी पश्चिम बंगाल के पहले भाजपा मुख्यमंत्री बने",
+  "url": "https://www.bbc.com/news/articles/cwy2gp1wewjo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0510-1",
+  "month": 5,
+  "day": 10,
+  "states": [
+   "TN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Actor-politician C. Joseph Vijay takes oath as chief minister",
+  "hi": "अभिनेता से नेता बने सी. जोसेफ विजय ने मुख्यमंत्री पद की शपथ ली",
+  "url": "https://www.thenewsminute.com/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0511-1",
+  "month": 5,
+  "day": 11,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "CUET-UG window opens, running to 31 May",
+  "hi": "CUET-UG परीक्षा शुरू, 31 मई तक",
+  "url": "https://www.merishiksha.org/news/exam-news-updates-may-neet-jee-cuet-upsc-cbse",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0512-1",
+  "month": 5,
+  "day": 12,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "NEET-UG, held on 3 May, is scrapped over a suspected paper leak",
+  "hi": "3 मई की NEET-UG परीक्षा पेपर लीक के शक में रद्द",
+  "url": "https://www.bbc.com/news/articles/cwy2gd508n9o",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0513-2",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Dust storms and lightning kill at least 96 people",
+  "hi": "आंधी और बिजली गिरने से कम से कम 96 लोगों की मौत",
+  "url": "https://apnews.com/article/india-storm-uttar-pradesh-79623d4ba5d46e7c402a2398a8b8eec2",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0513-3",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "CBSE Class 12 results are out with an 85.20% pass rate, down from 88.39%",
+  "hi": "CBSE कक्षा 12 के नतीजे: 85.20% पास, पिछली बार 88.39%",
+  "url": "https://www.thinkforeducation.com/news/cbse-12th-result-2026-declared-pass-percentage",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0513-1",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "CBSE faces criticism over on-screen marking of Class 12 papers",
+  "hi": "कक्षा 12 की कॉपियों की ऑन-स्क्रीन जांच पर CBSE की आलोचना",
+  "url": "https://indianexpress.com/article/explained/cbse-on-screen-marking-system-student-concerns-10707263/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0514-1",
+  "month": 5,
+  "day": 14,
+  "states": [
+   "KL"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Congress picks V. D. Satheesan to lead Kerala",
+  "hi": "कांग्रेस ने केरल के नेतृत्व के लिए वी. डी. सतीशन को चुना",
+  "url": "https://www.ndtv.com/india-news/vd-satheesan-to-be-kerala-chief-minister-congress-ends-suspense-11493431",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0514-2",
+  "month": 5,
+  "day": 14,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Election Commission extends its special voter roll revision to 16 states and three union territories",
+  "hi": "चुनाव आयोग ने मतदाता सूची का विशेष पुनरीक्षण 16 राज्यों और तीन केंद्र शासित प्रदेशों तक बढ़ाया",
+  "url": "https://www.socialnews.xyz/2026/05/16/seven-northeastern-states-gear-up-for-sir-of-electoral-rolls",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0515-1",
+  "month": 5,
+  "day": 15,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "PM Modi starts a six-day trip to the UAE, Netherlands, Sweden, Norway and Italy",
+  "hi": "प्रधानमंत्री मोदी का UAE, नीदरलैंड, स्वीडन, नॉर्वे और इटली का छह दिन का दौरा शुरू",
+  "url": "https://www.mea.gov.in/prime-minister-visits",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0516-1",
+  "month": 5,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Abhijeet Dipke starts the Cockroach Janta Party after a row over remarks by the CJI, who said he was misquoted",
+  "hi": "CJI की टिप्पणी पर विवाद के बाद अभिजीत दिपके ने कॉकरोच जनता पार्टी शुरू की; CJI ने कहा कि उन्हें गलत उद्धृत किया गया",
+  "url": "https://m.thewire.in/article/rights/offends-spirit-of-democracy-outrage-over-cji-surya-kants-cockroaches-parasites-remarks",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0517-1",
+  "month": 5,
+  "day": 17,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "JEE Advanced is held, run this year by IIT Roorkee",
+  "hi": "JEE एडवांस्ड परीक्षा हुई; इस साल आयोजक IIT रुड़की",
+  "url": "https://engineering.careers360.com/articles/jee-advanced-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0518-1",
+  "month": 5,
+  "day": 18,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Truck and passenger van collide in Lakhimpur Kheri; 10 killed",
+  "hi": "लखीमपुर खीरी में ट्रक और यात्री वैन की टक्कर; 10 की मौत",
+  "url": "https://english.news.cn/20260518/f80bfd4b08714559b0d74acff23379e2/c.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0519-1",
+  "month": 5,
+  "day": 19,
+  "states": [
+   "MH"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt",
+  "hi": "पालघर में ट्रेलर ने बारातियों के मिनी ट्रक को टक्कर मारी; 13 की मौत, 25 घायल",
+  "url": "https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0519-2",
+  "month": 5,
+  "day": 19,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Rupee touches its record low of 96.53 to the US dollar",
+  "hi": "रुपया डॉलर के मुकाबले 96.53 के रिकॉर्ड निचले स्तर पर",
+  "url": "https://www.crispidea.com/indian-stock-market-outlook-2027/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0520-1",
+  "month": 5,
+  "day": 20,
+  "states": [
+   "OD"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Odisha Class 12 results are declared",
+  "hi": "ओडिशा कक्षा 12 के नतीजे घोषित",
+  "url": "https://blog.indiaresults.com/news/upcoming-results/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0527-1",
+  "month": 5,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Supreme Court upholds the Election Commission's special revision of voter rolls",
+  "hi": "सुप्रीम कोर्ट ने मतदाता सूची के विशेष पुनरीक्षण को सही ठहराया",
+  "url": "https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0528-1",
+  "month": 5,
+  "day": 28,
+  "states": [
+   "KA"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "D. K. Shivakumar chosen to replace Siddaramaiah as chief minister",
+  "hi": "सिद्धारमैया की जगह डी. के. शिवकुमार मुख्यमंत्री चुने गए",
+  "url": "https://www.thehindu.com/news/national/karnataka/dk-shivakumar-congress-troubleshooter-poised-to-become-chief-minister-of-karnataka/article71032582.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0531-1",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "GJ",
+   "KA"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "Royal Challengers Bengaluru beat Gujarat Titans by five wickets for a second IPL title in a row",
+  "hi": "रॉयल चैलेंजर्स बेंगलुरु ने गुजरात टाइटंस को पांच विकेट से हराकर लगातार दूसरा IPL खिताब जीता",
+  "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0531-2",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "IN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "General N. S. Raja Subramani becomes Chief of Defence Staff",
+  "hi": "जनरल एन. एस. राजा सुब्रमणि चीफ ऑफ डिफेंस स्टाफ बने",
+  "url": "https://en.wikipedia.org/wiki/2026_in_India",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0500-1",
+  "month": 5,
+  "day": null,
+  "states": [
+   "TS"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Skyroot Aerospace becomes India's first spacetech unicorn",
+  "hi": "स्काईरूट एयरोस्पेस भारत की पहली स्पेसटेक यूनिकॉर्न बनी",
+  "url": "https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0500-3",
+  "month": 5,
+  "day": null,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Petrol and diesel prices rise in steps; Delhi petrol goes from ₹94.77 to ₹102.12 by 1 June",
+  "hi": "पेट्रोल-डीज़ल किस्तों में महंगे; दिल्ली में पेट्रोल 1 जून तक ₹94.77 से ₹102.12",
+  "url": "https://asktotalk.com/petrol-price-today/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0500-2",
+  "month": 5,
+  "day": null,
+  "states": [
+   "HR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Haryana clears an industrial policy aimed at ₹5 lakh crore of investment and 10 lakh jobs",
+  "hi": "हरियाणा ने ₹5 लाख करोड़ निवेश और 10 लाख नौकरियों के लक्ष्य वाली औद्योगिक नीति मंज़ूर की",
+  "url": "https://statesinmotion.substack.com/p/states-in-motion-whats-happening-eaf",
+  "added": "2026-12-27"
+ }
+]

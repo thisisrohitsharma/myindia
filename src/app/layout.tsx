@@ -1,0 +1,6 @@
+import "./globals.css";
+import type { Metadata, Viewport } from "next";
+import Shell from "@/components/Shell";
+export const metadata: Metadata = { title: { default: "India 2026: the year, day by day", template: "%s | India 2026" }, description: "A sourced, searchable record of India in 2026: every day, every state, every sector.", authors: [{ name: "Rohit Sharma", url: "https://rohitsharma.live" }], openGraph: { type: "website", title: "India 2026: the year, day by day", locale: "en_IN" } };
+export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#07090e" };
+export default function Layout({ children }: { children: React.ReactNode }) { return <html lang="en" data-theme="dark" suppressHydrationWarning><head><script dangerouslySetInnerHTML={{ __html: `try{var t=localStorage.getItem("theme");if(t=="light")document.documentElement.dataset.theme=t}catch(e){}` }} /></head><body><Shell>{children}</Shell></body></html>; }

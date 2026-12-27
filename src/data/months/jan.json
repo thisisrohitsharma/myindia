@@ -1,0 +1,338 @@
+[
+ {
+  "id": "0102-1",
+  "month": 1,
+  "day": 2,
+  "states": [
+   "MP"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Contaminated tap water in Indore kills at least 14 people and puts many more in hospital",
+  "hi": "इंदौर में दूषित नल के पानी से कम से कम 14 लोगों की मौत, कई अस्पताल में भर्ती",
+  "url": "https://www.firstpost.com/explainers/indore-water-contamination-cause-death-toll-13964777.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0102-2",
+  "month": 1,
+  "day": 2,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Nifty 50 closes at a record 26,328.55, a level it does not reach again by late December",
+  "hi": "निफ्टी 50 रिकॉर्ड 26,328.55 पर बंद; दिसंबर के आखिर तक यह स्तर दोबारा नहीं आया",
+  "url": "https://www.siasat.com/nifty-sensex-2026-10-yr-winning-streak-set-to-end-after-wild-ride-3607694/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0105-1",
+  "month": 1,
+  "day": 5,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Magnitude 5.1 earthquake shakes Assam and hurts three people",
+  "hi": "असम में 5.1 तीव्रता का भूकंप, तीन लोग घायल",
+  "url": "https://timesofindia.indiatimes.com/city/guwahati/5-1-magnitude-quake-hits-ne-3-hurt-in-assam/articleshow/126358895.cms",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0108-1",
+  "month": 1,
+  "day": 8,
+  "states": [
+   "GA"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Families of the 25 people killed in the 2025 Arpora nightclub fire meet the Goa chief minister",
+  "hi": "2025 की अरपोरा नाइटक्लब आग में मारे गए 25 लोगों के परिवार गोवा के मुख्यमंत्री से मिले",
+  "url": "https://theprint.in/india/goa-nightclub-fire-kin-of-victims-meet-cm-sawant-seek-justice/2822500/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0109-1",
+  "month": 1,
+  "day": 9,
+  "states": [
+   "HP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Bus plunges into a gorge near Nahan in Sirmaur: 14 dead, over 30 hurt",
+  "hi": "हिमाचल के नाहन के पास बस खाई में गिरी: 14 की मौत, 30 से ज़्यादा घायल",
+  "url": "https://www.hindustantimes.com/india-news/himachal-bus-tragedy-14-killed-over-30-injured-as-private-bus-falls-into-500-feet-deep-gorge-in-sirmaur-101767970619309.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0109-2",
+  "month": 1,
+  "day": 9,
+  "states": [
+   "JH"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "One wild elephant is blamed for at least 20 deaths in West Singhbhum since New Year's Day",
+  "hi": "पश्चिमी सिंहभूम में नए साल से अब तक कम से कम 20 मौतों के पीछे एक जंगली हाथी बताया गया",
+  "url": "https://www.bbc.com/news/articles/cn0ygqjvq1ko",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0112-1",
+  "month": 1,
+  "day": 12,
+  "states": [
+   "AP"
+  ],
+  "sector": "C",
+  "major": true,
+  "title": "PSLV-C62 fails to put the EOS-N1 satellite in orbit, ISRO's first launch of the year",
+  "hi": "PSLV-C62 उपग्रह EOS-N1 को कक्षा में नहीं पहुंचा सका; यह इसरो का साल का पहला प्रक्षेपण था",
+  "url": "https://shattered.io/isro-2026-launches-three-confirmed-pslv-c62-miss-gaganyaan-queue-dec-13/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0117-1",
+  "month": 1,
+  "day": 17,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "India's first Vande Bharat sleeper train is flagged off in Malda along with new Amrit Bharat trains",
+  "hi": "मालदा से भारत की पहली वंदे भारत स्लीपर और नई अमृत भारत ट्रेनों को हरी झंडी",
+  "url": "https://indianexpress.com/article/india/vande-bharat-sleeper-amrit-bharat-express-pm-modi-flags-off-7-new-trains-west-bengal-malda-10477730/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0119-1",
+  "month": 1,
+  "day": 19,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Nitin Nabin takes over as BJP national president after an unopposed election",
+  "hi": "नितिन नबीन निर्विरोध चुनाव के बाद भाजपा के राष्ट्रीय अध्यक्ष बने",
+  "url": "https://www.livemint.com/news/india/nitin-nabin-becomes-bjp-president-after-unopposed-election-youngest-ever-to-hold-post-11768834575427.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0119-2",
+  "month": 1,
+  "day": 19,
+  "states": [
+   "JH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Bus with wedding guests overturns in Latehar, killing nine and injuring about 80",
+  "hi": "लातेहार में बारातियों की बस पलटी, नौ की मौत और करीब 80 घायल",
+  "url": "https://news.abplive.com/cities/jharkhand-bus-accident-9-killed-80-injured-as-bus-overturns-in-latehar-1822438",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0119-3",
+  "month": 1,
+  "day": 19,
+  "states": [
+   "JH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Bharat Coking Coal lists at almost twice its ₹23 issue price",
+  "hi": "भारत कोकिंग कोल ₹23 के निर्गम मूल्य से लगभग दोगुने पर सूचीबद्ध",
+  "url": "https://www.incredmoney.com/blog/best-and-worst-ipos-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0120-1",
+  "month": 1,
+  "day": 20,
+  "states": [
+   "AS"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Two people die in clashes in Kokrajhar; mobile internet is suspended",
+  "hi": "कोकराझार में झड़पों में दो की मौत; मोबाइल इंटरनेट बंद",
+  "url": "https://www.news18.com/india/two-killed-in-assams-kokrajhar-as-violence-erupts-after-youths-murder-mobile-internet-suspended-ws-l-9844018.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0121-1",
+  "month": 1,
+  "day": 21,
+  "states": [
+   "WB"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Nipah virus outbreak reported, with at least two cases in Barasat",
+  "hi": "निपाह वायरस का प्रकोप, बारासात में कम से कम दो मामले",
+  "url": "https://www.telegraph.co.uk/global-health/science-and-disease/health-experts-scramble-to-contain-nipah-outbreak-india/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0121-2",
+  "month": 1,
+  "day": 21,
+  "states": [
+   "UP"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Air Force trainer comes down in a pond in Prayagraj after engine failure; nobody hurt",
+  "hi": "प्रयागराज में इंजन फेल होने पर वायुसेना का प्रशिक्षण विमान तालाब में उतरा; कोई घायल नहीं",
+  "url": "https://www.indiatvnews.com/uttar-pradesh/small-aircraft-crashes-into-pond-near-kp-college-in-prayagraj-watch-the-video-reactions-injuries-casualties-latest-updates-2026-01-21-1026810",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0122-1",
+  "month": 1,
+  "day": 22,
+  "states": [
+   "JK"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Army vehicle falls into a gorge in Doda: 10 soldiers killed, 10 injured",
+  "hi": "डोडा में सेना का वाहन खाई में गिरा: 10 सैनिकों की मौत, 10 घायल",
+  "url": "https://www.ndtv.com/india-news/4-army-personnel-killed-9-injured-as-vehicle-falls-into-gorge-in-jammu-and-kashmirs-doda-10828692",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0123-1",
+  "month": 1,
+  "day": 23,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Banjaare releases \"Bairan\", later one of the most used songs in Instagram reels",
+  "hi": "बंजारे का गाना \"बैरन\" रिलीज़; आगे चलकर इंस्टाग्राम रील्स के सबसे चर्चित गानों में",
+  "url": "https://www.nationpress.com/entertainment/2026s-top-reel-songs-shararat-to-bairan",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0124-1",
+  "month": 1,
+  "day": 24,
+  "states": [
+   "TS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Building fire in Hyderabad's Nampally claims six lives",
+  "hi": "हैदराबाद के नामपल्ली में इमारत में आग, छह की मौत",
+  "url": "https://economictimes.indiatimes.com/news/india/hyderabad-fire-five-including-two-children-feared-trapped-in-basement-of-building-in-nampally/articleshow/127448313.cms?from=mdr",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0126-1",
+  "month": 1,
+  "day": 26,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Student protests spread across several states over UGC's 2026 equity rules",
+  "hi": "UGC के 2026 समता नियमों पर कई राज्यों में छात्रों का विरोध फैला",
+  "url": "https://www.indiatoday.in/education-today/news/story/ugc-bill-protest-live-updates-equity-regulations-row-guidelines-2858313-2026-01-27",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0127-1",
+  "month": 1,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": true,
+  "title": "India and the European Union conclude a free trade agreement (signed on 16 December)",
+  "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौता पूरा किया (हस्ताक्षर 16 दिसंबर को)",
+  "url": "https://www.bbc.com/news/articles/crrnee01r9jo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0128-1",
+  "month": 1,
+  "day": 28,
+  "states": [
+   "MH"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Deputy CM Ajit Pawar and four others die in a Learjet crash at Baramati",
+  "hi": "बारामती में लियरजेट हादसे में उपमुख्यमंत्री अजित पवार और चार अन्य की मौत",
+  "url": "https://www.hindustantimes.com/india-news/ajit-pawar-maharashtra-deputy-cm-dies-in-baramati-plane-crash-101769573704960.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0129-1",
+  "month": 1,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Supreme Court puts UGC's 2026 equity regulations on hold; the 2012 rules stay",
+  "hi": "सुप्रीम कोर्ट ने UGC के 2026 समता नियमों पर रोक लगाई; 2012 के नियम लागू रहेंगे",
+  "url": "https://news.abplive.com/education/ugc-equity-regulations-2026-supreme-court-says-2012-rules-to-remain-in-force-for-now-1824303",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0129-2",
+  "month": 1,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Gold futures hit a record ₹1,80,779 per 10 g and silver ₹4,20,048 per kg on MCX",
+  "hi": "MCX पर सोना रिकॉर्ड ₹1,80,779 प्रति 10 ग्राम और चांदी ₹4,20,048 प्रति किलो",
+  "url": "https://www.zoomnews.in/en/news-detail/gold-and-silver-prices-witness-massive-crash-as-2026-proves-tough-for-the-investors.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0130-1",
+  "month": 1,
+  "day": 30,
+  "states": [
+   "WB"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Death toll in the Anandapur fire at a Wow! Momo unit in Kolkata reaches 25",
+  "hi": "कोलकाता के आनंदपुर में वाओ! मोमो यूनिट की आग में मृतकों की संख्या 25 हुई",
+  "url": "https://www.cnbctv18.com/india/kolkata-anandpur-fire-wow-momos-manager-and-deputy-manager-arrested-toll-rises-to-25-ws-l-19836757.htm",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0100-1",
+  "month": 1,
+  "day": null,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Payments firm Juspay becomes the year's first unicorn, valued at $1.2 billion",
+  "hi": "पेमेंट कंपनी जसपे 1.2 अरब डॉलर के मूल्यांकन पर साल की पहली यूनिकॉर्न बनी",
+  "url": "https://yourstory.com/2026/01/juspay-valued-at-12b-after-securing-50m-from-westbridge",
+  "added": "2026-12-27"
+ }
+]

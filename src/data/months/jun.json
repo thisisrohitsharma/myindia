@@ -1,0 +1,437 @@
+[
+ {
+  "id": "0601-1",
+  "month": 6,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "JEE Advanced results are out; Shubham Kumar ranks first",
+  "hi": "JEE एडवांस्ड के नतीजे आए; शुभम कुमार पहले स्थान पर",
+  "url": "https://www.kollegeapply.com/exams/jee-advanced-result",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0603-1",
+  "month": 6,
+  "day": 3,
+  "states": [
+   "DL"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Hotel fire in New Delhi kills at least 21",
+  "hi": "नई दिल्ली के होटल में आग, कम से कम 21 की मौत",
+  "url": "https://www.reuters.com/world/india/fire-delhi-restaurant-kills-least-20-2026-06-03/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0604-1",
+  "month": 6,
+  "day": 4,
+  "states": [
+   "GJ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Ahmedabad hosts the first World Yogasana Championship, 4 to 8 June",
+  "hi": "अहमदाबाद में 4 से 8 जून तक पहली विश्व योगासन चैंपियनशिप",
+  "url": "https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0605-1",
+  "month": 6,
+  "day": 5,
+  "states": [
+   "DN"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens a new airport terminal and the NAMO Hospital in Daman",
+  "hi": "प्रधानमंत्री मोदी ने दमन में नया हवाई टर्मिनल और नमो अस्पताल शुरू किया",
+  "url": "https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0605-2",
+  "month": 6,
+  "day": 5,
+  "states": [
+   "LD"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth about ₹885 crore for Lakshadweep are on the PM's Daman programme for foundation stones",
+  "hi": "प्रधानमंत्री के दमन कार्यक्रम में लक्षद्वीप की करीब ₹885 करोड़ की परियोजनाओं का शिलान्यास भी शामिल",
+  "url": "https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0605-3",
+  "month": 6,
+  "day": 5,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Surat is on the PM's schedule for projects worth about ₹18,800 crore, including Vadodara-Mumbai Expressway sections",
+  "hi": "प्रधानमंत्री के कार्यक्रम में सूरत की करीब ₹18,800 करोड़ की परियोजनाएं, वडोदरा-मुंबई एक्सप्रेसवे के हिस्से भी",
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-surat-and-daman-on-5th-june/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0606-1",
+  "month": 6,
+  "day": 6,
+  "states": [
+   "DL"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Youth protest begins at Jantar Mantar seeking the education minister's resignation over NEET",
+  "hi": "NEET पर शिक्षा मंत्री के इस्तीफे की मांग को लेकर जंतर-मंतर पर युवाओं का प्रदर्शन शुरू",
+  "url": "https://www.reuters.com/world/india/indias-cockroach-youth-movement-founder-arrives-new-delhi-protest-modi-2026-06-06/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0607-1",
+  "month": 6,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Household LPG price changes for the last time this year; Delhi pays ₹942 from here on",
+  "hi": "घरेलू LPG के दाम इस साल आखिरी बार बदले; दिल्ली में अब से ₹942",
+  "url": "https://www.careerindia.com/features/commercial-lpg-price-hike-december-2026-new-rates-011-69547.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0608-1",
+  "month": 6,
+  "day": 8,
+  "states": [
+   "IN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "India complete an innings win over Afghanistan in their only Test, their largest by that margin",
+  "hi": "भारत ने एकमात्र टेस्ट में अफगानिस्तान को पारी से हराया; पारी के अंतर से उसकी सबसे बड़ी जीत",
+  "url": "https://en.wikipedia.org/wiki/Afghan_cricket_team_in_India_in_2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0613-1",
+  "month": 6,
+  "day": 13,
+  "states": [
+   "AS"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Air Force An-32 crashes while landing at Jorhat; five of six on board die",
+  "hi": "जोरहाट में उतरते समय वायुसेना का An-32 गिरा; सवार छह में से पांच की मौत",
+  "url": "https://indianexpress.com/article/india/indian-air-force-plane-crash-in-assam-jorhat-10737534/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0613-2",
+  "month": 6,
+  "day": 13,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "PM Modi leaves for France and Slovakia, with the G7 summit on the agenda",
+  "hi": "प्रधानमंत्री मोदी फ्रांस और स्लोवाकिया रवाना, G7 सम्मेलन भी कार्यक्रम में",
+  "url": "https://www.mea.gov.in/prime-minister-visits",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0615-1",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "DRDO flight-tests a long-range land attack cruise missile off the Odisha coast",
+  "hi": "DRDO ने ओडिशा तट से लंबी दूरी की क्रूज़ मिसाइल का परीक्षण किया",
+  "url": "https://www.thehindu.com/news/national/flight-test-of-indigenous-long-range-land-attack-cruise-missile-successful/article71105492.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0615-2",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "LNG carrier Disha becomes the first Indian LNG ship out through Hormuz in three months",
+  "hi": "LNG जहाज़ दिशा तीन महीने में होर्मुज़ से निकलने वाला पहला भारतीय LNG जहाज़ बना",
+  "url": "https://www.telegraphindia.com/india/indian-lng-carrier-disha-safely-transits-strait-of-hormuz-first-in-three-months-after-us-iran-peace-deal/cid/2165658",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0616-1",
+  "month": 6,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Government blocks Telegram until 22 June over exam leak worries",
+  "hi": "परीक्षा लीक की आशंका पर सरकार ने 22 जून तक टेलीग्राम बंद किया",
+  "url": "https://indianexpress.com/article/india/telegram-app-blocked-till-june-22-neet-security-concerns-nta-paper-leak-10741793/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0616-2",
+  "month": 6,
+  "day": 16,
+  "states": [
+   "DL"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Delhi Police arrest seven in an arms and drugs case they link to Pakistan",
+  "hi": "दिल्ली पुलिस ने पाकिस्तान से जुड़े बताए गए हथियार और ड्रग्स मामले में सात को पकड़ा",
+  "url": "https://www.thehindu.com/news/national/delhi-police-arrest-seven-bust-pakistan-backed-terror-syndicate/article71110399.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0621-1",
+  "month": 6,
+  "day": 21,
+  "states": [
+   "TN"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Ammonia leak in Tiruvallur district; the toll later rises to 18",
+  "hi": "तिरुवल्लूर ज़िले में अमोनिया रिसाव; मृतकों की संख्या बाद में 18 हुई",
+  "url": "https://www.thehindu.com/news/cities/chennai/ammonia-gas-leak-death-toll-rises-to-18/article71177445.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0621-2",
+  "month": 6,
+  "day": 21,
+  "states": [
+   "RJ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "GodLike Esports win the BGMI Pro Series final in Jaipur",
+  "hi": "जयपुर में गॉडलाइक ईस्पोर्ट्स ने BGMI प्रो सीरीज़ का फाइनल जीता",
+  "url": "https://www.sportskeeda.com/bgmi/news-battlegrounds-mobile-india-pro-series-bmps-2026-winner-pmwc-teams-prize-pool-distribution-mvp-highlights",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0622-1",
+  "month": 6,
+  "day": 22,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Fire in a Lucknow building with a coaching centre kills 15",
+  "hi": "लखनऊ में कोचिंग सेंटर वाली इमारत में आग, 15 की मौत",
+  "url": "https://www.ndtv.com/india-news/massive-fire-at-coaching-centre-in-lucknow-students-jump-from-1st-floor-11670747",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0623-1",
+  "month": 6,
+  "day": 23,
+  "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Bengaluru hosts the heads of BRICS space agencies",
+  "hi": "बेंगलुरु में ब्रिक्स अंतरिक्ष एजेंसियों के प्रमुखों की बैठक",
+  "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0623-2",
+  "month": 6,
+  "day": 23,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "CUET-UG results are declared",
+  "hi": "CUET-UG के नतीजे घोषित",
+  "url": "https://blog.indiaresults.com/news/upcoming-results/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0627-1",
+  "month": 6,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Report says minister Bhagirath Choudhary got a ₹99 lakh farm subsidy from his own ministry; he denies wrongdoing",
+  "hi": "रिपोर्ट: मंत्री भागीरथ चौधरी को अपने ही मंत्रालय से ₹99 लाख की कृषि सब्सिडी मिली; उन्होंने गड़बड़ी से इनकार किया",
+  "url": "https://indianexpress.com/article/express-exclusive/union-minister-gets-rs-99-lakh-subsidy-for-his-cucumber-farm-from-scheme-under-own-ministry-10759494/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0627-2",
+  "month": 6,
+  "day": 27,
+  "states": [
+   "DL",
+   "JK"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "NIA charges three more people in the 2025 Red Fort area blast",
+  "hi": "2025 के लाल किला धमाके में NIA ने तीन और लोगों पर आरोप लगाए",
+  "url": "https://www.thehindu.com/news/cities/Delhi/nia-charge-sheets-three-more-accused-in-red-fort-area-blast-case/article71154005.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0627-3",
+  "month": 6,
+  "day": 27,
+  "states": [
+   "MH"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "State teacher eligibility test postponed a day before the exam over a suspected leak",
+  "hi": "लीक के शक में राज्य शिक्षक पात्रता परीक्षा एक दिन पहले टाली गई",
+  "url": "https://www.freepressjournal.in/education/maharashtra-teachers-eligibility-test-2026-postponed-after-alleged-paper-leak-official-msce-notice-issued",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0628-1",
+  "month": 6,
+  "day": 28,
+  "states": [
+   "DL"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Sonam Wangchuk joins the Jantar Mantar protest with a hunger strike",
+  "hi": "सोनम वांगचुक भूख हड़ताल के साथ जंतर-मंतर प्रदर्शन में शामिल हुए",
+  "url": "https://www.thehindu.com/news/national/sonam-wangchuk-joins-cjp-protest-begins-hunger-strike-at-jantar-mantar/article71157421.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0630-1",
+  "month": 6,
+  "day": 30,
+  "states": [
+   "IN"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "General Dhiraj Seth takes charge as Army chief",
+  "hi": "जनरल धीरज सेठ ने सेना प्रमुख का पद संभाला",
+  "url": "https://www.telegraphindia.com/india/general-dhiraj-seth-takes-charge-as-india-new-army-chief-succeeds-general-upendra-dwivedi/cid/2167927",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0630-2",
+  "month": 6,
+  "day": 30,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Congress files a privilege notice against Rajnath Singh over Operation Sindoor casualty statements",
+  "hi": "ऑपरेशन सिंदूर में हताहतों के बयान पर कांग्रेस ने राजनाथ सिंह के खिलाफ विशेषाधिकार नोटिस दिया",
+  "url": "https://www.deccanherald.com/india/minister-misled-parliament-on-military-casualties-during-op-sindoor-congress-submits-breach-of-privilege-notice-against-rajnath-singh-4057005",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0630-3",
+  "month": 6,
+  "day": 30,
+  "states": [
+   "TN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "State goes to the Supreme Court against a High Court ban on cow slaughter",
+  "hi": "गोहत्या पर हाई कोर्ट की रोक के खिलाफ राज्य सुप्रीम कोर्ट पहुंचा",
+  "url": "https://www.thehindu.com/news/national/tamil-nadu-appeals-to-sc-against-madras-hc-order-on-cow-slaughter-ban/article71167166.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0630-4",
+  "month": 6,
+  "day": 30,
+  "states": [
+   "HR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "CBI arrests an IAS officer and two ex-bankers in a ₹504 crore public funds case",
+  "hi": "₹504 करोड़ के सरकारी धन मामले में CBI ने एक IAS अधिकारी और दो पूर्व बैंककर्मियों को गिरफ्तार किया",
+  "url": "https://www.thehindu.com/news/national/cbi-arrests-ias-official-in-haryana-govt-funds-misappropriation-case/article71166651.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0630-5",
+  "month": 6,
+  "day": 30,
+  "states": [
+   "WB"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Petrochemical plant fire in Purba Medinipur injures at least 20",
+  "hi": "पूर्व मेदिनीपुर के पेट्रोकेमिकल प्लांट में आग, कम से कम 20 घायल",
+  "url": "https://apnews.com/article/india-fire-naphtha-pipeline-8afe62030efd95f585c0e8e0d27a22d1",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0600-1",
+  "month": 6,
+  "day": null,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Sarvam AI raises $234 million at a $1.5 billion valuation",
+  "hi": "सर्वम AI ने 1.5 अरब डॉलर के मूल्यांकन पर 23.4 करोड़ डॉलर जुटाए",
+  "url": "https://yourstory.com/ai-story/sarvam-ai-unicorn-raising-234m-india-home-grown-ai",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0600-2",
+  "month": 6,
+  "day": null,
+  "states": [
+   "HR"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Property platform Square Yards turns unicorn after a ₹900 crore round",
+  "hi": "प्रॉपर्टी प्लेटफॉर्म स्क्वायर यार्ड्स ₹900 करोड़ के दौर के बाद यूनिकॉर्न बना",
+  "url": "https://yourstory.com/2026/06/square-yards-raises-rs-900-crore-at-unicorn-valuation",
+  "added": "2026-12-27"
+ }
+]

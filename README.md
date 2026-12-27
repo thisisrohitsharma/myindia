@@ -1,0 +1,57 @@
+# myindia: India 2026
+
+A static, searchable archive of India in 2026. Next.js (App Router), TypeScript, Three.js and Fuse.js.
+
+## Run
+
+```
+npm install
+npm run dev      # http://localhost:3000
+npm run build    # writes the finished site to out/
+```
+
+Upload the contents of `out/` to any static host. For a subfolder such as `/india-2026`, build with `NEXT_PUBLIC_BASE_PATH=/india-2026 npm run build`.
+
+## Put it online
+
+**Vercel:** import this repository at vercel.com and press Deploy. No settings need changing.
+
+**GitHub Pages:** in Settings, Pages, set Source to "GitHub Actions". Then open Actions, "Deploy to GitHub Pages", Run workflow. The site appears at `https://thisisrohitsharma.github.io/myindia/`.
+
+## Add or fix an event
+
+Add a line to `scripts/new-events.txt`:
+
+```
+MMDD|STATE|SECTOR|MAJOR|One plain sentence|https://source|Hindi text
+1228|BR/UP|P|1|Example event text|https://example.com/story|उदाहरण
+```
+
+Use `00` for the day when the source gives only the month. State codes are in `scripts/generate.py`, sector letters in `src/data/labels.ts`. Then run:
+
+```
+python3 scripts/generate.py
+npm run check
+npm run build
+```
+
+After adding later dates, change `LAST` in `src/data/labels.ts`.
+
+## Where things are
+
+- `src/data/more.ts`: IPOs, cricket, exams, fuel, Budget, state GDP, festivals
+- `src/data`: events by month, bills, PM visits, prices, rankings, videos
+- `src/locales`: one JSON file per language. Missing keys fall back to English. Edit the source in `scripts/lang.py`
+- `src/app`: pages. `src/components`: map, 3D ring, charts, search, navigation
+
+`generate.py` needs Python 3 and the installed node packages.
+
+## Embed in another site
+
+Host `out/`, then add:
+
+```html
+<iframe src="https://YOUR-SITE/india-2026/" title="India 2026" style="width:100%;height:90vh;border:0" allow="fullscreen" loading="lazy"></iframe>
+```
+
+To change the Hindi of an older event, edit the matching line in `scripts/hindi.txt`. Its lines follow `events.txt`, then `extra-events.txt`.

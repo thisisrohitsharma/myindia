@@ -1,0 +1,3 @@
+import Link from "next/link"; import { events, states } from "@/data"; import { lite } from "@/data/lite"; import IndiaMap from "@/components/IndiaMap"; import { StateName, T } from "@/components/i18n";
+export const metadata = { title: "States and union territories" };
+export default function P() { return <div className="w"><h1><T k="states" /></h1><div className="mapw" style={{ marginTop: 24 }}><IndiaMap items={lite} player /><div className="links" style={{ gridTemplateColumns: "repeat(2,minmax(0,1fr))" }}>{[...states].sort((a, b) => a.name.localeCompare(b.name)).map(s => <Link key={s.code} href={`/states/${s.slug}/`}><StateName c={s.code} /><span className="mono">{events.filter(e => e.states.includes(s.code)).length}</span></Link>)}</div></div></div>; }

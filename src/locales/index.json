@@ -1,0 +1,140 @@
+[
+ {
+  "code": "en",
+  "name": "English",
+  "script": "latin",
+  "level": "full"
+ },
+ {
+  "code": "hi",
+  "name": "हिन्दी",
+  "script": "devanagari",
+  "level": "full"
+ },
+ {
+  "code": "bn",
+  "name": "বাংলা",
+  "script": "bengali",
+  "level": "full"
+ },
+ {
+  "code": "mr",
+  "name": "मराठी",
+  "script": "devanagari",
+  "level": "full"
+ },
+ {
+  "code": "te",
+  "name": "తెలుగు",
+  "script": "telugu",
+  "level": "full"
+ },
+ {
+  "code": "ta",
+  "name": "தமிழ்",
+  "script": "tamil",
+  "level": "full"
+ },
+ {
+  "code": "gu",
+  "name": "ગુજરાતી",
+  "script": "gujarati",
+  "level": "full"
+ },
+ {
+  "code": "kn",
+  "name": "ಕನ್ನಡ",
+  "script": "kannada",
+  "level": "full"
+ },
+ {
+  "code": "ml",
+  "name": "മലയാളം",
+  "script": "malayalam",
+  "level": "full"
+ },
+ {
+  "code": "pa",
+  "name": "ਪੰਜਾਬੀ",
+  "script": "gurmukhi",
+  "level": "full"
+ },
+ {
+  "code": "or",
+  "name": "ଓଡ଼ିଆ",
+  "script": "oriya",
+  "level": "full"
+ },
+ {
+  "code": "as",
+  "name": "অসমীয়া",
+  "script": "bengali",
+  "level": "full"
+ },
+ {
+  "code": "ur",
+  "name": "اردو",
+  "script": "arabic",
+  "level": "full"
+ },
+ {
+  "code": "ne",
+  "name": "नेपाली",
+  "script": "devanagari",
+  "level": "full"
+ },
+ {
+  "code": "sa",
+  "name": "संस्कृतम्",
+  "script": "devanagari",
+  "level": "partial"
+ },
+ {
+  "code": "mai",
+  "name": "मैथिली",
+  "script": "devanagari",
+  "level": "partial"
+ },
+ {
+  "code": "kok",
+  "name": "कोंकणी",
+  "script": "devanagari",
+  "level": "partial"
+ },
+ {
+  "code": "doi",
+  "name": "डोगरी",
+  "script": "devanagari",
+  "level": "partial"
+ },
+ {
+  "code": "sd",
+  "name": "سنڌي",
+  "script": "arabic",
+  "level": "partial"
+ },
+ {
+  "code": "ks",
+  "name": "کٲشُر",
+  "script": "arabic",
+  "level": "english"
+ },
+ {
+  "code": "sat",
+  "name": "ᱥᱟᱱᱛᱟᱲᱤ",
+  "script": "ol-chiki",
+  "level": "english"
+ },
+ {
+  "code": "mni",
+  "name": "ꯃꯩꯇꯩꯂꯣꯟ",
+  "script": "meetei-mayek",
+  "level": "english"
+ },
+ {
+  "code": "brx",
+  "name": "बर’",
+  "script": "devanagari",
+  "level": "english"
+ }
+]

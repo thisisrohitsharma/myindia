@@ -1,0 +1,564 @@
+[
+ {
+  "id": "1201-1",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Restaurant LPG cylinders rise by ₹20 to ₹2,840 in Delhi; the household price stays put",
+  "hi": "दिल्ली में रेस्तरां वाला LPG सिलेंडर ₹20 बढ़कर ₹2,840; घरेलू दाम वही",
+  "url": "https://www.goodreturns.in/news/lpg-gas-cylinder-new-rules-december-1-lpg-prices-png-subsidy-ekyc-rules-indane-gas-hp-gas-bharat-gas-1550627.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1201-2",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "NPCI data shows 24.72 billion UPI payments in November, 21% more than a year ago",
+  "hi": "NPCI: नवंबर में 24.72 अरब UPI भुगतान, एक साल पहले से 21% ज़्यादा",
+  "url": "https://www.thestatesman.com/business/upi-transactions-rise-21-yoy-to-24-72-billion-in-november-daily-average-improves-1503669398.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1202-1",
+  "month": 12,
+  "day": 2,
+  "states": [
+   "JH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Tanker overturns on an autorickshaw in Gumla; 10 dead",
+  "hi": "गुमला में टैंकर ऑटो पर पलटा; 10 की मौत",
+  "url": "https://www.newindianexpress.com/india/2026/Dec/02/jharkhand-10-killed-as-tanker-overturns-on-auto-rickshaw-in-gumla",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1203-1",
+  "month": 12,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Parliament clears the delimitation amendment that enables women's reservation",
+  "hi": "महिला आरक्षण का रास्ता खोलने वाला परिसीमन संशोधन संसद से पारित",
+  "url": "https://avenuemail.in/parliament-passes-delimitation-bill-rajya-sabha-vote-177-votes/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1203-2",
+  "month": 12,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "NavIC positioning service is back with four working satellites",
+  "hi": "चार चालू उपग्रहों के साथ NavIC सेवा बहाल",
+  "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1204-1",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "RBI lifts the repo rate by half a point to 6% and raises its growth forecast to 7.5%",
+  "hi": "RBI ने रेपो रेट आधा प्रतिशत बढ़ाकर 6% किया, विकास अनुमान 7.5% किया",
+  "url": "https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1204-2",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "OD"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Suspected fake liquor kills at least 25; 36 others in hospital",
+  "hi": "नकली शराब के शक में कम से कम 25 की मौत; 36 अन्य अस्पताल में",
+  "url": "https://www.reuters.com/world/india/least-15-dead-indias-odisha-suspected-fake-liquor-2026-12-04/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1206-1",
+  "month": 12,
+  "day": 6,
+  "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Congress wins 50 seats and five of eight councils in Ladakh's hill council polls",
+  "hi": "लद्दाख पर्वतीय परिषद चुनाव में कांग्रेस ने 50 सीटें और आठ में से पांच परिषदें जीतीं",
+  "url": "https://www.newindianexpress.com/amp/story/india/2026/Dec/06/ladakh-hill-council-polls-major-blow-to-bjp-as-congress-bags-50-seats-sweeps-5-out-of-8-councils-2",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1208-1",
+  "month": 12,
+  "day": 8,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Boat with wedding guests sinks in Rohtas; nine drown",
+  "hi": "रोहतास में बारातियों की नाव डूबी; नौ की मौत",
+  "url": "https://www.independent.co.uk/asia/india/bihar-drowning-wedding-guests-boat-capsize-rohtas-b3099442.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1208-2",
+  "month": 12,
+  "day": 8,
+  "states": [
+   "MH"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "NIA court declares Hafiz Saeed and seven others proclaimed offenders in the 26/11 case",
+  "hi": "26/11 मामले में NIA अदालत ने हाफिज़ सईद और सात अन्य को भगोड़ा घोषित किया",
+  "url": "https://www.aninews.in/news/national/general-news/nia-court-declares-hafiz-saeed-zaki-ur-rehman-lakhvi-six-others-proclaimed-offenders-in-2611-mumbai-attacks-conspiracy-case20261208211607/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1209-1",
+  "month": 12,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "\"Gold rate today\" leads Google's Year in Search for India, ahead of the IPL",
+  "hi": "गूगल की सालाना खोज सूची में भारत में \"Gold rate today\" सबसे ऊपर, IPL से आगे",
+  "url": "https://gadgets.beebom.com/news/india-year-in-search-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1209-2",
+  "month": 12,
+  "day": 9,
+  "states": [
+   "PB"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chief Minister Bhagwant Mann says PM Modi announced nothing for Punjab on his visit",
+  "hi": "मुख्यमंत्री भगवंत मान ने कहा कि दौरे पर प्रधानमंत्री मोदी ने पंजाब को कुछ नहीं दिया",
+  "url": "https://theprint.in/india/modi-gave-nothing-to-punjab-during-his-visit-mann/3122324/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1210-1",
+  "month": 12,
+  "day": 10,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "PM Modi starts a four-nation tour in Prague, the first Indian PM to visit the country",
+  "hi": "प्रधानमंत्री मोदी का चार देशों का दौरा प्राग से शुरू; चेक गणराज्य जाने वाले पहले भारतीय प्रधानमंत्री",
+  "url": "https://kalingatv.com/world/pm-modi-four-nation-tour-december-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1211-1",
+  "month": 12,
+  "day": 11,
+  "states": [
+   "UP"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Drone maker Raphe mPhibr becomes India's first defence-tech unicorn at $2.25 billion",
+  "hi": "ड्रोन कंपनी रफी एमफाइबर 2.25 अरब डॉलर पर भारत की पहली डिफेंस-टेक यूनिकॉर्न बनी",
+  "url": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1212-1",
+  "month": 12,
+  "day": 12,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "The 1996 Ganga water treaty with Bangladesh lapses without renewal",
+  "hi": "बांग्लादेश के साथ 1996 की गंगा जल संधि बिना नवीनीकरण खत्म",
+  "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1212-2",
+  "month": 12,
+  "day": 12,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "President signs the delimitation laws: 50% more seats and one-third reserved for women",
+  "hi": "राष्ट्रपति ने परिसीमन कानूनों पर हस्ताक्षर किए: 50% ज़्यादा सीटें, एक-तिहाई महिलाओं के लिए",
+  "url": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1212-3",
+  "month": 12,
+  "day": 12,
+  "states": [
+   "NL"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Nagaland names a 13-member interim council for the new Frontier Nagaland Territorial Authority",
+  "hi": "नए फ्रंटियर नागालैंड टेरिटोरियल अथॉरिटी के लिए नागालैंड ने 13 सदस्यों की अंतरिम परिषद बनाई",
+  "url": "https://theprint.in/india/nagaland-2026-fnta-breakthrough-political-realignment-unresolved-naga-issue-shape-year/3136793/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1213-1",
+  "month": 12,
+  "day": 13,
+  "states": [
+   "WB"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Explosion at Chinakuri No. 3 colliery in Kulti; at least 50 miners reported killed",
+  "hi": "कुल्टी की चिनाकुड़ी नंबर 3 खदान में धमाका; कम से कम 50 खनिकों की मौत की खबर",
+  "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1213-2",
+  "month": 12,
+  "day": 13,
+  "states": [
+   "PB",
+   "GJ"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Mann takes the demolition of a gurdwara in Mehsana, Gujarat, to the Punjab governor",
+  "hi": "गुजरात के मेहसाणा में गुरुद्वारा गिराए जाने का मामला मान ने पंजाब के राज्यपाल के सामने उठाया",
+  "url": "https://theprint.in/india/gujarat-gurdwara-row-mann-meets-punjab-guv-seeks-punishment-in-sacrilege-incident/3125255/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1214-1",
+  "month": 12,
+  "day": 14,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": true,
+  "title": "India and the US sign an interim trade agreement at the G20 in Miami",
+  "hi": "मायामी में G20 के दौरान भारत और अमेरिका ने अंतरिम व्यापार समझौते पर हस्ताक्षर किए",
+  "url": "https://www.bbc.com/news/articles/cm62pex2d7q0o",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1216-1",
+  "month": 12,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": true,
+  "title": "India and the EU sign their free trade agreement",
+  "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+  "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1216-2",
+  "month": 12,
+  "day": 16,
+  "states": [
+   "PB"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Punjab assembly passes a resolution on the Gujarat gurdwara demolition",
+  "hi": "गुजरात में गुरुद्वारा गिराए जाने पर पंजाब विधानसभा ने प्रस्ताव पारित किया",
+  "url": "https://www.tribuneindia.com/liveblog/aap-government/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1217-1",
+  "month": 12,
+  "day": 17,
+  "states": [
+   "JK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Third Vande Bharat between Jammu Tawi and Srinagar is flagged off",
+  "hi": "जम्मू तवी और श्रीनगर के बीच तीसरी वंदे भारत को हरी झंडी",
+  "url": "https://ddnews.gov.in/en/railways-ministry-year-end-review-2026-354-stations-redeveloped-modern-train-services-expanded-and-safety-strengthened/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1220-1",
+  "month": 12,
+  "day": 20,
+  "states": [
+   "GJ"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Furniture unit fire in Surat kills nine workers",
+  "hi": "सूरत की फर्नीचर यूनिट में आग, नौ मज़दूरों की मौत",
+  "url": "https://indianexpress.com/article/cities/ahmedabad/surat-furniture-warehouse-fire-nine-dead-ichhapore-11013506/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1221-3",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": true,
+  "title": "Ramayana: Part One tops the year's worldwide box office at about ₹1,952 crore",
+  "hi": "रामायण: पार्ट वन करीब ₹1,952 करोड़ के साथ साल की दुनिया भर की कमाई में सबसे आगे",
+  "url": "https://www.business-standard.com/entertainment/india-s-10-highest-grossing-films-of-2026-ramayana-dhurandhar-2-to-jailer-2-nc-126122100412_1.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1221-1",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "DL"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "DTC bus loses control in Sangam Vihar; seven dead, over 30 injured",
+  "hi": "संगम विहार में DTC बस बेकाबू; सात की मौत, 30 से ज़्यादा घायल",
+  "url": "https://www.hindustantimes.com/cities/delhi-news/dtc-bus-runs-over-people-in-delhis-sangam-vihar-taken-to-aiims-dead-injured-casualties-101797843502175.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1221-2",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Home ministry bars foreigners and OCI holders from anti-government protests",
+  "hi": "गृह मंत्रालय ने विदेशियों और OCI धारकों को सरकार विरोधी प्रदर्शनों में जाने से रोका",
+  "url": "https://www.bbc.com/news/articles/cm9ddyl099qpo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1221-4",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Winter Session of Parliament opens; it is due to run until 30 December",
+  "hi": "संसद का शीतकालीन सत्र शुरू; 30 दिसंबर तक चलना तय",
+  "url": "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1222-1",
+  "month": 12,
+  "day": 22,
+  "states": [
+   "WB"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Suspected carbon monoxide leak at a Durgapur steel plant kills four",
+  "hi": "दुर्गापुर के इस्पात संयंत्र में कार्बन मोनोऑक्साइड रिसाव के शक में चार की मौत",
+  "url": "https://timesofindia.indiatimes.com/city/kolkata/4-workers-die-of-suspected-carbon-monoxide-poisoning-at-west-bengals-durgapur-plant/articleshow/136966718.cms",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1222-2",
+  "month": 12,
+  "day": 22,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "IT ministry review counts 12 approved chip projects and ₹13.11 lakh crore of electronics output",
+  "hi": "IT मंत्रालय की समीक्षा: 12 चिप परियोजनाएं मंज़ूर, इलेक्ट्रॉनिक्स उत्पादन ₹13.11 लाख करोड़",
+  "url": "https://indiantelevision.com/technology/meitys-2026-review-puts-ai-chips-and-digital-infrastructure-in-focus/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1223-1",
+  "month": 12,
+  "day": 23,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Foodgrain output for 2025-26 is put at a record 378.5 million tonnes",
+  "hi": "2025-26 का खाद्यान्न उत्पादन रिकॉर्ड 37.85 करोड़ टन आंका गया",
+  "url": "https://www.thehawk.in/news/economy-and-business/year-ender-2026-indian-agricultures-golden-leap-a-year-of-record-output-digital-revolution-and-the-resolve-for-viksit-bharat",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1223-2",
+  "month": 12,
+  "day": 23,
+  "states": [
+   "DL"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Parliament extends protection for unauthorised structures in Delhi until 2030",
+  "hi": "संसद ने दिल्ली के अनधिकृत निर्माणों को 2030 तक संरक्षण दिया",
+  "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1224-1",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "RBI bulletin says inflation, at 6.17%, is becoming entrenched",
+  "hi": "RBI बुलेटिन: 6.17% पर महंगाई जड़ पकड़ रही है",
+  "url": "https://www.theindianwire.com/business/rbi-bulletin-december-2026-inflation-entrenched-gdp-growth-357177/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1224-2",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Shah Rukh Khan's King opens in cinemas and is reported at ₹257.75 crore worldwide by day three",
+  "hi": "शाहरुख खान की किंग रिलीज़; तीसरे दिन तक दुनिया भर में ₹257.75 करोड़ की खबर",
+  "url": "https://dpiff.in/news/king-box-office-collection-day-3-worldwide/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1224-3",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Sensex loses 786 points and the Nifty 246 in a broad fall",
+  "hi": "चौतरफा गिरावट में सेंसेक्स 786 और निफ्टी 246 अंक टूटा",
+  "url": "https://www.niftytrader.in/markets/why-nifty-down-3-25-in-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1226-1",
+  "month": 12,
+  "day": 26,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Railways review counts 170 Vande Bharat and 88 Amrit Bharat services",
+  "hi": "रेलवे समीक्षा: 170 वंदे भारत और 88 अमृत भारत सेवाएं",
+  "url": "https://www.businesstoday.in/india/story/vande-bharats-2026-snapshot-170-trains-112-sleeper-occupancy-and-a-third-link-to-kashmir-575797-2026-12-27",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1227-1",
+  "month": 12,
+  "day": 27,
+  "states": [
+   "AN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Vice President opens the Dweepotsav 2026 festival at Sri Vijaya Puram",
+  "hi": "उपराष्ट्रपति ने श्री विजयपुरम में द्वीपोत्सव 2026 का उद्घाटन किया",
+  "url": "https://ddindia.co.in/2026/12/vice-president-inaugurates-dweepotsav-2026-in-sri-vijaya-puram-highlights-andaman-and-nicobar-islands-tourism-potential/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1227-2",
+  "month": 12,
+  "day": 27,
+  "states": [
+   "KA"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "PM announces ₹2 lakh for families of those killed in a Bengaluru-Mysuru Expressway accident",
+  "hi": "बेंगलुरु-मैसूरु एक्सप्रेसवे हादसे के मृतकों के परिवारों को प्रधानमंत्री ने ₹2 लाख देने की घोषणा की",
+  "url": "https://ddindia.co.in/2026/12/pm-modi-announces-rs-2-lakh-ex-gratia-for-bengaluru-mysuru-expressway-accident-victims-kin/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1200-2",
+  "month": 12,
+  "day": null,
+  "states": [
+   "CH",
+   "PB"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Mohali district Congress chief Kamal Kishore Sharma is killed in Chandigarh",
+  "hi": "मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा की चंडीगढ़ में हत्या",
+  "url": "https://bhaskarlive.in/others/ians-year-ender-gang-wars-extortion-threats-targeted-killings-mark-punjabs-crime-landscape-in-2026-2183592",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1200-1",
+  "month": 12,
+  "day": null,
+  "states": [
+   "TR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work continues on the ₹450 crore Matabari tourism circuit",
+  "hi": "₹450 करोड़ के माताबाड़ी पर्यटन सर्किट पर काम जारी",
+  "url": "https://www.socialnews.xyz/2026/12/27/ians-year-ender-doner-ministry-steps-up-infrastructure-tourism-and-investment-push-to-accelerate-ne-regions-growth/",
+  "added": "2026-12-27"
+ }
+]

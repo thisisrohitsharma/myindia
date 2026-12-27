@@ -1,0 +1,1 @@
+import Link from "next/link"; export default function N() { return <div className="w"><h1>This page is not in the archive</h1><p style={{ marginTop: 14 }}><Link href="/calendar/">Pick a date from the calendar</Link></p></div>; }
