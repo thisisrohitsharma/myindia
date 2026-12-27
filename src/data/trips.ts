@@ -14,7 +14,7 @@ export const trips: Trip[] = [
   t("06-16","06-18","France","Évian-les-Bains, Paris","G7 summit"),
   t("06-27","06-29","Seychelles","Victoria","State visit, guest of honour at the 50th National Day"),
   t("07-06","07-08","Indonesia","Jakarta, Yogyakarta","State visit"),
-  t("07-08","07-10","Australia","Melbourne","Official visit. Defence and uranium agreements were signed","https://www.abc.net.au/news/2026-07-09/narendra-modi-arrives-in-melbourne/106894868"),
+  t("07-08","07-10","Australia","Melbourne","Official visit. Closer defence ties and terms for uranium exports were agreed","https://www.abc.net.au/news/2026-07-09/narendra-modi-arrives-in-melbourne/106894868"),
   t("07-10","07-11","New Zealand","Auckland","Official visit"),
   t("08-29","08-30","Uzbekistan","Tashkent","State visit"),
   t("08-31","09-01","Kyrgyzstan","Bishkek","SCO summit and World Nomad Games opening"),

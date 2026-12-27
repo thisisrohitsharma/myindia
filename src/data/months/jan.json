@@ -73,6 +73,8 @@
   "hi": "गृह मंत्री अमित शाह ने श्री विजयपुरम में ₹373 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
   "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
   "added": "2026-12-27",
+  "detail": "An exhibition on the new criminal laws opened the same day.",
+  "detailHi": "उसी दिन नए आपराधिक कानूनों पर प्रदर्शनी भी शुरू हुई।",
   "districts": [
    "AN:South Andaman"
   ]
@@ -212,6 +214,25 @@
   ]
  },
  {
+  "id": "0109-3",
+  "month": 1,
+  "day": 9,
+  "states": [
+   "DL"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "The National Security Guard gets a national database on home-made bombs",
+  "hi": "राष्ट्रीय सुरक्षा गार्ड को देसी बमों का राष्ट्रीय डेटाबेस मिला",
+  "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
+  "added": "2026-12-28",
+  "detail": "Amit Shah opened it by video link.",
+  "detailHi": "अमित शाह ने वीडियो से इसका उद्घाटन किया।",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "0110-1",
   "month": 1,
   "day": 10,
@@ -301,6 +322,25 @@
   "detailHi": "यह राष्ट्रीय सुपरकंप्यूटिंग कार्यक्रम की 37वीं मशीन है।",
   "districts": [
    "TN:Chennai"
+  ]
+ },
+ {
+  "id": "0113-2",
+  "month": 1,
+  "day": 13,
+  "states": [
+   "GJ"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "A top-security laboratory for dangerous germs opens in Gandhinagar",
+  "hi": "गांधीनगर में खतरनाक रोगाणुओं के लिए सर्वोच्च सुरक्षा वाली प्रयोगशाला शुरू",
+  "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
+  "added": "2026-12-28",
+  "detail": "It is rated BSL-4, the highest level.",
+  "detailHi": "इसका स्तर BSL-4 है, जो सबसे ऊंचा है।",
+  "districts": [
+   "GJ:Gandhinagar"
   ]
  },
  {
@@ -427,6 +467,22 @@
   ]
  },
  {
+  "id": "0118-1",
+  "month": 1,
+  "day": 18,
+  "states": [
+   "MP"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Lakecity FC win the Madhya Pradesh Premier League in football",
+  "hi": "लेकसिटी एफसी ने फुटबॉल की मध्य प्रदेश प्रीमियर लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28",
+  "detail": "Build Up Sport were second among eight teams.",
+  "detailHi": "आठ टीमों में बिल्ड अप स्पोर्ट दूसरे स्थान पर रही।"
+ },
+ {
   "id": "0119-1",
   "month": 1,
   "day": 19,
@@ -504,6 +560,8 @@
   "hi": "लेह में 20 से 26 जनवरी तक खेलो इंडिया शीतकालीन खेल, 438 खिलाड़ी",
   "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
   "added": "2026-12-27",
+  "detail": "Twenty-one teams came from 18 states and union territories.",
+  "detailHi": "18 राज्यों और केंद्र शासित प्रदेशों से 21 टीमें आईं।",
   "districts": [
    "LA:Leh"
   ]
@@ -557,6 +615,25 @@
   "added": "2026-12-27",
   "districts": [
    "JK:Doda"
+  ]
+ },
+ {
+  "id": "0122-2",
+  "month": 1,
+  "day": 22,
+  "states": [
+   "JH"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "A senior Maoist leader and 15 others are killed in West Singhbhum",
+  "hi": "पश्चिमी सिंहभूम में एक वरिष्ठ माओवादी नेता और 15 अन्य मारे गए",
+  "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
+  "added": "2026-12-28",
+  "detail": "Patiram Manjhi, known as Anal, carried a reward of ₹1 crore.",
+  "detailHi": "अनल नाम से जाने जाने वाले पतिराम मांझी पर ₹1 करोड़ का इनाम था।",
+  "districts": [
+   "JH:West Singhbhum"
   ]
  },
  {
@@ -761,6 +838,25 @@
   "added": "2026-12-27",
   "districts": [
    "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "0130-2",
+  "month": 1,
+  "day": 30,
+  "states": [
+   "AS"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Work begins on a new Assam assembly building in Dibrugarh",
+  "hi": "डिब्रूगढ़ में असम विधानसभा के नए भवन का काम शुरू",
+  "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
+  "added": "2026-12-28",
+  "detail": "It is one of several projects worth about ₹1,715 crore in all.",
+  "detailHi": "यह कुल करीब ₹1,715 करोड़ की कई परियोजनाओं में से एक है।",
+  "districts": [
+   "AS:Dibrugarh"
   ]
  },
  {

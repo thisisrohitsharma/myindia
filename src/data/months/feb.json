@@ -134,6 +134,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0204-2",
+  "month": 2,
+  "day": 4,
+  "states": [
+   "AP"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Godavari FC win the AP Super Cup in football",
+  "hi": "गोदावरी एफसी ने फुटबॉल का एपी सुपर कप जीता",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0205-1",
   "month": 2,
   "day": 5,
@@ -460,6 +474,20 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0215-2",
+  "month": 2,
+  "day": 15,
+  "states": [
+   "GJ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Charutar Vidya Mandal win Gujarat's football championship",
+  "hi": "चारुतर विद्या मंडल ने गुजरात की फुटबॉल चैंपियनशिप जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0216-1",
   "month": 2,
   "day": 16,
@@ -781,7 +809,9 @@
   "title": "Mizoram presents a budget of about ₹17,470 crore for 2026-27",
   "hi": "मिज़ोरम का 2026-27 का करीब ₹17,470 करोड़ का बजट पेश",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It is Chief Minister Lalduhoma's third budget.",
+  "detailHi": "यह मुख्यमंत्री लालदुहोमा का तीसरा बजट है।"
  },
  {
   "id": "0226-2",
@@ -796,6 +826,8 @@
   "hi": "मिज़ोरम में राज्य विश्वविद्यालय का मुख्यालय लुंगलेई करने वाला विधेयक पारित",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
   "added": "2026-12-27",
+  "detail": "The aim is to even out access to higher education across the state.",
+  "detailHi": "मकसद राज्य में उच्च शिक्षा की पहुंच बराबर करना है।",
   "districts": [
    "MZ:Lunglei"
   ]
@@ -813,6 +845,8 @@
   "hi": "शिलांग में छठा भारत-जापान बौद्धिक सम्मेलन",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
   "added": "2026-12-27",
+  "detail": "Ambassador Ono Keiichi and Chief Minister Conrad Sangma attended.",
+  "detailHi": "राजदूत ओनो केइची और मुख्यमंत्री कॉनराड संगमा शामिल हुए।",
   "districts": [
    "ML:East Khasi Hills"
   ]
@@ -830,6 +864,8 @@
   "hi": "त्रिपुरा ने अगरतला के हापानिया में टी-नेस्ट स्टार्टअप केंद्र खोला",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
   "added": "2026-12-27",
+  "detail": "It is the state's first hub of its kind.",
+  "detailHi": "यह राज्य का अपनी तरह का पहला केंद्र है।",
   "districts": [
    "TR:West Tripura"
   ]
@@ -847,6 +883,8 @@
   "hi": "दीमापुर में पहला नॉर्थ ईस्ट चावल महोत्सव शुरू",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
   "added": "2026-12-27",
+  "detail": "Nagaland says it has over 200 rice varieties of its own.",
+  "detailHi": "नागालैंड के अनुसार उसके पास चावल की 200 से ज़्यादा अपनी किस्में हैं।",
   "districts": [
    "NL:Dimapur"
   ]
@@ -864,6 +902,8 @@
   "hi": "अरुणाचल ने दोईमुख में साक्षरता और गणना केंद्र खोला",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
   "added": "2026-12-27",
+  "detail": "It aims for every child to read, write and count by the end of Class 3.",
+  "detailHi": "लक्ष्य है कि हर बच्चा तीसरी कक्षा तक पढ़ना, लिखना और गिनना सीखे।",
   "districts": [
    "AR:Papum Pare"
   ]
@@ -880,7 +920,9 @@
   "title": "Assam launches the Nijut Babu and Jibon Prerona schemes for students",
   "hi": "असम ने छात्रों के लिए निजुत बाबू और जीवन प्रेरणा योजनाएं शुरू कीं",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "One helps students starting a degree and the other helps them after it.",
+  "detailHi": "एक योजना डिग्री शुरू करने वालों और दूसरी डिग्री के बाद मदद करती है।"
  },
  {
   "id": "0227-1",

@@ -12,6 +12,8 @@
   "hi": "विधानसभा ने पुराना फ्रंटियर नागालैंड प्राधिकरण विधेयक वापस लिया; संशोधित विधेयक इसी महीने पारित",
   "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
   "added": "2026-12-27",
+  "detail": "The new body will have 62 members, 40 of them elected.",
+  "detailHi": "नई संस्था में 62 सदस्य होंगे, इनमें 40 निर्वाचित।",
   "districts": [
    "NL:Tuensang"
   ]
@@ -53,6 +55,22 @@
   "districts": [
    "TS:Mulugu"
   ]
+ },
+ {
+  "id": "0901-4",
+  "month": 9,
+  "day": 1,
+  "states": [
+   "GA"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Goa passes a law to protect lawyers from assault",
+  "hi": "गोवा ने वकीलों को हमले से बचाने का कानून पारित किया",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "It allows up to two years in jail.",
+  "detailHi": "इसमें दो साल तक की जेल हो सकती है।"
  },
  {
   "id": "0902-1",
@@ -104,6 +122,20 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0902-4",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "UP"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Uttar Pradesh sets pay for about 3.5 lakh contract workers at ₹20,000 to ₹40,000",
+  "hi": "उत्तर प्रदेश ने करीब 3.5 लाख ठेका कर्मियों का वेतन ₹20,000 से ₹40,000 तय किया",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0903-1",
   "month": 9,
   "day": 3,
@@ -140,6 +172,20 @@
   "districts": [
    "AP:S.P.S. Nellore"
   ]
+ },
+ {
+  "id": "0904-2",
+  "month": 9,
+  "day": 4,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "An online museum on Sri Aurobindo opens at Auroville",
+  "hi": "ऑरोविल में श्री अरबिंदो पर ऑनलाइन संग्रहालय शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "added": "2026-12-28"
  },
  {
   "id": "0905-1",
@@ -309,7 +355,9 @@
   "title": "Arunachal assembly passes a law to ease setting up small businesses",
   "hi": "अरुणाचल विधानसभा ने छोटे कारोबार शुरू करना आसान बनाने वाला कानून पारित किया",
   "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Firms can start on their own declaration and skip routine checks for three years.",
+  "detailHi": "कंपनियां अपनी घोषणा पर शुरू कर सकती हैं और तीन साल नियमित जांच से छूट है।"
  },
  {
   "id": "0908-3",
@@ -453,6 +501,20 @@
   ]
  },
  {
+  "id": "0911-3",
+  "month": 9,
+  "day": 11,
+  "states": [
+   "GJ"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Gujarat passes a rent law that caps deposits at three months' rent",
+  "hi": "गुजरात का किराया कानून पारित: जमा राशि तीन महीने के किराए तक",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0912-1",
   "month": 9,
   "day": 12,
@@ -533,7 +595,9 @@
   "title": "India and Mercosur begin talks to widen their trade agreement",
   "hi": "भारत और मर्कोसुर ने व्यापार समझौता बढ़ाने पर बातचीत शुरू की",
   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The two also agreed to accept electronic certificates of origin.",
+  "detailHi": "दोनों ने मूल देश के इलेक्ट्रॉनिक प्रमाणपत्र मानने पर भी सहमति दी।"
  },
  {
   "id": "0915-1",
@@ -684,7 +748,9 @@
   "title": "Haryana enacts its Right to Business Act",
   "hi": "हरियाणा ने राइट टू बिज़नेस कानून लागू किया",
   "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "District offices must decide within 15 days.",
+  "detailHi": "ज़िला कार्यालयों को 15 दिन में फैसला करना होगा।"
  },
  {
   "id": "0918-2",
@@ -724,6 +790,22 @@
    "KA:Udupi",
    "KA:Dakshina Kannada"
   ]
+ },
+ {
+  "id": "0918-4",
+  "month": 9,
+  "day": 18,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Karnataka brings a policy to attract greener data centres",
+  "hi": "कर्नाटक की पर्यावरण अनुकूल डेटा सेंटर नीति",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "It aims for 1 GW of capacity by 2031, with about ₹1,300 crore of incentives.",
+  "detailHi": "लक्ष्य 2031 तक 1 GW क्षमता है, करीब ₹1,300 करोड़ की प्रोत्साहन राशि के साथ।"
  },
  {
   "id": "0919-1",
@@ -821,6 +903,22 @@
   ]
  },
  {
+  "id": "0921-3",
+  "month": 9,
+  "day": 21,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tamil Nadu adds its own subsidy for rooftop solar",
+  "hi": "तमिलनाडु ने छत पर सोलर के लिए अपनी सब्सिडी जोड़ी",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "It is ₹5,000 to ₹22,000 on top of the Centre's aid.",
+  "detailHi": "यह केंद्र की मदद के ऊपर ₹5,000 से ₹22,000 है।"
+ },
+ {
   "id": "0922-1",
   "month": 9,
   "day": 22,
@@ -849,7 +947,9 @@
   "title": "Uttarakhand holds a second round of town elections for 26 seats",
   "hi": "उत्तराखंड में 26 शहरी सीटों पर दूसरे दौर के निकाय चुनाव",
   "url": "https://en.wikipedia.org/wiki/2026_Uttarakhand_local_elections",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The towns are Kichha and Sirauli Kalan.",
+  "detailHi": "ये शहर किच्छा और सिरौली कलां हैं।"
  },
  {
   "id": "0922-3",
@@ -884,6 +984,22 @@
   "districts": [
    "UP:Mathura"
   ]
+ },
+ {
+  "id": "0923-2",
+  "month": 9,
+  "day": 23,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Gujarat folds its fire helpline into the single emergency number 112",
+  "hi": "गुजरात ने अग्निशमन हेल्पलाइन को आपात नंबर 112 में जोड़ा",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "It begins in six cities with 237 vehicles.",
+  "detailHi": "शुरुआत छह शहरों में 237 वाहनों से है।"
  },
  {
   "id": "0924-1",
@@ -938,6 +1054,22 @@
   "districts": [
    "HR:Gurugram"
   ]
+ },
+ {
+  "id": "0924-4",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "AS"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Assam moves Muslim marriage registration to government registrars",
+  "hi": "असम में मुस्लिम विवाह का पंजीकरण अब सरकारी रजिस्ट्रार करेंगे",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "They replace a system led by kazis.",
+  "detailHi": "यह काज़ियों वाली व्यवस्था की जगह है।"
  },
  {
   "id": "0925-2",
@@ -1029,6 +1161,25 @@
   "detailHi": "इसे 12 अक्टूबर तक चलना था और 40 से ज़्यादा देशों की उम्मीद थी।",
   "districts": [
    "RJ:Jodhpur"
+  ]
+ },
+ {
+  "id": "0926-3",
+  "month": 9,
+  "day": 26,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Bhopal publishes a draft master plan to 2047",
+  "hi": "भोपाल का 2047 तक का मसौदा मास्टर प्लान जारी",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "It covers 254 villages and would raise green area from about 16% to 27%.",
+  "detailHi": "इसमें 254 गांव हैं और हरित क्षेत्र करीब 16% से 27% करने का प्रस्ताव है।",
+  "districts": [
+   "MP:Bhopal"
   ]
  },
  {
@@ -1217,7 +1368,9 @@
   "title": "CSE count finds extreme weather somewhere in India on 251 of the first 273 days of the year",
   "hi": "CSE: साल के पहले 273 दिनों में से 251 दिन देश में कहीं न कहीं चरम मौसम",
   "url": "https://www.dynamitenews.com/national/india-extreme-weather-2026-climate-change-92-percent-days-heatwaves-floods",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It also counted 3,220 deaths, the most in Uttar Pradesh.",
+  "detailHi": "इसमें 3,220 मौतें भी गिनी गईं, सबसे ज़्यादा उत्तर प्रदेश में।"
  },
  {
   "id": "0930-2",
@@ -1248,7 +1401,25 @@
   "title": "India keeps 38th place in the Global Innovation Index",
   "hi": "वैश्विक नवाचार सूचकांक में भारत 38वें स्थान पर कायम",
   "url": "https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Switzerland is first of 139 countries.",
+  "detailHi": "139 देशों में स्विट्ज़रलैंड पहले स्थान पर है।"
+ },
+ {
+  "id": "0930-6",
+  "month": 9,
+  "day": 30,
+  "states": [
+   "BR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Bihar adopts a green hydrogen policy",
+  "hi": "बिहार ने हरित हाइड्रोजन नीति अपनाई",
+  "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
+  "added": "2026-12-28",
+  "detail": "It aims for 1 lakh tonnes a year and ₹16,000 crore of investment.",
+  "detailHi": "लक्ष्य साल में 1 लाख टन और ₹16,000 करोड़ का निवेश है।"
  },
  {
   "id": "0900-1",
@@ -1262,7 +1433,9 @@
   "title": "Mizoram adopts a three-year plan (2026-2029) against drug abuse",
   "hi": "मिज़ोरम ने नशे के खिलाफ तीन साल की योजना (2026-2029) अपनाई",
   "url": "https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It covers policing, prevention and rehabilitation.",
+  "detailHi": "इसमें पुलिस कार्रवाई, रोकथाम और पुनर्वास शामिल हैं।"
  },
  {
   "id": "0900-2",

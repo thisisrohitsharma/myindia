@@ -309,6 +309,8 @@
   "hi": "एन. रंगास्वामी पांचवीं बार पुडुचेरी के मुख्यमंत्री बने",
   "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
   "added": "2026-12-27",
+  "detail": "It is his fifth time in the post.",
+  "detailHi": "वे पांचवीं बार मुख्यमंत्री बने।",
   "districts": [
    "PY:Puducherry"
   ]
@@ -445,7 +447,9 @@
   "title": "Siniolchu FC win the Sikkim Premier League",
   "hi": "सिनिओलचू एफसी ने सिक्किम प्रीमियर लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Singling SC came second among eight teams.",
+  "detailHi": "आठ टीमों में सिंगलिंग एससी दूसरे स्थान पर रही।"
  },
  {
   "id": "0519-1",
@@ -767,6 +771,8 @@
   "hi": "पुडुचेरी में दो विशेष आर्थिक क्षेत्र अधिसूचित",
   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
   "added": "2026-12-27",
+  "detail": "They are at Thattanchavady and Karasur, worth ₹1,975 crore, with about 8,500 jobs expected.",
+  "detailHi": "ये तट्टांचावडी और करासूर में हैं, ₹1,975 करोड़ के, करीब 8,500 नौकरियों की उम्मीद है।",
   "districts": [
    "PY:Puducherry"
   ]
@@ -839,6 +845,37 @@
   "hi": "जनरल एन. एस. राजा सुब्रमणि चीफ ऑफ डिफेंस स्टाफ बने",
   "url": "https://en.wikipedia.org/wiki/2026_in_India",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0531-3",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "DL"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Garhwal Heroes win Delhi's football league",
+  "hi": "गढ़वाल हीरोज़ ने दिल्ली की फुटबॉल लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0531-4",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "KL"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Gokulam Kerala's second team win the Kerala Premier League",
+  "hi": "गोकुलम केरल की दूसरी टीम ने केरल प्रीमियर लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28"
  },
  {
   "id": "0500-1",

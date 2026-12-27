@@ -168,7 +168,9 @@
   "title": "UPSC recommends 958 candidates for the civil services; Anuj Agnihotri ranks first",
   "hi": "UPSC ने सिविल सेवा के लिए 958 उम्मीदवार चुने; अनुज अग्निहोत्री पहले स्थान पर",
   "url": "https://www.latestly.com/socially/india/news/upsc-cse-2025-final-result-out-at-upsc-gov-in-anuj-agnihotri-bags-air-1-958-candidates-shortlisted-for-ias-ips-and-ifs-7344056.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Rajeshwari Suve M came second and Akansh Dhull third.",
+  "detailHi": "राजेश्वरी सुवे एम दूसरे और आकांश ढुल तीसरे स्थान पर रहे।"
  },
  {
   "id": "0306-2",
@@ -625,6 +627,41 @@
   ]
  },
  {
+  "id": "0318-3",
+  "month": 3,
+  "day": 18,
+  "states": [
+   "TR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Rampada Jamatia is elected Speaker of the Tripura assembly without a contest",
+  "hi": "रामपद जमातिया निर्विरोध त्रिपुरा विधानसभा के अध्यक्ष चुने गए",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
+  "added": "2026-12-27",
+  "detail": "The post fell vacant when Speaker Biswabandhu Sen died.",
+  "detailHi": "अध्यक्ष बिस्वबंधु सेन के निधन से पद खाली हुआ था।"
+ },
+ {
+  "id": "0318-4",
+  "month": 3,
+  "day": 18,
+  "states": [
+   "SK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Governor Om Prakash Mathur opens the Sikkim Prerna Sthal at Bardang",
+  "hi": "राज्यपाल ओम प्रकाश माथुर ने बारदांग में सिक्किम प्रेरणा स्थल का उद्घाटन किया",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
+  "added": "2026-12-27",
+  "detail": "The memorial carries the names of 294 soldiers.",
+  "detailHi": "स्मारक पर 294 सैनिकों के नाम हैं।",
+  "districts": [
+   "SK:East Sikkim"
+  ]
+ },
+ {
   "id": "0319-1",
   "month": 3,
   "day": 19,
@@ -926,7 +963,7 @@
   "added": "2026-12-28"
  },
  {
-  "id": "0300-7",
+  "id": "0300-5",
   "month": 3,
   "day": null,
   "states": [
@@ -938,6 +975,8 @@
   "hi": "मेघालय ने गारो हिल्स परिषद चुनाव टाला; पश्चिम गारो हिल्स में दो की मौत",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
   "added": "2026-12-27",
+  "detail": "The vote had been set for 10 April. Mobile internet was cut for a week.",
+  "detailHi": "मतदान 10 अप्रैल को तय था। मोबाइल इंटरनेट एक हफ्ते बंद रहा।",
   "districts": [
    "ML:West Garo Hills"
   ]
@@ -1000,36 +1039,5 @@
   "hi": "मार्च की शुरुआत में हिमाचल में भीषण लू; CSE के अध्ययन के पांच साल में सबसे जल्दी",
   "url": "https://www.dynamitenews.com/national/india-extreme-weather-2026-climate-change-92-percent-days-heatwaves-floods",
   "added": "2026-12-27"
- },
- {
-  "id": "0300-5",
-  "month": 3,
-  "day": null,
-  "states": [
-   "TR"
-  ],
-  "sector": "P",
-  "major": false,
-  "title": "Rampada Jamatia is elected Speaker of the Tripura assembly without a contest",
-  "hi": "रामपद जमातिया निर्विरोध त्रिपुरा विधानसभा के अध्यक्ष चुने गए",
-  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
-  "added": "2026-12-27"
- },
- {
-  "id": "0300-6",
-  "month": 3,
-  "day": null,
-  "states": [
-   "SK"
-  ],
-  "sector": "K",
-  "major": false,
-  "title": "Governor Om Prakash Mathur opens the Sikkim Prerna Sthal at Bardang",
-  "hi": "राज्यपाल ओम प्रकाश माथुर ने बारदांग में सिक्किम प्रेरणा स्थल का उद्घाटन किया",
-  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
-  "added": "2026-12-27",
-  "districts": [
-   "SK:East Sikkim"
-  ]
  }
 ]

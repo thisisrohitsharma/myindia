@@ -99,7 +99,9 @@
   "title": "Eastern Sporting Union win the Manipur State League football title",
   "hi": "ईस्टर्न स्पोर्टिंग यूनियन ने मणिपुर राज्य फुटबॉल लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "NFMA Salam came second among 24 teams.",
+  "detailHi": "24 टीमों में NFMA सलाम दूसरे स्थान पर रही।"
  },
  {
   "id": "0406-1",
@@ -147,6 +149,22 @@
   "hi": "तेलंगाना में कैंसर अधिसूचित बीमारी; एक महीने में सूचना देनी होगी",
   "url": "https://www.thehindu.com/news/national/telangana/telangana-makes-cancer-a-notifiable-disease-mandates-one-month-reporting-timeline/article70834453.ece",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0406-4",
+  "month": 4,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Notices to remove Chief Election Commissioner Gyanesh Kumar are rejected in both Houses",
+  "hi": "मुख्य चुनाव आयुक्त ज्ञानेश कुमार को हटाने के नोटिस दोनों सदनों में खारिज",
+  "url": "https://www.outlookindia.com/national/outlook-year-ender-2026-the-fall-and-fall-of-election-commission-a-timeline",
+  "added": "2026-12-28",
+  "detail": "Opposition MPs had filed them in March. They filed another in the Rajya Sabha on 24 April.",
+  "detailHi": "विपक्षी सांसदों ने ये मार्च में दिए थे। 24 अप्रैल को राज्यसभा में एक और नोटिस दिया गया।"
  },
  {
   "id": "0407-1",
@@ -476,7 +494,9 @@
   "title": "Two booths are set to vote again in the Tripura tribal council election",
   "hi": "त्रिपुरा जनजातीय परिषद चुनाव में दो बूथों पर दोबारा मतदान तय",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/shillong-2.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Election Commission cited irregularities in the vote on 12 April.",
+  "detailHi": "चुनाव आयोग ने 12 अप्रैल के मतदान में गड़बड़ी बताई।"
  },
  {
   "id": "0417-1",
@@ -608,6 +628,20 @@
   ]
  },
  {
+  "id": "0420-2",
+  "month": 4,
+  "day": 20,
+  "states": [
+   "MH"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Game of Goals win the Maharashtra Football League",
+  "hi": "गेम ऑफ गोल्स ने महाराष्ट्र फुटबॉल लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0421-1",
   "month": 4,
   "day": 21,
@@ -637,6 +671,8 @@
   "hi": "आइज़ोल नगर निगम के लिए मतदान तय, गिनती 27 अप्रैल को",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/shillong-2.pdf",
   "added": "2026-12-27",
+  "detail": "There were 68 candidates, 28 of them women, for 19 wards.",
+  "detailHi": "19 वार्डों के लिए 68 उम्मीदवार थे, इनमें 28 महिलाएं।",
   "districts": [
    "MZ:Aizawl"
   ]
@@ -835,7 +871,9 @@
   "title": "India placed 157th of 180 in the World Press Freedom Index, down from 151st",
   "hi": "विश्व प्रेस स्वतंत्रता सूचकांक में भारत 180 में 157वें स्थान पर, पहले 151वां था",
   "url": "https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Norway is first.",
+  "detailHi": "नॉर्वे पहले स्थान पर है।"
  },
  {
   "id": "0430-3",
@@ -849,7 +887,25 @@
   "title": "Zinc Football Academy win Rajasthan's R-League",
   "hi": "ज़िंक फुटबॉल अकादमी ने राजस्थान की आर-लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Jaipur City came second.",
+  "detailHi": "जयपुर सिटी दूसरे स्थान पर रही।"
+ },
+ {
+  "id": "0430-4",
+  "month": 4,
+  "day": 30,
+  "states": [
+   "GA"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "SC De Goa win the Goa Professional League",
+  "hi": "एससी डी गोवा ने गोवा प्रोफेशनल लीग जीती",
+  "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
+  "added": "2026-12-28",
+  "detail": "Dempo came second.",
+  "detailHi": "डेम्पो दूसरे स्थान पर रही।"
  },
  {
   "id": "0400-1",

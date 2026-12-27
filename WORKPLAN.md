@@ -1,10 +1,10 @@
 # Work sheet
 
-801 events on 358 days, as of 28 December 2026. 18 of 35 steps are done.
+824 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 801 of 801 |
+| 1 | Event text in Hindi for every entry | Done | 824 of 824 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -34,8 +34,8 @@
 | 28 | Cheetahs | Done | Tiger census not found |
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
-| 31 | District maps and district news | Partly | Every state has a district map. 190 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 358 of 801 |
+| 31 | District maps and district news | Partly | Every state has a district map. 191 of 724 districts have an entry |
+| 32 | Two-line summaries for each event | Partly | 413 of 824 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -49,13 +49,13 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Dadra and Nagar Haveli and Daman and Diu | 2 | 1 of 3 |
 | Andaman and Nicobar Islands | 7 | 2 of 3 |
 | Meghalaya | 7 | 4 of 11 |
-| Puducherry | 7 | 1 of 4 |
 | Chandigarh | 8 | 1 of 1 |
 | Lakshadweep | 8 | 1 of 1 |
-| Jharkhand | 10 | 7 of 24 |
+| Puducherry | 8 | 1 of 4 |
 | Manipur | 10 | 2 of 16 |
-| Goa | 11 | 2 of 2 |
+| Jharkhand | 11 | 7 of 24 |
 | Nagaland | 11 | 4 of 11 |
+| Goa | 13 | 2 of 2 |
 | Mizoram | 13 | 3 of 10 |
 | Sikkim | 13 | 2 of 4 |
 | Tripura | 13 | 2 of 8 |
@@ -63,22 +63,22 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Chhattisgarh | 14 | 6 of 27 |
 | Haryana | 14 | 4 of 22 |
 | Uttarakhand | 14 | 5 of 13 |
-| Bihar | 15 | 7 of 38 |
 | Ladakh | 15 | 2 of 2 |
+| Bihar | 16 | 7 of 38 |
 | Himachal Pradesh | 16 | 4 of 12 |
 | Jammu and Kashmir | 17 | 6 of 22 |
 | Telangana | 19 | 3 of 33 |
 | West Bengal | 19 | 5 of 23 |
 | Punjab | 20 | 6 of 22 |
-| Andhra Pradesh | 22 | 8 of 13 |
-| Kerala | 22 | 6 of 14 |
-| Madhya Pradesh | 22 | 12 of 52 |
-| Karnataka | 24 | 8 of 30 |
+| Andhra Pradesh | 23 | 8 of 13 |
+| Kerala | 23 | 6 of 14 |
+| Madhya Pradesh | 24 | 12 of 52 |
 | Rajasthan | 24 | 13 of 33 |
+| Karnataka | 25 | 8 of 30 |
 | Odisha | 25 | 11 of 30 |
-| Uttar Pradesh | 27 | 12 of 75 |
-| Assam | 28 | 9 of 33 |
-| Maharashtra | 29 | 8 of 35 |
-| Tamil Nadu | 31 | 10 of 37 |
-| Gujarat | 32 | 9 of 34 |
-| Delhi | 53 | 1 of 1 |
+| Uttar Pradesh | 28 | 12 of 75 |
+| Assam | 30 | 10 of 33 |
+| Maharashtra | 30 | 8 of 35 |
+| Tamil Nadu | 33 | 10 of 37 |
+| Gujarat | 36 | 9 of 34 |
+| Delhi | 55 | 1 of 1 |
