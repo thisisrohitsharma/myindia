@@ -1,0 +1,13 @@
+import { events } from "."; import type { ArchiveEvent } from "./schema";
+/* Chosen by hand: firsts, wins and works completed. Each line is the start of an event's headline, so the facts and sources stay in one place. */
+const pick: Record<string, string[]> = {
+  science: ["IIT Madras in Chennai switches on PARAM", "The fast breeder reactor at Kalpakkam", "ISRO test-fires the power head", "India's first landing approach guided by GAGAN", "Skyroot's Vikram-1 reaches orbit", "GSLV-F17 carries", "Semi-cryogenic engine test article", "Mahesh Kakde", "GSLV-F18 launches", "Submersible Matsya-6000 reaches"],
+  sport: ["Jammu and Kashmir win the Ranji", "India beat New Zealand in the final to win the men's T20", "India finish fourth at the Glasgow", "India's women win Asian Games hockey", "India close the Asian Games", "Anuj Shrivatri becomes", "India win the Under-19 Asia Cup", "India beat Pakistan 2-1"],
+  build: ["India's first Vande Bharat sleeper", "Railways switch on a record 472", "PM Modi opens the last Namo Bharat", "Noida International Airport", "PM Modi opens the Delhi-Dehradun", "PM Modi opens the 594 km", "India's first hydrogen train", "Alluri Sitarama Raju", "India's first LNG-powered"],
+  industry: ["Jonnagiri gold mine", "PM Modi opens CG Semi", "Skyroot Aerospace becomes India's first spacetech", "India's non-fossil power capacity", "Electric car sales pass 3 lakh", "NPCI data shows 24.72"],
+  defence: ["Visakhapatnam hosts the International Fleet", "DRDO flies TARA", "Stealth frigate INS Mahendragiri", "The Kusha long-range", "The first fully Indian-made AK-203"],
+  culture: ["Manipuri film Boong", "Sarnath joins", "Guwahati airport's new terminal wins"],
+  society: ["Kalpetta in Wayanad", "Sikkim is declared fully literate", "Uttarakhand is reported", "Lakshadweep is declared fully literate"],
+  nature: ["Patna Bird Sanctuary", "Glaw Lake becomes", "Chandigarh's Sukhna", "Nine cubs born at Kuno"] };
+export const proudKinds: [string, string, string][] = [["science", "Science and space", "विज्ञान और अंतरिक्ष"], ["sport", "Sport", "खेल"], ["build", "Built and opened", "निर्माण"], ["industry", "Industry", "उद्योग"], ["defence", "Defence", "रक्षा"], ["culture", "Culture", "संस्कृति"], ["society", "People", "समाज"], ["nature", "Nature", "प्रकृति"]];
+export const proud: (ArchiveEvent & { kind: string })[] = Object.entries(pick).flatMap(([kind, l]) => l.map(s => { const e = events.filter(x => x.title.startsWith(s)); if (e.length !== 1) throw new Error(`proud.ts: ${s} matches ${e.length}`); return { ...e[0], kind }; })).sort((a, b) => a.month - b.month || (a.day ?? 32) - (b.day ?? 32));

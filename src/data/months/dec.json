@@ -533,10 +533,11 @@
   "major": true,
   "title": "The first fully Indian-made AK-203 rifle is handed over at Korwa, Amethi",
   "hi": "अमेठी के कोरवा में पहली पूरी तरह स्वदेशी AK-203 राइफल सौंपी गई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.army-technology.com/news/india-sher-assault-rifle/",
   "added": "2026-12-27",
-  "detail": "The rifle is named Sher.",
-  "detailHi": "राइफल का नाम शेर है।",
+  "detail": "The rifle, named Sher, is a Russian design made by a joint company of the two countries.",
+  "detailHi": "शेर नाम की यह राइफल रूसी डिज़ाइन की है और दोनों देशों की साझा कंपनी ने बनाई है।",
+  "detailUrl": "https://m.thewire.in/article/security/ak-203-the-russian-assault-rifle-india-now-calls-its-own",
   "districts": [
    "UP:Amethi"
   ]
@@ -1297,5 +1298,21 @@
   "districts": [
    "TR:Gomati"
   ]
+ },
+ {
+  "id": "1200-3",
+  "month": 12,
+  "day": null,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Submersible Matsya-6000 reaches 503 metres without crew in the Bay of Bengal",
+  "hi": "पनडुब्बी मत्स्य-6000 बिना चालक दल के बंगाल की खाड़ी में 503 मीटर तक पहुंची",
+  "url": "https://indianmasterminds.com/news/government/matsya-6000-submersible-reaches-503-metres-bay-of-bengal-258221/",
+  "added": "2026-12-28",
+  "detail": "The goal is to take people to 6,000 metres.",
+  "detailHi": "लक्ष्य लोगों को 6,000 मीटर तक ले जाना है।"
  }
 ]

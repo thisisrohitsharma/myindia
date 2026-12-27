@@ -389,10 +389,11 @@
   "major": true,
   "title": "Home Ministry proposes a special constitutional chapter and an elected body for Ladakh",
   "hi": "गृह मंत्रालय ने लद्दाख के लिए विशेष संवैधानिक प्रावधान और निर्वाचित निकाय का प्रस्ताव दिया",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.outlookindia.com/national/what-is-article-371k-and-how-could-it-change-ladakhs-governance",
   "added": "2026-12-27",
-  "detail": "The proposal is for a new Chapter K under Article 371.",
-  "detailHi": "प्रस्ताव अनुच्छेद 371 के तहत नए अध्याय K का है।"
+  "detail": "It would be Article 371(K). The meeting with Leh and Kargil groups ended without a major breakthrough.",
+  "detailHi": "यह अनुच्छेद 371(K) होगा। लेह और करगिल के संगठनों के साथ बैठक बिना किसी बड़ी सहमति के खत्म हुई।",
+  "detailUrl": "https://www.greaterkashmir.com/ladakh/sub-committee-meeting-on-ladakh-issues-held-in-new-delhi-12513246"
  },
  {
   "id": "0909-2",
@@ -987,6 +988,20 @@
   ]
  },
  {
+  "id": "0922-4",
+  "month": 9,
+  "day": 22,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Karnataka's list of drought-hit taluks reaches 177 of 240",
+  "hi": "कर्नाटक के सूखाग्रस्त तालुकों की सूची 240 में से 177 पर पहुंची",
+  "url": "https://www.downtoearth.org.in/natural-disasters/maharashtra-declares-drought-in-265-talukas-as-crop-losses-mount-after-weak-monsoon",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0923-1",
   "month": 9,
   "day": 23,
@@ -1101,10 +1116,11 @@
   "major": true,
   "title": "About 526 kg of narcotics is seized at sea west of Lakshadweep and taken to Mumbai",
   "hi": "लक्षद्वीप के पश्चिम में समुद्र से करीब 526 किलो नशीले पदार्थ ज़ब्त, मुंबई लाए गए",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://thefederal.com/category/news/coast-guard-intercepts-iranian-boat-with-526-kg-heroin-meth-worth-rs-3000-crore-258079",
   "added": "2026-12-27",
-  "detail": "The Coast Guard took it from an Iranian dhow and detained five Pakistani nationals.",
-  "detailHi": "तटरक्षक बल ने इसे एक ईरानी नाव से पकड़ा और पांच पाकिस्तानी नागरिकों को हिरासत में लिया।",
+  "detail": "The Coast Guard and the Gujarat anti-terror squad took it from an Iranian boat and held five Pakistani nationals.",
+  "detailHi": "तटरक्षक बल और गुजरात एटीएस ने इसे एक ईरानी नाव से पकड़ा और पांच पाकिस्तानी नागरिकों को हिरासत में लिया।",
+  "detailUrl": "https://www.outlookindia.com/international/iranian-boat-seized-with-rs-3000-crore-drugs-in-arabian-sea-5-pakistanis-held",
   "districts": [
    "LD:Lakshadweep",
    "MH:Mumbai"
@@ -1228,10 +1244,11 @@
   "major": true,
   "title": "India's first LNG-powered train is flagged off from Sabarmati, Ahmedabad",
   "hi": "भारत की पहली LNG ट्रेन अहमदाबाद के साबरमती से रवाना",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.business-standard.com/india-news/amit-shah-flags-off-india-s-first-lng-powered-train-from-sabarmati-126092800027_1.html",
   "added": "2026-12-28",
-  "detail": "It runs on both diesel and LNG.",
-  "detailHi": "यह डीज़ल और LNG दोनों से चलती है।",
+  "detail": "It runs on both diesel and LNG. LNG can replace up to 40% of the diesel.",
+  "detailHi": "यह डीज़ल और LNG दोनों से चलती है। LNG 40% तक डीज़ल की जगह ले सकती है।",
+  "detailUrl": "https://telanganatoday.com/indias-first-lng-powered-train-flagged-off-in-ahmedabad",
   "districts": [
    "GJ:Ahmedabad"
   ]

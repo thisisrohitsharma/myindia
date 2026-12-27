@@ -31,6 +31,36 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0701-3",
+  "month": 7,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "Japan's Prime Minister Sanae Takaichi begins her first official visit to India, for the annual summit",
+  "hi": "जापान की प्रधानमंत्री साने ताकाइची सालाना शिखर बैठक के लिए पहली आधिकारिक भारत यात्रा पर",
+  "url": "https://news.webindia123.com/news/articles/Business/20260702/4470266.html",
+  "added": "2026-12-28",
+  "detail": "The visit ran from 1 to 3 July. It was the 16th such summit.",
+  "detailHi": "यह यात्रा 1 से 3 जुलाई तक चली। यह ऐसी 16वीं बैठक थी।"
+ },
+ {
+  "id": "0701-4",
+  "month": 7,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Army sets up its first five Integrated Battle Groups",
+  "hi": "सेना ने पहले पांच एकीकृत युद्ध समूह बनाए",
+  "url": "https://quwa.org/india-defence-news/india-conducts-maiden-flight-test-of-indigenous-kusha-long-range-air-defence-missile/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0702-2",
   "month": 7,
   "day": 2,
@@ -41,10 +71,11 @@
   "major": true,
   "title": "Maruti Suzuki's Kharkhoda plant in Sonipat is inaugurated with Japan's PM present",
   "hi": "सोनीपत में मारुति सुज़ुकी के खरखौदा प्लांट का उद्घाटन, जापान की प्रधानमंत्री भी मौजूद",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/july/maruti-suzuki-s-kharkhoda-vehicle-manufacturing-facility-inaugurated-by-hon-ble-prime-minister-shri-narendra-modi-and-prime-minister-of-japan-h-e-ms-sanae-takaichi",
   "added": "2026-12-27",
-  "detail": "It can make 5 lakh vehicles a year, and up to 10 lakh later.",
-  "detailHi": "यहां साल में 5 लाख गाड़ियां बन सकती हैं, आगे 10 लाख तक।",
+  "detail": "The two prime ministers opened it by video from Delhi. It can make 5 lakh vehicles a year, to be raised to 10 lakh.",
+  "detailHi": "दोनों प्रधानमंत्रियों ने दिल्ली से वीडियो के ज़रिए उद्घाटन किया। यहां साल में 5 लाख गाड़ियां बन सकती हैं, आगे 10 लाख।",
+  "detailUrl": "https://www.globalsuzuki.com/globalnews/2026/pdf/0702a.pdf",
   "districts": [
    "HR:Sonipat"
   ]
@@ -116,6 +147,26 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0704-3",
+  "month": 7,
+  "day": 4,
+  "states": [
+   "GJ"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "PM Modi opens CG Semi's chip packaging plant at Sanand",
+  "hi": "प्रधानमंत्री मोदी ने साणंद में CG सेमी के चिप पैकेजिंग प्लांट का उद्घाटन किया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2281149",
+  "added": "2026-12-27",
+  "detail": "The foundation was laid in March 2024.",
+  "detailHi": "इसकी नींव मार्च 2024 में रखी गई थी।",
+  "detailUrl": "https://www.fonearena.com/blog/?p=486861",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
+ },
+ {
   "id": "0704-1",
   "month": 7,
   "day": 4,
@@ -144,7 +195,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0704-3",
+  "id": "0704-4",
   "month": 7,
   "day": 4,
   "states": [
@@ -160,7 +211,7 @@
   "detailHi": "दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।"
  },
  {
-  "id": "0704-4",
+  "id": "0704-5",
   "month": 7,
   "day": 4,
   "states": [
@@ -269,23 +320,6 @@
   ]
  },
  {
-  "id": "0707-3",
-  "month": 7,
-  "day": 7,
-  "states": [
-   "GJ"
-  ],
-  "sector": "S",
-  "major": true,
-  "title": "CG Semi opens a chip packaging plant at Sanand",
-  "hi": "CG सेमी ने साणंद में चिप पैकेजिंग प्लांट खोला",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "districts": [
-   "GJ:Ahmedabad"
-  ]
- },
- {
   "id": "0707-2",
   "month": 7,
   "day": 7,
@@ -320,6 +354,25 @@
   ]
  },
  {
+  "id": "0708-2",
+  "month": 7,
+  "day": 8,
+  "states": [
+   "TN",
+   "MH"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Aswath S, 17, of Kanyakumari becomes India's 98th chess grandmaster, in Pune",
+  "hi": "कन्याकुमारी के 17 साल के अश्वत एस पुणे में भारत के 98वें शतरंज ग्रैंडमास्टर बने",
+  "url": "https://newsonair.gov.in/indias-aswath-s-becomes-countrys-98th-chess-grandmaster/",
+  "added": "2026-12-28",
+  "districts": [
+   "TN:Kanyakumari",
+   "MH:Pune"
+  ]
+ },
+ {
   "id": "0709-1",
   "month": 7,
   "day": 9,
@@ -334,6 +387,22 @@
   "added": "2026-12-27",
   "detail": "The uranium is for peaceful use. The two also plan bigger exercises and more information sharing.",
   "detailHi": "यूरेनियम शांतिपूर्ण इस्तेमाल के लिए है। दोनों बड़े अभ्यास और ज़्यादा जानकारी साझा करेंगे।"
+ },
+ {
+  "id": "0709-2",
+  "month": 7,
+  "day": 9,
+  "states": [
+   "UK"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Uttarakhand is reported as India's sixth fully literate state",
+  "hi": "उत्तराखंड भारत का छठा पूर्ण साक्षर राज्य बना",
+  "url": "https://newsonair.gov.in/uttarakhand-becomes-countrys-sixth-fully-literate-state/",
+  "added": "2026-12-28",
+  "detail": "It follows Mizoram, Goa, Tripura, Himachal Pradesh and Sikkim.",
+  "detailHi": "इससे पहले मिज़ोरम, गोवा, त्रिपुरा, हिमाचल प्रदेश और सिक्किम को यह दर्जा मिला।"
  },
  {
   "id": "0710-1",
@@ -362,10 +431,11 @@
   "major": true,
   "title": "Stealth frigate INS Mahendragiri joins the Eastern Fleet at Visakhapatnam",
   "hi": "स्टेल्थ फ्रिगेट INS महेंद्रगिरि विशाखापत्तनम में पूर्वी बेड़े में शामिल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://dailypioneer.com/news/slug-lite/defence-minister-rajnath-singh-commissions-ins-mahendragiri?year=2026",
   "added": "2026-12-27",
-  "detail": "It is the sixth ship of Project 17A, built by Mazagon Dock.",
-  "detailHi": "यह प्रोजेक्ट 17A का छठा जहाज़ है, जिसे मझगांव डॉक ने बनाया।",
+  "detail": "It is the sixth Project 17A frigate to join the Navy, built by Mazagon Dock in Mumbai.",
+  "detailHi": "यह नौसेना में शामिल प्रोजेक्ट 17A का छठा फ्रिगेट है, जिसे मुंबई के मझगांव डॉक ने बनाया।",
+  "detailUrl": "https://www.onmanorama.com/upsc/current-affairs/2026/07/11/indian-navy-commissions-ins-mahendragiri.html",
   "districts": [
    "AP:Visakhapatnam"
   ]
@@ -886,10 +956,10 @@
   "major": true,
   "title": "Nandan Nilekani is asked to lead a six-member task force on exam reform",
   "hi": "परीक्षा सुधार पर छह सदस्यों की टास्क फोर्स की कमान नंदन नीलेकणि को",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://www.outlookindia.com/national/nandan-nilekani-ex-isro-chief-former-ib-director-why-this-is-not-a-conventional-exam-reform-panel",
   "added": "2026-12-27",
-  "detail": "Former ISRO chief S. Somanath and IIT Madras director V. Kamakoti are members.",
-  "detailHi": "इसरो के पूर्व प्रमुख एस. सोमनाथ और IIT मद्रास के निदेशक वी. कामकोटि सदस्य हैं।"
+  "detail": "It is the second panel on exam reform in two years. A former ISRO chief and a former Intelligence Bureau director are on it.",
+  "detailHi": "यह दो साल में परीक्षा सुधार पर दूसरी समिति है। इसमें इसरो के एक पूर्व प्रमुख और खुफिया ब्यूरो के एक पूर्व निदेशक भी हैं।"
  },
  {
   "id": "0727-1",

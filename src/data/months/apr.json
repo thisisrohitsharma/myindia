@@ -71,6 +71,20 @@
   "detailHi": "योजना 2019 में शुरू हुई थी।"
  },
  {
+  "id": "0403-3",
+  "month": 4,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Navy commissions the stealth frigate INS Taragiri",
+  "hi": "नौसेना में स्टेल्थ फ्रिगेट INS तारागिरि शामिल",
+  "url": "https://www.onmanorama.com/upsc/current-affairs/2026/07/11/indian-navy-commissions-ins-mahendragiri.html",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0404-1",
   "month": 4,
   "day": 4,
@@ -428,10 +442,11 @@
   "major": true,
   "title": "PM Modi opens the Delhi-Dehradun corridor",
   "hi": "प्रधानमंत्री मोदी ने दिल्ली-देहरादून कॉरिडोर का उद्घाटन किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2251855",
   "added": "2026-12-28",
-  "detail": "It cost about ₹12,000 crore and has a raised wildlife stretch of nearly 12 km.",
-  "detailHi": "इसकी लागत करीब ₹12,000 करोड़ है और इसमें करीब 12 किमी का ऊंचा वन्यजीव मार्ग है।",
+  "detail": "The 213 km road cost over ₹12,000 crore. It is meant to cut the trip from more than six hours to about two and a half.",
+  "detailHi": "213 किमी की सड़क पर ₹12,000 करोड़ से ज़्यादा खर्च हुए। सफर छह घंटे से घटकर करीब ढाई घंटे होने की उम्मीद है।",
+  "detailUrl": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-uttarakhand-and-up-on-14-april/",
   "districts": [
    "UK:Dehradun",
    "DL:Delhi"

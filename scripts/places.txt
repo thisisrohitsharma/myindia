@@ -159,3 +159,6 @@ Kailaras|MP|Morena
 Zanskar|LA|Kargil
 Bhiwandi|MH|Thane
 Sabarmati|GJ|Ahmedabad
+Mundra|GJ|Kutch
+Kanyakumari|TN|Kanyakumari
+Pune|MH|Pune

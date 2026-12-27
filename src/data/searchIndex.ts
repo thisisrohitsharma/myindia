@@ -1,15 +1,18 @@
 import Fuse from "fuse.js";
 import { byCode, events, human, iso, monthSlug, MONTHS, sectors, states } from ".";
-import { bills } from "./bills"; import { festivals } from "./more"; import { rankings } from "./rankings"; import { trips } from "./trips";
+import { bills } from "./bills"; import { festivals } from "./more"; import { rankings } from "./rankings"; import { topics } from "./topics"; import { districts } from "./districts"; import { trips } from "./trips";
 export interface Hit { t: string; s: string; k: string; href: string; ev?: number }
 const alias: Record<string, string> = { DL: "dilli new delhi ncr नई दिल्ली", UP: "lucknow noida varanasi prayagraj लखनऊ नोएडा वाराणसी प्रयागराज", MH: "mumbai bombay pune nagpur मुंबई पुणे नागपुर", WB: "kolkata calcutta bangal कोलकाता बंगाल", KA: "bengaluru bangalore बेंगलुरु", TN: "chennai madras चेन्नई", TS: "hyderabad हैदराबाद", GJ: "ahmedabad surat अहमदाबाद सूरत", BR: "patna पटना", RJ: "jaipur जयपुर", KL: "keralam kochi केरलम कोच्चि", MP: "indore bhopal इंदौर भोपाल", JK: "srinagar jammu kashmir श्रीनगर", OD: "orissa bhubaneswar भुवनेश्वर", JH: "ranchi रांची" };
 export const items: Hit[] = [
   ...states.map(s => ({ t: s.name, s: s.cm ? `State page. Chief minister ${s.cm.name}` : "Union territory page", k: `${s.hi} ${alias[s.code] ?? ""}`, href: `/states/${s.slug}/` })),
+  ...topics.map(x => ({ t: x.en, s: `Topic, ${x.items.length} events`, k: x.hi, href: `/topics/${x.slug}/` })),
+  ...districts.map(d => ({ t: d.name, s: `District of ${d.state}, ${d.items.length} ${d.items.length === 1 ? "event" : "events"}`, k: "zila zilla district ज़िला", href: `/states/${d.stateSlug}/${d.slug}/` })),
   ...events.map((e, i) => ({ t: e.title, s: `${e.day ? human(iso(e.month, e.day)) : MONTHS[e.month - 1]}, ${e.states.map(c => byCode[c].name).join(", ")}`, k: `${e.hi} ${e.detail ?? ""} ${e.detailHi ?? ""} ${sectors[e.sector].name} ${sectors[e.sector].hi} ${e.states.map(c => byCode[c].hi + " " + (alias[c] ?? "")).join(" ")}`, href: e.day ? `/day/${iso(e.month, e.day)}/` : `/month/${monthSlug(e.month)}/`, ev: i })),
   ...bills.map(b => ({ t: b.name, s: `${b.session}, ${b.status.toLowerCase()}`, k: "bill parliament sansad " + b.what, href: "/parliament/" })),
   ...rankings.map(r => ({ t: r.title, s: "Ranking", k: r.rows.map(x => x[0]).join(" "), href: `/rankings/#${r.slug}` })),
   ...trips.map(x => ({ t: `PM Modi in ${x.country}`, s: `${human(x.from)}, ${x.place}`, k: "narendra modi visit " + x.what, href: "/pm-visits/" })),
   ...festivals.map(f => ({ t: f.name, s: `Festival, ${f.date}`, k: "festival tyohar mela " + f.states.map(c => byCode[c].name).join(" "), href: "/festivals/" })),
+  { t: "Proud India", s: "Firsts, wins and works completed, as a timeline", k: "garv proud achievements uplabdhi गर्व उपलब्धि", href: "/proud/" },
   { t: "Union Budget 2026-27", s: "Key numbers, ministries, income tax calculator", k: "budget income tax slab calculator aaykar बजट आयकर टैक्स", href: "/budget/" },
   { t: "Prices and markets", s: "Gold, petrol, LPG, Nifty, UPI, inflation, rupee", k: "petrol diesel tel पेट्रोल डीज़ल सोना चांदी महंगाई sona chandi gold silver lpg gas cylinder nifty sensex upi cpi mehngai dollar", href: "/prices/" }];
 const fuse = new Fuse(items, { keys: [{ name: "t", weight: 3 }, { name: "s", weight: 1.4 }, { name: "k", weight: 1 }], threshold: 0.3, ignoreLocation: true, minMatchCharLength: 2, useExtendedSearch: false });

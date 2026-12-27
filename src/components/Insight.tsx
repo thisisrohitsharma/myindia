@@ -1,0 +1,7 @@
+import Link from "next/link"; import type { ArchiveEvent } from "@/data/schema"; import { byCode, MONTHS, monthSlug } from "@/data/labels"; import { L, Month, StateName } from "./i18n";
+/* Two small charts for a set of events: how many each month, and which states come up most. */
+export default function Insight({ items, code }: { items: ArchiveEvent[]; code?: string }) {
+  const by = MONTHS.map((_, i) => items.filter(e => e.month === i + 1).length), mx = Math.max(1, ...by), n: Record<string, number> = {}; items.forEach(e => e.states.forEach(c => c !== "IN" && c !== "XX" && c !== code && (n[c] = (n[c] ?? 0) + 1))); const st = Object.entries(n).sort((a, b) => b[1] - a[1]).slice(0, 6), top = st[0]?.[1] ?? 1;
+  return <div className="ins"><div><h2><L en="Events by month" hi="महीने के हिसाब से घटनाएं" /></h2><div className="mb12">{by.map((c, i) => <Link key={i} href={`/month/${monthSlug(i + 1)}/`} aria-label={`${MONTHS[i]}: ${c}`}><span className="mono">{c || ""}</span><i style={{ height: c ? `${Math.max(6, c / mx * 100)}%` : "2px" }} className={c ? "" : "z"} /><small><Month m={i + 1} short /></small></Link>)}</div></div>
+    {st.length > 1 && <div><h2><L en="States named most" hi="सबसे ज़्यादा किन राज्यों का नाम" /></h2><div className="bars sb">{st.map(([c, k]) => <div key={c}><Link href={`/states/${byCode[c].slug}/`}><StateName c={c} /></Link><i style={{ width: `${k / top * 100}%` }} /><span className="mono">{k}</span></div>)}</div></div>}</div>;
+}

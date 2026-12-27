@@ -16,7 +16,7 @@ with sync_playwright() as p:
   err=[]
   def pg(w,h):
     g=b.new_page(viewport=dict(width=w,height=h));g.on('response',lambda r:r.status>=400 and err.append(('R',g.url,r.url)));g.on('pageerror',lambda e:err.append(('E',g.url,str(e)[:200])));g.on('console',lambda m:m.type=='error' and err.append(('C',g.url,m.text[:200])));return g
-  R=['/','/calendar/','/month/july/','/day/2026-07-18/','/day/2026-07-04/','/day/2026-01-03/','/day/2026-12-30/','/states/','/states/bihar/','/states/chandigarh/','/sector/','/sector/sport/','/pm-visits/','/parliament/','/prices/','/rankings/','/search/?q=vikrm','/sources/','/budget/','/festivals/','/moments/','/compare/','/states/punjab/','/sector/tech/','/sector/economy/','/states/himachal-pradesh/']
+  R=['/','/calendar/','/month/july/','/day/2026-07-18/','/day/2026-07-04/','/day/2026-01-03/','/day/2026-12-30/','/states/','/states/bihar/','/states/chandigarh/','/sector/','/sector/sport/','/pm-visits/','/parliament/','/prices/','/rankings/','/search/?q=vikrm','/sources/','/budget/','/festivals/','/moments/','/compare/','/topics/','/topics/railways/','/districts/','/states/kerala/wayanad/','/proud/','/states/punjab/','/sector/tech/','/sector/economy/','/states/himachal-pradesh/']
   for n,w,h in(('d',1280,860),('m',360,740)):
     g=pg(w,h)
     for r in R:

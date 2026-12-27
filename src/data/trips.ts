@@ -37,6 +37,7 @@ export const domestic: Trip[] = [
   t("03-31","03-31","Gujarat","Vav-Tharad","Launched projects of about ₹20,000 crore","https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-and-dedicates-to-the-nation-development-projects-worth-more-than-%E2%82%B920000-crore-in-vav-tharadgujarat/?comment=disable"),
   t("06-05","06-05","Gujarat","Surat","On the official schedule for projects of about ₹18,800 crore","https://www.pmindia.gov.in/en/news_updates/pm-to-visit-surat-and-daman-on-5th-june/"),
   t("06-05","06-05","Dadra and Nagar Haveli and Daman and Diu","Daman","Opened an airport terminal and the NAMO Hospital","https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/"),
+  t("07-04","07-04","Gujarat","Sanand","Opened the CG Semi chip packaging plant","https://pib.gov.in/PressReleasePage.aspx?PRID=2281149"),
   t("08-01","08-01","Andhra Pradesh","Bhogapuram","Opened Alluri Sitarama Raju International Airport","https://ddnews.gov.in/en/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-at-bhogapuram-in-andhra-pradesh/"),
   t("08-15","08-15","Delhi","Red Fort","Independence Day address","https://www.youtube.com/watch?v=5fOWrGtaT0M"),
   t("09-12","09-13","Delhi","Bharat Mandapam","Hosted the BRICS summit","https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways"),

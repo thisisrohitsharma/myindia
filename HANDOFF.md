@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 823 events on 359 days, 417 with a second line. 342 events, 25 of them big, still link to exam-preparation sites.
+- State: 832 events on 359 days, 424 with a second line. 322 events, 5 of them big, still link to exam-preparation sites.
 
 ## Rules
 
@@ -20,7 +20,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 ## One round
 
 1. Take up to 20 events that link to an exam-preparation site, big ones first. Search for a ministry page, broadcaster or newspaper for each.
-2. Check the date, the numbers and the wording. Of 40 checked so far, seven were wrong, mostly in the date.
+2. Check the date, the numbers and the wording. Of 60 checked so far, nine were wrong, mostly in the date.
 3. Edit the text files, never `src/data/months/*.json`, which are generated:
    - `scripts/new-events.txt`: `MMDD|STATES|SECTOR|MAJOR|English|URL|Hindi`
    - `scripts/events.txt` and `scripts/extra-events.txt`: the Hindi is in `scripts/hindi.txt`, line by line, so change dates in both
@@ -76,27 +76,13 @@ At most three rounds a day, to spare the plan's usage limits. Tell Rohit once, a
 ## Big events still to check
 
 1. 1/1: India takes the BRICS chair from Brazil, for the fourth time
-2. 15/1: Army Day parade is held in Jaipur, the first outside a cantonment
-3. 15/3: Election Commission sets April polls for Assam, Kerala, Tamil Nadu, West Bengal and Puducherry
-4. 14/4: PM Modi opens the Delhi-Dehradun corridor
-5. 22/5: Balangir and Sasaram touch 48°C and Varanasi 47°C as India has 97 of the world's 100 hottest cities
-6. 11/6: Assam and Nagaland agree to explore oil and gas in their disputed border belt
-7. 2/7: Maruti Suzuki's Kharkhoda plant in Sonipat is inaugurated with Japan's PM present
-8. 7/7: CG Semi opens a chip packaging plant at Sanand
-9. 11/7: Stealth frigate INS Mahendragiri joins the Eastern Fleet at Visakhapatnam
-10. 26/7: Nandan Nilekani is asked to lead a six-member task force on exam reform
-11. 6/8: Punjab ranks first in NITI Aayog's school education index, ahead of Kerala
-12. 9/9: Home Ministry proposes a special constitutional chapter and an elected body for Ladakh
-13. 25/9: About 526 kg of narcotics is seized at sea west of Lakshadweep and taken to Mumbai
-14. 27/9: India's first LNG-powered train is flagged off from Sabarmati, Ahmedabad
-15. 11/10: Lakshadweep is declared fully literate
-16. 15/10: PM Modi opens Leh's new airport terminal and projects worth about ₹3,350 crore by video link
-17. 6/11: Deep-sea submersible MATSYA-6000 finishes trials without crew at Kattupalli, Thiruvallur
-18. 8/11: Anuj Shrivatri becomes India's 100th chess grandmaster
-19. 14/11: India win the Under-19 Asia Cup in Oman, beating Pakistan by one wicket
-20. 17/11: India beat Pakistan 2-1 to win the SAFF Championship in men's football
-21. 20/11: The 57th International Film Festival of India opens in Goa
-22. 23/11: India and Nepal flag off the Ayodhya-Janakpur Saryu-Kamala Express
-23. 25/11: A ₹2,014 crore airport at Doloo in Cachar is approved
-24. 4/12: Four cubs born at Kuno on Cheetah Day take the count to 66, 47 of them born in India
-25. 12/12: The first fully Indian-made AK-203 rifle is handed over at Korwa, Amethi
+2. 11/6: Assam and Nagaland agree to explore oil and gas in their disputed border belt
+3. 20/11: The 57th International Film Festival of India opens in Goa
+4. 25/11: A ₹2,014 crore airport at Doloo in Cachar is approved
+5. 4/12: Four cubs born at Kuno on Cheetah Day take the count to 66, 47 of them born in India
+
+## Where the newer pages get their data
+
+- `src/data/topics.json`: words that put an event in a topic
+- `src/data/proud.ts`: starts of headlines on the Proud India page. Change a headline and the build stops until this matches.
+- District pages are made from `scripts/places.txt`.

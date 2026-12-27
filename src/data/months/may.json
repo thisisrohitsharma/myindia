@@ -387,6 +387,22 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0516-2",
+  "month": 5,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "An ordinance raises the Supreme Court to 37 judges, besides the Chief Justice",
+  "hi": "अध्यादेश से सुप्रीम कोर्ट में मुख्य न्यायाधीश के अलावा 37 जज",
+  "url": "https://www.barandbench.com/news/law-policy/president-promulgates-ordinance-to-increase-supreme-court-judge-strength-to-38",
+  "added": "2026-12-28",
+  "detail": "It was notified on 16 May, eleven days after the Cabinet cleared the plan.",
+  "detailHi": "यह 16 मई को अधिसूचित हुआ, कैबिनेट की मंज़ूरी के ग्यारह दिन बाद।"
+ },
+ {
   "id": "0517-1",
   "month": 5,
   "day": 17,
@@ -531,10 +547,10 @@
   "major": true,
   "title": "Balangir and Sasaram touch 48°C and Varanasi 47°C as India has 97 of the world's 100 hottest cities",
   "hi": "बलांगीर और सासाराम 48 डिग्री, वाराणसी 47 डिग्री; दुनिया के 100 सबसे गर्म शहरों में 97 भारत के",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://www.oneindia.com/india/97-out-of-100-hottest-cities-are-burning-in-india-check-the-temperatures-8095823.html",
   "added": "2026-12-27",
-  "detail": "On that day's list, 97 of the world's 100 hottest cities were in India.",
-  "detailHi": "उस दिन की सूची में दुनिया के 100 सबसे गर्म शहरों में 97 भारत के थे।",
+  "detail": "The figures are live readings from the website AQI.in, not the weather office's official records.",
+  "detailHi": "ये आंकड़े वेबसाइट AQI.in की लाइव रीडिंग हैं, मौसम विभाग का आधिकारिक रिकॉर्ड नहीं।",
   "districts": [
    "OD:Balangir",
    "BR:Rohtas",
@@ -923,5 +939,24 @@
   "hi": "हरियाणा ने ₹5 लाख करोड़ निवेश और 10 लाख नौकरियों के लक्ष्य वाली औद्योगिक नीति मंज़ूर की",
   "url": "https://statesinmotion.substack.com/p/states-in-motion-whats-happening-eaf",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0500-4",
+  "month": 5,
+  "day": null,
+  "states": [
+   "GJ"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "About 115 kg of cocaine is seized off Mundra, Kutch",
+  "hi": "कच्छ के मुंद्रा के पास समुद्र में करीब 115 किलो कोकीन ज़ब्त",
+  "url": "https://www.bairdmaritime.com/security/non-naval-security/coast-guard/coast-guard-seizes-lakshadweep-narcotics",
+  "added": "2026-12-28",
+  "detail": "The Coast Guard and the Gujarat anti-terror squad worked together.",
+  "detailHi": "तटरक्षक बल और गुजरात एटीएस ने मिलकर कार्रवाई की।",
+  "districts": [
+   "GJ:Kutch"
+  ]
  }
 ]

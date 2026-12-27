@@ -9,3 +9,4 @@ export const iso = (m: number, d: number) => `2026-${String(m).padStart(2, "0")}
 export const LAST = "2026-12-27";
 export const host = (u: string) => new URL(u).hostname.replace(/^(www|m|en)\./, "");
 export const human = (d: string) => `${+d.slice(8)} ${MONTHS[+d.slice(5, 7) - 1]}`;
+export const districtSlug = (n: string) => n.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");

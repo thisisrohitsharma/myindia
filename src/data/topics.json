@@ -1,0 +1,280 @@
+[
+{
+"slug": "railways",
+"g": "b",
+"en": "Railways",
+"hi": "रेलवे",
+"re": "\\b(rail|railways?|trains?|vande bharat|amrit bharat|namo bharat|metro|kavach|locomotive|rrts)\\b",
+"not": "rail corridor of|train accident insurance"
+},
+{
+"slug": "roads",
+"g": "b",
+"en": "Roads and bridges",
+"hi": "सड़कें और पुल",
+"re": "\\b(expressway|highways?|bridge|corridor opens|flyover|road project|roads|ropeway|tunnel|six-lane|delhi-dehradun)\\b"
+},
+{
+"slug": "aviation",
+"g": "b",
+"en": "Airports and aviation",
+"hi": "हवाई अड्डे और विमानन",
+"re": "\\b(airports?|airlines?|indigo|air india|aviation|flights? (?:cancel|resume|suspend)|seaplane|helicopter service|dgca)\\b"
+},
+{
+"slug": "ports",
+"g": "b",
+"en": "Ports and shipping",
+"hi": "बंदरगाह और जहाज़रानी",
+"re": "\\b(ports?|shipping|shipyard|cargo ship|tanker|vessel|waterway|cruise|seafarers?)\\b",
+"not": "airport|frigate|passport|cruise missile|overturns"
+},
+{
+"slug": "energy",
+"g": "b",
+"en": "Power and energy",
+"hi": "बिजली और ऊर्जा",
+"re": "\\b(power plant|solar|wind (?:power|energy)|renewable|green hydrogen|hydrogen|nuclear|reactor|uranium|coal|lng|lpg|oil|gas|petrol|diesel|refinery|electricity|hydro|thermal|battery|ethanol)\\b",
+"not": "nuclear-capable|gas leak kills"
+},
+{
+"slug": "mining",
+"g": "e",
+"en": "Mining and minerals",
+"hi": "खनन और खनिज",
+"re": "\\b(mine|mines|mining|miners|critical minerals?|rare earths?|lithium|gold mine|coal|uranium)\\b",
+"not": "minefield"
+},
+{
+"slug": "chips",
+"g": "e",
+"en": "Chips and electronics",
+"hi": "चिप और इलेक्ट्रॉनिक्स",
+"re": "\\b(semiconductors?|semicon|chips?|osat|fab|smartphones?|mobile phones?|electronics|iphones?)\\b"
+},
+{
+"slug": "ai",
+"g": "e",
+"en": "AI and digital",
+"hi": "एआई और डिजिटल",
+"re": "\\b(AI|artificial intelligence|supercomputer|data cent(?:re|er)s?|deepfake|digital|cyber|aadhaar|upi|quantum)\\b"
+},
+{
+"slug": "banking",
+"g": "e",
+"en": "Banks, RBI and money",
+"hi": "बैंक, RBI और पैसा",
+"re": "\\b(rbi|repo|banks?|rupee|upi|insurance|insurers?|irdai|loans?|forex reserves?|payments bank|gst|epfo|pension)\\b",
+"not": "west bank|vote bank|banks of"
+},
+{
+"slug": "markets",
+"g": "e",
+"en": "Stock market and IPOs",
+"hi": "शेयर बाज़ार और IPO",
+"re": "\\b(sensex|nifty|ipo|sebi|stock market|shares|market value|bse|nse|gold futures|mcx)\\b"
+},
+{
+"slug": "companies",
+"g": "e",
+"en": "Companies and startups",
+"hi": "कंपनियां और स्टार्टअप",
+"re": "\\b(tata|reliance|adani|infosys|tcs|wipro|jio|airtel|zepto|swiggy|zomato|flipkart|ola|paytm|phonepe|maruti|mahindra|hyundai|vedanta|foxconn|skyroot|agnikul|startup|startups|unicorn|google|microsoft|amazon|apple|openai|anthropic|tesla|starlink)\\b"
+},
+{
+"slug": "autos",
+"g": "e",
+"en": "Cars and electric vehicles",
+"hi": "गाड़ियां और ईवी",
+"re": "\\b(electric vehicles?|ev policy|e-?buses|electric buses|cars?|automobile|maruti|vinfast|tesla|two-wheelers?|vehicle sales)\\b",
+"not": "collide|car blast"
+},
+{
+"slug": "farming",
+"g": "e",
+"en": "Farming and food",
+"hi": "खेती और भोजन",
+"re": "\\b(farmers?|farm|crops?|kharif|rabi|wheat|rice|paddy|msp|fertiliser|fertilizer|urea|onions?|tomato|sugar|sugarcane|drought|dairy|milk|gi tag|geographical indication|mango|tea|coffee|fisher(?:men|ies)|fish)\\b"
+},
+{
+"slug": "trade",
+"g": "w",
+"en": "Trade deals and tariffs",
+"hi": "व्यापार समझौते और टैरिफ",
+"re": "\\b(trade (?:deal|agreement|pact|talks|deficit)|free trade|fta|tariffs?|exports?|imports?|cepa|ceta)\\b"
+},
+{
+"slug": "budget-tax",
+"g": "g",
+"en": "Budgets and tax",
+"hi": "बजट और टैक्स",
+"re": "\\b(budget|income tax|gst|tax|fiscal|pay commission|disinvestment)\\b"
+},
+{
+"slug": "space",
+"g": "s",
+"en": "Space",
+"hi": "अंतरिक्ष",
+"re": "\\b(isro|pslv|gslv|lvm3|sslv|satellites?|gaganyaan|chandrayaan|astronauts?|skyroot|vikram-1|agnikul|rocket|orbit|navic|semi-cryogenic|space)\\b",
+"not": "airspace"
+},
+{
+"slug": "research",
+"g": "s",
+"en": "Science and discoveries",
+"hi": "विज्ञान और खोज",
+"re": "\\b(scientists?|researchers?|discover(?:s|ed|y)?|new species|fossils?|iit|iisc|csir|quantum|telescope|matsya-6000|samudrayaan|genome|fast breeder)\\b",
+"not": "non-fossil|JEE Advanced"
+},
+{
+"slug": "army",
+"g": "d",
+"en": "Army and border forces",
+"hi": "सेना और सीमा बल",
+"re": "\\b(army|soldiers?|line of control|integrated battle groups?|gorkha|bsf|crpf|itbp|nsg|military|jawans?|defence purchases)\\b",
+"not": "army of"
+},
+{
+"slug": "navy",
+"g": "d",
+"en": "Navy and coast",
+"hi": "नौसेना और तट",
+"re": "\\b(navy|naval|ins [a-z]+|frigate|submarine|coast guard|fleet review|warship|destroyer)\\b"
+},
+{
+"slug": "air-force",
+"g": "d",
+"en": "Air Force and missiles",
+"hi": "वायुसेना और मिसाइल",
+"re": "\\b(air force|iaf|tejas|rafale|sukhoi|fighter|missiles?|agni-|agni|brahmos|drdo|drones?|air defence|s-400)\\b"
+},
+{
+"slug": "internal-security",
+"g": "d",
+"en": "Terrorism and Maoist conflict",
+"hi": "आतंकवाद और माओवाद",
+"re": "\\b(terror(?:ist|ists|ism)?|maoists?|naxal(?:ite|ism)?|militants?|insurgen(?:t|ts|cy)|encounter|nia|ulfa)\\b"
+},
+{
+"slug": "supreme-court",
+"g": "g",
+"en": "Courts",
+"hi": "अदालतें",
+"re": "\\b(supreme court|high court|chief justice|cji|tribunal|judges?|verdict|sentenced|convicted|acquits?|bail|constitution bench)\\b"
+},
+{
+"slug": "parliament",
+"g": "g",
+"en": "Parliament and bills",
+"hi": "संसद और विधेयक",
+"re": "\\b(parliament|lok sabha|rajya sabha|bills?|ordinance|delimitation|amendment|monsoon session|budget session|winter session)\\b",
+"not": "electricity bill"
+},
+{
+"slug": "elections",
+"g": "g",
+"en": "Elections and parties",
+"hi": "चुनाव और दल",
+"re": "\\b(elections?|polls?|bypolls?|voters?|votes?|election commission|sworn in|chief minister|bjp|congress|exit polls?|mayor|electoral)\\b",
+"not": "congress of|science congress"
+},
+{
+"slug": "cabinet",
+"g": "g",
+"en": "Cabinet decisions",
+"hi": "कैबिनेट के फैसले",
+"re": "\\b(cabinet (?:clears|approves|extends|creates|gives|okays|passes|nod|has)|cabinet|ccea)\\b"
+},
+{
+"slug": "modi",
+"g": "g",
+"en": "PM Modi",
+"hi": "प्रधानमंत्री मोदी",
+"re": "\\b(pm modi|modi|prime minister|mann ki baat)\\b",
+"not": "prime minister of|italian prime|japan's pm"
+},
+{
+"slug": "schools",
+"g": "p",
+"en": "Schools, exams and jobs",
+"hi": "स्कूल, परीक्षा और नौकरी",
+"re": "\\b(schools?|exams?|neet|jee|cuet|upsc|cbse|ncert|university|universities|students?|teachers?|paper leak|recruitment|literate|literacy|skill)\\b"
+},
+{
+"slug": "women-welfare",
+"g": "p",
+"en": "Women, welfare and schemes",
+"hi": "महिलाएं, कल्याण और योजनाएं",
+"re": "\\b(women|yojana|welfare|ration|self-help|lakhpati|girls?|anganwadi|jal jeevan|breakfast scheme|pension|ayushman|pride of hills|pm-kusum)\\b",
+"not": "hockey|cricket|t20|world cup|premier league|women win|women's team|crush|women mps|khunti|hurt in"
+},
+{
+"slug": "health",
+"g": "p",
+"en": "Health and disease",
+"hi": "स्वास्थ्य और बीमारी",
+"re": "\\b(hospitals?|health|nipah|dengue|cholera|vaccin(?:e|es|ation)|virus|disease|medicines?|drug regulator|aiims|tb|cancer|outbreak|food poisoning|doctors?)\\b",
+"not": "fiscal health|health disputes|health minister"
+},
+{
+"slug": "weather",
+"g": "n",
+"en": "Weather, floods and quakes",
+"hi": "मौसम, बाढ़ और भूकंप",
+"re": "\\b(rain|rains|rainfall|floods?|flooding|cyclones?|monsoon|heatwave|heat|cold wave|cloudburst|landslides?|earthquake|quake|avalanche|el ni[nñ]o|drought|imd|fog|snowfall|glacial)\\b",
+"not": "monsoon session"
+},
+{
+"slug": "wildlife",
+"g": "n",
+"en": "Wildlife and forests",
+"hi": "वन्यजीव और जंगल",
+"re": "\\b(tigers?|lions?|elephants?|cheetahs?|leopards?|rhinos?|birds?|wildlife|forests?|ramsar|wetlands?|sanctuary|national park|biosphere|turtles?|dolphins?|species|vultures?|bustard)\\b"
+},
+{
+"slug": "air-water",
+"g": "n",
+"en": "Pollution, rivers and climate",
+"hi": "प्रदूषण, नदियां और जलवायु",
+"re": "\\b(pollution|smog|air quality|aqi|ganga|yamuna|rivers?|climate|emissions?|carbon|cop31|cleanest|waste|plastic|green tribunal|ngt|grap)\\b",
+"not": "ganga expressway"
+},
+{
+"slug": "cricket",
+"g": "k",
+"en": "Cricket",
+"hi": "क्रिकेट",
+"re": "\\b(cricket|ipl|wpl|t20|odi|odis|test match|ranji|duleep|bcci|wickets?|kohli|rohit sharma|under-19)\\b"
+},
+{
+"slug": "other-sports",
+"g": "k",
+"en": "Other sports",
+"hi": "दूसरे खेल",
+"re": "\\b(hockey|football|badminton|chess|grandmaster|kabaddi|kho kho|wrestl(?:er|ers|ing)|box(?:er|ers|ing)|shoot(?:er|ers|ing world)|athletics|javelin|neeraj|sindhu|asian games|commonwealth games|olympics?|olympic|tennis|esports|volleyball|archery|marathon|saff|isl|santosh trophy|premier league|super league)\\b",
+"not": "premier league t20"
+},
+{
+"slug": "films-music",
+"g": "k",
+"en": "Films, music and actors",
+"hi": "फिल्में, संगीत और कलाकार",
+"re": "\\b(films?|movie|actors?|actress|singers?|box office|bafta|oscars?|iffi|cinema|director|composer|dhurandhar|ramayana|netflix|bollywood|musician|playback|web series|dadasaheb)\\b",
+"not": "managing director|director general"
+},
+{
+"slug": "heritage",
+"g": "k",
+"en": "Heritage, faith and festivals",
+"hi": "धरोहर, आस्था और त्योहार",
+"re": "\\b(unesco|heritage|temples?|festival|mela|kumbh|yatra|pilgrim(?:s|age)?|relics?|museum|statue|mosque|church|gurdwara|diwali|holi|rath|idols?|monument|buddha)\\b"
+},
+{
+"slug": "obituaries",
+"g": "k",
+"en": "People we lost",
+"hi": "जो नहीं रहे",
+"re": "\\b(dies|passes away|died at)\\b",
+"not": "gunman"
+}
+]
