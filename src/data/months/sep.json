@@ -29,6 +29,8 @@
   "hi": "तिरुवनंतपुरम के पास विझिंजम बंदरगाह से पहली निर्यात खेप रवाना",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-28",
+  "detail": "MSC Beryl left for Valencia in Spain with eight containers of food.",
+  "detailHi": "MSC बेरिल आठ कंटेनर खाद्य सामान लेकर स्पेन के वेलेंसिया रवाना हुआ।",
   "districts": [
    "KL:Thiruvananthapuram"
   ]
@@ -377,7 +379,9 @@
   "title": "Karnataka brings an aerospace policy aiming for ₹60,000 crore",
   "hi": "कर्नाटक की ₹60,000 करोड़ के लक्ष्य वाली एयरोस्पेस नीति",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The policy runs to 2031 and looks beyond Bengaluru.",
+  "detailHi": "नीति 2031 तक है और बेंगलुरु के बाहर विस्तार चाहती है।"
  },
  {
   "id": "0910-1",
@@ -665,6 +669,8 @@
   "hi": "ONGC को पुरी ज़िले के कोणार्क के पास समुद्र में गैस मिली",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-28",
+  "detail": "The well is about 43 km out at sea.",
+  "detailHi": "कुआं तट से करीब 43 किमी दूर समुद्र में है।",
   "districts": [
    "OD:Puri"
   ]
@@ -717,6 +723,8 @@
   "hi": "धुबरी में ₹48,000 करोड़ का 3,200 मेगावाट ताप बिजलीघर बनेगा",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-28",
+  "detail": "Adani Power will build it at Chapar. The foundation was laid that day.",
+  "detailHi": "अदाणी पावर इसे चापर में बनाएगी। उसी दिन शिलान्यास हुआ।",
   "districts": [
    "AS:Dhubri"
   ]
@@ -771,6 +779,8 @@
   "hi": "₹2,448.70 करोड़ की कोच्चि-तूतुकुड़ी गैस पाइपलाइन मंज़ूर",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-28",
+  "detail": "Indian Oil will build the 425 km line.",
+  "detailHi": "इंडियन ऑयल 425 किमी की यह लाइन बनाएगी।",
   "districts": [
    "KL:Ernakulam",
    "TN:Thoothukkudi"
@@ -1217,6 +1227,8 @@
   "hi": "टोंस नदी की ₹15,624 करोड़ की किशाऊ परियोजना पर हिमाचल और पांच अन्य राज्यों का समझौता",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
   "added": "2026-12-27",
+  "detail": "The state will get 211 MW of the 422 MW without paying for construction.",
+  "detailHi": "राज्य को निर्माण खर्च दिए बिना 422 में से 211 मेगावाट मिलेंगे।",
   "districts": [
    "HP:Sirmaur"
   ]

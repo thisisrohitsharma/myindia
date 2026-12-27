@@ -72,6 +72,8 @@
   "hi": "हैदराबाद से खेलो इंडिया यूथ गेम्स की मशाल रिले शुरू",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "The relay crossed all 33 districts in eight days.",
+  "detailHi": "मशाल आठ दिन में सभी 33 ज़िलों से गुज़री।",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -342,6 +344,8 @@
   "hi": "नौसेना ने मुंबई में गोताखोरी पोत DSC A21 शामिल किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "It is the second of five, built by Titagarh Rail Systems.",
+  "detailHi": "यह पांच में से दूसरा है, जिसे टीटागढ़ रेल सिस्टम्स ने बनाया।",
   "districts": [
    "MH:Mumbai"
   ]
@@ -418,6 +422,8 @@
   "hi": "गुवाहाटी हवाई अड्डे के नए टर्मिनल को आंतरिक सज्जा का विश्व पुरस्कार",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "The Prix Versailles award was given at UNESCO in Paris.",
+  "detailHi": "प्री वर्साय पुरस्कार पेरिस में यूनेस्को में दिया गया।",
   "districts": [
    "AS:Kamrup Metropolitan"
   ]
@@ -479,7 +485,10 @@
   "title": "President signs the delimitation laws: 50% more seats and one-third reserved for women",
   "hi": "राष्ट्रपति ने परिसीमन कानूनों पर हस्ताक्षर किए: 50% ज़्यादा सीटें, एक-तिहाई महिलाओं के लिए",
   "url": "https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Lok Sabha can now have up to 850 seats. Each state's share stays fixed until 2051.",
+  "detailHi": "लोकसभा में अब 850 तक सीटें हो सकती हैं। राज्यों का हिस्सा 2051 तक तय रहेगा।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs"
  },
  {
   "id": "1212-3",
@@ -511,6 +520,8 @@
   "hi": "अमेठी के कोरवा में पहली पूरी तरह स्वदेशी AK-203 राइफल सौंपी गई",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "The rifle is named Sher.",
+  "detailHi": "राइफल का नाम शेर है।",
   "districts": [
    "UP:Amethi"
   ]
@@ -629,6 +640,22 @@
   ]
  },
  {
+  "id": "1215-2",
+  "month": 12,
+  "day": 15,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Unemployment falls to 4.7% in November, from 4.9% in October",
+  "hi": "नवंबर में बेरोज़गारी दर 4.7% हुई, अक्टूबर में 4.9% थी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "added": "2026-12-28",
+  "detail": "The figure covers people aged 15 and above.",
+  "detailHi": "यह आंकड़ा 15 साल और उससे ऊपर के लोगों का है।"
+ },
+ {
   "id": "1216-1",
   "month": 12,
   "day": 16,
@@ -655,6 +682,20 @@
   "hi": "गुजरात में गुरुद्वारा गिराए जाने पर पंजाब विधानसभा ने प्रस्ताव पारित किया",
   "url": "https://www.tribuneindia.com/liveblog/aap-government/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1216-6",
+  "month": 12,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "Supreme Court bars all construction in the Ganga's floodplains",
+  "hi": "सुप्रीम कोर्ट ने गंगा के बाढ़ क्षेत्र में हर निर्माण पर रोक लगाई",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "added": "2026-12-28"
  },
  {
   "id": "1216-3",
@@ -702,7 +743,9 @@
   "title": "IPL's 2027 mini-auction in Goa sees Matheesha Pathirana go to Mumbai Indians for ₹28 crore",
   "hi": "गोवा में IPL 2027 की मिनी नीलामी: मथीशा पथिराना ₹28 करोड़ में मुंबई इंडियंस के",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "That beat Rishabh Pant's record of ₹27 crore.",
+  "detailHi": "इसने ऋषभ पंत का ₹27 करोड़ का रिकॉर्ड तोड़ा।"
  },
  {
   "id": "1217-1",
@@ -734,7 +777,9 @@
   "title": "Coast Guard inducts ICGS Samudra Prachet in Goa",
   "hi": "तटरक्षक बल ने गोवा में ICGS समुद्र प्रचेत शामिल किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The ship will be based in Chennai.",
+  "detailHi": "जहाज़ चेन्नई में रहेगा।"
  },
  {
   "id": "1217-3",
@@ -754,6 +799,20 @@
   ]
  },
  {
+  "id": "1217-4",
+  "month": 12,
+  "day": 17,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Net direct tax collection reaches ₹19.07 lakh crore, up 12.16% on the year",
+  "hi": "शुद्ध प्रत्यक्ष कर संग्रह ₹19.07 लाख करोड़ पहुंचा, एक साल में 12.16% ज़्यादा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1218-1",
   "month": 12,
   "day": 18,
@@ -766,6 +825,8 @@
   "hi": "तिरुवनंतपुरम फिल्म महोत्सव में ब्राज़ील की \"गुगूज़ वर्ल्ड\" को शीर्ष पुरस्कार",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "Allan Deberton directed it.",
+  "detailHi": "इसका निर्देशन एलन डेबर्टन ने किया।",
   "districts": [
    "KL:Thiruvananthapuram"
   ]
@@ -783,6 +844,8 @@
   "hi": "दिल्ली मेट्रो की 16 किमी नई लाइनों के लिए जापान से करीब ₹6,624 करोड़ का कर्ज़",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "The lines have 13 stations and cost about ₹12,015 crore.",
+  "detailHi": "इन लाइनों में 13 स्टेशन हैं और लागत करीब ₹12,015 करोड़ है।",
   "districts": [
    "DL:Delhi"
   ]

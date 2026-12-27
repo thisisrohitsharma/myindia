@@ -156,6 +156,22 @@
   "detailHi": "दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।"
  },
  {
+  "id": "0704-4",
+  "month": 7,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "A new investment treaty between India and Israel takes effect",
+  "hi": "भारत और इज़राइल की नई निवेश संधि लागू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "added": "2026-12-28",
+  "detail": "It replaces the 1996 treaty, which India ended in 2017.",
+  "detailHi": "यह 1996 की संधि की जगह है, जिसे भारत ने 2017 में खत्म किया था।"
+ },
+ {
   "id": "0705-1",
   "month": 7,
   "day": 5,
@@ -226,7 +242,10 @@
   "title": "PM Modi begins visits to Indonesia, Australia and New Zealand",
   "hi": "प्रधानमंत्री मोदी का इंडोनेशिया, ऑस्ट्रेलिया और न्यूज़ीलैंड दौरा शुरू",
   "url": "https://www.mea.gov.in/prime-minister-visits",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "A $200 million BrahMos missile deal was agreed in Indonesia.",
+  "detailHi": "इंडोनेशिया में 20 करोड़ डॉलर का ब्रह्मोस मिसाइल सौदा तय हुआ।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026"
  },
  {
   "id": "0707-1",
@@ -417,7 +436,10 @@
   "title": "India-UK trade agreement comes into force",
   "hi": "भारत-ब्रिटेन व्यापार समझौता लागू",
   "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Nearly 99% of Indian exports enter the UK without duty.",
+  "detailHi": "भारत का करीब 99% निर्यात ब्रिटेन में बिना शुल्क जाता है।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026"
  },
  {
   "id": "0715-2",
@@ -658,6 +680,20 @@
   "hi": "दोषी आसाराम की ज़मानत अर्ज़ी पर सुप्रीम कोर्ट ने एम्स से मेडिकल बोर्ड बनाने को कहा",
   "url": "https://www.thestatesman.com/india/supreme-court-aiims-medical-board-asaram-interim-bail-1503619130.html",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0721-4",
+  "month": 7,
+  "day": 21,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India joins the WTO agreement on fishing subsidies as its 123rd member",
+  "hi": "भारत WTO के मत्स्य सब्सिडी समझौते का 123वां सदस्य बना",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "added": "2026-12-28"
  },
  {
   "id": "0722-1",

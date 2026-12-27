@@ -139,6 +139,8 @@
   "hi": "टी-मोबाइल ने हैदराबाद में टेक्नोलॉजी सेंटर खोला",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "It covers 2.5 lakh sq ft and is the US company's first such centre outside America.",
+  "detailHi": "यह 2.5 लाख वर्ग फुट का है और अमेरिका के बाहर कंपनी का पहला ऐसा केंद्र है।",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -304,6 +306,8 @@
   "hi": "ग्रेट निकोबार के लिए ₹13,000 करोड़ तक का हवाई अड्डा मंज़ूर",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "It is meant for both civilian and military flights, including the Navy's.",
+  "detailHi": "यह नागरिक और सैन्य, दोनों उड़ानों के लिए है, नौसेना सहित।",
   "districts": [
    "AN:Nicobars"
   ]
@@ -334,7 +338,9 @@
   "title": "West Bengal joins the Ayushman Bharat health insurance scheme",
   "hi": "पश्चिम बंगाल आयुष्मान भारत स्वास्थ्य बीमा योजना में शामिल",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It is the 36th state or union territory to do so.",
+  "detailHi": "ऐसा करने वाला यह 36वां राज्य या केंद्र शासित प्रदेश है।"
  },
  {
   "id": "0608-4",
@@ -348,7 +354,9 @@
   "title": "State Bank of India pays the government a dividend of ₹8,813 crore",
   "hi": "भारतीय स्टेट बैंक ने सरकार को ₹8,813 करोड़ का लाभांश दिया",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The government owns about 55% of the bank.",
+  "detailHi": "बैंक में सरकार की करीब 55% हिस्सेदारी है।"
  },
  {
   "id": "0609-1",
@@ -396,6 +404,8 @@
   "hi": "कोझिकोड में एक व्यक्ति शुरुआती जांच में निपाह संक्रमित",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "The 40-year-old was on a ventilator at the medical college hospital.",
+  "detailHi": "40 साल के मरीज़ मेडिकल कॉलेज अस्पताल में वेंटिलेटर पर थे।",
   "districts": [
    "KL:Kozhikode"
   ]
@@ -430,6 +440,8 @@
   "hi": "मेटा और रिलायंस ने जामनगर में 168 मेगावाट के डेटा सेंटर की घोषणा की",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "Reliance will build it and Meta will rent it.",
+  "detailHi": "रिलायंस इसे बनाएगी और मेटा किराए पर लेगी।",
   "districts": [
    "GJ:Jamnagar"
   ]
@@ -481,7 +493,9 @@
   "title": "Supreme Court values a homemaker's work at no less than ₹30,000 a month in accident claims",
   "hi": "सुप्रीम कोर्ट: हादसे के दावों में गृहिणी के काम की कीमत कम से कम ₹30,000 महीना",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Justices Sanjay Karol and N. Kotiswar Singh gave the ruling.",
+  "detailHi": "फैसला न्यायमूर्ति संजय करोल और एन. कोटिश्वर सिंह ने दिया।"
  },
  {
   "id": "0611-3",
@@ -529,7 +543,9 @@
   "title": "Odisha makes education free from kindergarten to postgraduate level",
   "hi": "ओडिशा में केजी से पीजी तक शिक्षा मुफ्त",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It applies to government institutions.",
+  "detailHi": "यह सरकारी संस्थानों पर लागू है।"
  },
  {
   "id": "0613-1",
@@ -592,6 +608,8 @@
   "hi": "नौसेना ने कोच्चि के INS गरुड़ में \"द हार्पून्स\" स्क्वाड्रन को नया रूप दिया",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "The squadron, INAS 330, was first formed there on 17 April 1971.",
+  "detailHi": "यह स्क्वाड्रन, INAS 330, पहली बार यहीं 17 अप्रैल 1971 को बना था।",
   "districts": [
    "KL:Ernakulam"
   ]
@@ -653,7 +671,9 @@
   "title": "Telangana starts a breakfast scheme",
   "hi": "तेलंगाना में नाश्ता योजना शुरू",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It covers pre-primary to Class 12 in government schools and junior colleges.",
+  "detailHi": "यह सरकारी स्कूलों और जूनियर कॉलेजों में पूर्व-प्राथमिक से 12वीं तक है।"
  },
  {
   "id": "0616-1",
@@ -699,6 +719,8 @@
   "hi": "उत्तर सिक्किम में आठ मिशमी टाकिन कैमरे में; करीब 30 साल में पहला वीडियो",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "They were seen in the Tingda Reserve Forest.",
+  "detailHi": "ये तिंगदा रिज़र्व फॉरेस्ट में दिखे।",
   "districts": [
    "SK:North Sikkim"
   ]
@@ -715,7 +737,9 @@
   "title": "Coast Guard takes its first Indian-built hovercraft, made in Goa",
   "hi": "तटरक्षक बल को गोवा में बना पहला स्वदेशी होवरक्राफ्ट मिला",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "H-561 is the first of six, built at Chowgule's yard.",
+  "detailHi": "H-561 छह में से पहला है, जिसे चौगुले के यार्ड में बनाया गया।"
  },
  {
   "id": "0618-2",
@@ -747,6 +771,8 @@
   "hi": "मयूरभंज के बारीपदा में करीब 1.5 करोड़ साल पुराने जीवाश्म मिले",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "They include shark teeth, fish bones and shells.",
+  "detailHi": "इनमें शार्क के दांत, मछलियों की हड्डियां और सीप हैं।",
   "districts": [
    "OD:Mayurbhanj"
   ]
@@ -895,6 +921,8 @@
   "hi": "बेंगलुरु में ब्रिक्स अंतरिक्ष एजेंसियों के प्रमुखों की बैठक",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27",
+  "detail": "Ten member countries sent representatives.",
+  "detailHi": "दस सदस्य देशों के प्रतिनिधि आए।",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -926,6 +954,8 @@
   "hi": "कुरनूल की जोन्नागिरि सोने की खदान में व्यावसायिक उत्पादन शुरू",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "Geomysore Services runs the mine in Tuggali mandal.",
+  "detailHi": "तुग्गली मंडल की यह खदान जियोमैसूर सर्विसेज़ चलाती है।",
   "districts": [
    "AP:Kurnool"
   ]
@@ -942,7 +972,9 @@
   "title": "ISRO test-fires a semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri",
   "hi": "इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन का परीक्षण किया",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "That is 88% of the target. It was the eighth hot test in the series.",
+  "detailHi": "यह लक्ष्य का 88% है। यह श्रृंखला का आठवां परीक्षण था।"
  },
  {
   "id": "0625-1",
@@ -957,6 +989,8 @@
   "hi": "गुरुग्राम में ब्रिक्स ऊर्जा मंत्रियों की बैठक",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "They agreed guiding principles on smart grids and energy storage.",
+  "detailHi": "उन्होंने स्मार्ट ग्रिड और ऊर्जा भंडारण के सिद्धांतों पर सहमति दी।",
   "districts": [
    "HR:Gurugram"
   ]
@@ -974,6 +1008,8 @@
   "hi": "चेन्नई की स्मार्ट यातायात प्रणाली के लिए ₹500 करोड़ से ज़्यादा मंज़ूर",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "The project is put at about ₹645.59 crore, with a Japanese loan.",
+  "detailHi": "परियोजना करीब ₹645.59 करोड़ की है, जिसमें जापान का कर्ज़ है।",
   "districts": [
    "TN:Chennai"
   ]
@@ -991,6 +1027,8 @@
   "hi": "वाराणसी से दिल्ली होकर अंतरराष्ट्रीय उड़ानों की नई सेवा",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "The first service is an Air India flight.",
+  "detailHi": "पहली सेवा एयर इंडिया की उड़ान है।",
   "districts": [
    "UP:Varanasi"
   ]
@@ -1007,7 +1045,9 @@
   "title": "CBI searches more than 80 places in 16 states in Operation Chakra-VI",
   "hi": "ऑपरेशन चक्र-6 में सीबीआई की 16 राज्यों में 80 से ज़्यादा जगह तलाशी",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The target was digital arrest fraud. Sixty teams took part.",
+  "detailHi": "निशाना डिजिटल अरेस्ट ठगी थी। साठ टीमें लगीं।"
  },
  {
   "id": "0626-1",
@@ -1036,6 +1076,8 @@
   "hi": "चेंगलपट्टू के कलपक्कम में हाइड्रोजन संयंत्र शुरू",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "It splits water with heat from the Fast Breeder Test Reactor.",
+  "detailHi": "यह फास्ट ब्रीडर टेस्ट रिएक्टर की गर्मी से पानी को तोड़ता है।",
   "districts": [
    "TN:Chengalpattu"
   ]
@@ -1115,6 +1157,8 @@
   "hi": "उदयपुर में गगन उपग्रह प्रणाली से भारत का पहला लैंडिंग एप्रोच",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "An IndiGo Airbus A320 flew it.",
+  "detailHi": "यह इंडिगो के एयरबस A320 ने किया।",
   "districts": [
    "RJ:Udaipur"
   ]
@@ -1149,6 +1193,8 @@
   "hi": "दिल्ली ने 2030 तक की इलेक्ट्रिक वाहन नीति मंज़ूर की",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "It runs from 1 July 2026 to 31 March 2030, with about ₹15,000 crore of investment expected.",
+  "detailHi": "यह 1 जुलाई 2026 से 31 मार्च 2030 तक है, करीब ₹15,000 करोड़ के निवेश का अनुमान है।",
   "districts": [
    "DL:Delhi"
   ]

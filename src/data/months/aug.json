@@ -140,7 +140,9 @@
   "title": "Six coal blocks are sold at auction",
   "hi": "नीलामी में छह कोयला ब्लॉक बिके",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "They hold more than 1,503 million tonnes.",
+  "detailHi": "इनमें 1,503 मिलियन टन से ज़्यादा कोयला है।"
  },
  {
   "id": "0804-2",
@@ -171,6 +173,8 @@
   "hi": "भोपाल में सूअरों के लिए अफ्रीकन स्वाइन फीवर के टीके की घोषणा",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "It was developed at an ICAR institute in the city.",
+  "detailHi": "इसे शहर के ICAR संस्थान में बनाया गया।",
   "districts": [
    "MP:Bhopal"
   ]
@@ -218,7 +222,9 @@
   "title": "Chhattisgarh approves a ₹500 crore AI mission",
   "hi": "छत्तीसगढ़ ने ₹500 करोड़ का AI मिशन मंज़ूर किया",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The mission runs for five years.",
+  "detailHi": "मिशन पांच साल का है।"
  },
  {
   "id": "0806-1",
@@ -233,6 +239,8 @@
   "hi": "बालासोर के चांदीपुर से अग्नि-4 का परीक्षण",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The Defence Ministry said all objectives were met.",
+  "detailHi": "रक्षा मंत्रालय के अनुसार सभी लक्ष्य पूरे हुए।",
   "districts": [
    "OD:Balasore"
   ]
@@ -383,7 +391,9 @@
   "title": "Tamil Nadu raises its paddy and sugarcane incentives",
   "hi": "तमिलनाडु ने धान और गन्ने पर प्रोत्साहन राशि बढ़ाई",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The new rates apply from 1 September.",
+  "detailHi": "नई दरें 1 सितंबर से लागू हैं।"
  },
  {
   "id": "0811-1",
@@ -398,6 +408,8 @@
   "hi": "कोलकाता में गश्ती जहाज़ श्रुति का जलावतरण",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "Shipbuilder GRSE is making a new class of patrol ships; this is the second.",
+  "detailHi": "GRSE नई श्रेणी के गश्ती जहाज़ बना रही है; यह दूसरा है।",
   "districts": [
    "WB:Kolkata"
   ]
@@ -548,14 +560,16 @@
   "month": 8,
   "day": 16,
   "states": [
-   "IN"
+   "XX"
   ],
-  "sector": "W",
+  "sector": "D",
   "major": false,
-  "title": "A two-day official visit between India and Armenia begins",
-  "hi": "भारत और आर्मेनिया के बीच दो दिन का आधिकारिक दौरा शुरू",
+  "title": "Defence Secretary Rajesh Kumar Singh begins a two-day visit to Armenia",
+  "hi": "रक्षा सचिव राजेश कुमार सिंह का दो दिन का आर्मेनिया दौरा शुरू",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The two sides signed an agreement on defence research and joint production on 17 August.",
+  "detailHi": "17 अगस्त को रक्षा अनुसंधान और संयुक्त उत्पादन पर समझौता हुआ।"
  },
  {
   "id": "0817-1",
@@ -587,6 +601,8 @@
   "hi": "QpiAI ने बेंगलुरु में क्वांटम चिप केंद्र खोला",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "The plant is at Jakkur, in a 70,000 sq ft research centre.",
+  "detailHi": "यह जक्कूर में 70,000 वर्ग फुट के अनुसंधान केंद्र में है।",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -670,7 +686,9 @@
   "title": "A ₹3,590.73 crore stretch of NH-22 is approved in Bihar",
   "hi": "बिहार में NH-22 के ₹3,590.73 करोड़ के हिस्से को मंज़ूरी",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It covers 82.6 km from Muzaffarpur through Sitamarhi to Sonbarsa.",
+  "detailHi": "यह मुज़फ्फरपुर से सीतामढ़ी होकर सोनबरसा तक 82.6 किमी है।"
  },
  {
   "id": "0820-2",
@@ -742,7 +760,9 @@
   "title": "Onions average ₹42 a kg, 45% more than a year ago",
   "hi": "प्याज़ औसतन ₹42 किलो, एक साल पहले से 45% महंगा",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "That was 19% above the month before.",
+  "detailHi": "यह एक महीने पहले से 19% ज़्यादा था।"
  },
  {
   "id": "0823-1",
@@ -791,6 +811,8 @@
   "hi": "नासिक से प्याज़ ढोने वाली कांदा एक्सप्रेस ट्रेनें शुरू",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "They run to Delhi, Chennai, Kochi and Guwahati.",
+  "detailHi": "ये दिल्ली, चेन्नई, कोच्चि और गुवाहाटी जाती हैं।",
   "districts": [
    "MH:Nashik"
   ]
@@ -808,6 +830,8 @@
   "hi": "NSG ने गुरुग्राम के मानेसर में महिलाओं का पहला कमांडो कोर्स शुरू किया",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The course lasts 12 weeks and takes women from state police and central forces.",
+  "detailHi": "12 हफ्ते के कोर्स में राज्य पुलिस और केंद्रीय बलों की महिलाएं हैं।",
   "districts": [
    "HR:Gurugram"
   ]
@@ -824,7 +848,9 @@
   "title": "India lifts its ban on wheat exports",
   "hi": "भारत ने गेहूं निर्यात पर रोक हटाई",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The limits had been in place since 13 May 2022.",
+  "detailHi": "यह रोक 13 मई 2022 से थी।"
  },
  {
   "id": "0825-1",
@@ -853,6 +879,8 @@
   "hi": "दिल्ली में ₹2,500 महीने की लक्ष्मी योजना शुरू",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "It is for women aged 21 to 60 from lower-income families.",
+  "detailHi": "यह कम आय वाले परिवारों की 21 से 60 साल की महिलाओं के लिए है।",
   "districts": [
    "DL:Delhi"
   ]
@@ -884,6 +912,8 @@
   "hi": "सिंगरेनी कोलियरीज़ ने रायचूर में सोने और तांबे की खोज शुरू की",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The area is 199 sq km, at Lingadahalli.",
+  "detailHi": "लिंगदहल्ली में यह इलाका 199 वर्ग किमी का है।",
   "districts": [
    "KA:Raichur"
   ]
@@ -915,6 +945,8 @@
   "hi": "हिंडाल्को ने बेलगावी में संयंत्र शुरू किया",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "It makes a fine alumina material used for fire safety.",
+  "detailHi": "यहां अग्नि सुरक्षा में काम आने वाला महीन एल्युमिना पदार्थ बनता है।",
   "districts": [
    "KA:Belagavi"
   ]
@@ -974,6 +1006,8 @@
   "hi": "गोताखोरी सहायता जहाज़ INS निपुण मुंबई में नौसेना में शामिल होना तय",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "Hindustan Shipyard built it, and delivered it on 30 July.",
+  "detailHi": "हिंदुस्तान शिपयार्ड ने इसे बनाकर 30 जुलाई को सौंपा।",
   "districts": [
    "MH:Mumbai"
   ]

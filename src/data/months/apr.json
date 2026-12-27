@@ -113,6 +113,22 @@
   ]
  },
  {
+  "id": "0406-3",
+  "month": 4,
+  "day": 6,
+  "states": [
+   "TN"
+  ],
+  "sector": "C",
+  "major": true,
+  "title": "The fast breeder reactor at Kalpakkam reaches first criticality",
+  "hi": "कलपक्कम के फास्ट ब्रीडर रिएक्टर में पहली बार नियंत्रित श्रृंखला अभिक्रिया शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "It is a key step in the second stage of India's nuclear programme.",
+  "detailHi": "यह भारत के परमाणु कार्यक्रम के दूसरे चरण का अहम कदम है।"
+ },
+ {
   "id": "0406-2",
   "month": 4,
   "day": 6,
@@ -141,6 +157,25 @@
   "added": "2026-12-27",
   "districts": [
    "MN:Bishnupur"
+  ]
+ },
+ {
+  "id": "0407-2",
+  "month": 4,
+  "day": 7,
+  "states": [
+   "MH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins in Mumbai on India's first driverless pod taxi",
+  "hi": "मुंबई में भारत की पहली बिना चालक वाली पॉड टैक्सी का काम शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "The 8.85 km line links Kurla and the Bandra Kurla Complex.",
+  "detailHi": "8.85 किमी की लाइन कुर्ला को बांद्रा कुर्ला कॉम्प्लेक्स से जोड़ेगी।",
+  "districts": [
+   "MH:Mumbai"
   ]
  },
  {
@@ -204,6 +239,22 @@
   "districts": [
    "PY:Puducherry"
   ]
+ },
+ {
+  "id": "0409-4",
+  "month": 4,
+  "day": 9,
+  "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Menaka Guruswamy takes her seat in the Rajya Sabha as India's first openly queer MP",
+  "hi": "मेनका गुरुस्वामी ने भारत की पहली खुलकर क्वीयर सांसद के रूप में राज्यसभा की शपथ ली",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "She represents West Bengal for the Trinamool Congress.",
+  "detailHi": "वे तृणमूल कांग्रेस से पश्चिम बंगाल का प्रतिनिधित्व करती हैं।"
  },
  {
   "id": "0410-1",
@@ -283,6 +334,8 @@
   "hi": "गायिका आशा भोसले का मुंबई में 92 साल की उम्र में निधन",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27",
+  "detail": "She began singing in 1943 and won the Dadasaheb Phalke Award in 2000.",
+  "detailHi": "उन्होंने 1943 में गाना शुरू किया और 2000 में दादासाहेब फाल्के पुरस्कार पाया।",
   "districts": [
    "MH:Mumbai"
   ]
@@ -333,6 +386,27 @@
   "added": "2026-12-27",
   "districts": [
    "CG:Janjgir Champa"
+  ]
+ },
+ {
+  "id": "0414-5",
+  "month": 4,
+  "day": 14,
+  "states": [
+   "UK",
+   "DL"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens the Delhi-Dehradun corridor",
+  "hi": "प्रधानमंत्री मोदी ने दिल्ली-देहरादून कॉरिडोर का उद्घाटन किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "It cost about ₹12,000 crore and has a raised wildlife stretch of nearly 12 km.",
+  "detailHi": "इसकी लागत करीब ₹12,000 करोड़ है और इसमें करीब 12 किमी का ऊंचा वन्यजीव मार्ग है।",
+  "districts": [
+   "UK:Dehradun",
+   "DL:Delhi"
   ]
  },
  {
@@ -453,6 +527,22 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0418-4",
+  "month": 4,
+  "day": 18,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet creates an Indian insurance pool for shipping",
+  "hi": "कैबिनेट ने जहाज़रानी के लिए भारतीय बीमा पूल बनाया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "The government guarantees ₹12,980 crore.",
+  "detailHi": "सरकार की गारंटी ₹12,980 करोड़ की है।"
+ },
+ {
   "id": "0419-1",
   "month": 4,
   "day": 19,
@@ -467,6 +557,25 @@
   "added": "2026-12-27",
   "districts": [
    "TN:Virudhunagar"
+  ]
+ },
+ {
+  "id": "0419-2",
+  "month": 4,
+  "day": 19,
+  "states": [
+   "OD"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Work begins in Bhubaneswar on India's first 3D chip packaging plant",
+  "hi": "भुवनेश्वर में भारत के पहले 3D चिप पैकेजिंग संयंत्र का काम शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "It is planned to make about 5 crore units a year.",
+  "detailHi": "यहां साल में करीब 5 करोड़ इकाइयां बनाने की योजना है।",
+  "districts": [
+   "OD:Khordha"
   ]
  },
  {
@@ -560,7 +669,9 @@
   "title": "RBI cancels the licence of Paytm Payments Bank",
   "hi": "RBI ने पेटीएम पेमेंट्स बैंक का लाइसेंस रद्द किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It cited persistent rule-breaking and said depositors can be repaid in full.",
+  "detailHi": "कारण लगातार नियम उल्लंघन बताया गया; जमाकर्ताओं को पूरा पैसा मिल सकता है।"
  },
  {
   "id": "0425-1",
@@ -593,6 +704,8 @@
   "hi": "सत्यमंगलम और गारो हिल्स में पांच साल की जैव विविधता परियोजना शुरू",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27",
+  "detail": "It has a $4.88 million grant.",
+  "detailHi": "इसे 48.8 लाख डॉलर का अनुदान मिला है।",
   "districts": [
    "TN:Erode",
    "ML:West Garo Hills"
@@ -653,6 +766,25 @@
   "hi": "पश्चिम बंगाल में मतदान पूरा; भाजपा ने 294 में से 208 सीटें जीतकर पहली बार राज्य जीता",
   "url": "https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0429-2",
+  "month": 4,
+  "day": 29,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens the 594 km Ganga Expressway at Hardoi",
+  "hi": "प्रधानमंत्री मोदी ने हरदोई में 594 किमी के गंगा एक्सप्रेसवे का उद्घाटन किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-28",
+  "detail": "It links Meerut and Prayagraj through 12 districts.",
+  "detailHi": "यह 12 ज़िलों से होकर मेरठ और प्रयागराज को जोड़ता है।",
+  "districts": [
+   "UP:Hardoi"
+  ]
  },
  {
   "id": "0430-1",

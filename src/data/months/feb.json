@@ -204,7 +204,9 @@
   "title": "Railways switch on a record 472 km of Kavach 4.0 in one day, taking the total to 1,306 km",
   "hi": "रेलवे ने एक दिन में रिकॉर्ड 472 किमी कवच 4.0 चालू किया, कुल 1,306 किमी",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The system now covers five railway zones.",
+  "detailHi": "यह प्रणाली अब पांच रेल ज़ोन में है।"
  },
  {
   "id": "0206-2",
@@ -219,6 +221,8 @@
   "hi": "बेंगलुरु के वैज्ञानिकों ने सौर ऊर्जा पकड़ने और जमा करने वाला एक ही उपकरण बनाया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27",
+  "detail": "It uses tiny wires of nickel-cobalt oxide.",
+  "detailHi": "इसमें निकल-कोबाल्ट ऑक्साइड के महीन तार हैं।",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -263,7 +267,9 @@
   "title": "India and Malaysia agree to link digital payments during PM Modi's visit",
   "hi": "प्रधानमंत्री मोदी के दौरे में भारत और मलेशिया डिजिटल भुगतान जोड़ने पर सहमत",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "UPI was linked with Malaysia's DuitNow QR codes on 20 February.",
+  "detailHi": "20 फरवरी को UPI मलेशिया के DuitNow QR से जुड़ा।"
  },
  {
   "id": "0209-1",
@@ -277,7 +283,9 @@
   "title": "Health Ministry releases India's first lung cancer treatment guidelines",
   "hi": "स्वास्थ्य मंत्रालय ने फेफड़ों के कैंसर के इलाज के भारत के पहले दिशानिर्देश जारी किए",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "They contain 15 recommendations.",
+  "detailHi": "इनमें 15 सिफारिशें हैं।"
  },
  {
   "id": "0209-2",
@@ -342,6 +350,8 @@
   "hi": "न्यूस्पेस इंडिया ने विदेश में प्रक्षेपण और उपग्रह सेवाएं बेचने के लिए GIFT सिटी में दफ्तर खोला",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27",
+  "detail": "Its first deal there was with the start-up GalaxEye, on satellite data.",
+  "detailHi": "वहां पहला सौदा सैटेलाइट डेटा पर गैलेक्सआई के साथ हुआ।",
   "districts": [
    "GJ:Gandhinagar"
   ]
@@ -405,7 +415,9 @@
   "title": "Twelve states begin mass medicine rounds against filariasis",
   "hi": "बारह राज्यों में फाइलेरिया के खिलाफ सामूहिक दवा अभियान शुरू",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The goal is to end the disease by 2027.",
+  "detailHi": "लक्ष्य 2027 तक बीमारी खत्म करना है।"
  },
  {
   "id": "0214-2",
@@ -521,7 +533,9 @@
   "title": "French President Emmanuel Macron starts a three-day visit to India",
   "hi": "फ्रांस के राष्ट्रपति इमैनुएल मैक्रों का तीन दिन का भारत दौरा शुरू",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It was his fourth visit to India.",
+  "detailHi": "यह उनकी चौथी भारत यात्रा थी।"
  },
  {
   "id": "0218-1",
@@ -536,6 +550,8 @@
   "hi": "विशाखापत्तनम में अंतरराष्ट्रीय बेड़ा समीक्षा और मिलन अभ्यास",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27",
+  "detail": "President Droupadi Murmu reviewed the ships.",
+  "detailHi": "राष्ट्रपति द्रौपदी मुर्मू ने जहाज़ों की समीक्षा की।",
   "districts": [
    "AP:Visakhapatnam"
   ]

@@ -173,6 +173,36 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1104-2",
+  "month": 11,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Cabinet extends fast-track courts for rape and child abuse cases to 2030-31",
+  "hi": "कैबिनेट ने बलात्कार और बाल यौन अपराध की फास्ट ट्रैक अदालतें 2030-31 तक बढ़ाईं",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "detail": "Their number will rise from 779 to 850.",
+  "detailHi": "इनकी संख्या 779 से 850 होगी।"
+ },
+ {
+  "id": "1104-3",
+  "month": 11,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet backs 92 GWh of power storage with ₹14,500 crore",
+  "hi": "कैबिनेट ने 92 GWh बिजली भंडारण के लिए ₹14,500 करोड़ मंज़ूर किए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1105-1",
   "month": 11,
   "day": 5,
@@ -516,6 +546,25 @@
   "added": "2026-12-28",
   "districts": [
    "PB:Fatehgarh Sahib"
+  ]
+ },
+ {
+  "id": "1111-6",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "DL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Cabinet approves a ₹3,230 crore national museum in North and South Block",
+  "hi": "कैबिनेट ने नॉर्थ और साउथ ब्लॉक में ₹3,230 करोड़ के राष्ट्रीय संग्रहालय को मंज़ूरी दी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-28",
+  "detail": "It will be called the Yuge Yugeen Bharat National Museum.",
+  "detailHi": "इसका नाम युगे युगीन भारत राष्ट्रीय संग्रहालय होगा।",
+  "districts": [
+   "DL:Delhi"
   ]
  },
  {
