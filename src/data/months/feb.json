@@ -146,6 +146,8 @@
   "hi": "पूर्वी जयंतिया हिल्स की अवैध कोयला खदान में धमाका, 18 की मौत",
   "url": "https://www.aljazeera.com/news/2026/2/5/india-coal-mine-blast-leaves-18-dead-others-feared-trapped",
   "added": "2026-12-27",
+  "detail": "Police said dynamite probably set it off. Eight others were hurt.",
+  "detailHi": "पुलिस के अनुसार डायनामाइट से धमाका होने की संभावना है। आठ और लोग घायल हुए।",
   "districts": [
    "ML:East Jaintia Hills"
   ]
@@ -912,6 +914,8 @@
   "hi": "काकीनाडा ज़िले के वेटलापालेम में पटाखा यूनिट में धमाका; 21 की मौत",
   "url": "https://www.deccanherald.com/india/andhra-pradesh/at-least-21-people-dead-in-andhra-pradeshs-kakinada-fireworks-factory-blast-3915302",
   "added": "2026-12-27",
+  "detail": "Workers were making firecrackers at the time, and a large fire followed.",
+  "detailHi": "उस समय मज़दूर पटाखे बना रहे थे; धमाके के बाद बड़ी आग लगी।",
   "districts": [
    "AP:East Godavari"
   ]
@@ -981,7 +985,10 @@
   "title": "AI cloud company Neysa turns unicorn at $1.4 billion in a Blackstone-led deal",
   "hi": "AI क्लाउड कंपनी नेसा ब्लैकस्टोन की अगुवाई वाले सौदे में 1.4 अरब डॉलर पर यूनिकॉर्न बनी",
   "url": "https://yourstory.com/ai-story/ai-cloud-firm-neysa-1-bilion-capital-raise-backed-by-blackstone",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The company is based in Mumbai. The figure is an enterprise value.",
+  "detailHi": "कंपनी मुंबई की है। यह आंकड़ा एंटरप्राइज़ वैल्यू है।",
+  "detailUrl": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
  },
  {
   "id": "0200-2",

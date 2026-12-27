@@ -328,10 +328,12 @@
   ],
   "sector": "W",
   "major": true,
-  "title": "India and Australia sign defence and uranium export agreements",
-  "hi": "भारत और ऑस्ट्रेलिया ने रक्षा और यूरेनियम निर्यात समझौतों पर हस्ताक्षर किए",
+  "title": "India and Australia agree closer defence ties and terms for uranium exports",
+  "hi": "भारत और ऑस्ट्रेलिया में रक्षा सहयोग बढ़ाने और यूरेनियम निर्यात की शर्तों पर सहमति",
   "url": "https://www.abc.net.au/news/2026-07-09/narendra-modi-arrives-in-melbourne/106894868",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The uranium is for peaceful use. The two also plan bigger exercises and more information sharing.",
+  "detailHi": "यूरेनियम शांतिपूर्ण इस्तेमाल के लिए है। दोनों बड़े अभ्यास और ज़्यादा जानकारी साझा करेंगे।"
  },
  {
   "id": "0710-1",
@@ -556,7 +558,9 @@
   "title": "72nd National Film Awards name Article 370 best film; Kartik Aaryan and Mammootty share best actor",
   "hi": "72वें राष्ट्रीय फिल्म पुरस्कार: आर्टिकल 370 सर्वश्रेष्ठ फिल्म; कार्तिक आर्यन और ममूटी संयुक्त सर्वश्रेष्ठ अभिनेता",
   "url": "https://www.filmibeat.com/top-listing/72nd-national-film-awards-2026-full-list-of-winners-7-8694.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Yami Gautam is best actress and Rajkumar Periasamy best director, for Amaran.",
+  "detailHi": "यामी गौतम सर्वश्रेष्ठ अभिनेत्री और अमरन के लिए राजकुमार पेरियासामी सर्वश्रेष्ठ निर्देशक हैं।"
  },
  {
   "id": "0719-1",

@@ -398,6 +398,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0518-2",
+  "month": 5,
+  "day": 18,
+  "states": [
+   "MH"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt",
+  "hi": "पालघर में ट्रेलर ने बारातियों के मिनी ट्रक को टक्कर मारी; 13 की मौत, 25 घायल",
+  "url": "https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html",
+  "added": "2026-12-27",
+  "detail": "It happened in the Dhanivari area.",
+  "detailHi": "हादसा धानिवरी इलाके में हुआ।",
+  "districts": [
+   "MH:Palghar"
+  ]
+ },
+ {
   "id": "0518-1",
   "month": 5,
   "day": 18,
@@ -415,7 +434,7 @@
   ]
  },
  {
-  "id": "0518-2",
+  "id": "0518-3",
   "month": 5,
   "day": 18,
   "states": [
@@ -430,23 +449,6 @@
  },
  {
   "id": "0519-1",
-  "month": 5,
-  "day": 19,
-  "states": [
-   "MH"
-  ],
-  "sector": "A",
-  "major": true,
-  "title": "Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt",
-  "hi": "पालघर में ट्रेलर ने बारातियों के मिनी ट्रक को टक्कर मारी; 13 की मौत, 25 घायल",
-  "url": "https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html",
-  "added": "2026-12-27",
-  "districts": [
-   "MH:Palghar"
-  ]
- },
- {
-  "id": "0519-2",
   "month": 5,
   "day": 19,
   "states": [

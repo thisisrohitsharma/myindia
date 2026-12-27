@@ -95,7 +95,7 @@
 0514|KL|P|1|Congress picks V. D. Satheesan to lead Kerala|https://www.ndtv.com/india-news/vd-satheesan-to-be-kerala-chief-minister-congress-ends-suspense-11493431
 0516|IN|P|1|Abhijeet Dipke starts the Cockroach Janta Party after a row over remarks by the CJI, who said he was misquoted|https://m.thewire.in/article/rights/offends-spirit-of-democracy-outrage-over-cji-surya-kants-cockroaches-parasites-remarks
 0518|UP|A|0|Truck and passenger van collide in Lakhimpur Kheri; 10 killed|https://english.news.cn/20260518/f80bfd4b08714559b0d74acff23379e2/c.html
-0519|MH|A|1|Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt|https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html
+0518|MH|A|1|Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt|https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html
 0519|IN|E|1|Rupee touches its record low of 96.53 to the US dollar|https://www.crispidea.com/indian-stock-market-outlook-2027/
 0500|TS|S|1|Skyroot Aerospace becomes India's first spacetech unicorn|https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india
 0500|HR|E|0|Haryana clears an industrial policy aimed at ₹5 lakh crore of investment and 10 lakh jobs|https://statesinmotion.substack.com/p/states-in-motion-whats-happening-eaf
@@ -137,7 +137,7 @@
 0707|GJ|L|1|High Court confirms 38 death sentences and 11 life terms for the 2008 Ahmedabad blasts|https://www.thehindu.com/news/national/gujarat/2008-ahmedabad-serial-blasts-gujarat-hc-upholds-death-sentence-for-38-life-term-for-11-convicts/article71192493.ece
 0707|MP|C|0|Gaganyaan main parachute air-drop test succeeds at Sheopur|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
 0708|MH|A|0|Magnitude 4.2 quake damages 105 houses around Hingoli|https://timesofindia.indiatimes.com/city/aurangabad/initial-assessment-shows-105-houses-damaged-in-hingoli-quake-administration-urges-calm/articleshow/132317235.cms
-0709|IN|W|1|India and Australia sign defence and uranium export agreements|https://www.abc.net.au/news/2026-07-09/narendra-modi-arrives-in-melbourne/106894868
+0709|IN|W|1|India and Australia agree closer defence ties and terms for uranium exports|https://www.abc.net.au/news/2026-07-09/narendra-modi-arrives-in-melbourne/106894868
 0718|AP/TS|C|1|Skyroot's Vikram-1 reaches orbit on its first flight, the first private orbital launch from India|https://www.space.com/space-exploration/launches-spacecraft/skyroot-aerospace-india-first-private-orbital-launch-vikram-1
 0719|AS|A|1|Assam goes through unusually severe floods|https://indianexpress.com/article/explained/explained-climate/assam-floods-2026-causes-explained-10802845/
 0720|DL|Y|1|Students march towards Parliament over NEET; police action becomes a national issue|https://timesofindia.indiatimes.com/india/dipke-ends-hunger-strike-cjp-spokespersons-to-meet-nadda-key-points-from-sansad-chalo-march/articleshow/132504100.cms
