@@ -2,6 +2,8 @@
 
 843 events on 361 days, as of 28 December 2026. 18 of 35 steps are done.
 
+Day-by-day research (round B in HANDOFF.md): last date covered in date order is none yet. The round of 28 December filled 4 January and 1 May and added events for thin states. The next round starts at 1 January.
+
 | # | Step | Status | Note |
 |---|---|---|---|
 | 1 | Event text in Hindi for every entry | Done | 843 of 843 |
@@ -64,7 +66,7 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Haryana | 14 | 4 of 22 |
 | Himachal Pradesh | 15 | 4 of 12 |
 | Ladakh | 15 | 2 of 2 |
-| Tripura | 15 | 2 of 8 |
+| Tripura | 15 | 3 of 8 |
 | Bihar | 16 | 7 of 38 |
 | Jammu and Kashmir | 16 | 6 of 22 |
 | Telangana | 19 | 3 of 33 |

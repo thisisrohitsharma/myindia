@@ -35,20 +35,44 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 5. Update the numbers in REPORT.md, WORKPLAN.md and this file.
 6. Push to `main` only if every step passed. Then check that the Vercel deployment succeeded.
 
-## What to do, in this order
+## What to do
 
-1. Done: the 25 big events.
-2. After 31 December: events for 28 to 31 December, which are still empty.
-3. The other events that link to exam-preparation sites, big states first.
-4. Second lines for big events that have none.
-5. Sensex closes after 19 October (`src/data/sensex.ts`), more videos (9 now, 24 wanted), events for Daman and Diu.
+Rohit wants deeper research on every day of 2026 and a better interface. Alternate the three kinds of round below, starting with A.
 
-Stop after three rounds a day, to spare the plan's usage limits. Tell Rohit once, at the end: what was corrected, the counts before and after, and what needs him.
+### A. Check sources
+
+The big events are all checked (see the end of this file). Next: the other events that link to exam-preparation sites.
+
+### B. Research day by day
+
+1. Go through the year in date order, about ten days a round. Note in WORKPLAN.md the last date covered.
+2. For each day, look for what is missing: politics, economy, courts, science, defence, sport, films, health, environment, accidents, and news from states with few entries (REPORT.md and WORKPLAN.md list them).
+3. Add an event only with a source that gives its date. Search the archive first so that nothing is added twice.
+4. Give every new event a second line, and a district in `scripts/places.txt` when the source names one.
+5. 4 January and 1 May now have events (added 28 December). 28 to 31 December can be filled only once those days are over.
+6. Then: Sensex closes after 19 October, more videos (9 now, 24 wanted), events for Daman and Diu.
+
+### C. Improve the interface
+
+One improvement a round, finished and tested, rather than many half done. Look at the live site first, on a phone width and a desktop width, and pick what helps a reader most. Ideas:
+
+- Home page: a clearer first screen, and a lighter page (it loads about 3.5 to 4.5 MB)
+- Day page: easier to scan when a day has many events
+- State and sector pages: a short summary at the top, then the events
+- Filters and search: easier to use with one hand on a phone
+- Smoother motion on the 3D map and charts, switched off for people who ask for reduced motion
+
+Keep the dark tricolour look, the Ashok Chakra footer, both languages, the credits and every existing page. Keep text readable and buttons big enough to tap. Take a screenshot before and after at 360 and 1280 pixels and look at both.
+
+### Limits
+
+At most three rounds a day, to spare the plan's usage limits. Tell Rohit once, at the end: what was added, corrected and improved, the counts before and after, and what needs him.
 
 ## Waiting for Rohit
 
 - Does a video play on his phone? https://myindia-seven.vercel.app/day/2026-03-28/, then Details and the play button. If not, make the video box open YouTube instead.
 - The Prime Minister's photo and credit, as described in README.md.
+- Branch `claude/rounds-2026-12-28` waits to be merged. Either he runs the full tests and merges it, or he says yes to installing the node packages, Python Playwright and Chrome so that a session can run them.
 
 ## Big events still to check
 

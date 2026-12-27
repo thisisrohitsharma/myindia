@@ -8,7 +8,7 @@ As of 28 December 2026.
 |---|---|---|
 | Events | 823 | 843 |
 | Days with an event | 359 | 361 |
-| Districts named by an event | 191 of 724 | 191 of 724 |
+| Districts named by an event | 191 of 724 | 192 of 724 |
 | Events with a second line of detail | 417 | 436 |
 
 Days still empty: 28/12, 29/12, 30/12, 31/12. They had not ended when this was written.
