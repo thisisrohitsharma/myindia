@@ -81,6 +81,74 @@
   ]
  },
  {
+  "id": "0104-1",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "UP"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "PM Modi opens the 72nd National Volleyball Tournament in Varanasi by video link",
+  "hi": "प्रधानमंत्री मोदी ने वीडियो से वाराणसी में 72वें राष्ट्रीय वॉलीबॉल टूर्नामेंट का उद्घाटन किया",
+  "url": "https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-the-72nd-national-volleyball-tournament-in-varanasi-via-video-conferencing",
+  "added": "2026-12-27",
+  "detail": "58 teams and more than 1,000 players took part, from 4 to 11 January.",
+  "detailHi": "4 से 11 जनवरी तक 58 टीमों के 1,000 से ज़्यादा खिलाड़ी शामिल हुए।",
+  "districts": [
+   "UP:Varanasi"
+  ]
+ },
+ {
+  "id": "0104-2",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "ICAR releases 184 new varieties of 25 crops in New Delhi",
+  "hi": "आईसीएआर ने नई दिल्ली में 25 फसलों की 184 नई किस्में जारी कीं",
+  "url": "https://www.newsonair.gov.in/agriculture-minister-shivraj-singh-chouhan-says-indias-rice-production-crossed-150-million-tonnes-in-2025",
+  "added": "2026-12-27",
+  "detail": "They include 60 of rice and 50 of maize. The minister said rice output passed 150 million tonnes in 2025.",
+  "detailHi": "इनमें धान की 60 और मक्के की 50 किस्में हैं। मंत्री ने कहा कि 2025 में चावल उत्पादन 150 मिलियन टन से ऊपर गया।"
+ },
+ {
+  "id": "0104-3",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India calls developments in Venezuela a matter of deep concern and urges dialogue",
+  "hi": "भारत ने वेनेज़ुएला के घटनाक्रम को गहरी चिंता का विषय बताया और बातचीत की अपील की",
+  "url": "https://www.business-standard.com/india-news/india-voices-concern-over-us-action-in-venezuela-calls-for-peace-talks-126010400572_1.html",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0104-4",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "GJ"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Amit Shah orders a war-footing response as 113 typhoid patients are identified in Gandhinagar",
+  "hi": "गांधीनगर में टाइफाइड के 113 मरीज़ मिलने पर अमित शाह ने युद्धस्तर पर काम के निर्देश दिए",
+  "url": "https://www.newsonair.gov.in/hm-amit-shah-directs-state-administration-to-tackle-gandhinagar-typhoid-outbreak-on-war-footing",
+  "added": "2026-12-27",
+  "detail": "It was traced to leaking water pipes in Sectors 24 and 28 and Adiwada.",
+  "detailHi": "इसकी वजह सेक्टर 24, 28 और आदिवाडा में पानी की पाइपों का रिसाव बताई गई।",
+  "districts": [
+   "GJ:Gandhinagar"
+  ]
+ },
+ {
   "id": "0105-1",
   "month": 1,
   "day": 5,

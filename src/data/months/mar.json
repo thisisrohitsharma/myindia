@@ -17,6 +17,25 @@
   ]
  },
  {
+  "id": "0301-2",
+  "month": 3,
+  "day": 1,
+  "states": [
+   "PY"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens and starts projects worth over ₹2,700 crore in Puducherry",
+  "hi": "प्रधानमंत्री मोदी ने पुडुचेरी में ₹2,700 करोड़ से ज़्यादा की परियोजनाओं का उद्घाटन और शिलान्यास किया",
+  "url": "https://pmindia.gov.in/en/news_updates/pm-inaugurates-dedicates-to-the-nation-and-lay-the-foundation-stone-of-various-development-projects-worth-over-rs-2700-crore-in-puducherry/",
+  "added": "2026-12-27",
+  "detail": "They include a ₹440 crore flyover and work at NIT Karaikal and JIPMER.",
+  "detailHi": "इनमें ₹440 करोड़ का फ्लाईओवर और एनआईटी कराईकल व जिपमेर के काम शामिल हैं।",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
   "id": "0302-1",
   "month": 3,
   "day": 2,
@@ -743,6 +762,22 @@
   "detailHi": "राजकोषीय घाटा ₹9,698 करोड़ आंका गया है।"
  },
  {
+  "id": "0321-2",
+  "month": 3,
+  "day": 21,
+  "states": [
+   "MN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The third North-East India Film Festival opens in Imphal",
+  "hi": "इंफाल में तीसरा पूर्वोत्तर भारत फिल्म महोत्सव शुरू",
+  "url": "https://www.newsonair.gov.in/third-north-east-india-film-festival-2026-begins-in-imphal",
+  "added": "2026-12-27",
+  "detail": "Nine films were shown: four Manipuri, four Assamese and one Khasi.",
+  "detailHi": "नौ फिल्में दिखाई गईं: चार मणिपुरी, चार असमिया और एक खासी।"
+ },
+ {
   "id": "0322-1",
   "month": 3,
   "day": 22,
@@ -819,6 +854,25 @@
   "added": "2026-12-27",
   "districts": [
    "AP:Prakasam"
+  ]
+ },
+ {
+  "id": "0325-2",
+  "month": 3,
+  "day": 25,
+  "states": [
+   "ML"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The first Shillong International Film Festival opens at the State Convention Centre",
+  "hi": "शिलांग के स्टेट कन्वेंशन सेंटर में पहला शिलांग अंतरराष्ट्रीय फिल्म महोत्सव शुरू",
+  "url": "https://www.newsonair.gov.in/first-shillong-international-film-festival-officially-inaugurated-at-state-convention-centre",
+  "added": "2026-12-27",
+  "detail": "Chief Minister Conrad K. Sangma spoke of plans for a film city and a film institute.",
+  "detailHi": "मुख्यमंत्री कॉनराड के. संगमा ने फिल्म सिटी और फिल्म संस्थान की योजना की बात कही।",
+  "districts": [
+   "ML:East Khasi Hills"
   ]
  },
  {

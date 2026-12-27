@@ -1,5 +1,96 @@
 [
  {
+  "id": "0501-1",
+  "month": 5,
+  "day": 1,
+  "states": [
+   "MH"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "Maharashtra opens the 13.3 km Missing Link on the Mumbai-Pune Expressway",
+  "hi": "महाराष्ट्र ने मुंबई-पुणे एक्सप्रेसवे पर 13.3 किमी का मिसिंग लिंक खोला",
+  "url": "https://newsonair.gov.in/maharashtra-cm-devendra-fadnavis-inaugurates-13-3-km-missing-link-on-mumbai-pune-expressway/",
+  "added": "2026-12-27",
+  "detail": "It cuts about 6 km and 20 to 30 minutes. Its tunnel near Lonavala is 22.33 m wide.",
+  "detailHi": "इससे करीब 6 किमी और 20 से 30 मिनट बचते हैं। लोनावला के पास इसकी सुरंग 22.33 मीटर चौड़ी है।",
+  "districts": [
+   "MH:Pune",
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0501-3",
+  "month": 5,
+  "day": 1,
+  "states": [
+   "MH"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "NCB reports seizing 349 kg of cocaine worth about ₹1,745 crore in Navi Mumbai and Bhiwandi",
+  "hi": "एनसीबी ने नवी मुंबई और भिवंडी में करीब ₹1,745 करोड़ की 349 किलो कोकीन ज़ब्त करने की जानकारी दी",
+  "url": "https://www.narcoticsindia.nic.in/pressrelease/01_05_2026_white_strike.pdf",
+  "added": "2026-12-27",
+  "detail": "The operation was called White Strike. One person was held on the spot.",
+  "detailHi": "अभियान का नाम व्हाइट स्ट्राइक था। एक व्यक्ति मौके पर पकड़ा गया।",
+  "districts": [
+   "MH:Mumbai",
+   "MH:Thane"
+  ]
+ },
+ {
+  "id": "0501-2",
+  "month": 5,
+  "day": 1,
+  "states": [
+   "SK"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Sikkim is declared India's first paperless state judiciary",
+  "hi": "सिक्किम देश की पहली पेपरलेस राज्य न्यायपालिका घोषित",
+  "url": "https://newsonair.gov.in/sikkim-becomes-countrys-first-paperless-judiciary-state/",
+  "added": "2026-12-27",
+  "detail": "Chief Justice of India Surya Kant made the announcement at a conclave in Gangtok.",
+  "detailHi": "भारत के मुख्य न्यायाधीश सूर्यकांत ने गंगटोक के एक सम्मेलन में यह घोषणा की।"
+ },
+ {
+  "id": "0501-4",
+  "month": 5,
+  "day": 1,
+  "states": [
+   "LA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Amit Shah opens an exposition of the Buddha's relics in Leh on Buddha Purnima",
+  "hi": "अमित शाह ने बुद्ध पूर्णिमा पर लेह में बुद्ध के अवशेषों की प्रदर्शनी शुरू की",
+  "url": "https://kashmirlife.net/hm-amit-shah-inaugurates-exposition-of-buddha-relics-in-leh-434537/",
+  "added": "2026-12-27",
+  "detail": "The relics were back in the region after 75 years.",
+  "detailHi": "अवशेष 75 साल बाद इस क्षेत्र में लौटे।",
+  "districts": [
+   "LA:Leh"
+  ]
+ },
+ {
+  "id": "0501-5",
+  "month": 5,
+  "day": 1,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "India beat Chinese Taipei 3-0 to reach the Thomas Cup semi-finals in Horsens, Denmark",
+  "hi": "भारत ने चीनी ताइपे को 3-0 से हराकर डेनमार्क के हॉर्सेंस में थॉमस कप के सेमीफाइनल में जगह बनाई",
+  "url": "https://ianslive.in/thomas-uber-cup-india-men-seal-semis-berth-with-unbeatable-3-0-lead-over-chinese-taipei--20260501180101",
+  "added": "2026-12-27",
+  "detail": "Lakshya Sen, Satwiksairaj Rankireddy and Chirag Shetty, and Aiyush Shetty won their matches.",
+  "detailHi": "लक्ष्य सेन, सात्विकसाईराज रंकीरेड्डी और चिराग शेट्टी, और आयुष शेट्टी ने अपने मैच जीते।"
+ },
+ {
   "id": "0502-1",
   "month": 5,
   "day": 2,

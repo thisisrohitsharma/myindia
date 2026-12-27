@@ -294,6 +294,20 @@
   "detailHi": "घोषणा वित्त मंत्री हरपाल सिंह चीमा ने की।"
  },
  {
+  "id": "1206-3",
+  "month": 12,
+  "day": 6,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Galo singer Moge Doji dies at Naharlagun",
+  "hi": "गालो गायक मोगे दोजी का नहरलगुन में निधन",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/eng-ita-4.pdf",
+  "added": "2026-12-27"
+ },
+ {
   "id": "1207-1",
   "month": 12,
   "day": 7,
@@ -671,6 +685,22 @@
   "added": "2026-12-28",
   "detail": "The figure covers people aged 15 and above.",
   "detailHi": "यह आंकड़ा 15 साल और उससे ऊपर के लोगों का है।"
+ },
+ {
+  "id": "1215-3",
+  "month": 12,
+  "day": 15,
+  "states": [
+   "AN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Sarbananda Sonowal opens a ₹48.99 crore sea port terminal at Swaraj Dweep",
+  "hi": "सर्बानंद सोनोवाल ने स्वराज द्वीप पर ₹48.99 करोड़ का समुद्री बंदरगाह टर्मिनल खोला",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350040",
+  "added": "2026-12-27",
+  "detail": "He also laid the stone for an ₹80 crore passenger terminal at Shaheed Dweep.",
+  "detailHi": "उन्होंने शहीद द्वीप पर ₹80 करोड़ के यात्री टर्मिनल की नींव भी रखी।"
  },
  {
   "id": "1216-1",

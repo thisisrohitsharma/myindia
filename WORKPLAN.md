@@ -47,24 +47,24 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | State or territory | Events | Districts with entries |
 |---|---|---|
 | Dadra and Nagar Haveli and Daman and Diu | 2 | 1 of 3 |
-| Andaman and Nicobar Islands | 7 | 2 of 3 |
-| Meghalaya | 7 | 4 of 11 |
-| Chandigarh | 8 | 1 of 1 |
+| Andaman and Nicobar Islands | 8 | 2 of 3 |
 | Lakshadweep | 8 | 1 of 1 |
-| Puducherry | 8 | 1 of 4 |
-| Manipur | 10 | 2 of 16 |
-| Jharkhand | 11 | 7 of 24 |
+| Meghalaya | 8 | 4 of 11 |
+| Chandigarh | 10 | 1 of 1 |
+| Puducherry | 10 | 1 of 4 |
+| Manipur | 11 | 2 of 16 |
 | Nagaland | 11 | 4 of 11 |
-| Sikkim | 12 | 2 of 4 |
-| Arunachal Pradesh | 13 | 3 of 25 |
+| Jharkhand | 12 | 7 of 24 |
 | Goa | 13 | 2 of 2 |
 | Mizoram | 13 | 3 of 10 |
-| Tripura | 13 | 2 of 8 |
+| Sikkim | 13 | 2 of 4 |
 | Uttarakhand | 13 | 5 of 13 |
+| Arunachal Pradesh | 14 | 3 of 25 |
 | Chhattisgarh | 14 | 6 of 27 |
 | Haryana | 14 | 4 of 22 |
-| Ladakh | 14 | 2 of 2 |
 | Himachal Pradesh | 15 | 4 of 12 |
+| Ladakh | 15 | 2 of 2 |
+| Tripura | 15 | 2 of 8 |
 | Bihar | 16 | 7 of 38 |
 | Jammu and Kashmir | 16 | 6 of 22 |
 | Telangana | 19 | 3 of 33 |
@@ -76,9 +76,9 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Rajasthan | 24 | 13 of 33 |
 | Karnataka | 25 | 8 of 30 |
 | Odisha | 25 | 11 of 30 |
-| Uttar Pradesh | 28 | 12 of 75 |
+| Uttar Pradesh | 29 | 12 of 75 |
 | Assam | 30 | 10 of 33 |
-| Maharashtra | 30 | 8 of 35 |
-| Tamil Nadu | 33 | 10 of 37 |
-| Gujarat | 36 | 9 of 34 |
+| Maharashtra | 32 | 8 of 35 |
+| Tamil Nadu | 34 | 10 of 37 |
+| Gujarat | 37 | 9 of 34 |
 | Delhi | 55 | 1 of 1 |

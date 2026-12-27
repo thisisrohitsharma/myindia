@@ -53,6 +53,44 @@
   ]
  },
  {
+  "id": "1101-4",
+  "month": 11,
+  "day": 1,
+  "states": [
+   "CH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Amit Shah opens and lays stones for projects worth ₹258 crore in Chandigarh",
+  "hi": "अमित शाह ने चंडीगढ़ में ₹258 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
+  "url": "https://newsonair.gov.in/amit-shah-inaugurates-lays-foundation-stones-for-several-development-projects-worth-rs-258-crore-in-chandigarh/",
+  "added": "2026-12-27",
+  "detail": "They include a ₹68 crore inter-state bus depot at Raipur Kalan.",
+  "detailHi": "इनमें रायपुर कलां में ₹68 करोड़ का अंतरराज्यीय बस डिपो शामिल है।",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "1101-5",
+  "month": 11,
+  "day": 1,
+  "states": [
+   "PY"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Puducherry announces the ₹1,433 crore PY-SHORE coastal protection project",
+  "hi": "पुडुचेरी ने ₹1,433 करोड़ की PY-SHORE तट सुरक्षा परियोजना की घोषणा की",
+  "url": "https://newsonair.gov.in/puducherry-cm-announces-rs-1433-crore-py-shore-project-for-coastal-protection/",
+  "added": "2026-12-27",
+  "detail": "Chief Minister N. Rangaswamy announced it on Liberation Day. ₹875 crore is for coastal protection works.",
+  "detailHi": "मुख्यमंत्री एन. रंगास्वामी ने मुक्ति दिवस पर इसकी घोषणा की। ₹875 करोड़ तट सुरक्षा कार्यों के लिए हैं।",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
   "id": "1102-1",
   "month": 11,
   "day": 2,

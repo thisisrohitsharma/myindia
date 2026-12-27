@@ -911,6 +911,26 @@
   "detailHi": "डेम्पो दूसरे स्थान पर रही।"
  },
  {
+  "id": "0430-5",
+  "month": 4,
+  "day": 30,
+  "states": [
+   "JH",
+   "TN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Ishank Singh, 7, of Ranchi swims the 29 km Palk Strait in 9 hours 50 minutes",
+  "hi": "रांची के 7 साल के ईशांक सिंह ने 9 घंटे 50 मिनट में 29 किमी का पाक जलडमरूमध्य तैरकर पार किया",
+  "url": "https://www.newsonair.gov.in/seven-year-old-ishank-singh-becomes-youngest-swimmer-to-cross-palk-strait",
+  "added": "2026-12-27",
+  "detail": "He swam from Talaimannar in Sri Lanka to Dhanushkodi in Tamil Nadu.",
+  "detailHi": "उन्होंने श्रीलंका के तलाईमन्नार से तमिलनाडु के धनुषकोडी तक तैराकी की।",
+  "districts": [
+   "JH:Ranchi"
+  ]
+ },
+ {
   "id": "0400-1",
   "month": 4,
   "day": null,

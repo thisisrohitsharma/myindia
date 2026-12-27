@@ -448,6 +448,25 @@
   ]
  },
  {
+  "id": "0214-3",
+  "month": 2,
+  "day": 14,
+  "states": [
+   "CH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "PM Modi flags off 25 electric buses for Chandigarh by video link",
+  "hi": "प्रधानमंत्री मोदी ने वीडियो से चंडीगढ़ के लिए 25 इलेक्ट्रिक बसों को हरी झंडी दिखाई",
+  "url": "https://www.business-standard.com/india-news/pm-modi-flags-off-25-electric-buses-for-chandigarh-under-e-bus-sewa-scheme-126021401394_1.html",
+  "added": "2026-12-27",
+  "detail": "They come under the PM e-Bus Sewa scheme. He flagged them off from Guwahati.",
+  "detailHi": "ये पीएम ई-बस सेवा योजना के तहत हैं। उन्होंने गुवाहाटी से हरी झंडी दिखाई।",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
   "id": "0215-1",
   "month": 2,
   "day": 15,
@@ -734,6 +753,20 @@
   "detail": "It is Lakshmipriya Devi's first film as director, about a young boy named Boong.",
   "detailHi": "यह निर्देशक लक्ष्मीप्रिया देवी की पहली फिल्म है, जो बूंग नाम के एक लड़के की कहानी है।",
   "detailUrl": "https://www.outlookindia.com/art-entertainment/boong-wins-bafta-2026-for-best-childrens-film"
+ },
+ {
+  "id": "0222-3",
+  "month": 2,
+  "day": 22,
+  "states": [
+   "TR"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Manik Saha opens the first Tripura State Games",
+  "hi": "माणिक साहा ने पहले त्रिपुरा राज्य खेलों का उद्घाटन किया",
+  "url": "https://newsable.asianetnews.com/amp/india/tripura-cm-inaugurates-state-games-highlights-sports-infrastructure-articleshow-m89nwcr",
+  "added": "2026-12-27"
  },
  {
   "id": "0223-1",
