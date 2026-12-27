@@ -29,6 +29,8 @@
   "hi": "इसरो ने लेह में मिशन मित्र चलाया: पतली हवा, ठंड और अकेलेपन में दल का अध्ययन",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27",
+  "detail": "It ran until 9 April and also tested teamwork and decisions.",
+  "detailHi": "यह 9 अप्रैल तक चला और इसमें टीमवर्क और फैसले भी जांचे गए।",
   "districts": [
    "LA:Leh"
   ]
@@ -46,6 +48,8 @@
   "hi": "वर्कला संयुक्त राष्ट्र की \"शून्य कचरे की ओर 20 शहर\" पहल में शामिल",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27",
+  "detail": "UN-Habitat and the UN Environment Programme back the initiative.",
+  "detailHi": "इस पहल को यूएन-हैबिटेट और यूएन पर्यावरण कार्यक्रम का समर्थन है।",
   "districts": [
    "KL:Thiruvananthapuram"
   ]
@@ -62,7 +66,9 @@
   "title": "Deadline for the PM-KUSUM farm solar scheme moves to March 2027",
   "hi": "किसानों की सौर योजना पीएम-कुसुम की समय सीमा मार्च 2027 तक बढ़ी",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The scheme began in 2019.",
+  "detailHi": "योजना 2019 में शुरू हुई थी।"
  },
  {
   "id": "0404-1",
@@ -384,6 +390,8 @@
   "hi": "सक्ती ज़िले के बिजलीघर में बॉयलर फटा, 13 मज़दूरों की मौत",
   "url": "https://www.theweek.in/wire-updates/business/2026/04/14/13-killed-21-injured-in-massive-boiler-explosion-at-vedanta-power-plant-in-chhattisgarh.html",
   "added": "2026-12-27",
+  "detail": "Plant officials blamed a leak in a steam tube. The company's own count of deaths was 10.",
+  "detailHi": "संयंत्र के अधिकारियों ने भाप की नली में रिसाव को कारण बताया। कंपनी ने मृतकों की संख्या 10 बताई।",
   "districts": [
    "CG:Janjgir Champa"
   ]
@@ -686,6 +694,8 @@
   "hi": "मुंबई में AI पर पहला भारत-जापान रणनीतिक संवाद",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27",
+  "detail": "The talks covered easier movement of AI professionals and researchers.",
+  "detailHi": "बातचीत में AI पेशेवरों और शोधकर्ताओं की आसान आवाजाही शामिल थी।",
   "districts": [
    "MH:Mumbai"
   ]
@@ -723,7 +733,9 @@
   "title": "US sanctions waiver for India's Chabahar port terminal in Iran runs out",
   "hi": "ईरान के चाबहार बंदरगाह के भारतीय टर्मिनल की अमेरिकी छूट खत्म",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India mainly runs the port's Shahid Beheshti terminal.",
+  "detailHi": "भारत मुख्य रूप से बंदरगाह का शहीद बेहेश्ती टर्मिनल चलाता है।"
  },
  {
   "id": "0427-1",
@@ -737,7 +749,9 @@
   "title": "NITI Aayog releases a draft plan for digital public infrastructure up to 2047",
   "hi": "नीति आयोग ने 2047 तक के डिजिटल सार्वजनिक ढांचे की योजना का मसौदा जारी किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It has two stages, to 2035 and to 2047.",
+  "detailHi": "इसके दो चरण हैं, 2035 तक और 2047 तक।"
  },
  {
   "id": "0428-1",
@@ -751,7 +765,9 @@
   "title": "India and New Zealand sign a free trade agreement",
   "hi": "भारत और न्यूज़ीलैंड ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
   "url": "https://www.1news.co.nz/2026/04/28/new-zealand-and-india-sign-landmark-free-trade-agreement/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India will cut or drop tariffs on 95% of New Zealand's exports over time.",
+  "detailHi": "भारत समय के साथ न्यूज़ीलैंड के 95% निर्यात पर शुल्क घटाएगा या हटाएगा।"
  },
  {
   "id": "0429-1",

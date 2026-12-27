@@ -156,7 +156,10 @@
   "title": "RBI lifts the repo rate by half a point to 6% and raises its growth forecast to 7.5%",
   "hi": "RBI ने रेपो रेट आधा प्रतिशत बढ़ाकर 6% किया, विकास अनुमान 7.5% किया",
   "url": "https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Five of the six committee members voted for the half-point rise.",
+  "detailHi": "समिति के छह में से पांच सदस्यों ने आधे अंक की बढ़ोतरी के पक्ष में मत दिया।",
+  "detailUrl": "https://ramanacademy.in/daily-current-affairs/5-december-2026/"
  },
  {
   "id": "1204-2",
@@ -284,7 +287,9 @@
   "title": "Punjab announces ₹25 crore for a Guru Ravidas museum",
   "hi": "पंजाब ने गुरु रविदास संग्रहालय के लिए ₹25 करोड़ घोषित किए",
   "url": "https://www.gktoday.in/current-affairs/category/punjab/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Finance Minister Harpal Singh Cheema made the announcement.",
+  "detailHi": "घोषणा वित्त मंत्री हरपाल सिंह चीमा ने की।"
  },
  {
   "id": "1207-1",
@@ -441,6 +446,8 @@
   "hi": "कच्छ का धोलावीरा संयुक्त राष्ट्र का सर्वश्रेष्ठ पर्यटन गांव",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "Ahobilam in Andhra Pradesh was picked for the same body's upgrade programme.",
+  "detailHi": "आंध्र प्रदेश का अहोबिलम इसी संस्था के सुधार कार्यक्रम के लिए चुना गया।",
   "districts": [
    "GJ:Kutch"
   ]
@@ -635,6 +642,8 @@
   "hi": "इसरो ने श्योपुर में गगनयान के दो चरण वाले मुख्य पैराशूट का परीक्षण किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "It is the first Indian parachute system tested in this form.",
+  "detailHi": "इस रूप में जांची गई यह पहली भारतीय पैराशूट प्रणाली है।",
   "districts": [
    "MP:Sheopur"
   ]
@@ -695,7 +704,9 @@
   "title": "Supreme Court bars all construction in the Ganga's floodplains",
   "hi": "सुप्रीम कोर्ट ने गंगा के बाढ़ क्षेत्र में हर निर्माण पर रोक लगाई",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Justices J. B. Pardiwala and K. V. Viswanathan gave the order.",
+  "detailHi": "आदेश न्यायमूर्ति जे. बी. पारदीवाला और के. वी. विश्वनाथन ने दिया।"
  },
  {
   "id": "1216-3",
@@ -810,7 +821,9 @@
   "title": "Net direct tax collection reaches ₹19.07 lakh crore, up 12.16% on the year",
   "hi": "शुद्ध प्रत्यक्ष कर संग्रह ₹19.07 लाख करोड़ पहुंचा, एक साल में 12.16% ज़्यादा",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The figure is provisional, up to 17 December.",
+  "detailHi": "आंकड़ा 17 दिसंबर तक का और अस्थायी है।"
  },
  {
   "id": "1218-1",
@@ -863,7 +876,9 @@
   "title": "Centre clears buying over 3 lakh tonnes of pulses and oilseeds from farmers in two states",
   "hi": "केंद्र ने दो राज्यों के किसानों से 3 लाख टन से ज़्यादा दालें और तिलहन खरीदने की मंज़ूरी दी",
   "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Agriculture minister Shivraj Singh Chouhan approved it.",
+  "detailHi": "मंज़ूरी कृषि मंत्री शिवराज सिंह चौहान ने दी।"
  },
  {
   "id": "1220-1",
@@ -895,6 +910,8 @@
   "hi": "जयपुर की बैठक में भारत ने ब्रिक्स की अध्यक्षता चीन को सौंपी",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
   "added": "2026-12-27",
+  "detail": "China will host the 19th BRICS summit in 2027.",
+  "detailHi": "चीन 2027 में 19वां ब्रिक्स शिखर सम्मेलन करेगा।",
   "districts": [
    "RJ:Jaipur"
   ]

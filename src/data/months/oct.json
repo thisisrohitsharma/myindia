@@ -27,7 +27,9 @@
   "title": "AFSPA is extended by six months in parts of Manipur, Nagaland and Arunachal Pradesh",
   "hi": "मणिपुर, नागालैंड और अरुणाचल के कुछ हिस्सों में AFSPA छह महीने बढ़ा",
   "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The extension was announced on 26 September.",
+  "detailHi": "विस्तार की घोषणा 26 सितंबर को हुई।"
  },
  {
   "id": "1002-1",
@@ -74,7 +76,10 @@
   "title": "India close the Asian Games in Japan with 85 medals (21 gold), fourth overall",
   "hi": "जापान एशियाई खेलों में भारत 85 पदकों (21 स्वर्ण) के साथ चौथे स्थान पर",
   "url": "https://www.deccanherald.com/sports/other-sports/year-ender-2026-from-p-v-sindhu-to-d-gukesh-a-year-of-historic-triumphs-and-shocks-in-sports-4266145",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India won 21 gold, 27 silver and 37 bronze, its second-best tally at the event.",
+  "detailHi": "भारत ने 21 स्वर्ण, 27 रजत और 37 कांस्य जीते, जो इन खेलों में उसका दूसरा सबसे अच्छा प्रदर्शन है।",
+  "detailUrl": "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games"
  },
  {
   "id": "1005-1",
@@ -105,6 +110,8 @@
   "hi": "SEBI ने चंडीगढ़ के पंजाब विश्वविद्यालय से निवेशक शिक्षा परियोजना जागरूक शुरू की",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
   "added": "2026-12-27",
+  "detail": "It aims to warn young people about Ponzi schemes and fraud.",
+  "detailHi": "मकसद युवाओं को पोंज़ी योजनाओं और ठगी से सावधान करना है।",
   "districts": [
    "CH:Chandigarh"
   ]
@@ -139,6 +146,8 @@
   "hi": "तटरक्षक बल का राष्ट्रीय समुद्री बचाव अभ्यास जगतसिंहपुर के पारादीप में",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
   "added": "2026-12-27",
+  "detail": "It was the 12th such exercise.",
+  "detailHi": "यह ऐसा 12वां अभ्यास था।",
   "districts": [
    "OD:Jagatsinghpur"
   ]
@@ -360,6 +369,8 @@
   "hi": "DRDO ने बालासोर के चांदीपुर में क्वांटम सुरक्षित संचार का परीक्षण किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
   "added": "2026-12-27",
+  "detail": "The aim is to protect data from weapon trials.",
+  "detailHi": "मकसद हथियार परीक्षणों के डेटा को सुरक्षित रखना है।",
   "districts": [
    "OD:Balasore"
   ]
@@ -571,7 +582,9 @@
   "title": "Mizoram's Chinmay Sutar makes an unbeaten 400 in the Ranji Trophy",
   "hi": "मिज़ोरम के चिन्मय सुतार ने रणजी ट्रॉफी में नाबाद 400 रन बनाए",
   "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "He made the runs against Nagaland in the Plate Division.",
+  "detailHi": "ये रन प्लेट डिवीज़न में नागालैंड के खिलाफ बने।"
  },
  {
   "id": "1019-3",
@@ -900,6 +913,8 @@
   "hi": "त्रिपुरा का पहला चाय नीलामी केंद्र अगरतला में शुरू",
   "url": "https://www.gktoday.in/current-affairs/category/tripura/",
   "added": "2026-12-28",
+  "detail": "Chief Minister Manik Saha opened it at Gurkhabasti.",
+  "detailHi": "मुख्यमंत्री माणिक साहा ने गोरखाबस्ती में इसका उद्घाटन किया।",
   "districts": [
    "TR:West Tripura"
   ]
@@ -917,6 +932,8 @@
   "hi": "तवांग में अंतरराष्ट्रीय पर्यटन मेला",
   "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
   "added": "2026-12-28",
+  "detail": "It was the 14th edition and ran to 31 October.",
+  "detailHi": "यह 14वां आयोजन था और 31 अक्टूबर तक चला।",
   "districts": [
    "AR:Tawang"
   ]

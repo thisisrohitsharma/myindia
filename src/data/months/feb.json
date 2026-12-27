@@ -114,7 +114,10 @@
   "title": "Tripura tops the national index of village council progress",
   "hi": "पंचायत प्रगति के राष्ट्रीय सूचकांक में त्रिपुरा सबसे ऊपर",
   "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Jugal Kishore Nagar led the list with a score of 88.44.",
+  "detailHi": "जुगल किशोर नगर 88.44 अंक के साथ सूची में सबसे ऊपर रहा।",
+  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026"
  },
  {
   "id": "0204-1",
@@ -333,6 +336,8 @@
   "hi": "बेंगलुरु की सर्वम AI ने विज़न और बुलबुल V3 मॉडल जारी किए",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27",
+  "detail": "Sarvam Vision is a model with 3 billion parameters.",
+  "detailHi": "सर्वम विज़न 3 अरब पैरामीटर वाला मॉडल है।",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -368,7 +373,9 @@
   "title": "The foundation is laid for the Amaravati Quantum Centre",
   "hi": "अमरावती क्वांटम केंद्र की नींव रखी गई",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It is part of the National Quantum Mission, which has about ₹6,000 crore for 43 institutions.",
+  "detailHi": "यह राष्ट्रीय क्वांटम मिशन का हिस्सा है, जिसमें 43 संस्थानों के लिए करीब ₹6,000 करोड़ हैं।"
  },
  {
   "id": "0213-1",
@@ -886,6 +893,8 @@
   "hi": "शराब नीति मामले में अदालत ने अरविंद केजरीवाल, मनीष सिसोदिया और अन्य को आरोपमुक्त किया",
   "url": "https://www.deccanherald.com/india/delhi-liquor-policy-case-all-accused-including-arvind-kejriwal-and-manish-sisodia-discharged-as-court-rejects-cbi-chargesheet-3913721",
   "added": "2026-12-27",
+  "detail": "All 23 accused were discharged. The court found no material to frame charges.",
+  "detailHi": "सभी 23 आरोपी मुक्त हुए। अदालत को आरोप तय करने लायक सामग्री नहीं मिली।",
   "districts": [
    "DL:Delhi"
   ]

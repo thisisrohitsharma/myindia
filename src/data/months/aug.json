@@ -75,7 +75,10 @@
   "title": "India finish fourth at the Glasgow Commonwealth Games with 39 medals, 13 of them gold",
   "hi": "ग्लासगो राष्ट्रमंडल खेलों में भारत 13 स्वर्ण समेत 39 पदकों के साथ चौथे स्थान पर",
   "url": "https://www.tribuneindia.com/news/sports/year-end-review-2026-major-achievements-milestones-of-department-of-sports",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India also won 17 silver and 9 bronze.",
+  "detailHi": "भारत ने 17 रजत और 9 कांस्य भी जीते।",
+  "detailUrl": "https://en.wikipedia.org/wiki/2026_in_Indian_sports"
  },
  {
   "id": "0802-2",
@@ -90,6 +93,8 @@
   "hi": "राजसमंद को ₹491 करोड़ की 347 परियोजनाएं",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "Chief Minister Bhajanlal Sharma opened or began them.",
+  "detailHi": "मुख्यमंत्री भजनलाल शर्मा ने इनका उद्घाटन या शिलान्यास किया।",
   "districts": [
    "RJ:Rajsamand"
   ]
@@ -208,7 +213,9 @@
   "title": "RBI says it will license new urban cooperative banks after two decades",
   "hi": "RBI दो दशक बाद नए शहरी सहकारी बैंकों को लाइसेंस देगा",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Draft rules for applications at any time are part of the plan.",
+  "detailHi": "किसी भी समय आवेदन के मसौदा नियम इस योजना का हिस्सा हैं।"
  },
  {
   "id": "0805-2",
@@ -257,7 +264,9 @@
   "title": "Punjab ranks first in NITI Aayog's school education index, ahead of Kerala",
   "hi": "नीति आयोग के स्कूली शिक्षा सूचकांक में पंजाब पहले स्थान पर, केरल से आगे",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The ranking was placed before the state assembly.",
+  "detailHi": "यह रैंकिंग राज्य विधानसभा में रखी गई।"
  },
  {
   "id": "0806-2",
@@ -325,7 +334,9 @@
   "title": "India marks the 12th National Handloom Day",
   "hi": "भारत ने 12वां राष्ट्रीय हथकरघा दिवस मनाया",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The date recalls the Swadeshi movement of 7 August 1905.",
+  "detailHi": "यह तारीख 7 अगस्त 1905 के स्वदेशी आंदोलन की याद में है।"
  },
  {
   "id": "0808-1",
@@ -357,6 +368,8 @@
   "hi": "जम्मू-कश्मीर ने डोडा के रतनगढ़ किले की मरम्मत के लिए ₹10 करोड़ रखे",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27",
+  "detail": "The fort is at Bhaderwah.",
+  "detailHi": "किला भद्रवाह में है।",
   "districts": [
    "JK:Doda",
    "JK:Jammu"
@@ -474,6 +487,8 @@
   "hi": "तवांग में एक दुर्लभ हिमालयी मधुमक्खी भारत में पहली बार दर्ज",
   "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
   "added": "2026-12-28",
+  "detail": "The species is Colletes bhutanicus.",
+  "detailHi": "प्रजाति का नाम कोलेटीज़ भूटानिकस है।",
   "districts": [
    "AR:Tawang"
   ]
@@ -533,6 +548,8 @@
   "hi": "नई दिल्ली में पावर ग्रिड को इंटर्नशिप कार्यक्रम के लिए सरकारी सम्मान",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "The award was for how it helps interns move on to work.",
+  "detailHi": "पुरस्कार इंटर्न को आगे काम तक पहुंचाने के तरीके के लिए था।",
   "districts": [
    "DL:Delhi"
   ]
@@ -619,7 +636,9 @@
   "title": "Karnataka bans imitation paneer for a year",
   "hi": "कर्नाटक में नकली पनीर पर एक साल की रोक",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The ban runs to 17 August 2027.",
+  "detailHi": "रोक 17 अगस्त 2027 तक है।"
  },
  {
   "id": "0818-1",
@@ -732,7 +751,9 @@
   "title": "Himachal bans the making and sale of imitation paneer",
   "hi": "हिमाचल ने नकली पनीर बनाने और बेचने पर रोक लगाई",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It covers products that use vegetable oil in place of milk fat.",
+  "detailHi": "इसमें दूध की वसा की जगह वनस्पति तेल वाले उत्पाद आते हैं।"
  },
  {
   "id": "0821-1",
@@ -930,7 +951,9 @@
   "title": "Indian Standard Time becomes the legal time reference across the country",
   "hi": "भारतीय मानक समय पूरे देश में कानूनी समय बना",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The rule was issued under the law on weights and measures.",
+  "detailHi": "नियम माप-तौल कानून के तहत जारी हुआ।"
  },
  {
   "id": "0827-3",
@@ -1025,6 +1048,9 @@
   "hi": "लक्षद्वीप के लिए नई योजना अगत्ती में जारी",
   "url": "https://www.gktoday.in/current-affairs/category/lakshadweep/",
   "added": "2026-12-27",
+  "detail": "Vice President C. P. Radhakrishnan released it. It is about ornamental fish.",
+  "detailHi": "इसे उपराष्ट्रपति सी. पी. राधाकृष्णन ने जारी किया। यह सजावटी मछलियों के बारे में है।",
+  "detailUrl": "https://www.examveda.com/current-affair-of-august-2026/",
   "districts": [
    "LD:Lakshadweep"
   ]
@@ -1042,6 +1068,8 @@
   "hi": "मोहाली में ग्रीन फोर्ज परिसर शुरू",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-28",
+  "detail": "It is at a biotechnology institute and works on plant genes and traits.",
+  "detailHi": "यह एक जैव प्रौद्योगिकी संस्थान में है और पौधों के जीन और गुणों पर काम करता है।",
   "districts": [
    "PB:S.A.S. Nagar"
   ]

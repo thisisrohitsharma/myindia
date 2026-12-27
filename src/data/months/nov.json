@@ -99,6 +99,8 @@
   "hi": "उत्तर प्रदेश की पहली वंदे भारत स्लीपर वाराणसी से नई दिल्ली नियमित चलने लगी",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-28",
+  "detail": "Yogi Adityanath and Ashwini Vaishnaw flagged it off two days earlier.",
+  "detailHi": "योगी आदित्यनाथ और अश्विनी वैष्णव ने दो दिन पहले इसे हरी झंडी दिखाई थी।",
   "districts": [
    "UP:Varanasi"
   ]
@@ -200,7 +202,9 @@
   "title": "Cabinet backs 92 GWh of power storage with ₹14,500 crore",
   "hi": "कैबिनेट ने 92 GWh बिजली भंडारण के लिए ₹14,500 करोड़ मंज़ूर किए",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Most of it, 60 GWh, is pumped water storage.",
+  "detailHi": "इसका बड़ा हिस्सा, 60 GWh, पानी पंप करके भंडारण का है।"
  },
  {
   "id": "1105-1",
@@ -338,7 +342,9 @@
   "title": "Punjab counts 2,787 farm fires between 15 September and 5 November",
   "hi": "पंजाब में 15 सितंबर से 5 नवंबर के बीच पराली जलाने की 2,787 घटनाएं",
   "url": "https://www.gktoday.in/current-affairs/category/punjab/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The count stood at 2,347 a day earlier.",
+  "detailHi": "एक दिन पहले तक संख्या 2,347 थी।"
  },
  {
   "id": "1106-5",
@@ -544,6 +550,8 @@
   "hi": "पंजाब ने फतेहगढ़ साहिब के कार्यक्रम में गांवों के 1,000 और खेल मैदान शुरू किए",
   "url": "https://www.gktoday.in/current-affairs/category/punjab/",
   "added": "2026-12-28",
+  "detail": "The event was in Shahpur village.",
+  "detailHi": "कार्यक्रम शाहपुर गांव में हुआ।",
   "districts": [
    "PB:Fatehgarh Sahib"
   ]
@@ -752,6 +760,8 @@
   "hi": "गंगटोक में जूनियर राष्ट्रीय बैडमिंटन चैंपियनशिप",
   "url": "https://www.uniindia.com/sports/sports-sikkim-badminton-championship-cm/247277",
   "added": "2026-12-28",
+  "detail": "The matches were at Paljor Stadium.",
+  "detailHi": "मैच पालजोर स्टेडियम में हुए।",
   "districts": [
    "SK:East Sikkim"
   ]
@@ -978,6 +988,8 @@
   "hi": "अमित शाह ने पापुम पारे के होलोंगी में आपदा मोचन बल का परिसर खोला",
   "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
   "added": "2026-12-28",
+  "detail": "It is the home of the NDRF's 12th Battalion.",
+  "detailHi": "यह एनडीआरएफ की 12वीं बटालियन का परिसर है।",
   "districts": [
    "AR:Papum Pare"
   ]
@@ -1196,7 +1208,9 @@
   "title": "Punjab begins a clean-up drive in 166 towns and cities",
   "hi": "पंजाब ने 166 शहरी निकायों में सफाई अभियान शुरू किया",
   "url": "https://www.gktoday.in/current-affairs/category/punjab/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The drive covers eight civic issues in every ward.",
+  "detailHi": "अभियान में हर वार्ड के आठ नागरिक मुद्दे शामिल हैं।"
  },
  {
   "id": "1128-1",
@@ -1295,6 +1309,8 @@
   "hi": "हाई कोर्ट ने सिरमौर के हाटी समुदाय का जनजातीय दर्जा बरकरार रखा",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
   "added": "2026-12-27",
+  "detail": "It dismissed challenges to the Centre's 2022 decision.",
+  "detailHi": "उसने केंद्र के 2022 के फैसले को दी गई चुनौतियां खारिज कीं।",
   "districts": [
    "HP:Sirmaur"
   ]
@@ -1311,6 +1327,8 @@
   "title": "Himachal assembly passes an investment bill that reserves 80% of covered jobs for locals",
   "hi": "हिमाचल विधानसभा से निवेश विधेयक पारित; दायरे की 80% नौकरियां स्थानीय लोगों के लिए",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It also sets up single-window clearance for investors.",
+  "detailHi": "इसमें निवेशकों के लिए एकल खिड़की मंज़ूरी भी है।"
  }
 ]

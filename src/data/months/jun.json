@@ -227,6 +227,8 @@
   "hi": "कदमत द्वीप के पास करीब 4,250 वर्ग मीटर की मूंगा बस्ती दर्ज",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "It is nicknamed the Potato Patch. The species is Pavona clavus.",
+  "detailHi": "इसका उपनाम पोटैटो पैच है। प्रजाति पवोना क्लेवस है।",
   "districts": [
    "LD:Lakshadweep"
   ]
@@ -423,6 +425,8 @@
   "hi": "नेवेली की NLC इंडिया ने अहम खनिजों पर शोध समझौता किया",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "The partner is the government's electrochemical research institute, CECRI.",
+  "detailHi": "साझेदार सरकारी विद्युत रसायन अनुसंधान संस्थान CECRI है।",
   "districts": [
    "TN:Cuddalore"
   ]
@@ -591,6 +595,8 @@
   "hi": "इंदौर के मालवी आलू सहित मध्य प्रदेश के 12 उत्पादों को GI टैग",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-28",
+  "detail": "The state had proposed 18.",
+  "detailHi": "राज्य ने 18 उत्पाद भेजे थे।",
   "districts": [
    "MP:Indore"
   ]
@@ -754,6 +760,8 @@
   "hi": "नई दिल्ली में अनाज के लिए AI आधारित गोदाम प्रणाली शुरू",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27",
+  "detail": "Food minister Pralhad Joshi launched it at Bharat Mandapam.",
+  "detailHi": "खाद्य मंत्री प्रल्हाद जोशी ने भारत मंडपम में इसे शुरू किया।",
   "districts": [
    "DL:Delhi"
   ]
@@ -789,7 +797,9 @@
   "title": "IIT Delhi leads the IITs in the QS 2027 rankings at 118, ahead of Bombay at 134",
   "hi": "QS 2027 रैंकिंग में IIT दिल्ली 118वें और IIT बॉम्बे 134वें स्थान पर",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "MIT was first in the world for the 15th year running.",
+  "detailHi": "MIT लगातार 15वें साल दुनिया में पहले स्थान पर रहा।"
  },
  {
   "id": "0619-1",
@@ -906,7 +916,9 @@
   "title": "Gujarat reserves 20% of some uniformed jobs for former Agniveers",
   "hi": "गुजरात ने कुछ वर्दीधारी पदों में पूर्व अग्निवीरों के लिए 20% आरक्षण दिया",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It covers armed police, jail and forest guard posts.",
+  "detailHi": "इसमें सशस्त्र पुलिस, जेल और वन रक्षक पद शामिल हैं।"
  },
  {
   "id": "0623-1",
@@ -1061,7 +1073,9 @@
   "title": "Assam lets small tea growers register for a farmer ID",
   "hi": "असम में छोटे चाय उत्पादक अब किसान आईडी के लिए पंजीकरण कर सकेंगे",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "They can also link their plantation land records.",
+  "detailHi": "वे अपने बागान की ज़मीन के रिकॉर्ड भी जोड़ सकते हैं।"
  },
  {
   "id": "0626-2",

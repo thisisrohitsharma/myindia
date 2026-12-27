@@ -11,7 +11,9 @@
   "title": "India takes the BRICS chair from Brazil, for the fourth time",
   "hi": "भारत ने ब्राज़ील से ब्रिक्स की अध्यक्षता ली, चौथी बार",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India also held it in 2012, 2016 and 2021.",
+  "detailHi": "भारत 2012, 2016 और 2021 में भी अध्यक्ष रहा।"
  },
  {
   "id": "0102-1",
@@ -154,7 +156,9 @@
   "title": "Nitin Gadkari says India is the first country to make bio-bitumen commercially",
   "hi": "नितिन गडकरी ने कहा कि भारत व्यावसायिक रूप से बायो-बिटुमेन बनाने वाला पहला देश है",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The method comes from CSIR and also cuts pollution from stubble burning.",
+  "detailHi": "तकनीक CSIR की है और पराली जलाने का प्रदूषण भी घटाती है।"
  },
  {
   "id": "0108-1",
@@ -255,6 +259,8 @@
   "hi": "उपराष्ट्रपति ने दिल्ली विश्वविद्यालय में नशा मुक्त परिसर अभियान शुरू किया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
   "added": "2026-12-27",
+  "detail": "It includes student clubs, an online pledge and an app.",
+  "detailHi": "इसमें छात्र क्लब, ऑनलाइन शपथ और एक ऐप है।",
   "districts": [
    "DL:Delhi"
   ]
@@ -327,6 +333,8 @@
   "hi": "नमामि गंगे के तहत देहरादून में डॉल्फिन बचाव एंबुलेंस और नदी वन्यजीव परियोजनाएं",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
   "added": "2026-12-27",
+  "detail": "The event was at the Wildlife Institute of India.",
+  "detailHi": "कार्यक्रम भारतीय वन्यजीव संस्थान में हुआ।",
   "districts": [
    "UK:Dehradun"
   ]
@@ -362,7 +370,9 @@
   "title": "Tripura Gramin Bank rolls out a solar-powered ATM van",
   "hi": "त्रिपुरा ग्रामीण बैंक ने सौर ऊर्जा से चलने वाली एटीएम वैन शुरू की",
   "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It is the first such van from any of India's gramin banks.",
+  "detailHi": "यह देश के किसी भी ग्रामीण बैंक की पहली ऐसी वैन है।"
  },
  {
   "id": "0116-1",
@@ -606,7 +616,9 @@
   "title": "Work begins on an ₹80 crore agarwood scheme at North Fulkabari",
   "hi": "उत्तर फुलकाबाड़ी में ₹80 करोड़ की अगरवुड योजना का काम शुरू",
   "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Union minister Jyotiraditya Scindia laid the foundation stone.",
+  "detailHi": "शिलान्यास केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने किया।"
  },
  {
   "id": "0126-1",
@@ -681,6 +693,8 @@
   "hi": "गुवाहाटी में ₹82.5 करोड़ की दो बांस परियोजनाएं शुरू",
   "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
   "added": "2026-12-28",
+  "detail": "Union minister Jyotiraditya Scindia launched them.",
+  "detailHi": "इन्हें केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने शुरू किया।",
   "districts": [
    "AS:Kamrup Metropolitan"
   ]
@@ -798,6 +812,8 @@
   "hi": "कोहिमा के पास रुसोमा गांव में संतरा महोत्सव शुरू",
   "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
   "added": "2026-12-28",
+  "detail": "It was the fifth edition.",
+  "detailHi": "यह पांचवां आयोजन था।",
   "districts": [
    "NL:Kohima"
   ]

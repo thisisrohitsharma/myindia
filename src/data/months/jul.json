@@ -968,7 +968,9 @@
   "title": "Maharashtra's anti-conversion law takes effect",
   "hi": "महाराष्ट्र का धर्मांतरण विरोधी कानून लागू",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Both houses had passed it in March.",
+  "detailHi": "दोनों सदनों ने इसे मार्च में पारित किया था।"
  },
  {
   "id": "0731-1",
@@ -1087,6 +1089,8 @@
   "hi": "लाहौल-स्पीति की उदयपुर-पांगी सड़क पर चट्टानें गिरीं; एक शिशु समेत 13 की मौत",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
   "added": "2026-12-27",
+  "detail": "A vehicle was hit near Kadhu Nala.",
+  "detailHi": "कढू नाला के पास एक वाहन पत्थरों की चपेट में आया।",
   "districts": [
    "HP:Lahaul and Spiti"
   ]

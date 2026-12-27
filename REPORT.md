@@ -6,10 +6,10 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 778 | 801 |
+| Events | 801 | 801 |
 | Days with an event | 358 | 358 |
-| Districts named by an event | 189 of 724 | 190 of 724 |
-| Events with a second line of detail | 89 | 212 |
+| Districts named by an event | 190 of 724 | 190 of 724 |
+| Events with a second line of detail | 212 | 305 |
 
 Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
@@ -32,10 +32,8 @@ Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had 
 
 ## What this round added
 
-- A second line of detail on 123 more events, each taken from a page opened for this round.
-- 23 more events, among them the Ganga Expressway, the Delhi-Dehradun corridor, the Kalpakkam reactor and the Supreme Court order on the Ganga floodplains.
-- The entry for 16 August now says who travelled: the Defence Secretary, to Armenia.
-- Search also looks inside the detail lines.
+- A second line of detail on 93 more events.
+- A test of the GitHub Pages build from a clean copy of the code. It builds and runs under /myindia/. The site itself has not been published.
 
 ## How far to trust it
 
@@ -48,7 +46,7 @@ Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had 
 ## Still open
 
 1. 4 January, 18 January and 1 May. No event dated to them was found.
-2. The second line for 589 events. Each source has to be opened and read.
+2. The second line for 496 events. Many are on news sites that the build machine cannot open (16 of 20 failed in the last round), so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has two events. A search returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.
