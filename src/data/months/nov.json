@@ -11,7 +11,10 @@
   "title": "Four workers suffocate in a hotel waste tank in Ujjain",
   "hi": "उज्जैन में होटल के अपशिष्ट टैंक में दम घुटने से चार मज़दूरों की मौत",
   "url": "https://indianexpress.com/article/india/ujjain-hote-deaths-suffocation-cleaning-waste-chamber-10945636/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Ujjain"
+  ]
  },
  {
   "id": "1102-1",
@@ -25,7 +28,10 @@
   "title": "Trailer and van collide in Kushinagar; six dead",
   "hi": "कुशीनगर में ट्रेलर और वैन की टक्कर; छह की मौत",
   "url": "https://timesofindia.indiatimes.com/city/lucknow/6-killed-2-injured-as-trailer-collides-head-on-with-van-in-up-gas-cutters-used-to-rescue-trapped-occupants/articleshow/135446015.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Kushinagar"
+  ]
  },
  {
   "id": "1102-2",
@@ -39,7 +45,44 @@
   "title": "Vehicle touches a high-voltage line in Jhunjhunu; eight electrocuted",
   "hi": "झुंझुनूं में वाहन हाई-वोल्टेज लाइन से छुआ; करंट से आठ की मौत",
   "url": "https://english.news.cn/20261102/0a5788a4c490493781903b35adfa486a/c.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jhunjhunu"
+  ]
+ },
+ {
+  "id": "1103-1",
+  "month": 11,
+  "day": 3,
+  "states": [
+   "AP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Cyclone Murasu crosses the coast near Ongole, Prakasam",
+  "hi": "चक्रवात मुरासु प्रकाशम के ओंगोल के पास तट से गुज़रा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Prakasam"
+  ]
+ },
+ {
+  "id": "1103-2",
+  "month": 11,
+  "day": 3,
+  "states": [
+   "AN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "A BIMSTEC naval security exercise ends at Sri Vijaya Puram",
+  "hi": "श्री विजयपुरम में बिम्सटेक नौसैनिक सुरक्षा अभ्यास समाप्त",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AN:South Andaman"
+  ]
  },
  {
   "id": "1104-1",
@@ -67,7 +110,10 @@
   "title": "Truck hits a roadside group in Khunti; four women and three children die",
   "hi": "खूंटी में सड़क किनारे खड़े लोगों को ट्रक ने कुचला; चार महिलाओं और तीन बच्चों की मौत",
   "url": "https://indianexpress.com/article/india/jharkhand-khunti-accident-truck-scooterist-7-dead-women-infant-10953055/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JH:Khunti"
+  ]
  },
  {
   "id": "1105-2",
@@ -81,7 +127,10 @@
   "title": "Building collapse in old Delhi kills six",
   "hi": "पुरानी दिल्ली में इमारत गिरी, छह की मौत",
   "url": "https://www.ndtv.com/india-news/old-delhi-building-collapse-news-death-count-in-delhi-building-collapse-rises-to-6-all-victims-identified-12297612",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1105-3",
@@ -100,6 +149,74 @@
   "title": "Election Commission orders a summary revision of voter rolls in four states and two union territories",
   "hi": "चुनाव आयोग ने चार राज्यों और दो केंद्र शासित प्रदेशों में मतदाता सूची के संक्षिप्त पुनरीक्षण का आदेश दिया",
   "url": "https://www.newsgram.com/mizoram/2026/11/05/special-summary-revision-eci",
+  "added": "2026-12-27",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "1106-1",
+  "month": 11,
+  "day": 6,
+  "states": [
+   "TN"
+  ],
+  "sector": "C",
+  "major": true,
+  "title": "Deep-sea submersible MATSYA-6000 finishes trials without crew at Kattupalli, Thiruvallur",
+  "hi": "गहरे समुद्र की पनडुब्बी मत्स्य-6000 के बिना चालक दल के परीक्षण तिरुवल्लूर के कट्टुपल्ली में पूरे",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Thiruvallur"
+  ]
+ },
+ {
+  "id": "1106-2",
+  "month": 11,
+  "day": 6,
+  "states": [
+   "DL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Delhi moves to stage three pollution curbs with the AQI near 380",
+  "hi": "AQI 380 के पास पहुंचने पर दिल्ली में प्रदूषण के तीसरे चरण की पाबंदियां",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "1107-1",
+  "month": 11,
+  "day": 7,
+  "states": [
+   "LA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "An Air Force IL-76 lands at Nyoma in Leh district, at 13,629 feet",
+  "hi": "वायुसेना का IL-76 लेह ज़िले के न्योमा में 13,629 फुट पर उतरा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "LA:Leh"
+  ]
+ },
+ {
+  "id": "1108-1",
+  "month": 11,
+  "day": 8,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "Anuj Shrivatri becomes India's 100th chess grandmaster",
+  "hi": "अनुज श्रीवात्री भारत के 100वें शतरंज ग्रैंडमास्टर बने",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27"
  },
  {
@@ -117,6 +234,40 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1110-1",
+  "month": 11,
+  "day": 10,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A Kuno cheetah crosses the Chambal into Karauli",
+  "hi": "कूनो का एक चीता चंबल पार कर करौली पहुंचा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Karauli"
+  ]
+ },
+ {
+  "id": "1110-2",
+  "month": 11,
+  "day": 10,
+  "states": [
+   "RJ"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Barefoot College founder Bunker Roy dies at Tilonia, Ajmer, at 81",
+  "hi": "बेयरफुट कॉलेज के संस्थापक बंकर रॉय का अजमेर के तिलोनिया में 81 साल की उम्र में निधन",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Ajmer"
+  ]
+ },
+ {
   "id": "1111-4",
   "month": 11,
   "day": 11,
@@ -130,7 +281,12 @@
   "title": "Navi Mumbai is named cleanest city, ending Indore's eight-year run; Surat and Vijayawada follow",
   "hi": "नवी मुंबई सबसे साफ शहर, इंदौर का आठ साल का सिलसिला टूटा; सूरत और विजयवाड़ा अगले स्थानों पर",
   "url": "https://utkarsh.com/current-affairs/national/award-n-honour/cleanest-cities-in-india",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai",
+   "MH:Thane",
+   "GJ:Surat"
+  ]
  },
  {
   "id": "1111-1",
@@ -144,7 +300,10 @@
   "title": "Kolkata-Sairang Express derails near Digaru",
   "hi": "दिगारू के पास कोलकाता-सायरंग एक्सप्रेस पटरी से उतरी",
   "url": "https://www.ndtv.com/india-news/several-injured-after-6-coaches-of-kolkata-sairang-express-derail-in-assam-12310632/amp/1",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Kamrup Metropolitan"
+  ]
  },
  {
   "id": "1111-2",
@@ -158,7 +317,10 @@
   "title": "Three CRPF personnel injured in an attack on a Kulgam checkpoint",
   "hi": "कुलगाम चौकी पर हमले में तीन CRPF जवान घायल",
   "url": "https://www.thehindu.com/news/national/kulgam-jammu-kashmir-crpf-attack-updates-november-11-2026/article71689037.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Kulgam"
+  ]
  },
  {
   "id": "1111-3",
@@ -172,7 +334,44 @@
   "title": "Four members of a family drown in a Bikaner water tank",
   "hi": "बीकानेर में पानी की टंकी में डूबकर एक परिवार के चार लोगों की मौत",
   "url": "https://www.hindustantimes.com/india-news/14yearold-falls-into-bikaner-water-tank-while-fetching-water-3-jump-in-to-rescue-her-all-4-drown-101794393596209-amp.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Bikaner"
+  ]
+ },
+ {
+  "id": "1112-1",
+  "month": 11,
+  "day": 12,
+  "states": [
+   "AP"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "ISRO tests an upgraded PSLV third stage at Sriharikota",
+  "hi": "इसरो ने श्रीहरिकोटा में PSLV के उन्नत तीसरे चरण का परीक्षण किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:S.P.S. Nellore"
+  ]
+ },
+ {
+  "id": "1112-2",
+  "month": 11,
+  "day": 12,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Bengaluru's Astrome gets ₹64 crore for an AI-aided satellite project",
+  "hi": "बेंगलुरु की एस्ट्रोम को AI आधारित उपग्रह परियोजना के लिए ₹64 करोड़",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "1113-2",
@@ -186,7 +385,10 @@
   "title": "Bus and truck collide near Kaziranga; 24 dead",
   "hi": "काज़ीरंगा के पास बस और ट्रक की टक्कर; 24 की मौत",
   "url": "https://www.bbc.com/news/articles/c6r7g5lp1zrxo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Golaghat"
+  ]
  },
  {
   "id": "1113-1",
@@ -200,7 +402,27 @@
   "title": "Woman killed and two men injured in a gun attack in Kangpokpi",
   "hi": "कांगपोकपी में गोलीबारी में महिला की मौत, दो पुरुष घायल",
   "url": "https://www.dnaindia.com/india/report-manipur-firing-woman-killed-two-men-wounded-in-gun-attack-at-kangpokpi-village-3223980/amp",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MN:Kangpokpi"
+  ]
+ },
+ {
+  "id": "1113-3",
+  "month": 11,
+  "day": 13,
+  "states": [
+   "TS"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Hyderabad hosts the second Bharat Summit, with delegates from over 70 countries",
+  "hi": "हैदराबाद में दूसरा भारत समिट, 70 से ज़्यादा देशों के प्रतिनिधि",
+  "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
  },
  {
   "id": "1114-1",
@@ -215,6 +437,40 @@
   "hi": "भारत ने ओमान में पाकिस्तान को एक विकेट से हराकर अंडर-19 एशिया कप जीता",
   "url": "https://currentaffairs.adda247.com/sports-rewind-2026-winners-hosts-indian-medallists-and-major-records/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1115-1",
+  "month": 11,
+  "day": 15,
+  "states": [
+   "MH"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Gadchiroli hosts Tribal Pride Day, and 38 Eklavya schools open",
+  "hi": "गढ़चिरोली में जनजातीय गौरव दिवस, 38 एकलव्य स्कूल शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Gadchiroli"
+  ]
+ },
+ {
+  "id": "1115-2",
+  "month": 11,
+  "day": 15,
+  "states": [
+   "OD"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Malkangiri opens 28 tribal hostels",
+  "hi": "मलकानगिरी में 28 आदिवासी छात्रावास खुले",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Malkangiri"
+  ]
  },
  {
   "id": "1116-1",
@@ -256,7 +512,10 @@
   "title": "Bus falls into a ravine in Tehri; eight dead, 26 injured",
   "hi": "टिहरी में बस खाई में गिरी; आठ की मौत, 26 घायल",
   "url": "https://timesofindia.indiatimes.com/city/dehradun/bus-plunges-into-100-metre-deep-gorge-in-uttarakhand-20-passengers-rescued/articleshow/135907146.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UK:Tehri Garhwal"
+  ]
  },
  {
   "id": "1117-2",
@@ -284,6 +543,57 @@
   "title": "Suspect in the Kulgam attack killed in an encounter",
   "hi": "कुलगाम हमले का संदिग्ध मुठभेड़ में मारा गया",
   "url": "https://www.ndtv.com/india-news/lashkar-terrorist-lateef-bhat-killed-in-j-k-encounter-he-was-hiding-inside-mosque-12342224/amp/1",
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Kulgam"
+  ]
+ },
+ {
+  "id": "1119-1",
+  "month": 11,
+  "day": 19,
+  "states": [
+   "GJ"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Disaster relief exercise Sahayata Setu ends at Jamnagar air base",
+  "hi": "जामनगर वायुसेना अड्डे पर आपदा राहत अभ्यास सहायता सेतु समाप्त",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Jamnagar"
+  ]
+ },
+ {
+  "id": "1119-2",
+  "month": 11,
+  "day": 19,
+  "states": [
+   "DL"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Amit Shah opens the NIA's anti-terror conference",
+  "hi": "अमित शाह ने NIA के आतंकवाद-रोधी सम्मेलन का उद्घाटन किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "1120-1",
+  "month": 11,
+  "day": 20,
+  "states": [
+   "GA"
+  ],
+  "sector": "K",
+  "major": true,
+  "title": "The 57th International Film Festival of India opens in Goa",
+  "hi": "गोवा में भारत का 57वां अंतरराष्ट्रीय फिल्म महोत्सव शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27"
  },
  {
@@ -312,7 +622,109 @@
   "title": "PM Modi opens the six-lane Nitish Setu over the Ganga and ₹34,470 crore of projects in Vaishali",
   "hi": "प्रधानमंत्री मोदी ने वैशाली में गंगा पर छह लेन के नीतीश सेतु समेत ₹34,470 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://organiser.org/2026/11/22/428219/bharat/pm-modi-launches-projects-worth-rs-34470-crore-in-bihar-inaugurates-six-lane-nitish-setu-over-ganga/",
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Vaishali"
+  ]
+ },
+ {
+  "id": "1122-1",
+  "month": 11,
+  "day": 22,
+  "states": [
+   "GJ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A national jobs portal, NCS ONE, is launched in Gandhinagar",
+  "hi": "गांधीनगर में राष्ट्रीय रोज़गार पोर्टल NCS ONE शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Gandhinagar"
+  ]
+ },
+ {
+  "id": "1122-2",
+  "month": 11,
+  "day": 22,
+  "states": [
+   "HR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Faridabad hosts the World Landslide Forum",
+  "hi": "फरीदाबाद में विश्व भूस्खलन मंच",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "HR:Faridabad"
+  ]
+ },
+ {
+  "id": "1122-3",
+  "month": 11,
+  "day": 22,
+  "states": [
+   "MH"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Abhay Singh wins the national squash title in Mumbai",
+  "hi": "अभय सिंह ने मुंबई में राष्ट्रीय स्क्वैश खिताब जीता",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "1123-1",
+  "month": 11,
+  "day": 23,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "India and Nepal flag off the Ayodhya-Janakpur Saryu-Kamala Express",
+  "hi": "भारत और नेपाल ने अयोध्या-जनकपुर सरयू-कमला एक्सप्रेस को हरी झंडी दिखाई",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Ayodhya"
+  ]
+ },
+ {
+  "id": "1123-2",
+  "month": 11,
+  "day": 23,
+  "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "West Bengal cabinet clears renaming the state Paschim Banga",
+  "hi": "पश्चिम बंगाल कैबिनेट ने राज्य का नाम पश्चिम बंग करने को मंज़ूरी दी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1123-3",
+  "month": 11,
+  "day": 23,
+  "states": [
+   "RJ"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Counter-drone micro-missile JWALA is tested at Pokhran, Jaisalmer",
+  "hi": "जैसलमेर के पोकरण में ड्रोन-रोधी सूक्ष्म मिसाइल ज्वाला का परीक्षण",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jaisalmer"
+  ]
  },
  {
   "id": "1124-1",
@@ -326,7 +738,61 @@
   "title": "Student carrying a gun accidentally shoots a classmate near Thrithala",
   "hi": "थ्रिथला के पास बंदूक लाए छात्र से गलती से सहपाठी को गोली लगी",
   "url": "https://www.ndtv.com/india-news/kerala-student-carrying-gun-to-show-off-accidentally-shoots-classmate-12372885",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Palakkad"
+  ]
+ },
+ {
+  "id": "1125-1",
+  "month": 11,
+  "day": 25,
+  "states": [
+   "AS"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "A ₹2,014 crore airport at Doloo in Cachar is approved",
+  "hi": "कछार के डोलू में ₹2,014 करोड़ का हवाई अड्डा मंज़ूर",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Cachar"
+  ]
+ },
+ {
+  "id": "1125-2",
+  "month": 11,
+  "day": 25,
+  "states": [
+   "AS"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Work starts on a ₹750 crore medicine plant in Golaghat",
+  "hi": "गोलाघाट में ₹750 करोड़ के दवा संयंत्र का काम शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Golaghat"
+  ]
+ },
+ {
+  "id": "1125-3",
+  "month": 11,
+  "day": 25,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Kamarajar Port in Thiruvallur gets a ₹4,288 crore container terminal",
+  "hi": "तिरुवल्लूर के कामराजर बंदरगाह को ₹4,288 करोड़ का कंटेनर टर्मिनल",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Thiruvallur"
+  ]
  },
  {
   "id": "1126-1",
@@ -340,7 +806,44 @@
   "title": "Nine cubs born at Kuno take India to 62 cheetahs",
   "hi": "कूनो में नौ शावकों के जन्म से देश में चीते 62 हुए",
   "url": "https://businessnewsweek.in/news/indias-cheetah-population-reaches-62-after-birth-of-nine-cubs-at-kuno-national-park/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Sheopur"
+  ]
+ },
+ {
+  "id": "1127-1",
+  "month": 11,
+  "day": 27,
+  "states": [
+   "WB"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Frigate INS Vindhyagiri is delivered in Kolkata, the last of its class",
+  "hi": "कोलकाता में फ्रिगेट INS विंध्यगिरि सौंपा गया, अपनी श्रेणी का आखिरी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "1127-2",
+  "month": 11,
+  "day": 27,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A 6.59 km rail tunnel breaks through in Rudraprayag",
+  "hi": "रुद्रप्रयाग में 6.59 किमी लंबी रेल सुरंग आर-पार",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "UK:Rudraprayag"
+  ]
  },
  {
   "id": "1128-1",
@@ -354,7 +857,10 @@
   "title": "CRPF takes over security at Thiruparankundram hill after a Supreme Court order on lamp lighting",
   "hi": "दीप जलाने पर सुप्रीम कोर्ट के आदेश के बाद तिरुपरनकुंद्रम पहाड़ी की सुरक्षा CRPF ने संभाली",
   "url": "https://www.indiatoday.in/india/tamil-nadu/story/deepathoon-row-crpf-thirupparankundram-deployment-supreme-court-order-madurai-hill-security-ptag-3048852-2026-11-28",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Madurai"
+  ]
  },
  {
   "id": "1129-1",
@@ -368,7 +874,10 @@
   "title": "Speeding SUV hits a heavy vehicle in Ramgarh; 13 of one family die",
   "hi": "रामगढ़ में तेज़ रफ्तार SUV भारी वाहन से टकराई; एक ही परिवार के 13 की मौत",
   "url": "https://www.independent.co.uk/asia/india/jharkhand-car-accident-suv-temple-b3093425.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JH:Ramgarh"
+  ]
  },
  {
   "id": "1130-1",
@@ -382,7 +891,10 @@
   "title": "Stone-laden truck topples onto a bus in Satna; 26 dead, 12 injured",
   "hi": "सतना में पत्थर से लदा ट्रक बस पर पलटा; 26 की मौत, 12 घायल",
   "url": "https://indianexpress.com/article/india/two-cops-anganwadi-workers-among-26-killed-after-stone-laden-dumper-crushes-bus-in-madhya-pradesh-10985156/lite/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Satna"
+  ]
  },
  {
   "id": "1130-2",
@@ -396,7 +908,10 @@
   "title": "Delhi ends its cleanest November in nine years, with an average AQI of 299",
   "hi": "दिल्ली का नौ साल का सबसे साफ नवंबर, औसत AQI 299",
   "url": "https://www.thestatesman.com/cities/delhi/delhi-records-lowest-november-average-aqi-in-nine-years-at-299-january-november-average-improves-to-179-1503668966.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1100-1",
@@ -424,7 +939,10 @@
   "title": "High Court upholds tribal status for the Hatti community of Sirmaur",
   "hi": "हाई कोर्ट ने सिरमौर के हाटी समुदाय का जनजातीय दर्जा बरकरार रखा",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "HP:Sirmaur"
+  ]
  },
  {
   "id": "1100-3",

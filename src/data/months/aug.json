@@ -11,7 +11,10 @@
   "title": "Alluri Sitarama Raju International Airport opens at Bhogapuram",
   "hi": "भोगापुरम में अल्लूरी सीताराम राजू अंतरराष्ट्रीय हवाई अड्डा खुला",
   "url": "https://ddnews.gov.in/en/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-at-bhogapuram-in-andhra-pradesh/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Vizianagaram"
+  ]
  },
  {
   "id": "0801-2",
@@ -67,6 +70,116 @@
   "title": "Court acquits former wrestling chief Brij Bhushan Sharan Singh of sexual assault charges",
   "hi": "यौन उत्पीड़न के आरोपों से कुश्ती संघ के पूर्व प्रमुख बृज भूषण शरण सिंह बरी",
   "url": "https://www.bbc.com/news/articles/c0rd0r055nqo",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0804-1",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Six coal blocks are sold at auction",
+  "hi": "नीलामी में छह कोयला ब्लॉक बिके",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0804-2",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Supreme Court orders a 10 km mining buffer around protected wetlands",
+  "hi": "सुप्रीम कोर्ट: संरक्षित आर्द्रभूमियों के 10 किमी दायरे में खनन पर रोक",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0805-1",
+  "month": 8,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "RBI says it will license new urban cooperative banks after two decades",
+  "hi": "RBI दो दशक बाद नए शहरी सहकारी बैंकों को लाइसेंस देगा",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0806-1",
+  "month": 8,
+  "day": 6,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Agni-4 is test-fired from Chandipur in Balasore",
+  "hi": "बालासोर के चांदीपुर से अग्नि-4 का परीक्षण",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Balasore"
+  ]
+ },
+ {
+  "id": "0806-2",
+  "month": 8,
+  "day": 6,
+  "states": [
+   "TS"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Microsoft opens its fourth Indian cloud region, in Hyderabad",
+  "hi": "माइक्रोसॉफ्ट ने हैदराबाद में भारत का चौथा क्लाउड केंद्र शुरू किया",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "0806-3",
+  "month": 8,
+  "day": 6,
+  "states": [
+   "OD"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Coal India wins its first iron ore block, at Gadadharpur in Keonjhar",
+  "hi": "कोल इंडिया को क्योंझर के गदाधरपुर में पहला लौह अयस्क ब्लॉक मिला",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Kendujhar"
+  ]
+ },
+ {
+  "id": "0807-1",
+  "month": 8,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "India marks the 12th National Handloom Day",
+  "hi": "भारत ने 12वां राष्ट्रीय हथकरघा दिवस मनाया",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27"
  },
  {
@@ -81,7 +194,93 @@
   "title": "Row over a \"purification\" ritual at a Haldwani ground after Mallikarjun Kharge's rally",
   "hi": "हल्द्वानी में मल्लिकार्जुन खरगे की रैली के बाद मैदान के \"शुद्धिकरण\" पर विवाद",
   "url": "https://www.thehindu.com/news/national/uttarakhand/row-erupts-over-shuddhikaran-of-venue-after-mallikarjun-kharges-rally-in-haldwani-uttarakhand/article71337907.ece",
+  "added": "2026-12-27",
+  "districts": [
+   "UK:Nainital"
+  ]
+ },
+ {
+  "id": "0809-1",
+  "month": 8,
+  "day": 9,
+  "states": [
+   "JK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Jammu and Kashmir sets aside ₹10 crore to restore Rattan Garh Fort in Doda",
+  "hi": "जम्मू-कश्मीर ने डोडा के रतनगढ़ किले की मरम्मत के लिए ₹10 करोड़ रखे",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Doda",
+   "JK:Jammu"
+  ]
+ },
+ {
+  "id": "0809-2",
+  "month": 8,
+  "day": 9,
+  "states": [
+   "PY"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Puducherry Police receive the President's Colour",
+  "hi": "पुडुचेरी पुलिस को राष्ट्रपति का ध्वज सम्मान",
+  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "added": "2026-12-27",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
+  "id": "0810-1",
+  "month": 8,
+  "day": 10,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tamil Nadu raises its paddy and sugarcane incentives",
+  "hi": "तमिलनाडु ने धान और गन्ने पर प्रोत्साहन राशि बढ़ाई",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0811-1",
+  "month": 8,
+  "day": 11,
+  "states": [
+   "WB"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Patrol ship Shruti is launched in Kolkata",
+  "hi": "कोलकाता में गश्ती जहाज़ श्रुति का जलावतरण",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "0811-2",
+  "month": 8,
+  "day": 11,
+  "states": [
+   "GJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Gujarat starts a plastic waste project around the Nalsarovar bird sanctuary",
+  "hi": "गुजरात ने नलसरोवर पक्षी अभयारण्य के आसपास प्लास्टिक कचरा परियोजना शुरू की",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
  },
  {
   "id": "0812-2",
@@ -166,7 +365,10 @@
   "hi": "80वें स्वतंत्रता दिवस पर प्रधानमंत्री मोदी ने लाल किले से देश को संबोधित किया",
   "url": "https://www.youtube.com/watch?v=5fOWrGtaT0M",
   "added": "2026-12-27",
-  "video": "5fOWrGtaT0M"
+  "video": "5fOWrGtaT0M",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0817-1",
@@ -180,7 +382,10 @@
   "title": "Seven die in a crush at Ashokdham temple, Lakhisarai",
   "hi": "लखीसराय के अशोकधाम मंदिर में भगदड़, सात की मौत",
   "url": "https://www.aljazeera.com/news/2026/8/17/at-least-six-dead-in-stampede-like-incident-at-india-temple",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Lakhisarai"
+  ]
  },
  {
   "id": "0818-1",
@@ -194,7 +399,10 @@
   "title": "Student protests take place in Patna",
   "hi": "पटना में छात्रों का प्रदर्शन",
   "url": "https://en.wikipedia.org/wiki/2026_in_India",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Patna"
+  ]
  },
  {
   "id": "0819-1",
@@ -208,6 +416,51 @@
   "title": "Hotel fire in Kolkata leaves nine dead",
   "hi": "कोलकाता के होटल में आग, नौ की मौत",
   "url": "https://www.reuters.com/world/asia-pacific/least-nine-killed-hotel-fire-indias-kolkata-2026-08-19/",
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "0820-2",
+  "month": 8,
+  "day": 20,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Nine-judge Supreme Court bench settles the meaning of \"industry\" by five votes to four",
+  "hi": "सुप्रीम कोर्ट की नौ जजों की पीठ ने 5-4 से \"उद्योग\" का अर्थ तय किया",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0820-1",
+  "month": 8,
+  "day": 20,
+  "states": [
+   "CG"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Chhattisgarh ships 382 tonnes of tilapia to the US, a first for a landlocked state",
+  "hi": "छत्तीसगढ़ ने अमेरिका को 382 टन तिलापिया भेजी; किसी भू-आबद्ध राज्य का पहला निर्यात",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0820-3",
+  "month": 8,
+  "day": 20,
+  "states": [
+   "HP"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Himachal bans the making and sale of imitation paneer",
+  "hi": "हिमाचल ने नकली पनीर बनाने और बेचने पर रोक लगाई",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27"
  },
  {
@@ -225,6 +478,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0822-1",
+  "month": 8,
+  "day": 22,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Onions average ₹42 a kg, 45% more than a year ago",
+  "hi": "प्याज़ औसतन ₹42 किलो, एक साल पहले से 45% महंगा",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0823-1",
   "month": 8,
   "day": 23,
@@ -236,7 +503,10 @@
   "title": "BRICS sports ministers adopt a joint statement in Visakhapatnam",
   "hi": "विशाखापत्तनम में ब्रिक्स खेल मंत्रियों ने साझा बयान अपनाया",
   "url": "https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Visakhapatnam"
+  ]
  },
  {
   "id": "0823-2",
@@ -250,6 +520,57 @@
   "title": "Ahmedabad hosts the third National Space Day",
   "hi": "अहमदाबाद में तीसरा राष्ट्रीय अंतरिक्ष दिवस",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
+ },
+ {
+  "id": "0824-1",
+  "month": 8,
+  "day": 24,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Kanda Express trains start moving onions out of Nashik",
+  "hi": "नासिक से प्याज़ ढोने वाली कांदा एक्सप्रेस ट्रेनें शुरू",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Nashik"
+  ]
+ },
+ {
+  "id": "0824-2",
+  "month": 8,
+  "day": 24,
+  "states": [
+   "HR"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "NSG begins its first commando course for women at Manesar, Gurugram",
+  "hi": "NSG ने गुरुग्राम के मानेसर में महिलाओं का पहला कमांडो कोर्स शुरू किया",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "HR:Gurugram"
+  ]
+ },
+ {
+  "id": "0824-3",
+  "month": 8,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "India lifts its ban on wheat exports",
+  "hi": "भारत ने गेहूं निर्यात पर रोक हटाई",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27"
  },
  {
@@ -281,6 +602,37 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0827-1",
+  "month": 8,
+  "day": 27,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Singareni Collieries begins gold and copper exploration in Raichur",
+  "hi": "सिंगरेनी कोलियरीज़ ने रायचूर में सोने और तांबे की खोज शुरू की",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Raichur"
+  ]
+ },
+ {
+  "id": "0827-2",
+  "month": 8,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Indian Standard Time becomes the legal time reference across the country",
+  "hi": "भारतीय मानक समय पूरे देश में कानूनी समय बना",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0828-1",
   "month": 8,
   "day": 28,
@@ -309,6 +661,54 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0830-1",
+  "month": 8,
+  "day": 30,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Biodiversity authority pays out ₹5.68 crore to state boards and a research body",
+  "hi": "जैव विविधता प्राधिकरण ने राज्य बोर्डों और एक शोध संस्था को ₹5.68 करोड़ बांटे",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0831-1",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "MH"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Diving support ship INS Nipun is due to be commissioned in Mumbai",
+  "hi": "गोताखोरी सहायता जहाज़ INS निपुण मुंबई में नौसेना में शामिल होना तय",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0831-2",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "LD"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A new plan for Lakshadweep is released at Agatti",
+  "hi": "लक्षद्वीप के लिए नई योजना अगत्ती में जारी",
+  "url": "https://www.gktoday.in/current-affairs/category/lakshadweep/",
+  "added": "2026-12-27",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
+ },
+ {
   "id": "0800-1",
   "month": 8,
   "day": null,
@@ -334,6 +734,9 @@
   "title": "Trade with Tibet resumes through the Shipki La pass",
   "hi": "शिपकी ला दर्रे से तिब्बत के साथ व्यापार फिर शुरू",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "HP:Kinnaur"
+  ]
  }
 ]

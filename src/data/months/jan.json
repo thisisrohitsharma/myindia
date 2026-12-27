@@ -1,5 +1,19 @@
 [
  {
+  "id": "0101-1",
+  "month": 1,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": true,
+  "title": "India takes the BRICS chair from Brazil, for the fourth time",
+  "hi": "भारत ने ब्राज़ील से ब्रिक्स की अध्यक्षता ली, चौथी बार",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0102-1",
   "month": 1,
   "day": 2,
@@ -11,7 +25,10 @@
   "title": "Contaminated tap water in Indore kills at least 14 people and puts many more in hospital",
   "hi": "इंदौर में दूषित नल के पानी से कम से कम 14 लोगों की मौत, कई अस्पताल में भर्ती",
   "url": "https://www.firstpost.com/explainers/indore-water-contamination-cause-death-toll-13964777.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Indore"
+  ]
  },
  {
   "id": "0102-2",
@@ -39,7 +56,10 @@
   "title": "Home Minister Amit Shah opens and starts projects worth ₹373 crore at Sri Vijaya Puram",
   "hi": "गृह मंत्री अमित शाह ने श्री विजयपुरम में ₹373 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
   "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AN:South Andaman"
+  ]
  },
  {
   "id": "0105-1",
@@ -56,6 +76,69 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0106-1",
+  "month": 1,
+  "day": 6,
+  "states": [
+   "KL"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Kalpetta in Wayanad becomes India's first judicial district with fully paperless courts",
+  "hi": "वायनाड का कलपेट्टा पूरी तरह पेपरलेस अदालतों वाला भारत का पहला न्यायिक ज़िला बना",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Wayanad"
+  ]
+ },
+ {
+  "id": "0106-2",
+  "month": 1,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "India puts a provisional anti-dumping duty of $60 to $130 a tonne on low-ash metallurgical coke",
+  "hi": "भारत ने कम राख वाले मेटलर्जिकल कोक पर 60 से 130 डॉलर प्रति टन अस्थायी एंटी-डंपिंग शुल्क लगाया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0107-1",
+  "month": 1,
+  "day": 7,
+  "states": [
+   "KL",
+   "GA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Pollution control ship ICGS Samudra Pratap, built in Goa, joins the Coast Guard at Kochi",
+  "hi": "गोवा में बना प्रदूषण नियंत्रण जहाज़ ICGS समुद्र प्रताप कोच्चि में तटरक्षक बल में शामिल",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Ernakulam"
+  ]
+ },
+ {
+  "id": "0107-2",
+  "month": 1,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Nitin Gadkari says India is the first country to make bio-bitumen commercially",
+  "hi": "नितिन गडकरी ने कहा कि भारत व्यावसायिक रूप से बायो-बिटुमेन बनाने वाला पहला देश है",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0108-1",
   "month": 1,
   "day": 8,
@@ -67,7 +150,10 @@
   "title": "Families of the 25 people killed in the 2025 Arpora nightclub fire meet the Goa chief minister",
   "hi": "2025 की अरपोरा नाइटक्लब आग में मारे गए 25 लोगों के परिवार गोवा के मुख्यमंत्री से मिले",
   "url": "https://theprint.in/india/goa-nightclub-fire-kin-of-victims-meet-cm-sawant-seek-justice/2822500/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GA:North Goa"
+  ]
  },
  {
   "id": "0109-1",
@@ -81,7 +167,10 @@
   "title": "Bus plunges into a gorge near Nahan in Sirmaur: 14 dead, over 30 hurt",
   "hi": "हिमाचल के नाहन के पास बस खाई में गिरी: 14 की मौत, 30 से ज़्यादा घायल",
   "url": "https://www.hindustantimes.com/india-news/himachal-bus-tragedy-14-killed-over-30-injured-as-private-bus-falls-into-500-feet-deep-gorge-in-sirmaur-101767970619309.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "HP:Sirmaur"
+  ]
  },
  {
   "id": "0109-2",
@@ -95,7 +184,41 @@
   "title": "One wild elephant is blamed for at least 20 deaths in West Singhbhum since New Year's Day",
   "hi": "पश्चिमी सिंहभूम में नए साल से अब तक कम से कम 20 मौतों के पीछे एक जंगली हाथी बताया गया",
   "url": "https://www.bbc.com/news/articles/cn0ygqjvq1ko",
+  "added": "2026-12-27",
+  "districts": [
+   "JH:West Singhbhum"
+  ]
+ },
+ {
+  "id": "0110-1",
+  "month": 1,
+  "day": 10,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Foreign direct investment for April to September 2025 is put at $35.2 billion, up 18%",
+  "hi": "अप्रैल-सितंबर 2025 का प्रत्यक्ष विदेशी निवेश 35.2 अरब डॉलर, 18% ज़्यादा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0111-1",
+  "month": 1,
+  "day": 11,
+  "states": [
+   "DL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Vice President launches the Drug-Free Campus Campaign at Delhi University",
+  "hi": "उपराष्ट्रपति ने दिल्ली विश्वविद्यालय में नशा मुक्त परिसर अभियान शुरू किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0112-1",
@@ -109,6 +232,91 @@
   "title": "PSLV-C62 fails to put the EOS-N1 satellite in orbit, ISRO's first launch of the year",
   "hi": "PSLV-C62 उपग्रह EOS-N1 को कक्षा में नहीं पहुंचा सका; यह इसरो का साल का पहला प्रक्षेपण था",
   "url": "https://shattered.io/isro-2026-launches-three-confirmed-pslv-c62-miss-gaganyaan-queue-dec-13/",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:S.P.S. Nellore"
+  ]
+ },
+ {
+  "id": "0113-1",
+  "month": 1,
+  "day": 13,
+  "states": [
+   "TN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "IIT Madras in Chennai switches on PARAM Shakti, a 3.1 petaflop supercomputer",
+  "hi": "चेन्नई के IIT मद्रास में 3.1 पेटाफ्लॉप का सुपरकंप्यूटर परम शक्ति शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Chennai"
+  ]
+ },
+ {
+  "id": "0114-1",
+  "month": 1,
+  "day": 14,
+  "states": [
+   "AS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Textiles Ministry signs research and data agreements with 15 states in Guwahati",
+  "hi": "कपड़ा मंत्रालय ने गुवाहाटी में 15 राज्यों के साथ शोध और डेटा समझौते किए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Kamrup Metropolitan"
+  ]
+ },
+ {
+  "id": "0114-2",
+  "month": 1,
+  "day": 14,
+  "states": [
+   "UK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Dehradun gets a dolphin rescue ambulance and other river wildlife projects under Namami Gange",
+  "hi": "नमामि गंगे के तहत देहरादून में डॉल्फिन बचाव एंबुलेंस और नदी वन्यजीव परियोजनाएं",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "UK:Dehradun"
+  ]
+ },
+ {
+  "id": "0115-1",
+  "month": 1,
+  "day": 15,
+  "states": [
+   "RJ"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Army Day parade is held in Jaipur, the first outside a cantonment",
+  "hi": "सेना दिवस परेड जयपुर में, पहली बार छावनी के बाहर",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jaipur"
+  ]
+ },
+ {
+  "id": "0116-1",
+  "month": 1,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "National Startup Day: more than 2 lakh recognised startups and over 120 unicorns",
+  "hi": "राष्ट्रीय स्टार्टअप दिवस: 2 लाख से ज़्यादा मान्यता प्राप्त स्टार्टअप, 120 से ज़्यादा यूनिकॉर्न",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
   "added": "2026-12-27"
  },
  {
@@ -123,7 +331,10 @@
   "title": "India's first Vande Bharat sleeper train is flagged off in Malda along with new Amrit Bharat trains",
   "hi": "मालदा से भारत की पहली वंदे भारत स्लीपर और नई अमृत भारत ट्रेनों को हरी झंडी",
   "url": "https://indianexpress.com/article/india/vande-bharat-sleeper-amrit-bharat-express-pm-modi-flags-off-7-new-trains-west-bengal-malda-10477730/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Malda"
+  ]
  },
  {
   "id": "0117-2",
@@ -137,7 +348,10 @@
   "title": "Delhi's air hits 545 on the US index, the worst day of the year among seven metros",
   "hi": "दिल्ली की हवा अमेरिकी सूचकांक पर 545 पहुंची; सात महानगरों में साल का सबसे खराब दिन",
   "url": "https://www.aqi.in/blog/in/india-7-metro-cities-air-quality-298-day-analysis-data-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0119-1",
@@ -165,7 +379,10 @@
   "title": "Bus with wedding guests overturns in Latehar, killing nine and injuring about 80",
   "hi": "लातेहार में बारातियों की बस पलटी, नौ की मौत और करीब 80 घायल",
   "url": "https://news.abplive.com/cities/jharkhand-bus-accident-9-killed-80-injured-as-bus-overturns-in-latehar-1822438",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JH:Latehar"
+  ]
  },
  {
   "id": "0119-3",
@@ -179,7 +396,10 @@
   "title": "Bharat Coking Coal lists at almost twice its ₹23 issue price",
   "hi": "भारत कोकिंग कोल ₹23 के निर्गम मूल्य से लगभग दोगुने पर सूचीबद्ध",
   "url": "https://www.incredmoney.com/blog/best-and-worst-ipos-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JH:Dhanbad"
+  ]
  },
  {
   "id": "0120-1",
@@ -193,7 +413,10 @@
   "title": "Two people die in clashes in Kokrajhar; mobile internet is suspended",
   "hi": "कोकराझार में झड़पों में दो की मौत; मोबाइल इंटरनेट बंद",
   "url": "https://www.news18.com/india/two-killed-in-assams-kokrajhar-as-violence-erupts-after-youths-murder-mobile-internet-suspended-ws-l-9844018.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Kokrajhar"
+  ]
  },
  {
   "id": "0120-2",
@@ -207,7 +430,10 @@
   "title": "Leh hosts the Khelo India Winter Games, 20 to 26 January, with 438 players",
   "hi": "लेह में 20 से 26 जनवरी तक खेलो इंडिया शीतकालीन खेल, 438 खिलाड़ी",
   "url": "https://xn--i1b5bzbybhfo5c8b4bxh.xn--11b7cb3a6a.xn--h2brj9c/files/achievements_documents/MonthlyAchiveJanuary2026_27022026.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "LA:Leh"
+  ]
  },
  {
   "id": "0121-1",
@@ -221,7 +447,10 @@
   "title": "Nipah virus outbreak reported, with at least two cases in Barasat",
   "hi": "निपाह वायरस का प्रकोप, बारासात में कम से कम दो मामले",
   "url": "https://www.telegraph.co.uk/global-health/science-and-disease/health-experts-scramble-to-contain-nipah-outbreak-india/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "WB:North 24 Parganas"
+  ]
  },
  {
   "id": "0121-2",
@@ -235,7 +464,10 @@
   "title": "Air Force trainer comes down in a pond in Prayagraj after engine failure; nobody hurt",
   "hi": "प्रयागराज में इंजन फेल होने पर वायुसेना का प्रशिक्षण विमान तालाब में उतरा; कोई घायल नहीं",
   "url": "https://www.indiatvnews.com/uttar-pradesh/small-aircraft-crashes-into-pond-near-kp-college-in-prayagraj-watch-the-video-reactions-injuries-casualties-latest-updates-2026-01-21-1026810",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Prayagraj"
+  ]
  },
  {
   "id": "0122-1",
@@ -249,7 +481,10 @@
   "title": "Army vehicle falls into a gorge in Doda: 10 soldiers killed, 10 injured",
   "hi": "डोडा में सेना का वाहन खाई में गिरा: 10 सैनिकों की मौत, 10 घायल",
   "url": "https://www.ndtv.com/india-news/4-army-personnel-killed-9-injured-as-vehicle-falls-into-gorge-in-jammu-and-kashmirs-doda-10828692",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Doda"
+  ]
  },
  {
   "id": "0123-1",
@@ -277,7 +512,10 @@
   "title": "Building fire in Hyderabad's Nampally claims six lives",
   "hi": "हैदराबाद के नामपल्ली में इमारत में आग, छह की मौत",
   "url": "https://economictimes.indiatimes.com/news/india/hyderabad-fire-five-including-two-children-feared-trapped-in-basement-of-building-in-nampally/articleshow/127448313.cms?from=mdr",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
  },
  {
   "id": "0125-1",
@@ -320,7 +558,24 @@
   "hi": "कर्तव्य पथ पर परेड के साथ भारत का 77वां गणतंत्र दिवस",
   "url": "https://www.youtube.com/watch?v=6VKFINk0pr0",
   "added": "2026-12-27",
-  "video": "URRaOe2HuiQ"
+  "video": "URRaOe2HuiQ",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0126-3",
+  "month": 1,
+  "day": 26,
+  "states": [
+   "AN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Andaman and Nicobar Islands are declared fully literate",
+  "hi": "अंडमान और निकोबार द्वीप पूर्ण साक्षर घोषित",
+  "url": "https://gk365.in/daily-current-affairs/daily-gk-15th-oct-2026/",
+  "added": "2026-12-27"
  },
  {
   "id": "0127-1",
@@ -348,7 +603,10 @@
   "title": "Deputy CM Ajit Pawar and four others die in a Learjet crash at Baramati",
   "hi": "बारामती में लियरजेट हादसे में उपमुख्यमंत्री अजित पवार और चार अन्य की मौत",
   "url": "https://www.hindustantimes.com/india-news/ajit-pawar-maharashtra-deputy-cm-dies-in-baramati-plane-crash-101769573704960.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Pune"
+  ]
  },
  {
   "id": "0129-1",
@@ -390,7 +648,44 @@
   "title": "Death toll in the Anandapur fire at a Wow! Momo unit in Kolkata reaches 25",
   "hi": "कोलकाता के आनंदपुर में वाओ! मोमो यूनिट की आग में मृतकों की संख्या 25 हुई",
   "url": "https://www.cnbctv18.com/india/kolkata-anandpur-fire-wow-momos-manager-and-deputy-manager-arrested-toll-rises-to-25-ws-l-19836757.htm",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "0131-1",
+  "month": 1,
+  "day": 31,
+  "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "New Delhi hosts the second India-Arab foreign ministers' meeting with all 22 Arab League members",
+  "hi": "नई दिल्ली में दूसरी भारत-अरब विदेश मंत्री बैठक, अरब लीग के सभी 22 सदस्य शामिल",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0131-2",
+  "month": 1,
+  "day": 31,
+  "states": [
+   "HR"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "US announces its exit from the International Solar Alliance, based in Gurugram",
+  "hi": "अमेरिका ने गुरुग्राम स्थित अंतरराष्ट्रीय सौर गठबंधन से निकलने की घोषणा की",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "HR:Gurugram"
+  ]
  },
  {
   "id": "0100-1",

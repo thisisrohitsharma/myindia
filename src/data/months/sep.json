@@ -11,7 +11,58 @@
   "title": "Assembly withdraws the earlier Frontier Nagaland authority bill; a revised one is passed this month",
   "hi": "विधानसभा ने पुराना फ्रंटियर नागालैंड प्राधिकरण विधेयक वापस लिया; संशोधित विधेयक इसी महीने पारित",
   "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
+  "added": "2026-12-27",
+  "districts": [
+   "NL:Tuensang"
+  ]
+ },
+ {
+  "id": "0902-1",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "TN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court tells Tamil Nadu to frame rules for fishing boats going to deep waters",
+  "hi": "सुप्रीम कोर्ट ने तमिलनाडु से गहरे समुद्र जाने वाली नौकाओं के नियम बनाने को कहा",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0902-2",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "GJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Gujarati composer Gaurang Vyas dies in Ahmedabad at 87",
+  "hi": "गुजराती संगीतकार गौरांग व्यास का अहमदाबाद में 87 साल की उम्र में निधन",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
+ },
+ {
+  "id": "0903-1",
+  "month": 9,
+  "day": 3,
+  "states": [
+   "DL"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Rajnath Singh releases a ten-year defence diplomacy plan",
+  "hi": "राजनाथ सिंह ने दस साल की रक्षा कूटनीति योजना जारी की",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0904-1",
@@ -25,7 +76,10 @@
   "title": "GSLV-F17 carries EOS-05, India's first imaging satellite for geosynchronous orbit",
   "hi": "GSLV-F17 ने EOS-05 पहुंचाया, भूतुल्यकालिक कक्षा के लिए भारत का पहला इमेजिंग उपग्रह",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:S.P.S. Nellore"
+  ]
  },
  {
   "id": "0905-1",
@@ -39,7 +93,10 @@
   "title": "Ten convicted over the 2013 Darbha valley Maoist attack; death sentences follow on 16 September",
   "hi": "2013 के दरभा घाटी माओवादी हमले में दस दोषी; 16 सितंबर को मौत की सज़ा",
   "url": "https://www.ndtv.com/india-news/all-10-convicts-sentenced-to-death-in-2013-maoist-attack-in-bastars-jhiram-valley-that-killed-29-12054638/amp/1",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "CG:Bastar"
+  ]
  },
  {
   "id": "0905-2",
@@ -67,7 +124,41 @@
   "title": "Five-storey building falls in Delhi, killing seven",
   "hi": "दिल्ली में पांच मंज़िला इमारत गिरी, सात की मौत",
   "url": "https://www.bbc.com/news/articles/c8r6ezx1jmro",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0907-2",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Defence purchases of about ₹1.10 lakh crore get a first clearance",
+  "hi": "करीब ₹1.10 लाख करोड़ की रक्षा खरीद को शुरुआती मंज़ूरी",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0907-1",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "GA"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Amit Shah chairs the Western Zonal Council in Panaji",
+  "hi": "अमित शाह ने पणजी में पश्चिमी क्षेत्रीय परिषद की अध्यक्षता की",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "GA:North Goa"
+  ]
  },
  {
   "id": "0908-1",
@@ -81,7 +172,10 @@
   "title": "Five baby orangutans found in a Balasore forest, prompting a trafficking inquiry",
   "hi": "बालासोर के जंगल में पांच ओरंगउटान शावक मिले, तस्करी की जांच शुरू",
   "url": "https://www.bbc.com/news/articles/cvgynv90599o",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Balasore"
+  ]
  },
  {
   "id": "0908-2",
@@ -98,6 +192,90 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0909-1",
+  "month": 9,
+  "day": 9,
+  "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Home Ministry proposes a special constitutional chapter and an elected body for Ladakh",
+  "hi": "गृह मंत्रालय ने लद्दाख के लिए विशेष संवैधानिक प्रावधान और निर्वाचित निकाय का प्रस्ताव दिया",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0909-2",
+  "month": 9,
+  "day": 9,
+  "states": [
+   "RJ",
+   "UK"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "India-US exercise Yudh Abhyas begins in Bikaner and Auli",
+  "hi": "बीकानेर और औली में भारत-अमेरिका युद्ध अभ्यास शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Bikaner",
+   "UK:Chamoli"
+  ]
+ },
+ {
+  "id": "0910-1",
+  "month": 9,
+  "day": 10,
+  "states": [
+   "DL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A global congress on dryland farming opens in New Delhi",
+  "hi": "नई दिल्ली में शुष्क खेती पर वैश्विक सम्मेलन शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0911-1",
+  "month": 9,
+  "day": 11,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "The Rishikesh-Karnaprayag railway completes its 41st tunnel breakthrough",
+  "hi": "ऋषिकेश-कर्णप्रयाग रेल लाइन की 41वीं सुरंग आर-पार",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "UK:Rudraprayag"
+  ]
+ },
+ {
+  "id": "0911-2",
+  "month": 9,
+  "day": 11,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Tamil scholar Solomon Pappaiah dies in Madurai at 90",
+  "hi": "तमिल विद्वान सोलोमन पप्पैया का मदुरै में 90 साल की उम्र में निधन",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Madurai"
+  ]
+ },
+ {
   "id": "0912-1",
   "month": 9,
   "day": 12,
@@ -110,7 +288,41 @@
   "hi": "18वें ब्रिक्स शिखर सम्मेलन के लिए नेता नई दिल्ली में जुटे, 12 और 13 सितंबर",
   "url": "https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways",
   "added": "2026-12-27",
-  "video": "IiCojpN2d9Y"
+  "video": "IiCojpN2d9Y",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0914-1",
+  "month": 9,
+  "day": 14,
+  "states": [
+   "RJ"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Air Force drone contest Dronathon runs at Pokhran in Jaisalmer",
+  "hi": "जैसलमेर के पोकरण में वायुसेना की ड्रोनाथन प्रतियोगिता",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jaisalmer"
+  ]
+ },
+ {
+  "id": "0914-2",
+  "month": 9,
+  "day": 14,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India and Mercosur begin talks to widen their trade agreement",
+  "hi": "भारत और मर्कोसुर ने व्यापार समझौता बढ़ाने पर बातचीत शुरू की",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
+  "added": "2026-12-27"
  },
  {
   "id": "0915-1",
@@ -141,6 +353,71 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0916-1",
+  "month": 9,
+  "day": 16,
+  "states": [
+   "OD"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "India's 51st Doppler weather radar starts work in Sambalpur",
+  "hi": "संबलपुर में भारत का 51वां डॉप्लर मौसम रडार शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Sambalpur"
+  ]
+ },
+ {
+  "id": "0916-2",
+  "month": 9,
+  "day": 16,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The film certification board is re-formed with 18 members",
+  "hi": "फिल्म प्रमाणन बोर्ड 18 सदस्यों के साथ फिर से गठित",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0917-1",
+  "month": 9,
+  "day": 17,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Madurai's Meenakshi temple holds its consecration after 17 years",
+  "hi": "मदुरै के मीनाक्षी मंदिर में 17 साल बाद महाकुंभाभिषेक",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Madurai"
+  ]
+ },
+ {
+  "id": "0917-2",
+  "month": 9,
+  "day": 17,
+  "states": [
+   "AP"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "India and Sri Lanka begin naval exercise SLINEX at Visakhapatnam",
+  "hi": "विशाखापत्तनम में भारत-श्रीलंका नौसैनिक अभ्यास स्लिनेक्स शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Visakhapatnam"
+  ]
+ },
+ {
   "id": "0918-1",
   "month": 9,
   "day": 18,
@@ -155,6 +432,40 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0919-1",
+  "month": 9,
+  "day": 19,
+  "states": [
+   "DL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "PM Modi opens the green tribunal's climate conference",
+  "hi": "प्रधानमंत्री मोदी ने हरित अधिकरण के जलवायु सम्मेलन का उद्घाटन किया",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0920-1",
+  "month": 9,
+  "day": 20,
+  "states": [
+   "DL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Delhi's old Town Hall in Chandni Chowk is set to become a heritage centre",
+  "hi": "चांदनी चौक का पुराना टाउन हॉल विरासत केंद्र बनेगा",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "0921-1",
   "month": 9,
   "day": 21,
@@ -166,7 +477,10 @@
   "title": "Teacher shot dead inside a school in Lakhimpur Kheri; the gunman also dies",
   "hi": "लखीमपुर खीरी के स्कूल में शिक्षक की गोली मारकर हत्या; हमलावर की भी मौत",
   "url": "https://timesofindia.indiatimes.com/city/lucknow/26-year-old-teacher-shot-dead-inside-school-in-ups-lakhimpur-kheri-accused-dies-by-suicide/articleshow/134387795.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Lakhimpur Kheri"
+  ]
  },
  {
   "id": "0922-1",
@@ -180,7 +494,10 @@
   "title": "National Film Awards are presented outside Delhi for the first time, at Ekta Nagar",
   "hi": "राष्ट्रीय फिल्म पुरस्कार पहली बार दिल्ली से बाहर, एकता नगर में दिए गए",
   "url": "https://vviptimes.com/72nd-national-film-awards-2026-winners-list-kartik-aaryan-mammootty-article-370/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Narmada"
+  ]
  },
  {
   "id": "0922-2",
@@ -197,6 +514,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0922-3",
+  "month": 9,
+  "day": 22,
+  "states": [
+   "JK"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "NIT Srinagar's new observatory is the first at any NIT",
+  "hi": "NIT श्रीनगर की नई वेधशाला किसी भी NIT में पहली",
+  "url": "https://www.scribd.com/document/1100279429/Current-affairs-for-september-2026-pdf",
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Srinagar"
+  ]
+ },
+ {
   "id": "0923-1",
   "month": 9,
   "day": 23,
@@ -208,7 +542,10 @@
   "title": "Bus catches fire on the Yamuna Expressway; nine dead",
   "hi": "यमुना एक्सप्रेसवे पर बस में आग; नौ की मौत",
   "url": "https://www.hindustantimes.com/cities/noida-news/yamuna-expressway-bus-fire-police-identify-all-9-victims-arrest-travel-firm-manager-101790360181988-amp.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Mathura"
+  ]
  },
  {
   "id": "0924-1",
@@ -225,6 +562,90 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0925-2",
+  "month": 9,
+  "day": 25,
+  "states": [
+   "LD",
+   "MH"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "About 526 kg of narcotics is seized at sea west of Lakshadweep and taken to Mumbai",
+  "hi": "लक्षद्वीप के पश्चिम में समुद्र से करीब 526 किलो नशीले पदार्थ ज़ब्त, मुंबई लाए गए",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "LD:Lakshadweep",
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0925-1",
+  "month": 9,
+  "day": 25,
+  "states": [
+   "OD"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Paradip in Jagatsinghpur is named a mega port",
+  "hi": "जगतसिंहपुर का पारादीप मेगा पोर्ट घोषित",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Jagatsinghpur"
+  ]
+ },
+ {
+  "id": "0925-3",
+  "month": 9,
+  "day": 25,
+  "states": [
+   "TS"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Hyderabad ends its Ganesh festival with the procession to Hussain Sagar",
+  "hi": "हुसैन सागर तक शोभायात्रा के साथ हैदराबाद का गणेश उत्सव समाप्त",
+  "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "0926-1",
+  "month": 9,
+  "day": 26,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Maharashtra declares drought in 265 of 358 talukas",
+  "hi": "महाराष्ट्र ने 358 में से 265 तालुका सूखाग्रस्त घोषित किए",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0926-2",
+  "month": 9,
+  "day": 26,
+  "states": [
+   "RJ"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Multinational air exercise Tarang Shakti begins in Jodhpur",
+  "hi": "जोधपुर में बहुराष्ट्रीय वायु अभ्यास तरंग शक्ति शुरू",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jodhpur"
+  ]
+ },
+ {
   "id": "0927-1",
   "month": 9,
   "day": 27,
@@ -236,7 +657,44 @@
   "title": "Unrest at Lovely Professional University after reports of an assault on campus",
   "hi": "कैंपस में हमले की खबरों के बाद लवली प्रोफेशनल यूनिवर्सिटी में हंगामा",
   "url": "https://www.bbc.com/news/articles/c6kg8dxrv54do",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "PB:Kapurthala"
+  ]
+ },
+ {
+  "id": "0928-1",
+  "month": 9,
+  "day": 28,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Varanasi rail division gets ₹223 crore for Kavach safety equipment",
+  "hi": "वाराणसी रेल मंडल को कवच सुरक्षा के लिए ₹223 करोड़",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Varanasi"
+  ]
+ },
+ {
+  "id": "0928-2",
+  "month": 9,
+  "day": 28,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Peafowl are recorded for the first time in Orang National Park, Darrang",
+  "hi": "दरांग के ओरांग राष्ट्रीय उद्यान में पहली बार मोर दर्ज",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Darrang"
+  ]
  },
  {
   "id": "0929-1",
@@ -264,7 +722,10 @@
   "title": "Hashim Moosa, wanted for the Pahalgam attack, killed in a Budgam encounter",
   "hi": "पहलगाम हमले में वांछित हाशिम मूसा बडगाम मुठभेड़ में मारा गया",
   "url": "https://www.newindianexpress.com/india/2026/Sep/29/let-terrorist-hashim-moosa-wanted-in-pahalgam-attack-killed-in-jks-budgam",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Budgam"
+  ]
  },
  {
   "id": "0930-3",
@@ -306,7 +767,10 @@
   "title": "Refinery fire at MRPL, Mangaluru: one dead, eight injured",
   "hi": "मंगलुरु की MRPL रिफाइनरी में आग: एक की मौत, आठ घायल",
   "url": "https://www.ndtv.com/india-news/1-dead-8-injured-in-fire-at-mangalore-refinery-and-petrochemicals-limited-mrpl-in-karnataka-12120738/amp/1",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Dakshina Kannada"
+  ]
  },
  {
   "id": "0930-4",
@@ -348,7 +812,10 @@
   "title": "Himachal and five other states sign up to the ₹15,624 crore Kishau dam project on the Tons",
   "hi": "टोंस नदी की ₹15,624 करोड़ की किशाऊ परियोजना पर हिमाचल और पांच अन्य राज्यों का समझौता",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "HP:Sirmaur"
+  ]
  },
  {
   "id": "0900-3",

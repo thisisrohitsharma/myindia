@@ -11,7 +11,10 @@
   "title": "Protesters in Malda surround seven judicial officers for hours over deleted voter names",
   "hi": "मालदा में मतदाता सूची से नाम कटने पर प्रदर्शनकारियों ने सात न्यायिक अधिकारियों को घंटों घेरा",
   "url": "https://theprint.in/india/voter-name-deletion-judicial-officers-rescued-after-protesters-gheraoed-them-for-hours-in-bengal/2894754/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Malda"
+  ]
  },
  {
   "id": "0402-1",
@@ -25,6 +28,40 @@
   "title": "ISRO runs Mission MITRA in Leh to study crews in thin air, cold and isolation",
   "hi": "इसरो ने लेह में मिशन मित्र चलाया: पतली हवा, ठंड और अकेलेपन में दल का अध्ययन",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27",
+  "districts": [
+   "LA:Leh"
+  ]
+ },
+ {
+  "id": "0403-1",
+  "month": 4,
+  "day": 3,
+  "states": [
+   "KL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Varkala joins the UN's 20 Cities Towards Zero Waste",
+  "hi": "वर्कला संयुक्त राष्ट्र की \"शून्य कचरे की ओर 20 शहर\" पहल में शामिल",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
+ },
+ {
+  "id": "0403-2",
+  "month": 4,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Deadline for the PM-KUSUM farm solar scheme moves to March 2027",
+  "hi": "किसानों की सौर योजना पीएम-कुसुम की समय सीमा मार्च 2027 तक बढ़ी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27"
  },
  {
@@ -39,7 +76,10 @@
   "title": "Four-storey hotel comes down in Anuppur, killing one and trapping others",
   "hi": "अनूपपुर में चार मंज़िला होटल गिरा, एक की मौत और कई दबे",
   "url": "https://www.indiatoday.in/india/story/madhya-pradesh-four-storey-hotel-collapses-in-anuppur-kotma-several-feared-trapped-injured-2891643-2026-04-04",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Anuppur"
+  ]
  },
  {
   "id": "0405-1",
@@ -67,7 +107,10 @@
   "title": "Court sentences the nine Sathankulam policemen to death",
   "hi": "अदालत ने सथानकुलम मामले के नौ पुलिसकर्मियों को मौत की सज़ा सुनाई",
   "url": "https://www.ndtv.com/india-news/tamil-nadu-sathankulam-9-tamil-nadu-cops-get-death-sentence-over-father-son-custodial-torture-case-11318637",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Thoothukkudi"
+  ]
  },
  {
   "id": "0406-2",
@@ -95,7 +138,10 @@
   "title": "Bomb kills two children in Bishnupur; two more people die in the protests that follow",
   "hi": "बिष्णुपुर में बम से दो बच्चों की मौत; बाद के विरोध में दो और लोग मारे गए",
   "url": "https://www.news18.com/india/4-killed-several-injured-why-violence-is-flaring-again-in-manipur-explained-ws-l-10019795.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MN:Bishnupur"
+  ]
  },
  {
   "id": "0408-1",
@@ -109,7 +155,10 @@
   "title": "Clashes over a bauxite project in Rayagada leave about 60 injured, many of them police",
   "hi": "रायगड़ा में बॉक्साइट परियोजना पर झड़प, करीब 60 घायल, इनमें कई पुलिसकर्मी",
   "url": "https://indianexpress.com/article/india/odisha-rayagada-violence-sijimali-bauxite-mine-protest-police-injured-kashipur-10623458/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Rayagada"
+  ]
  },
  {
   "id": "0409-1",
@@ -151,7 +200,10 @@
   "title": "Puducherry votes; N. Rangaswamy returns as chief minister in May",
   "hi": "पुडुचेरी में मतदान; मई में एन. रंगास्वामी फिर मुख्यमंत्री बने",
   "url": "https://lotusarise.com/chief-ministers-of-india-list/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "PY:Puducherry"
+  ]
  },
  {
   "id": "0410-1",
@@ -165,7 +217,10 @@
   "title": "Boat overturns on the Yamuna near Mathura; at least 10 drown",
   "hi": "मथुरा के पास यमुना में नाव पलटी; कम से कम 10 डूबे",
   "url": "https://www.indiatoday.in/india/story/yamuna-river-boat-capsizes-keshighat-vrindavan-mathura-pilgrims-dead-chief-minister-yogi-adityanath-cognisance-2894405-2026-04-10",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Mathura"
+  ]
  },
  {
   "id": "0410-2",
@@ -193,7 +248,10 @@
   "title": "Bus rams two trucks in Katihar; 13 dead, 30 injured",
   "hi": "कटिहार में बस दो ट्रकों से टकराई; 13 की मौत, 30 घायल",
   "url": "https://www.hindustantimes.com/india-news/13-dead-30-injured-in-major-collision-involving-bus-truck-in-bihar-katihar-101775925779975.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Katihar"
+  ]
  },
  {
   "id": "0411-1",
@@ -207,7 +265,27 @@
   "title": "LPG tanker Jag Vikram, bound for Mumbai, is the first Indian ship through Hormuz since the ceasefire",
   "hi": "युद्धविराम के बाद होर्मुज़ से निकलने वाला पहला भारतीय जहाज़ बना मुंबई आ रहा LPG टैंकर जग विक्रम",
   "url": "https://www.hindustantimes.com/cities/mumbai-news/1st-indian-vessel-crosses-hormuz-strait-after-us-iran-ceasefire-101775935854648.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0412-1",
+  "month": 4,
+  "day": 12,
+  "states": [
+   "MH"
+  ],
+  "sector": "K",
+  "major": true,
+  "title": "Singer Asha Bhosle dies in Mumbai at 92",
+  "hi": "गायिका आशा भोसले का मुंबई में 92 साल की उम्र में निधन",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai"
+  ]
  },
  {
   "id": "0413-1",
@@ -221,7 +299,10 @@
   "title": "Cement mixer hits a van in Thane district, killing 11",
   "hi": "ठाणे ज़िले में सीमेंट मिक्सर ने वैन को टक्कर मारी, 11 की मौत",
   "url": "https://indianexpress.com/article/cities/mumbai/thane-road-accident-cement-truck-eco-van-11-dead-10634308/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Thane"
+  ]
  },
  {
   "id": "0414-1",
@@ -249,7 +330,10 @@
   "title": "Boiler blast at a power plant in Sakti district kills 13 workers",
   "hi": "सक्ती ज़िले के बिजलीघर में बॉयलर फटा, 13 मज़दूरों की मौत",
   "url": "https://www.theweek.in/wire-updates/business/2026/04/14/13-killed-21-injured-in-massive-boiler-explosion-at-vedanta-power-plant-in-chhattisgarh.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "CG:Janjgir Champa"
+  ]
  },
  {
   "id": "0414-2",
@@ -277,7 +361,10 @@
   "title": "State raises minimum wages after worker protests in Noida",
   "hi": "नोएडा में मज़दूरों के विरोध के बाद राज्य ने न्यूनतम मज़दूरी बढ़ाई",
   "url": "https://www.cnbctv18.com/india/up-approves-revised-minimum-wages-across-categories-after-noida-workers-unrest-ws-l-19886337.htm",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Gautam Buddha Nagar"
+  ]
  },
  {
   "id": "0415-1",
@@ -361,7 +448,10 @@
   "title": "Firecracker factory explosion near Virudhunagar kills at least 23",
   "hi": "विरुधुनगर के पास पटाखा फैक्ट्री में धमाका, कम से कम 23 की मौत",
   "url": "https://www.thehindu.com/news/national/tamil-nadu/virudhunagar-fireworks-factory-explosion-tamil-nadu-death-toll-updates/article70880724.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Virudhunagar"
+  ]
  },
  {
   "id": "0420-1",
@@ -375,7 +465,10 @@
   "title": "Bus leaves the road in Udhampur and falls into a gorge; 21 dead, 45 injured",
   "hi": "उधमपुर में बस सड़क से फिसलकर खाई में गिरी; 21 की मौत, 45 घायल",
   "url": "https://www.aljazeera.com/news/2026/4/20/at-least-21-killed-as-bus-skids-off-kashmir-road-into-gorge",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Udhampur"
+  ]
  },
  {
   "id": "0421-1",
@@ -389,7 +482,10 @@
   "title": "Fireworks unit blast in Thrissur before the Pooram kills at least 13",
   "hi": "पूरम से पहले त्रिशूर की पटाखा यूनिट में धमाका, कम से कम 13 की मौत",
   "url": "https://www.thehindu.com/news/national/kerala/several-injured-in-blast-at-fireworks-unit-in-keralas-thrissur-ahead-of-pooram/article70888297.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Thrissur"
+  ]
  },
  {
   "id": "0421-2",
@@ -403,6 +499,23 @@
   "title": "Aizawl is due to elect its municipal corporation, with counting on 27 April",
   "hi": "आइज़ोल नगर निगम के लिए मतदान तय, गिनती 27 अप्रैल को",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/shillong-2.pdf",
+  "added": "2026-12-27",
+  "districts": [
+   "MZ:Aizawl"
+  ]
+ },
+ {
+  "id": "0422-1",
+  "month": 4,
+  "day": 22,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "AICTE launches the third round of VAANI for Indian languages in technical education",
+  "hi": "AICTE ने तकनीकी शिक्षा में भारतीय भाषाओं के लिए वाणी का तीसरा दौर शुरू किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27"
  },
  {
@@ -417,6 +530,84 @@
   "title": "Tamil Nadu votes with 85.1% turnout; Vijay's TVK finishes first with 108 of 234 seats",
   "hi": "तमिलनाडु में 85.1% मतदान; विजय की TVK 234 में से 108 सीटों के साथ सबसे आगे",
   "url": "https://www.bbc.com/news/articles/c8xwjx54zggo",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0424-1",
+  "month": 4,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "RBI cancels the licence of Paytm Payments Bank",
+  "hi": "RBI ने पेटीएम पेमेंट्स बैंक का लाइसेंस रद्द किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0425-1",
+  "month": 4,
+  "day": 25,
+  "states": [
+   "MH"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Mumbai hosts the first India-Japan strategic dialogue on AI",
+  "hi": "मुंबई में AI पर पहला भारत-जापान रणनीतिक संवाद",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0426-1",
+  "month": 4,
+  "day": 26,
+  "states": [
+   "TN",
+   "ML"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A five-year biodiversity project starts in Sathyamangalam and the Garo Hills",
+  "hi": "सत्यमंगलम और गारो हिल्स में पांच साल की जैव विविधता परियोजना शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Erode",
+   "ML:West Garo Hills"
+  ]
+ },
+ {
+  "id": "0426-2",
+  "month": 4,
+  "day": 26,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "US sanctions waiver for India's Chabahar port terminal in Iran runs out",
+  "hi": "ईरान के चाबहार बंदरगाह के भारतीय टर्मिनल की अमेरिकी छूट खत्म",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0427-1",
+  "month": 4,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "NITI Aayog releases a draft plan for digital public infrastructure up to 2047",
+  "hi": "नीति आयोग ने 2047 तक के डिजिटल सार्वजनिक ढांचे की योजना का मसौदा जारी किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
   "added": "2026-12-27"
  },
  {
@@ -459,7 +650,10 @@
   "title": "Tourist boat capsizes on the Bargi Dam; 13 dead",
   "hi": "बरगी बांध पर पर्यटकों की नाव पलटी; 13 की मौत",
   "url": "https://www.thehindu.com/news/national/madhya-pradesh/mp-boat-tragedy-government-forms-judicial-probe-panel-to-submit-report-in-three-months/article70964272.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Jabalpur"
+  ]
  },
  {
   "id": "0430-2",

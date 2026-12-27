@@ -29,7 +29,7 @@ Upload the contents of `out/` to any static host. For a subfolder such as `/indi
 
 Vercel fills in the address for the sitemap and share image by itself. On another host, build with `NEXT_PUBLIC_SITE_URL=https://your-site.in npm run build`.
 
-What is done and what is open: see [WORKPLAN.md](WORKPLAN.md).
+What is done and what is open: see [WORKPLAN.md](WORKPLAN.md) and [REPORT.md](REPORT.md).
 
 ## Add or fix an event
 
@@ -52,6 +52,8 @@ After adding later dates, change `LAST` in `src/data/labels.ts`.
 
 ## Where things are
 
+- `scripts/places.txt`: place names and the district each belongs to. `python3 scripts/generate.py --miss` lists events without a district
+- `src/data/districts`: one map file per state
 - `src/data/more.ts`: IPOs, cricket, exams, fuel, Budget, state GDP, festivals
 - `src/data`: events by month, bills, PM visits, prices, rankings, videos
 - `src/locales`: one JSON file per language. Missing keys fall back to English. Edit the source in `scripts/lang.py`

@@ -54,3 +54,43 @@ for c,(n,s,v) in L.items():
     w(f'../src/locales/{c}.json',dict(zip(K,vals)),1);meta.append(dict(code=c,name=n,script=s,level='full' if len(vals)==len(K) else 'partial' if vals else 'english'))
 w('../src/locales/index.json',meta,1)
 print(len(ev),'events;',len({(e['month'],e['day']) for e in ev if e['day']}),'days')
+# Districts: match place names in the English title, then write one small map file per state.
+topo=json.load(open('districts-topo.json'));sc,tr=topo['transform']['scale'],topo['transform']['translate']
+name2=dict((s['name'],s['code']) for s in S);dist={};arcs=[]
+for a in topo['arcs']:
+    x=y=0;r=[]
+    for p in a:x+=p[0];y+=p[1];r.append((x*sc[0]+tr[0],y*sc[1]+tr[1]))
+    arcs.append(r)
+def ring(ix):
+    r=[]
+    for i in ix:
+        a=arcs[i] if i>=0 else arcs[~i][::-1]
+        r+=a if not r else a[1:]
+    return r
+for g in topo['objects']['districts']['geometries']:
+    p=g['properties'];c=name2.get(p['st_nm'])
+    if not c or not p['district']:continue
+    polys=[g['arcs']] if g['type']=='Polygon' else g['arcs']
+    dist.setdefault(c,{}).setdefault(p['district'],[]).extend(ring(q[0]) for q in polys)
+import math
+shutil=__import__('shutil');shutil.rmtree(D+'districts',ignore_errors=True);os.makedirs(D+'districts')
+for c,ds in dist.items():
+    pts=[p for rs in ds.values() for r in rs for p in r];x0,x1=min(p[0] for p in pts),max(p[0] for p in pts);y0,y1=min(p[1] for p in pts),max(p[1] for p in pts)
+    k=math.cos(math.radians((y0+y1)/2));f=960/max((x1-x0)*k,y1-y0);ox=(1000-(x1-x0)*k*f)/2;oy=(1000-(y1-y0)*f)/2
+    w(D+f'districts/{c}.json',{d:[[v for p in r for v in (round((p[0]-x0)*k*f+ox),round((y1-p[1])*f+oy))] for r in rs] for d,rs in sorted(ds.items())})
+AL=[l.rstrip('\n').split('|') for l in open('places.txt',encoding='utf8') if l.strip() and l[0]!='#']
+for n,c,d in AL: assert not d or d in dist[c],(n,c,d)
+hit=0;miss=[]
+for e in ev:
+    ds=[]
+    for c in e['states']:
+        if c not in dist:continue
+        f=[d for d in dist[c] if re.search(r'\b'+re.escape(d)+r'\b',e['title']) and not (d in('Thane','Goa') and False)]
+        f+=[d for n,cc,d in AL if cc==c and d and re.search(r'(?<!\w)'+re.escape(n)+r'(?!\w)' if n[-1].isalnum() and n!='GSLV-F1' else re.escape(n),e['title'])]
+        if not f and len(dist[c])==1:f=list(dist[c])
+        ds+=[f'{c}:{d}' for d in dict.fromkeys(f)]
+    if ds:e['districts']=ds;hit+=1
+    elif any(c in dist for c in e['states']):miss.append((e['id'],'/'.join(e['states']),e['title']))
+for m,n in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split(),1): w(D+f'months/{n}.json',[e for e in ev if e['month']==m],1)
+print(hit,'events placed in a district;',len(miss),'state events without one')
+if '--miss' in __import__('sys').argv: print('\n'.join(' | '.join(x) for x in miss))

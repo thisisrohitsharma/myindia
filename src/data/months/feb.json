@@ -29,6 +29,37 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0203-1",
+  "month": 2,
+  "day": 3,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Thoothukudi port and SIPCOT form a company for a shipbuilding cluster on about 2,000 acres",
+  "hi": "तूतीकोरिन बंदरगाह और SIPCOT ने करीब 2,000 एकड़ के जहाज़ निर्माण केंद्र के लिए कंपनी बनाई",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Thoothukkudi"
+  ]
+ },
+ {
+  "id": "0203-2",
+  "month": 2,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "India sets a one-year minimum import price for Penicillin G, 6-APA and amoxicillin",
+  "hi": "पेनिसिलिन G, 6-APA और एमोक्सिसिलिन पर एक साल के लिए न्यूनतम आयात मूल्य तय",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0204-1",
   "month": 2,
   "day": 4,
@@ -54,7 +85,10 @@
   "title": "Blast in an illegal coal mine in East Jaintia Hills kills 18",
   "hi": "पूर्वी जयंतिया हिल्स की अवैध कोयला खदान में धमाका, 18 की मौत",
   "url": "https://www.aljazeera.com/news/2026/2/5/india-coal-mine-blast-leaves-18-dead-others-feared-trapped",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "ML:East Jaintia Hills"
+  ]
  },
  {
   "id": "0205-2",
@@ -68,7 +102,41 @@
   "title": "Royal Challengers Bengaluru beat Delhi Capitals in Vadodara for their second Women's Premier League title",
   "hi": "वडोदरा में दिल्ली कैपिटल्स को हराकर रॉयल चैलेंजर्स बेंगलुरु ने दूसरा महिला प्रीमियर लीग खिताब जीता",
   "url": "https://thecricscope.com/cricket-statistics/wpl-winners-list/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Vadodara"
+  ]
+ },
+ {
+  "id": "0206-1",
+  "month": 2,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "Railways switch on a record 472 km of Kavach 4.0 in one day, taking the total to 1,306 km",
+  "hi": "रेलवे ने एक दिन में रिकॉर्ड 472 किमी कवच 4.0 चालू किया, कुल 1,306 किमी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0206-2",
+  "month": 2,
+  "day": 6,
+  "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Bengaluru scientists build a device that both captures and stores solar energy",
+  "hi": "बेंगलुरु के वैज्ञानिकों ने सौर ऊर्जा पकड़ने और जमा करने वाला एक ही उपकरण बनाया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0207-1",
@@ -99,6 +167,48 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0208-1",
+  "month": 2,
+  "day": 8,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India and Malaysia agree to link digital payments during PM Modi's visit",
+  "hi": "प्रधानमंत्री मोदी के दौरे में भारत और मलेशिया डिजिटल भुगतान जोड़ने पर सहमत",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0209-1",
+  "month": 2,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Health Ministry releases India's first lung cancer treatment guidelines",
+  "hi": "स्वास्थ्य मंत्रालय ने फेफड़ों के कैंसर के इलाज के भारत के पहले दिशानिर्देश जारी किए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0209-2",
+  "month": 2,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court bars stem cell therapy for autism outside approved trials",
+  "hi": "सुप्रीम कोर्ट ने मंज़ूर परीक्षणों के बाहर ऑटिज़्म के लिए स्टेम सेल थेरेपी पर रोक लगाई",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0210-1",
   "month": 2,
   "day": 10,
@@ -110,7 +220,27 @@
   "title": "Car and truck collide in Dausa; six dead",
   "hi": "दौसा में कार और ट्रक की टक्कर, छह की मौत",
   "url": "https://www.thehindu.com/news/national/rajasthan/several-killed-road-crash-in-rajasthan-dausa/article70618381.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Dausa"
+  ]
+ },
+ {
+  "id": "0211-1",
+  "month": 2,
+  "day": 11,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Sarvam AI of Bengaluru releases its Vision and Bulbul V3 models",
+  "hi": "बेंगलुरु की सर्वम AI ने विज़न और बुलबुल V3 मॉडल जारी किए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0212-1",
@@ -124,6 +254,54 @@
   "title": "NewSpace India opens an office at GIFT City to sell launch and satellite services abroad",
   "hi": "न्यूस्पेस इंडिया ने विदेश में प्रक्षेपण और उपग्रह सेवाएं बेचने के लिए GIFT सिटी में दफ्तर खोला",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Gandhinagar"
+  ]
+ },
+ {
+  "id": "0213-1",
+  "month": 2,
+  "day": 13,
+  "states": [
+   "DL"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "PM Modi opens Seva Teerth, the new home of his office, and Kartavya Bhavan",
+  "hi": "प्रधानमंत्री मोदी ने अपने कार्यालय के नए भवन सेवा तीर्थ और कर्तव्य भवन का उद्घाटन किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0213-2",
+  "month": 2,
+  "day": 13,
+  "states": [
+   "IN"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "PM RAHAT is cleared: cashless treatment up to ₹1.5 lakh for road accident victims",
+  "hi": "पीएम राहत मंज़ूर: सड़क हादसे के पीड़ितों को ₹1.5 लाख तक कैशलेस इलाज",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0214-1",
+  "month": 2,
+  "day": 14,
+  "states": [
+   "IN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Twelve states begin mass medicine rounds against filariasis",
+  "hi": "बारह राज्यों में फाइलेरिया के खिलाफ सामूहिक दवा अभियान शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
  },
  {
@@ -139,7 +317,10 @@
   "hi": "भारत मंडपम में 16 से 20 फरवरी तक इंडिया AI इम्पैक्ट समिट",
   "url": "https://www.bbc.com/news/articles/ceqvjgrvpn3o",
   "added": "2026-12-27",
-  "video": "ziwwnV5vd7w"
+  "video": "ziwwnV5vd7w",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0217-1",
@@ -153,7 +334,10 @@
   "title": "Mob kills a woman and her baby in Kudsai over a witchcraft allegation",
   "hi": "कुडसाई में जादू-टोने के आरोप में भीड़ ने एक महिला और उसके बच्चे की हत्या की",
   "url": "https://www.bbc.com/news/articles/c98q93gdy3do",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JH:West Singhbhum"
+  ]
  },
  {
   "id": "0217-2",
@@ -167,7 +351,44 @@
   "title": "Bullock cart races return as the Qila Raipur rural games run from 17 to 19 February",
   "hi": "17 से 19 फरवरी के किला रायपुर ग्रामीण खेलों में बैलगाड़ी दौड़ की वापसी",
   "url": "https://en.wikipedia.org/wiki/Qila_Raipur_Sports_Festival",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "PB:Ludhiana"
+  ]
+ },
+ {
+  "id": "0218-1",
+  "month": 2,
+  "day": 18,
+  "states": [
+   "AP"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Visakhapatnam hosts the International Fleet Review and Exercise MILAN",
+  "hi": "विशाखापत्तनम में अंतरराष्ट्रीय बेड़ा समीक्षा और मिलन अभ्यास",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Visakhapatnam"
+  ]
+ },
+ {
+  "id": "0218-2",
+  "month": 2,
+  "day": 18,
+  "states": [
+   "TN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "IIT Madras launches Bodhan AI, a not-for-profit for AI in education, in Chennai",
+  "hi": "IIT मद्रास ने चेन्नई में शिक्षा के लिए गैर-लाभकारी बोधन AI शुरू किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Chennai"
+  ]
  },
  {
   "id": "0219-1",
@@ -181,6 +402,54 @@
   "title": "Supreme Court orders an inquiry after an order goes missing from the Goa tiger reserve file",
   "hi": "गोवा टाइगर रिज़र्व की फाइल से आदेश गायब मिलने पर सुप्रीम कोर्ट ने जांच के आदेश दिए",
   "url": "https://www.heraldgoa.in/goa/goa-tiger-reserve-case-sc-flags-deliberate-lapse-orders-inquiry/465069/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0220-1",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "AS"
+  ],
+  "sector": "D",
+  "major": true,
+  "title": "Amit Shah launches the second Vibrant Villages Programme in Cachar, for 1,954 border villages",
+  "hi": "अमित शाह ने कछार में 1,954 सीमावर्ती गांवों के लिए वाइब्रेंट विलेज कार्यक्रम-2 शुरू किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Cachar"
+  ]
+ },
+ {
+  "id": "0220-2",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "CH"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "DRDO tests the Gaganyaan drogue parachute on a rocket sled in Chandigarh",
+  "hi": "DRDO ने चंडीगढ़ में रॉकेट स्लेड पर गगनयान के ड्रोग पैराशूट का परीक्षण किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "0220-3",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "New IT rules on synthetic content take effect, with takedown times as short as two hours",
+  "hi": "कृत्रिम सामग्री पर नए IT नियम लागू; कुछ सामग्री दो घंटे में हटानी होगी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
  },
  {
@@ -198,6 +467,39 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0222-1",
+  "month": 2,
+  "day": 22,
+  "states": [
+   "DL",
+   "UP"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens the last Namo Bharat stretches in Delhi and Meerut",
+  "hi": "प्रधानमंत्री मोदी ने दिल्ली और मेरठ में नमो भारत के नए हिस्से खोले",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi",
+   "UP:Meerut"
+  ]
+ },
+ {
+  "id": "0222-2",
+  "month": 2,
+  "day": 22,
+  "states": [
+   "MN"
+  ],
+  "sector": "K",
+  "major": true,
+  "title": "Manipuri film Boong wins the BAFTA for best children's and family film",
+  "hi": "मणिपुरी फिल्म बूंग को सर्वश्रेष्ठ बाल और पारिवारिक फिल्म का बाफ्टा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0223-1",
   "month": 2,
   "day": 23,
@@ -209,6 +511,37 @@
   "title": "Air ambulance crashes in forest after leaving Ranchi; all seven on board die",
   "hi": "रांची से उड़ी एयर एंबुलेंस जंगल में गिरी; सवार सभी सात की मौत",
   "url": "https://apnews.com/article/air-ambulance-crash-india-8150d7a9539795a00878aa28867ef031",
+  "added": "2026-12-27",
+  "districts": [
+   "JH:Ranchi"
+  ]
+ },
+ {
+  "id": "0224-1",
+  "month": 2,
+  "day": 24,
+  "states": [
+   "CG"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Chhattisgarh presents a ₹1.72 lakh crore budget for 2026-27",
+  "hi": "छत्तीसगढ़ का 2026-27 का ₹1.72 लाख करोड़ का बजट पेश",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0224-2",
+  "month": 2,
+  "day": 24,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Adani Defence and Embraer agree to set up an E175 jet assembly line in India",
+  "hi": "अदाणी डिफेंस और एम्ब्रेयर भारत में E175 विमान की असेंबली लाइन लगाने पर सहमत",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
  },
  {
@@ -251,7 +584,10 @@
   "title": "Mizoram passes a bill that seats its state university at Lunglei",
   "hi": "मिज़ोरम में राज्य विश्वविद्यालय का मुख्यालय लुंगलेई करने वाला विधेयक पारित",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MZ:Lunglei"
+  ]
  },
  {
   "id": "0226-3",
@@ -265,7 +601,10 @@
   "title": "Shillong hosts the sixth India-Japan Intellectual Conclave",
   "hi": "शिलांग में छठा भारत-जापान बौद्धिक सम्मेलन",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "ML:East Khasi Hills"
+  ]
  },
  {
   "id": "0226-4",
@@ -279,7 +618,10 @@
   "title": "Tripura opens the T-Nest startup incubation hub at Hapania, Agartala",
   "hi": "त्रिपुरा ने अगरतला के हापानिया में टी-नेस्ट स्टार्टअप केंद्र खोला",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TR:West Tripura"
+  ]
  },
  {
   "id": "0226-5",
@@ -293,7 +635,10 @@
   "title": "The first North East Festival of Rice begins in Dimapur",
   "hi": "दीमापुर में पहला नॉर्थ ईस्ट चावल महोत्सव शुरू",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "NL:Dimapur"
+  ]
  },
  {
   "id": "0226-6",
@@ -307,7 +652,10 @@
   "title": "Arunachal opens a literacy and numeracy centre at Doimukh",
   "hi": "अरुणाचल ने दोईमुख में साक्षरता और गणना केंद्र खोला",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/shillong-10.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AR:Papum Pare"
+  ]
  },
  {
   "id": "0226-7",
@@ -335,7 +683,10 @@
   "title": "Court discharges Arvind Kejriwal, Manish Sisodia and others in the liquor policy case",
   "hi": "शराब नीति मामले में अदालत ने अरविंद केजरीवाल, मनीष सिसोदिया और अन्य को आरोपमुक्त किया",
   "url": "https://www.deccanherald.com/india/delhi-liquor-policy-case-all-accused-including-arvind-kejriwal-and-manish-sisodia-discharged-as-court-rejects-cbi-chargesheet-3913721",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0228-1",
@@ -349,7 +700,10 @@
   "title": "Fireworks unit explodes in Vetlapalem, Kakinada district; 21 dead",
   "hi": "काकीनाडा ज़िले के वेटलापालेम में पटाखा यूनिट में धमाका; 21 की मौत",
   "url": "https://www.deccanherald.com/india/andhra-pradesh/at-least-21-people-dead-in-andhra-pradeshs-kakinada-fireworks-factory-blast-3915302",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:East Godavari"
+  ]
  },
  {
   "id": "0228-2",
@@ -363,7 +717,10 @@
   "title": "Jammu and Kashmir win the Ranji Trophy for the first time",
   "hi": "जम्मू-कश्मीर ने पहली बार रणजी ट्रॉफी जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Ranji_Trophy",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Jammu"
+  ]
  },
  {
   "id": "0228-4",
@@ -377,7 +734,10 @@
   "title": "Micron's chip assembly and test plant in Sanand is due to be opened by the PM",
   "hi": "साणंद में माइक्रोन के चिप असेंबली और टेस्ट प्लांट का प्रधानमंत्री के हाथों उद्घाटन तय",
   "url": "https://www.newsonair.gov.in/page/274/?cat=state",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
  },
  {
   "id": "0228-3",
@@ -391,7 +751,10 @@
   "title": "Ajmer is on the PM's schedule for projects worth over ₹16,680 crore",
   "hi": "प्रधानमंत्री के कार्यक्रम में अजमेर की ₹16,680 करोड़ से ज़्यादा की परियोजनाएं",
   "url": "https://www.newsonair.gov.in/page/274/?cat=state",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Ajmer"
+  ]
  },
  {
   "id": "0200-1",

@@ -1,5 +1,19 @@
 [
  {
+  "id": "0502-1",
+  "month": 5,
+  "day": 2,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "S. Jaishankar begins a nine-day Caribbean tour",
+  "hi": "एस. जयशंकर का नौ दिन का कैरेबियाई दौरा शुरू",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0504-1",
   "month": 5,
   "day": 4,
@@ -16,6 +30,110 @@
   "hi": "मतगणना: अप्रैल के विधानसभा चुनावों के नतीजे घोषित",
   "url": "https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0505-1",
+  "month": 5,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Cabinet clears raising the Supreme Court from 33 to 37 judges, besides the Chief Justice",
+  "hi": "कैबिनेट ने मुख्य न्यायाधीश के अलावा सुप्रीम कोर्ट के जज 33 से 37 करने को मंज़ूरी दी",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0505-2",
+  "month": 5,
+  "day": 5,
+  "states": [
+   "BR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Bihar decides to merge its separate vigilance cadre into the regular police",
+  "hi": "बिहार ने अलग निगरानी कैडर को नियमित पुलिस में मिलाने का फैसला किया",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0506-1",
+  "month": 5,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "India and Japan sign agreements on quantum science and medical devices",
+  "hi": "भारत और जापान ने क्वांटम विज्ञान और चिकित्सा उपकरणों पर समझौते किए",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0507-1",
+  "month": 5,
+  "day": 7,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "DRDO flies TARA, India's first home-built glide weapon, off the Odisha coast",
+  "hi": "DRDO ने ओडिशा तट पर भारत के पहले स्वदेशी ग्लाइड हथियार तारा का परीक्षण किया",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0507-2",
+  "month": 5,
+  "day": 7,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tarapur nuclear unit 2 is cleared to run for ten more years",
+  "hi": "तारापुर परमाणु बिजलीघर की यूनिट 2 को दस साल और चलाने की मंज़ूरी",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Palghar"
+  ]
+ },
+ {
+  "id": "0508-1",
+  "month": 5,
+  "day": 8,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Petroleum Ministry revises royalty rates on crude oil and natural gas",
+  "hi": "पेट्रोलियम मंत्रालय ने कच्चे तेल और प्राकृतिक गैस की रॉयल्टी दरें बदलीं",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0508-2",
+  "month": 5,
+  "day": 8,
+  "states": [
+   "KA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "A national federation of churches is launched in Bengaluru",
+  "hi": "बेंगलुरु में चर्चों का राष्ट्रीय महासंघ शुरू",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0509-1",
@@ -57,7 +175,10 @@
   "title": "Two Botswana cheetahs are freed in Kuno as the national count reaches 57",
   "hi": "कूनो में बोत्सवाना के दो चीते छोड़े गए; देश में कुल 57",
   "url": "https://anantamias.com/current-affairs/kuno-national-park-cheetah-update-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Sheopur"
+  ]
  },
  {
   "id": "0511-1",
@@ -144,6 +265,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0513-4",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "PY"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "N. Rangaswamy is sworn in as Puducherry chief minister for the fifth time",
+  "hi": "एन. रंगास्वामी पांचवीं बार पुडुचेरी के मुख्यमंत्री बने",
+  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "added": "2026-12-27",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
   "id": "0514-1",
   "month": 5,
   "day": 14,
@@ -225,7 +363,10 @@
   "title": "Truck and passenger van collide in Lakhimpur Kheri; 10 killed",
   "hi": "लखीमपुर खीरी में ट्रक और यात्री वैन की टक्कर; 10 की मौत",
   "url": "https://english.news.cn/20260518/f80bfd4b08714559b0d74acff23379e2/c.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Lakhimpur Kheri"
+  ]
  },
  {
   "id": "0518-2",
@@ -253,7 +394,10 @@
   "title": "Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt",
   "hi": "पालघर में ट्रेलर ने बारातियों के मिनी ट्रक को टक्कर मारी; 13 की मौत, 25 घायल",
   "url": "https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Palghar"
+  ]
  },
  {
   "id": "0519-2",
@@ -284,6 +428,143 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0521-1",
+  "month": 5,
+  "day": 21,
+  "states": [
+   "KA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "A 12th-century Hoysala hero stone turns up in a Mandya village",
+  "hi": "मांड्या के गांव में 12वीं सदी का होयसल वीरगल मिला",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Mandya"
+  ]
+ },
+ {
+  "id": "0522-1",
+  "month": 5,
+  "day": 22,
+  "states": [
+   "OD",
+   "BR",
+   "UP"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "Balangir and Sasaram touch 48°C and Varanasi 47°C as India has 97 of the world's 100 hottest cities",
+  "hi": "बलांगीर और सासाराम 48 डिग्री, वाराणसी 47 डिग्री; दुनिया के 100 सबसे गर्म शहरों में 97 भारत के",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Balangir",
+   "BR:Rohtas",
+   "UP:Varanasi"
+  ]
+ },
+ {
+  "id": "0522-2",
+  "month": 5,
+  "day": 22,
+  "states": [
+   "RJ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Oil India reports a new natural gas find in Jaisalmer",
+  "hi": "ऑयल इंडिया को जैसलमेर में प्राकृतिक गैस का नया भंडार मिला",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jaisalmer"
+  ]
+ },
+ {
+  "id": "0523-1",
+  "month": 5,
+  "day": 23,
+  "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "Quad foreign ministers' meeting brings US Secretary of State Marco Rubio to New Delhi",
+  "hi": "क्वाड विदेश मंत्रियों की बैठक के लिए अमेरिकी विदेश मंत्री मार्को रूबियो नई दिल्ली में",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0524-1",
+  "month": 5,
+  "day": 24,
+  "states": [
+   "DL"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "India and Russia hold talks on land forces cooperation in New Delhi",
+  "hi": "नई दिल्ली में थल सेना सहयोग पर भारत-रूस वार्ता",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0525-1",
+  "month": 5,
+  "day": 25,
+  "states": [
+   "KL"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "India's first private medical museum opens in Thiruvananthapuram",
+  "hi": "तिरुवनंतपुरम में भारत का पहला निजी चिकित्सा संग्रहालय खुला",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
+ },
+ {
+  "id": "0525-2",
+  "month": 5,
+  "day": 25,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Railways open a centre for staff data analysis in Hyderabad",
+  "hi": "रेलवे ने हैदराबाद में कर्मचारी डेटा विश्लेषण केंद्र खोला",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "0526-1",
+  "month": 5,
+  "day": 26,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court rules that trauma care is part of the right to life",
+  "hi": "सुप्रीम कोर्ट: आपात चिकित्सा जीवन के अधिकार का हिस्सा",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0527-1",
   "month": 5,
   "day": 27,
@@ -296,6 +577,51 @@
   "hi": "सुप्रीम कोर्ट ने मतदाता सूची के विशेष पुनरीक्षण को सही ठहराया",
   "url": "https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0527-2",
+  "month": 5,
+  "day": 27,
+  "states": [
+   "SK"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Sikkim is declared fully literate, at 99.82%",
+  "hi": "सिक्किम 99.82% के साथ पूर्ण साक्षर घोषित",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0527-3",
+  "month": 5,
+  "day": 27,
+  "states": [
+   "AS"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Assam assembly passes a Uniform Civil Code bill",
+  "hi": "असम विधानसभा से समान नागरिक संहिता विधेयक पारित",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0527-4",
+  "month": 5,
+  "day": 27,
+  "states": [
+   "TS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Khammam opens a 1 MW solar plant run by a women's self-help group",
+  "hi": "खम्मम में महिला स्वयं सहायता समूह का 1 मेगावाट सौर संयंत्र शुरू",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Khammam"
+  ]
  },
  {
   "id": "0528-1",
@@ -312,6 +638,65 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0529-1",
+  "month": 5,
+  "day": 29,
+  "states": [
+   "KL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Kerala proposes three days of menstrual leave a month for schoolgirls",
+  "hi": "केरल का छात्राओं के लिए महीने में तीन दिन मासिक धर्म अवकाश का प्रस्ताव",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0529-2",
+  "month": 5,
+  "day": 29,
+  "states": [
+   "HR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Haryana starts a Tele-ECG service at 600 government health centres",
+  "hi": "हरियाणा के 600 सरकारी स्वास्थ्य केंद्रों में टेली-ईसीजी सेवा शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0529-3",
+  "month": 5,
+  "day": 29,
+  "states": [
+   "PY"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Two special economic zones are notified in Puducherry",
+  "hi": "पुडुचेरी में दो विशेष आर्थिक क्षेत्र अधिसूचित",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
+  "added": "2026-12-27",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
+  "id": "0530-1",
+  "month": 5,
+  "day": 30,
+  "states": [
+   "OD"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Odisha begins a month-long revision of its voter rolls",
+  "hi": "ओडिशा में मतदाता सूची का महीने भर का पुनरीक्षण शुरू",
+  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0531-1",
   "month": 5,
   "day": 31,
@@ -324,7 +709,10 @@
   "title": "Royal Challengers Bengaluru beat Gujarat Titans by five wickets for a second IPL title in a row",
   "hi": "रॉयल चैलेंजर्स बेंगलुरु ने गुजरात टाइटंस को पांच विकेट से हराकर लगातार दूसरा IPL खिताब जीता",
   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0531-2",
@@ -352,7 +740,10 @@
   "title": "Skyroot Aerospace becomes India's first spacetech unicorn",
   "hi": "स्काईरूट एयरोस्पेस भारत की पहली स्पेसटेक यूनिकॉर्न बनी",
   "url": "https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
  },
  {
   "id": "0500-3",

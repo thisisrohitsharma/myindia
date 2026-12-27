@@ -14,6 +14,48 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0601-2",
+  "month": 6,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India's trade agreement with Oman takes effect",
+  "hi": "ओमान के साथ भारत का व्यापार समझौता लागू",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0602-1",
+  "month": 6,
+  "day": 2,
+  "states": [
+   "LA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Ladakh opens 15 common facility centres",
+  "hi": "लद्दाख में 15 साझा सुविधा केंद्र खुले",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0602-2",
+  "month": 6,
+  "day": 2,
+  "states": [
+   "IN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "DRDO and the Air Force test the RudraM-II missile from a Su-30MKI",
+  "hi": "DRDO और वायुसेना ने Su-30MKI से रुद्रम-2 मिसाइल का परीक्षण किया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0603-1",
   "month": 6,
   "day": 3,
@@ -25,7 +67,10 @@
   "title": "Hotel fire in New Delhi kills at least 21",
   "hi": "नई दिल्ली के होटल में आग, कम से कम 21 की मौत",
   "url": "https://www.reuters.com/world/india/fire-delhi-restaurant-kills-least-20-2026-06-03/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0604-1",
@@ -39,7 +84,10 @@
   "title": "Ahmedabad hosts the first World Yogasana Championship, 4 to 8 June",
   "hi": "अहमदाबाद में 4 से 8 जून तक पहली विश्व योगासन चैंपियनशिप",
   "url": "https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
  },
  {
   "id": "0605-1",
@@ -53,7 +101,10 @@
   "title": "PM Modi opens a new airport terminal and the NAMO Hospital in Daman",
   "hi": "प्रधानमंत्री मोदी ने दमन में नया हवाई टर्मिनल और नमो अस्पताल शुरू किया",
   "url": "https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DN:Daman"
+  ]
  },
  {
   "id": "0605-2",
@@ -67,7 +118,10 @@
   "title": "Projects worth about ₹885 crore for Lakshadweep are on the PM's Daman programme for foundation stones",
   "hi": "प्रधानमंत्री के दमन कार्यक्रम में लक्षद्वीप की करीब ₹885 करोड़ की परियोजनाओं का शिलान्यास भी शामिल",
   "url": "https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
  },
  {
   "id": "0605-3",
@@ -81,7 +135,11 @@
   "title": "Surat is on the PM's schedule for projects worth about ₹18,800 crore, including Vadodara-Mumbai Expressway sections",
   "hi": "प्रधानमंत्री के कार्यक्रम में सूरत की करीब ₹18,800 करोड़ की परियोजनाएं, वडोदरा-मुंबई एक्सप्रेसवे के हिस्से भी",
   "url": "https://www.pmindia.gov.in/en/news_updates/pm-to-visit-surat-and-daman-on-5th-june/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Vadodara",
+   "GJ:Surat"
+  ]
  },
  {
   "id": "0605-4",
@@ -109,7 +167,10 @@
   "title": "Youth protest begins at Jantar Mantar seeking the education minister's resignation over NEET",
   "hi": "NEET पर शिक्षा मंत्री के इस्तीफे की मांग को लेकर जंतर-मंतर पर युवाओं का प्रदर्शन शुरू",
   "url": "https://www.reuters.com/world/india/indias-cockroach-youth-movement-founder-arrives-new-delhi-protest-modi-2026-06-06/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0606-2",
@@ -168,6 +229,120 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0610-1",
+  "month": 6,
+  "day": 10,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Ahmedabad Metro phase 2A is approved: 6 km for ₹2,169 crore",
+  "hi": "अहमदाबाद मेट्रो फेज़ 2A मंज़ूर: ₹2,169 करोड़ में 6 किमी",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
+ },
+ {
+  "id": "0610-2",
+  "month": 6,
+  "day": 10,
+  "states": [
+   "KL"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "A man in Kozhikode tests positive for Nipah in a first check",
+  "hi": "कोझिकोड में एक व्यक्ति शुरुआती जांच में निपाह संक्रमित",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Kozhikode"
+  ]
+ },
+ {
+  "id": "0610-3",
+  "month": 6,
+  "day": 10,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "NLC India in Neyveli signs a research pact on critical minerals",
+  "hi": "नेवेली की NLC इंडिया ने अहम खनिजों पर शोध समझौता किया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Cuddalore"
+  ]
+ },
+ {
+  "id": "0611-1",
+  "month": 6,
+  "day": 11,
+  "states": [
+   "AS",
+   "NL"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Assam and Nagaland agree to explore oil and gas in their disputed border belt",
+  "hi": "असम और नागालैंड विवादित सीमा पट्टी में तेल-गैस खोज पर सहमत",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0611-2",
+  "month": 6,
+  "day": 11,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court values a homemaker's work at no less than ₹30,000 a month in accident claims",
+  "hi": "सुप्रीम कोर्ट: हादसे के दावों में गृहिणी के काम की कीमत कम से कम ₹30,000 महीना",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0611-3",
+  "month": 6,
+  "day": 11,
+  "states": [
+   "RJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Mand singer Gavri Devi dies in Pali at 98",
+  "hi": "मांड गायिका गवरी देवी का पाली में 98 साल की उम्र में निधन",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Pali"
+  ]
+ },
+ {
+  "id": "0612-1",
+  "month": 6,
+  "day": 12,
+  "states": [
+   "TS"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Rajnath Singh opens an advanced weapons complex at DRDL, Hyderabad",
+  "hi": "राजनाथ सिंह ने हैदराबाद के DRDL में उन्नत हथियार परिसर का उद्घाटन किया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TS:Hyderabad"
+  ]
+ },
+ {
   "id": "0613-1",
   "month": 6,
   "day": 13,
@@ -179,7 +354,10 @@
   "title": "Air Force An-32 crashes while landing at Jorhat; five of six on board die",
   "hi": "जोरहाट में उतरते समय वायुसेना का An-32 गिरा; सवार छह में से पांच की मौत",
   "url": "https://indianexpress.com/article/india/indian-air-force-plane-crash-in-assam-jorhat-10737534/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Jorhat"
+  ]
  },
  {
   "id": "0613-2",
@@ -194,6 +372,23 @@
   "hi": "प्रधानमंत्री मोदी फ्रांस और स्लोवाकिया रवाना, G7 सम्मेलन भी कार्यक्रम में",
   "url": "https://www.mea.gov.in/prime-minister-visits",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0614-1",
+  "month": 6,
+  "day": 14,
+  "states": [
+   "KL"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Navy re-forms helicopter squadron The Harpoons at INS Garuda, Kochi",
+  "hi": "नौसेना ने कोच्चि के INS गरुड़ में \"द हार्पून्स\" स्क्वाड्रन को नया रूप दिया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Ernakulam"
+  ]
  },
  {
   "id": "0615-1",
@@ -249,7 +444,75 @@
   "title": "Delhi Police arrest seven in an arms and drugs case they link to Pakistan",
   "hi": "दिल्ली पुलिस ने पाकिस्तान से जुड़े बताए गए हथियार और ड्रग्स मामले में सात को पकड़ा",
   "url": "https://www.thehindu.com/news/national/delhi-police-arrest-seven-bust-pakistan-backed-terror-syndicate/article71110399.ece",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0617-1",
+  "month": 6,
+  "day": 17,
+  "states": [
+   "SK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Eight Mishmi takins are filmed in North Sikkim, the first video there in nearly 30 years",
+  "hi": "उत्तर सिक्किम में आठ मिशमी टाकिन कैमरे में; करीब 30 साल में पहला वीडियो",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "SK:North Sikkim"
+  ]
+ },
+ {
+  "id": "0618-1",
+  "month": 6,
+  "day": 18,
+  "states": [
+   "GA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Coast Guard takes its first Indian-built hovercraft, made in Goa",
+  "hi": "तटरक्षक बल को गोवा में बना पहला स्वदेशी होवरक्राफ्ट मिला",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0618-2",
+  "month": 6,
+  "day": 18,
+  "states": [
+   "DL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "An AI-run warehouse system for food grain is launched in New Delhi",
+  "hi": "नई दिल्ली में अनाज के लिए AI आधारित गोदाम प्रणाली शुरू",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0619-1",
+  "month": 6,
+  "day": 19,
+  "states": [
+   "ML"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A large organic spice plant opens at Bhoirymbong in Ri Bhoi",
+  "hi": "री-भोई के भोइरिम्बोंग में बड़ा जैविक मसाला संयंत्र शुरू",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "ML:Ribhoi"
+  ]
  },
  {
   "id": "0621-1",
@@ -263,7 +526,10 @@
   "title": "Ammonia leak in Tiruvallur district; the toll later rises to 18",
   "hi": "तिरुवल्लूर ज़िले में अमोनिया रिसाव; मृतकों की संख्या बाद में 18 हुई",
   "url": "https://www.thehindu.com/news/cities/chennai/ammonia-gas-leak-death-toll-rises-to-18/article71177445.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Thiruvallur"
+  ]
  },
  {
   "id": "0621-2",
@@ -277,7 +543,10 @@
   "title": "GodLike Esports win the BGMI Pro Series final in Jaipur",
   "hi": "जयपुर में गॉडलाइक ईस्पोर्ट्स ने BGMI प्रो सीरीज़ का फाइनल जीता",
   "url": "https://www.sportskeeda.com/bgmi/news-battlegrounds-mobile-india-pro-series-bmps-2026-winner-pmwc-teams-prize-pool-distribution-mvp-highlights",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Jaipur"
+  ]
  },
  {
   "id": "0622-1",
@@ -291,7 +560,10 @@
   "title": "Fire in a Lucknow building with a coaching centre kills 15",
   "hi": "लखनऊ में कोचिंग सेंटर वाली इमारत में आग, 15 की मौत",
   "url": "https://www.ndtv.com/india-news/massive-fire-at-coaching-centre-in-lucknow-students-jump-from-1st-floor-11670747",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Lucknow"
+  ]
  },
  {
   "id": "0623-1",
@@ -305,7 +577,10 @@
   "title": "Bengaluru hosts the heads of BRICS space agencies",
   "hi": "बेंगलुरु में ब्रिक्स अंतरिक्ष एजेंसियों के प्रमुखों की बैठक",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0623-2",
@@ -319,6 +594,88 @@
   "title": "CUET-UG results are declared",
   "hi": "CUET-UG के नतीजे घोषित",
   "url": "https://blog.indiaresults.com/news/upcoming-results/",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0624-1",
+  "month": 6,
+  "day": 24,
+  "states": [
+   "AP"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Jonnagiri gold mine in Kurnool starts commercial production",
+  "hi": "कुरनूल की जोन्नागिरि सोने की खदान में व्यावसायिक उत्पादन शुरू",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Kurnool"
+  ]
+ },
+ {
+  "id": "0625-1",
+  "month": 6,
+  "day": 25,
+  "states": [
+   "HR"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "BRICS energy ministers meet in Gurugram",
+  "hi": "गुरुग्राम में ब्रिक्स ऊर्जा मंत्रियों की बैठक",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "HR:Gurugram"
+  ]
+ },
+ {
+  "id": "0625-2",
+  "month": 6,
+  "day": 25,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Centre clears over ₹500 crore for Chennai's smart traffic system",
+  "hi": "चेन्नई की स्मार्ट यातायात प्रणाली के लिए ₹500 करोड़ से ज़्यादा मंज़ूर",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Chennai"
+  ]
+ },
+ {
+  "id": "0625-3",
+  "month": 6,
+  "day": 25,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Varanasi gets one-stop international connections through Delhi",
+  "hi": "वाराणसी से दिल्ली होकर अंतरराष्ट्रीय उड़ानों की नई सेवा",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Varanasi"
+  ]
+ },
+ {
+  "id": "0626-1",
+  "month": 6,
+  "day": 26,
+  "states": [
+   "AS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Assam lets small tea growers register for a farmer ID",
+  "hi": "असम में छोटे चाय उत्पादक अब किसान आईडी के लिए पंजीकरण कर सकेंगे",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27"
  },
  {
@@ -348,7 +705,10 @@
   "title": "NIA charges three more people in the 2025 Red Fort area blast",
   "hi": "2025 के लाल किला धमाके में NIA ने तीन और लोगों पर आरोप लगाए",
   "url": "https://www.thehindu.com/news/cities/Delhi/nia-charge-sheets-three-more-accused-in-red-fort-area-blast-case/article71154005.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0627-3",
@@ -376,6 +736,40 @@
   "title": "Sonam Wangchuk joins the Jantar Mantar protest with a hunger strike",
   "hi": "सोनम वांगचुक भूख हड़ताल के साथ जंतर-मंतर प्रदर्शन में शामिल हुए",
   "url": "https://www.thehindu.com/news/national/sonam-wangchuk-joins-cjp-protest-begins-hunger-strike-at-jantar-mantar/article71157421.ece",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0629-1",
+  "month": 6,
+  "day": 29,
+  "states": [
+   "DL"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Delhi approves an electric vehicle policy to 2030",
+  "hi": "दिल्ली ने 2030 तक की इलेक्ट्रिक वाहन नीति मंज़ूर की",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0629-2",
+  "month": 6,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet adds ₹30,000 crore to the national infrastructure fund",
+  "hi": "कैबिनेट ने राष्ट्रीय अवसंरचना कोष में ₹30,000 करोड़ और जोड़े",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27"
  },
  {
@@ -446,7 +840,10 @@
   "title": "Petrochemical plant fire in Purba Medinipur injures at least 20",
   "hi": "पूर्व मेदिनीपुर के पेट्रोकेमिकल प्लांट में आग, कम से कम 20 घायल",
   "url": "https://apnews.com/article/india-fire-naphtha-pipeline-8afe62030efd95f585c0e8e0d27a22d1",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Purba Medinipur"
+  ]
  },
  {
   "id": "0600-1",

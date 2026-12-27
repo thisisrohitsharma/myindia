@@ -1,14 +1,14 @@
 # Work sheet
 
-403 events on 224 days, as of 27 December 2026. 18 of 35 steps are done.
+635 events on 347 days, as of 27 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 403 of 403 |
+| 1 | Event text in Hindi for every entry | Done | 635 of 635 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
-| 4 | Opening screen: 3D ring, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
-| 5 | Footer: large जय हिन्द with a turning chakra | Done |  |
+| 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
+| 5 | Footer: black जय हिन्द in the background with a turning chakra | Done |  |
 | 6 | Prime Minister section on the home page | Done | Photo appears once the file is added, see README |
 | 7 | Prime Minister's photo | Needs Rohit | Save an official photo as public/img/pm.jpg and its credit in public/img/pm-credit.txt |
 | 8 | PM's visits abroad | Done | 21 stops, 20 countries |
@@ -34,7 +34,7 @@
 | 28 | Cheetahs | Done | Tiger census not found |
 | 29 | Phones, 5G and 6G, CERT-In | To do |  |
 | 30 | Festivals and public holidays | Done | 86 entries |
-| 31 | District news | To do | 36 states and territories, so this needs its own round |
+| 31 | District maps and district news | Partly | Every state has a district map. 164 of 724 districts have an entry |
 | 32 | Two-line summaries for each event | To do | Every source has to be opened and read |
 | 33 | Videos | Partly | 9 of a target of 24. Playback not tested from the build machine |
 | 34 | Share image, sitemap, install and offline use | Done |  |
@@ -42,43 +42,43 @@
 
 ## State by state
 
-"Months empty" counts January to December without an event tied to that state. States are listed with the thinnest first.
+Thinnest first. "Districts with entries" counts districts named by at least one event.
 
-| State or territory | Events | Months empty | Own festivals or days |
-|---|---|---|---|
-| Lakshadweep | 1 | 11 | 1 |
-| Chandigarh | 2 | 10 | 5 |
-| Dadra and Nagar Haveli and Daman and Diu | 2 | 10 | 0 |
-| Puducherry | 2 | 10 | 1 |
-| Andaman and Nicobar Islands | 3 | 9 | 0 |
-| Chhattisgarh | 4 | 8 | 0 |
-| Goa | 4 | 8 | 6 |
-| Haryana | 4 | 9 | 0 |
-| Nagaland | 4 | 8 | 4 |
-| Sikkim | 4 | 8 | 4 |
-| Telangana | 4 | 8 | 1 |
-| Tripura | 4 | 8 | 4 |
-| Arunachal Pradesh | 5 | 7 | 13 |
-| Ladakh | 5 | 8 | 2 |
-| Meghalaya | 5 | 8 | 4 |
-| Mizoram | 5 | 8 | 2 |
-| Punjab | 6 | 9 | 3 |
-| Manipur | 7 | 8 | 3 |
-| Rajasthan | 7 | 7 | 0 |
-| Uttarakhand | 7 | 7 | 2 |
-| Odisha | 8 | 5 | 1 |
-| Jharkhand | 9 | 7 | 2 |
-| Karnataka | 9 | 5 | 2 |
-| Bihar | 10 | 6 | 2 |
-| Kerala | 10 | 6 | 1 |
-| Andhra Pradesh | 12 | 4 | 2 |
-| West Bengal | 12 | 5 | 3 |
-| Assam | 13 | 3 | 6 |
-| Himachal Pradesh | 13 | 6 | 1 |
-| Jammu and Kashmir | 13 | 2 | 0 |
-| Maharashtra | 13 | 3 | 3 |
-| Madhya Pradesh | 14 | 3 | 0 |
-| Tamil Nadu | 14 | 6 | 1 |
-| Gujarat | 15 | 2 | 0 |
-| Uttar Pradesh | 17 | 2 | 0 |
-| Delhi | 27 | 2 | 0 |
+| State or territory | Events | Districts with entries |
+|---|---|---|
+| Dadra and Nagar Haveli and Daman and Diu | 2 | 1 of 3 |
+| Lakshadweep | 4 | 1 of 1 |
+| Andaman and Nicobar Islands | 5 | 1 of 3 |
+| Arunachal Pradesh | 5 | 1 of 25 |
+| Mizoram | 5 | 2 of 10 |
+| Nagaland | 5 | 2 of 11 |
+| Tripura | 5 | 2 of 8 |
+| Chandigarh | 6 | 1 of 1 |
+| Chhattisgarh | 6 | 3 of 27 |
+| Punjab | 6 | 3 of 22 |
+| Sikkim | 6 | 2 of 4 |
+| Meghalaya | 7 | 4 of 11 |
+| Puducherry | 7 | 1 of 4 |
+| Manipur | 9 | 2 of 16 |
+| Jharkhand | 10 | 7 of 24 |
+| Goa | 11 | 2 of 2 |
+| Uttarakhand | 11 | 5 of 13 |
+| Bihar | 12 | 7 of 38 |
+| Haryana | 12 | 4 of 22 |
+| Ladakh | 12 | 2 of 2 |
+| Himachal Pradesh | 14 | 3 of 12 |
+| Telangana | 14 | 2 of 33 |
+| Jammu and Kashmir | 15 | 6 of 22 |
+| West Bengal | 15 | 5 of 23 |
+| Karnataka | 17 | 6 of 30 |
+| Madhya Pradesh | 17 | 10 of 52 |
+| Odisha | 18 | 9 of 30 |
+| Rajasthan | 18 | 10 of 33 |
+| Kerala | 20 | 6 of 14 |
+| Andhra Pradesh | 21 | 8 of 13 |
+| Assam | 24 | 8 of 33 |
+| Uttar Pradesh | 24 | 11 of 75 |
+| Gujarat | 25 | 9 of 34 |
+| Maharashtra | 26 | 8 of 35 |
+| Tamil Nadu | 27 | 9 of 37 |
+| Delhi | 44 | 1 of 1 |

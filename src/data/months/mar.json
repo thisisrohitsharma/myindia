@@ -11,7 +11,10 @@
   "title": "Explosives factory blast at Katol near Nagpur: at least 15 killed, 18 critically hurt",
   "hi": "नागपुर के पास काटोल में विस्फोटक फैक्ट्री में धमाका: कम से कम 15 की मौत, 18 गंभीर घायल",
   "url": "https://www.dnaindia.com/india/report-maharashtra-massive-explosion-at-explosive-factory-in-nagpur-s-katol-15-killed-18-injured-3201845",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Nagpur"
+  ]
  },
  {
   "id": "0302-1",
@@ -25,6 +28,34 @@
   "title": "India and Canada agree on an economic partnership, easing two years of strain",
   "hi": "भारत और कनाडा आर्थिक साझेदारी पर सहमत, दो साल का तनाव घटा",
   "url": "https://apnews.com/article/india-canada-trade-modi-carney-632cf32892560ab18a72e67f39df6c15",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0303-1",
+  "month": 3,
+  "day": 3,
+  "states": [
+   "MN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Justice Balbir Singh Chauhan is named to lead the inquiry into the 2023 Manipur violence",
+  "hi": "2023 की मणिपुर हिंसा की जांच की अगुवाई न्यायमूर्ति बलबीर सिंह चौहान को",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "0303-2",
+  "month": 3,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Ravi Shankar Prasad is named chair of the Lok Sabha privileges committee",
+  "hi": "रविशंकर प्रसाद लोकसभा की विशेषाधिकार समिति के अध्यक्ष बने",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
   "added": "2026-12-27"
  },
  {
@@ -67,7 +98,10 @@
   "title": "Su-30MKI goes down in Karbi Anglong during training; both pilots die",
   "hi": "कार्बी आंगलोंग में प्रशिक्षण के दौरान Su-30MKI गिरा; दोनों पायलटों की मौत",
   "url": "https://apnews.com/article/india-fighter-jet-sukhoi-crash-063aae0943b9201ddd5dffd7219d8334",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Karbi Anglong"
+  ]
  },
  {
   "id": "0306-1",
@@ -109,7 +143,10 @@
   "title": "Iranian naval ship IRIS Lavan is allowed to dock at Kochi on humanitarian grounds",
   "hi": "ईरानी नौसैनिक जहाज़ IRIS लावन को मानवीय आधार पर कोच्चि में रुकने की इजाज़त",
   "url": "https://www.france24.com/en/live-news/20260308-sri-lanka-hospital-releases-22-rescued-iranian-sailors",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Ernakulam"
+  ]
  },
  {
   "id": "0308-1",
@@ -179,7 +216,10 @@
   "title": "Former CM Farooq Abdullah survives an attempt on his life at a wedding in Jammu",
   "hi": "जम्मू में शादी के दौरान पूर्व मुख्यमंत्री फारूक अब्दुल्ला पर जानलेवा हमला, वे बच गए",
   "url": "https://www.newsonair.gov.in/farooq-abdullah-survives-assassination-attempt-in-jammu-gunman-arrested/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "JK:Jammu"
+  ]
  },
  {
   "id": "0311-3",
@@ -221,7 +261,10 @@
   "title": "PM Modi launches projects worth more than ₹10,000 crore at Ernakulam",
   "hi": "प्रधानमंत्री मोदी ने एर्नाकुलम में ₹10,000 करोड़ से ज़्यादा की परियोजनाएं शुरू कीं",
   "url": "https://www.indiatvnews.com/news/india/pm-modi-kerala-and-tamil-nadu-visit-live-updates-projects-worth-rs-16-450-crore-launch-kerala-ernakulam-election-rally-tiruchirappalli-2026-03-11-1033348",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Ernakulam"
+  ]
  },
  {
   "id": "0311-5",
@@ -235,7 +278,44 @@
   "title": "Tiruchirappalli is on the PM's schedule for projects of about ₹5,650 crore",
   "hi": "प्रधानमंत्री के कार्यक्रम में तिरुचिरापल्ली की करीब ₹5,650 करोड़ की परियोजनाएं",
   "url": "https://ddnews.gov.in/en/pm-modi-to-visit-kerala-and-tamil-nadu-on-march-11-launch-projects-worth-around-rs-16450-crore/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Tiruchirappalli"
+  ]
+ },
+ {
+  "id": "0312-1",
+  "month": 3,
+  "day": 12,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet gives Madurai airport international status",
+  "hi": "कैबिनेट ने मदुरै हवाई अड्डे को अंतरराष्ट्रीय दर्जा दिया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Madurai"
+  ]
+ },
+ {
+  "id": "0312-2",
+  "month": 3,
+  "day": 12,
+  "states": [
+   "AP"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Visakhapatnam is chosen for a high-energy proton accelerator",
+  "hi": "उच्च ऊर्जा प्रोटॉन त्वरक के लिए विशाखापत्तनम चुना गया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Visakhapatnam"
+  ]
  },
  {
   "id": "0313-1",
@@ -263,7 +343,11 @@
   "title": "Kokrajhar and Guwahati are on the PM's two-day Assam schedule, with a rail coach factory and bridges",
   "hi": "प्रधानमंत्री के दो दिन के असम कार्यक्रम में कोकराझार और गुवाहाटी; रेल कोच फैक्ट्री और पुल शामिल",
   "url": "https://www.newsonair.gov.in/pm-modi-to-visit-assam-launches-and-inaugurates-multiple-projects",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Kokrajhar",
+   "AS:Kamrup Metropolitan"
+  ]
  },
  {
   "id": "0314-1",
@@ -280,6 +364,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0315-1",
+  "month": 3,
+  "day": 15,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Election Commission sets April polls for Assam, Kerala, Tamil Nadu, West Bengal and Puducherry",
+  "hi": "चुनाव आयोग ने असम, केरल, तमिलनाडु, पश्चिम बंगाल और पुडुचेरी में अप्रैल के चुनाव घोषित किए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "0316-1",
   "month": 3,
   "day": 16,
@@ -291,7 +389,42 @@
   "title": "Fire at SCB Medical College in Cuttack kills at least 10 patients",
   "hi": "कटक के SCB मेडिकल कॉलेज में आग से कम से कम 10 मरीज़ों की मौत",
   "url": "https://www.ndtv.com/india-news/10-patients-killed-in-major-fire-at-scb-medical-college-hospital-in-odishas-cuttack-11220411",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Cuttack"
+  ]
+ },
+ {
+  "id": "0317-2",
+  "month": 3,
+  "day": 17,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Finance Minister introduces a ₹1 lakh crore Economic Stabilisation Fund",
+  "hi": "वित्त मंत्री ने ₹1 लाख करोड़ का आर्थिक स्थिरीकरण कोष पेश किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0317-1",
+  "month": 3,
+  "day": 17,
+  "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Leh and Kargil groups protest for statehood and Sixth Schedule status",
+  "hi": "राज्य के दर्जे और छठी अनुसूची के लिए लेह और कारगिल के संगठनों का प्रदर्शन",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "LA:Leh",
+   "LA:Kargil"
+  ]
  },
  {
   "id": "0318-1",
@@ -305,7 +438,10 @@
   "title": "Short circuit at an EV charging point in Indore starts a blaze that kills seven",
   "hi": "इंदौर में EV चार्जिंग पॉइंट पर शॉर्ट सर्किट से लगी आग में सात की मौत",
   "url": "https://www.ndtv.com/india-news/indore-fire-news-7-dead-after-short-circuit-at-indore-ev-charging-station-sparks-blast-11231560",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Indore"
+  ]
  },
  {
   "id": "0318-2",
@@ -319,7 +455,10 @@
   "title": "Nine people, three of them children, die in a residential fire in Palam",
   "hi": "पालम के एक घर में आग से नौ लोगों की मौत, इनमें तीन बच्चे",
   "url": "https://timesofindia.indiatimes.com/city/delhi/several-people-trapped-inside-as-fire-breaks-out-in-southwest-delhis-palam-residential-building/articleshow/129646975.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0319-1",
@@ -347,6 +486,24 @@
   "title": "President Murmu starts a three-day visit to Ayodhya, Mathura and Vrindavan",
   "hi": "राष्ट्रपति मुर्मू का अयोध्या, मथुरा और वृंदावन का तीन दिन का दौरा शुरू",
   "url": "https://www.indiatvnews.com/uttar-pradesh/president-droupadi-murmu-offers-prayers-in-ayodhya-and-mathura-attends-rituals-and-cultural-events-2026-03-19-1034404",
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Mathura",
+   "UP:Ayodhya"
+  ]
+ },
+ {
+  "id": "0320-1",
+  "month": 3,
+  "day": 20,
+  "states": [
+   "TS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Telangana presents a budget with ₹3.01 lakh crore of net spending",
+  "hi": "तेलंगाना का ₹3.01 लाख करोड़ के शुद्ध खर्च वाला बजट पेश",
+  "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
   "added": "2026-12-27"
  },
  {
@@ -375,7 +532,10 @@
   "title": "Nine policemen found guilty in the 2020 Sathankulam custodial deaths",
   "hi": "2020 के सथानकुलम हिरासत मौत मामले में नौ पुलिसकर्मी दोषी करार",
   "url": "https://www.ndtv.com/india-news/all-9-cops-convicted-in-tamil-nadu-father-son-custodial-death-case-11255763",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Thoothukkudi"
+  ]
  },
  {
   "id": "0323-1",
@@ -389,7 +549,10 @@
   "title": "Collapse in Prayagraj kills five and injures nine",
   "hi": "प्रयागराज में ढांचा गिरने से पांच की मौत, नौ घायल",
   "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Mar/23/five-killed-nine-injured-in-wall-collapse-in-uttar-pradeshs-prayagraj",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UP:Prayagraj"
+  ]
  },
  {
   "id": "0324-1",
@@ -417,7 +580,10 @@
   "title": "Bus hits a lorry and burns in Markapuram district; at least 14 dead, 20 hurt",
   "hi": "मार्कापुरम ज़िले में बस लॉरी से टकराकर जली; कम से कम 14 की मौत, 20 घायल",
   "url": "https://www.ndtv.com/india-news/andhra-bus-fire-8-dead-after-bus-collided-with-lorry-and-caught-fire-in-andhra-pradesh-11267774",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Prakasam"
+  ]
  },
  {
   "id": "0326-1",
@@ -431,7 +597,10 @@
   "title": "Nine killed as a bus and truck collide in Chhindwara",
   "hi": "छिंदवाड़ा में बस और ट्रक की टक्कर में नौ की मौत",
   "url": "https://www.hindustantimes.com/india-news/9-dead-30-injured-in-bus-truck-collision-in-mp-s-chhindwara-police-101774540563582.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Chhindwara"
+  ]
  },
  {
   "id": "0326-2",
@@ -474,7 +643,10 @@
   "hi": "जेवर में नोएडा अंतरराष्ट्रीय हवाई अड्डे का उद्घाटन",
   "url": "https://www.thehindu.com/news/national/uttar-pradesh/noida-international-airport-pm-modi-inauguration/article70795653.ece",
   "added": "2026-12-27",
-  "video": "HdkMlFBeLKI"
+  "video": "HdkMlFBeLKI",
+  "districts": [
+   "UP:Gautam Buddha Nagar"
+  ]
  },
  {
   "id": "0329-1",
@@ -488,7 +660,10 @@
   "title": "Team SouL win the BGMI national series in Chennai and ₹1 crore of the ₹4 crore pool",
   "hi": "चेन्नई में टीम सोल ने BGMI राष्ट्रीय सीरीज़ और ₹4 करोड़ में से ₹1 करोड़ जीते",
   "url": "https://www.sportskeeda.com/bgmi/news-battlegrounds-mobile-india-series-bgis-2026-winners-mvp-fmvp-prize-pool-distribution-summary",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Chennai"
+  ]
  },
  {
   "id": "0330-1",
@@ -516,7 +691,10 @@
   "title": "PM Modi launches projects worth about ₹20,000 crore at Vav-Tharad in north Gujarat",
   "hi": "प्रधानमंत्री मोदी ने उत्तर गुजरात के वाव-थराद में करीब ₹20,000 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-and-dedicates-to-the-nation-development-projects-worth-more-than-%E2%82%B920000-crore-in-vav-tharadgujarat/?comment=disable",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Vav-Tharad"
+  ]
  },
  {
   "id": "0331-1",
@@ -530,7 +708,10 @@
   "title": "Eight women die in a temple crush in Nalanda",
   "hi": "नालंदा के मंदिर में भगदड़, आठ महिलाओं की मौत",
   "url": "https://www.indiatoday.in/india/story/8-people-killed-in-stampede-like-situation-at-temple-in-bihars-nalanda-2889450-2026-03-31",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Nalanda"
+  ]
  },
  {
   "id": "0300-7",
@@ -544,7 +725,10 @@
   "title": "Meghalaya postpones the Garo Hills council election; two people die in West Garo Hills",
   "hi": "मेघालय ने गारो हिल्स परिषद चुनाव टाला; पश्चिम गारो हिल्स में दो की मौत",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "ML:West Garo Hills"
+  ]
  },
  {
   "id": "0300-1",
@@ -558,7 +742,10 @@
   "title": "Bhubaneswar picked to host the 2028 World Athletics Indoor Championships",
   "hi": "भुवनेश्वर 2028 विश्व एथलेटिक्स इंडोर चैंपियनशिप की मेज़बानी के लिए चुना गया",
   "url": "https://testbook.com/current-affairs/21-march-2026-daily-current-affairs",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Khordha"
+  ]
  },
  {
   "id": "0300-2",
@@ -628,6 +815,9 @@
   "title": "Governor Om Prakash Mathur opens the Sikkim Prerna Sthal at Bardang",
   "hi": "राज्यपाल ओम प्रकाश माथुर ने बारदांग में सिक्किम प्रेरणा स्थल का उद्घाटन किया",
   "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/03/shillong-4.pdf",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "SK:East Sikkim"
+  ]
  }
 ]

@@ -1,0 +1,146 @@
+# Place name in an event title | state code | district on the map
+Barasat|WB|North 24 Parganas
+Anandapur|WB|Kolkata
+Baramati|MH|Pune
+Kakinada|AP|East Godavari
+Katol|MH|Nagpur
+Indore|MP|Indore
+Palam|DL|Delhi
+Nampally|TS|Hyderabad
+Nahan|HP|Sirmaur
+GIFT City|GJ|Gandhinagar
+Kochi|KL|Ernakulam
+Cuttack|OD|Cuttack
+Vrindavan|UP|Mathura
+Sathankulam|TN|Thoothukkudi
+Bhubaneswar|OD|Khordha
+Markapuram|AP|Prakasam
+Jewar|UP|Gautam Buddha Nagar
+Noida|UP|Gautam Buddha Nagar
+Sakti district|CG|Janjgir Champa
+Bargi Dam|MP|Jabalpur
+Tiruvallur|TN|Thiruvallur
+Jantar Mantar|DL|Delhi
+Red Fort|DL|Delhi
+Purba Medinipur|WB|Purba Medinipur
+Peechi|KL|Thrissur
+Dadar|MH|Mumbai
+Sarnath|UP|Varanasi
+Bhiwandi|MH|Thane
+Bhogapuram|AP|Vizianagaram
+Haldwani|UK|Nainital
+Ashokdham|BR|Lakhisarai
+Darbha|CG|Bastar
+Lovely Professional University|PB|Kapurthala
+MRPL|KA|Dakshina Kannada
+Mangaluru|KA|Dakshina Kannada
+Sri City|AP|Chittoor
+Manendragarh|CG|Koriya
+Guwahati|AS|Kamrup Metropolitan
+Raptadu|AP|Anantapur
+Kaziranga|AS|Golaghat
+Digaru|AS|Kamrup Metropolitan
+Tehri|UK|Tehri Garhwal
+Thrithala|KL|Palakkad
+Thiruparankundram|TN|Madurai
+Kulti|WB|Paschim Bardhaman
+Durgapur|WB|Paschim Bardhaman
+Sangam Vihar|DL|Delhi
+Sri Vijaya Puram|AN|South Andaman
+Bengaluru|KA|Bengaluru Urban
+Matabari|TR|Gomati
+Ekta Nagar|GJ|Narmada
+Jammu Tawi|JK|Jammu
+Navi Mumbai|MH|Thane
+Lahaul-Spiti|HP|Lahaul and Spiti
+Shipki La|HP|Kinnaur
+Tons|HP|Sirmaur
+Hatti|HP|Sirmaur
+Qila Raipur|PB|Ludhiana
+Mohali|PB|S.A.S. Nagar
+Arpora|GA|North Goa
+Frontier Nagaland|NL|Tuensang
+Bardang|SK|East Sikkim
+Itanagar|AR|Papum Pare
+Bharat Coking Coal|JH|Dhanbad
+Sanand|GJ|Ahmedabad
+Kokrajhar|AS|Kokrajhar
+Kuno|MP|Sheopur
+Hapania|TR|West Tripura
+Agartala|TR|West Tripura
+Doimukh|AR|Papum Pare
+Shillong|ML|East Khasi Hills
+Leh|LA|Leh
+Kargil|LA|Kargil
+Nyoma|LA|Leh
+Kalpetta|KL|Wayanad
+Varkala|KL|Thiruvananthapuram
+Thoothukudi|TN|Thoothukkudi
+IIT Madras|TN|Chennai
+Sathyamangalam|TN|Erode
+Garo Hills|ML|West Garo Hills
+Tarapur|MH|Palghar
+Sasaram|BR|Rohtas
+Neyveli|TN|Cuddalore
+Ri Bhoi|ML|Ribhoi
+North Sikkim|SK|North Sikkim
+Keonjhar|OD|Kendujhar
+Nalsarovar|GJ|Ahmedabad
+Manesar|HR|Gurugram
+Agatti|LD|Lakshadweep
+Panaji|GA|North Goa
+Auli|UK|Chamoli
+Rishikesh-Karnaprayag|UK|Rudraprayag
+Chandni Chowk|DL|Delhi
+Delhi|DL|Delhi
+Paradip|OD|Jagatsinghpur
+Orang|AS|Darrang
+Dima Hasao|AS|Dima Hasao
+Sriharikota|AP|S.P.S. Nellore
+Dholavira|GJ|Kutch
+Kamarajar Port|TN|Thiruvallur
+Kattupalli|TN|Thiruvallur
+Barda|GJ|Porbandar
+Vetlapalem|AP|East Godavari
+Dowleswaram|AP|East Godavari
+Kota|RJ|Kota
+Pooram|KL|Thrissur
+Sangam|UP|Prayagraj
+Goa Shipyard|GA|South Goa
+Thiruvananthapuram|KL|Thiruvananthapuram
+Anantapur|AP|Anantapur
+Chinakuri|WB|Paschim Bardhaman
+Taj zone|UP|Agra
+Ahmedabad|GJ|Ahmedabad
+Chandigarh|CH|Chandigarh
+Lunglei|MZ|Lunglei
+Aizawl|MZ|Aizawl
+Tiruchirappalli|TN|Tiruchirappalli
+Vav-Tharad|GJ|Vav-Tharad
+Skyroot|TS|Hyderabad
+PSLV-C62|AP|S.P.S. Nellore
+GSLV-F1|AP|S.P.S. Nellore
+Wow! Momo|WB|Kolkata
+Dwarka|GJ|Devbhumi Dwarka
+SCB Medical|OD|Cuttack
+Nitish Setu|BR|Vaishali
+Bharat Mandapam|DL|Delhi
+Kudsai|JH|West Singhbhum
+Kanda Express|MH|Nashik
+Daman|DN|Daman
+Puducherry Police|PY|Puducherry
+SCO|XX|
+Yamuna Expressway|UP|Mathura
+Karwar|KA|Uttara Kannada
+DRDL|TS|Hyderabad
+Jorhat|AS|Jorhat
+Korwa|UP|Amethi
+Meerut|UP|Meerut
+Lakshadweep|LD|Lakshadweep
+Budgam|JK|Budgam
+Kashmir's Wular|JK|Bandipora
+Srinagar|JK|Srinagar
+Mysuru|KA|Mysuru
+Andhra coast|AP|East Godavari
+Chamoli|UK|Chamoli
+Dhar|MP|Dhar

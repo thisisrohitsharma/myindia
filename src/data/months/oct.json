@@ -1,5 +1,33 @@
 [
  {
+  "id": "1001-1",
+  "month": 10,
+  "day": 1,
+  "states": [
+   "JH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Jharkhand's Mandar drum gets a GI tag",
+  "hi": "झारखंड के मांदर को GI टैग",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1002-1",
+  "month": 10,
+  "day": 2,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "India's women win Asian Games hockey gold, 1-0 against China",
+  "hi": "एशियाई खेलों में भारतीय महिला हॉकी टीम ने चीन को 1-0 से हराकर स्वर्ण जीता",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27"
+ },
+ {
   "id": "1003-1",
   "month": 10,
   "day": 3,
@@ -11,7 +39,10 @@
   "title": "Boiler explosion at Sri City in Tirupati district kills five workers",
   "hi": "तिरुपति ज़िले के श्री सिटी में बॉयलर फटा, पांच मज़दूरों की मौत",
   "url": "https://www.thehindu.com/news/national/andhra-pradesh/workers-killed-injured-in-a-boiler-explosion-at-a-sri-city-sez-facility/article71539836.ece/amp/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Chittoor"
+  ]
  },
  {
   "id": "1004-1",
@@ -28,6 +59,37 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1005-1",
+  "month": 10,
+  "day": 5,
+  "states": [
+   "GJ"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Gujarat's Uniform Civil Code gets the President's assent",
+  "hi": "गुजरात की समान नागरिक संहिता को राष्ट्रपति की मंज़ूरी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1005-2",
+  "month": 10,
+  "day": 5,
+  "states": [
+   "CH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "SEBI starts its investor education project Jagrook at Panjab University, Chandigarh",
+  "hi": "SEBI ने चंडीगढ़ के पंजाब विश्वविद्यालय से निवेशक शिक्षा परियोजना जागरूक शुरू की",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
   "id": "1006-1",
   "month": 10,
   "day": 6,
@@ -39,7 +101,61 @@
   "title": "INDIA bloc MPs protest after police stop their march to the Election Commission",
   "hi": "चुनाव आयोग तक मार्च रोके जाने पर INDIA गठबंधन के सांसदों का विरोध",
   "url": "https://www.outlookindia.com/national/outlook-year-ender-2026-the-fall-and-fall-of-election-commission-a-timeline",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "1007-1",
+  "month": 10,
+  "day": 7,
+  "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Coast Guard runs its national sea rescue exercise at Paradip, Jagatsinghpur",
+  "hi": "तटरक्षक बल का राष्ट्रीय समुद्री बचाव अभ्यास जगतसिंहपुर के पारादीप में",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Jagatsinghpur"
+  ]
+ },
+ {
+  "id": "1007-2",
+  "month": 10,
+  "day": 7,
+  "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Mahesh Kakde of IISc Bengaluru wins the 2026 Ramanujan Prize",
+  "hi": "IISc बेंगलुरु के महेश काकडे को 2026 का रामानुजन पुरस्कार",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
+  "id": "1007-3",
+  "month": 10,
+  "day": 7,
+  "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "New Delhi hosts the second India-EFTA prosperity summit",
+  "hi": "नई दिल्ली में दूसरा भारत-EFTA समृद्धि सम्मेलन",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2353688&reg=48&lang=1",
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1008-1",
@@ -67,7 +183,10 @@
   "title": "Delhi sealed off before a rally demanding the chief election commissioner's removal",
   "hi": "मुख्य चुनाव आयुक्त को हटाने की मांग वाली रैली से पहले दिल्ली सील",
   "url": "https://www.reuters.com/world/india/delhi-sealed-off-ahead-youth-protest-against-indian-election-chief-2026-10-10/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1010-2",
@@ -96,6 +215,23 @@
   "hi": "प्रधानमंत्री मोदी ने तमिलनाडु में सड़क, रेल और बंदरगाह की ₹13,000 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://www.nationpress.com/national/modi-launches-indian-rupee13000-crore-projects-in-tamil-nadu",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1011-2",
+  "month": 10,
+  "day": 11,
+  "states": [
+   "LD"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Lakshadweep is declared fully literate",
+  "hi": "लक्षद्वीप पूर्ण साक्षर घोषित",
+  "url": "https://www.gktoday.in/current-affairs/category/lakshadweep/",
+  "added": "2026-12-27",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
  },
  {
   "id": "1012-1",
@@ -137,7 +273,127 @@
   "title": "Boat overturns in Vaishali; 13 drown, most of them children",
   "hi": "वैशाली में नाव पलटी; 13 डूबे, ज़्यादातर बच्चे",
   "url": "https://www.reuters.com/world/india-boat-capsize-drowns-13-mostly-children-2026-10-14/",
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Vaishali"
+  ]
+ },
+ {
+  "id": "1014-1",
+  "month": 10,
+  "day": 14,
+  "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Ladakh clears hill councils for all eight districts",
+  "hi": "लद्दाख के सभी आठ ज़िलों के लिए पर्वतीय परिषदों को मंज़ूरी",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1014-2",
+  "month": 10,
+  "day": 14,
+  "states": [
+   "OD"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "DRDO tests quantum-secure communication at Chandipur, Balasore",
+  "hi": "DRDO ने बालासोर के चांदीपुर में क्वांटम सुरक्षित संचार का परीक्षण किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "OD:Balasore"
+  ]
+ },
+ {
+  "id": "1014-3",
+  "month": 10,
+  "day": 14,
+  "states": [
+   "KL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Rice conservationist Cheruvayal Raman dies in Wayanad at 74",
+  "hi": "धान संरक्षक चेरुवयल रामन का वायनाड में 74 साल की उम्र में निधन",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Wayanad"
+  ]
+ },
+ {
+  "id": "1015-1",
+  "month": 10,
+  "day": 15,
+  "states": [
+   "LA"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "PM Modi opens Leh's new airport terminal and projects worth about ₹3,350 crore by video link",
+  "hi": "प्रधानमंत्री मोदी ने वीडियो से लेह के नए टर्मिनल और करीब ₹3,350 करोड़ की परियोजनाएं शुरू कीं",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "LA:Leh"
+  ]
+ },
+ {
+  "id": "1015-2",
+  "month": 10,
+  "day": 15,
+  "states": [
+   "CH",
+   "UP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Chandigarh's Sukhna and Sauj Jheel in Uttar Pradesh become Ramsar wetlands, for a total of 103",
+  "hi": "चंडीगढ़ की सुखना और उत्तर प्रदेश की सौज झील रामसर स्थल बनीं, कुल 103",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "1016-1",
+  "month": 10,
+  "day": 16,
+  "states": [
+   "KA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "INS Samarthak is commissioned at Karwar, Uttara Kannada",
+  "hi": "INS समर्थक उत्तर कन्नड़ के कारवार में नौसेना में शामिल",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KA:Uttara Kannada"
+  ]
+ },
+ {
+  "id": "1016-2",
+  "month": 10,
+  "day": 16,
+  "states": [
+   "KL"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "ISRO completes Gaganyaan module separation tests in Thiruvananthapuram",
+  "hi": "इसरो ने तिरुवनंतपुरम में गगनयान मॉड्यूल अलगाव परीक्षण पूरे किए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
  },
  {
   "id": "1017-2",
@@ -151,7 +407,10 @@
   "title": "Crowd crush at a Kolkata Durga Puja pandal kills 19",
   "hi": "कोलकाता के दुर्गा पूजा पंडाल में भगदड़, 19 की मौत",
   "url": "https://www.thehindu.com/news/cities/kolkata/kolkata-durga-puja-stampede-toll-rises-to-19-sitting-hc-judge-to-probe-incident/article71598984.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "WB:Kolkata"
+  ]
  },
  {
   "id": "1017-1",
@@ -165,7 +424,10 @@
   "title": "Minibus falls into a drain beside the Delhi-Mumbai Expressway in Kota; eight killed",
   "hi": "कोटा में दिल्ली-मुंबई एक्सप्रेसवे के पास मिनीबस नाले में गिरी; आठ की मौत",
   "url": "https://www.thehindu.com/news/national/rajasthan/8-killed-15-injured-as-minibus-falls-into-15-foot-drain-along-delhi-mumbai-expressway-in-kota/article71595511.ece/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "RJ:Kota"
+  ]
  },
  {
   "id": "1017-3",
@@ -179,7 +441,10 @@
   "title": "Women's groups march to Delhi Police headquarters over alleged assaults on protesters",
   "hi": "प्रदर्शनकारियों पर कथित हमलों के खिलाफ महिला संगठनों का दिल्ली पुलिस मुख्यालय तक मार्च",
   "url": "https://www.thehindu.com/news/cities/Delhi/womens-groups-march-to-delhi-police-headquarters-sexual-assaults-on-anti-cec-protesters/article71595744.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1018-1",
@@ -193,7 +458,10 @@
   "title": "Truck runs into pilgrims in Gwalior; 15 dead, 29 injured",
   "hi": "ग्वालियर में ट्रक ने तीर्थयात्रियों को कुचला; 15 की मौत, 29 घायल",
   "url": "https://indianexpress.com/article/india/gwalior-road-accident-truck-hits-devotees-sheetlamata-mandir-10926443/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Gwalior"
+  ]
  },
  {
   "id": "1019-1",
@@ -249,7 +517,10 @@
   "title": "Bus hits a tree in Manendragarh; six dead, 40 injured",
   "hi": "मनेंद्रगढ़ में बस पेड़ से टकराई; छह की मौत, 40 घायल",
   "url": "https://www.ndtv.com/india-news/6-killed-40-injured-as-bus-crashes-into-tree-in-chhattisgarhs-manendragarh-chirmiri-bharatpur-12221250",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "CG:Koriya"
+  ]
  },
  {
   "id": "1023-1",
@@ -263,7 +534,60 @@
   "title": "Blast in a Siwan house where firecrackers were stored kills seven",
   "hi": "सिवान के एक घर में रखे पटाखों में धमाका, सात की मौत",
   "url": "https://www.thehindu.com/news/national/bihar/several-feared-dead-in-a-firecracker-factory-blast-in-bihars-siwan-district/article71616766.ece/",
+  "added": "2026-12-27",
+  "districts": [
+   "BR:Siwan"
+  ]
+ },
+ {
+  "id": "1024-1",
+  "month": 10,
+  "day": 24,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Sidhi gets its first rail link as 118 km of new line opens around Rewa and Satna",
+  "hi": "रीवा और सतना के आसपास 118 किमी नई लाइन से सीधी को पहला रेल संपर्क",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "MP:Rewa",
+   "MP:Satna",
+   "MP:Sidhi"
+  ]
+ },
+ {
+  "id": "1024-2",
+  "month": 10,
+  "day": 24,
+  "states": [
+   "TS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Telangana declares drought in 365 mandals of 31 districts",
+  "hi": "तेलंगाना ने 31 ज़िलों के 365 मंडलों में सूखा घोषित किया",
+  "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1024-3",
+  "month": 10,
+  "day": 24,
+  "states": [
+   "HR"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Sonipat hosts a hackathon on AI for food processing",
+  "hi": "सोनीपत में खाद्य प्रसंस्करण के लिए AI हैकथॉन",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "HR:Sonipat"
+  ]
  },
  {
   "id": "1025-1",
@@ -277,7 +601,10 @@
   "title": "Ahmedabad wins the right to host the 2029 World Weightlifting Championships",
   "hi": "अहमदाबाद को 2029 विश्व भारोत्तोलन चैंपियनशिप की मेज़बानी मिली",
   "url": "https://www.bbc.com/sport/olympics/articles/cmq5ny00gzy0o",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
  },
  {
   "id": "1025-2",
@@ -305,7 +632,10 @@
   "title": "Seventeen inmates break out of a Theni prison and are caught within two days",
   "hi": "थेनी जेल से 17 कैदी भागे, दो दिन में सभी पकड़े गए",
   "url": "https://www.bbc.com/news/articles/cmx2qrgy591ro",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "TN:Theni"
+  ]
  },
  {
   "id": "1026-2",
@@ -319,7 +649,44 @@
   "title": "Five people shot dead at a Guwahati hotel after a business dispute",
   "hi": "कारोबारी विवाद के बाद गुवाहाटी के होटल में पांच लोगों की गोली मारकर हत्या",
   "url": "https://www.ndtv.com/india-news/four-shot-dead-two-critically-injured-at-guwahati-hotel-12239778",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Kamrup Metropolitan"
+  ]
+ },
+ {
+  "id": "1027-1",
+  "month": 10,
+  "day": 27,
+  "states": [
+   "GA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Goa Shipyard launches patrol vessel Srishti",
+  "hi": "गोवा शिपयार्ड ने गश्ती जहाज़ सृष्टि का जलावतरण किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "GA:South Goa"
+  ]
+ },
+ {
+  "id": "1027-2",
+  "month": 10,
+  "day": 27,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "RBI governor asks states in Mumbai to borrow with care",
+  "hi": "RBI गवर्नर ने मुंबई में राज्यों से संभलकर कर्ज़ लेने को कहा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "MH:Mumbai"
+  ]
  },
  {
   "id": "1028-1",
@@ -333,7 +700,27 @@
   "title": "Cyclone Arnab hits the Andhra coast; three dead, thousands moved to safety",
   "hi": "चक्रवात अर्नब आंध्र तट से टकराया; तीन की मौत, हज़ारों सुरक्षित जगह पहुंचाए गए",
   "url": "https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:East Godavari"
+  ]
+ },
+ {
+  "id": "1029-1",
+  "month": 10,
+  "day": 29,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A new gecko species is described from Dima Hasao",
+  "hi": "दीमा हसाओ से छिपकली की नई प्रजाति दर्ज",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-27",
+  "districts": [
+   "AS:Dima Hasao"
+  ]
  },
  {
   "id": "1030-1",
@@ -349,7 +736,10 @@
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27",
   "time": "23:51",
-  "video": "zRS0t0FJxNo"
+  "video": "zRS0t0FJxNo",
+  "districts": [
+   "AP:S.P.S. Nellore"
+  ]
  },
  {
   "id": "1030-4",
@@ -377,7 +767,10 @@
   "title": "Helicopter with six people on board crashes in Chamoli",
   "hi": "चमोली में छह लोगों को ले जा रहा हेलीकॉप्टर गिरा",
   "url": "https://www.bbc.com/news/articles/cr93zxyn9eqeo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "UK:Chamoli"
+  ]
  },
  {
   "id": "1030-3",
@@ -391,7 +784,10 @@
   "title": "Shoe factory fire in Delhi kills four",
   "hi": "दिल्ली की जूता फैक्ट्री में आग, चार की मौत",
   "url": "https://indianexpress.com/article/cities/delhi/fire-breaks-out-at-shoe-factory-in-delhi-10944137/lite/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1031-1",
@@ -405,7 +801,10 @@
   "title": "Two girls hurt in an attack at a school in Raptadu",
   "hi": "राप्ताडु के स्कूल में हमले में दो लड़कियां घायल",
   "url": "https://timesofindia.indiatimes.com/city/amaravati/encounter-the-beast-anger-boils-in-andhra-village-after-chainsaw-attack-on-2-girls/articleshow/135426109.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "districts": [
+   "AP:Anantapur"
+  ]
  },
  {
   "id": "1000-1",
@@ -433,6 +832,20 @@
   "title": "Electric vehicles set a monthly record of about 3.55 lakh, 11.5% of all sales",
   "hi": "इलेक्ट्रिक वाहनों का मासिक रिकॉर्ड: करीब 3.55 लाख, कुल बिक्री का 11.5%",
   "url": "https://skill-lync.com/blogs/ev-sales-india-october-2026",
+  "added": "2026-12-27"
+ },
+ {
+  "id": "1000-3",
+  "month": 10,
+  "day": null,
+  "states": [
+   "LA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Ladakh is declared India's first fully certified organic union territory",
+  "hi": "लद्दाख भारत का पहला पूर्ण प्रमाणित जैविक केंद्र शासित प्रदेश घोषित",
+  "url": "https://www.gktoday.in/daily-current-affairs-quiz-october-28-2026/",
   "added": "2026-12-27"
  }
 ]
