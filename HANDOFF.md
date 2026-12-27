@@ -80,4 +80,4 @@ None. All 25 that were listed here were checked against ministry, broadcaster or
 
 ## Tests on the session of 28 December
 
-That session had no installed node packages and no Chrome, and installing them needs Rohit's yes. So `npm ci`, `npm run build` and `python3 scripts/test-site.py` were not run, and the work was pushed to the branch `claude/rounds-2026-12-28`, not to `main`. `generate.py` was run with the committed `src/data/world.json` in place of its one node step, then `check-data.mjs` and `report.py`. Run the full list above on that branch before merging it.
+That session had no installed node packages and no Chrome, and installing them needs Rohit's yes. So `npm ci`, `npm run build` and `python3 scripts/test-site.py` were not run, and the work was pushed to the branch `claude/rounds-2026-12-28`, not to `main`. `generate.py` was run with the committed `src/data/world.json` in place of its one node step, then `check-data.mjs` and `report.py`. Vercel's preview build of the branch succeeded, so the site builds. `test-site.py` (broken links and overflow at phone and desktop widths) is still to run on that branch before merging it.
