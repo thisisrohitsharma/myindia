@@ -39,9 +39,9 @@
   ],
   "sector": "E",
   "major": true,
-  "title": "Maruti Suzuki's Kharkhoda plant in Sonipat is inaugurated with Japan's PM present",
-  "hi": "सोनीपत में मारुति सुज़ुकी के खरखौदा प्लांट का उद्घाटन, जापान की प्रधानमंत्री भी मौजूद",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "title": "Maruti Suzuki's Kharkhoda plant in Sonipat is inaugurated by video link by PM Modi and Japan's PM",
+  "hi": "सोनीपत में मारुति सुज़ुकी के खरखौदा प्लांट का उद्घाटन, प्रधानमंत्री मोदी और जापान की प्रधानमंत्री ने वीडियो से किया",
+  "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/july/maruti-suzuki-s-kharkhoda-vehicle-manufacturing-facility-inaugurated-by-hon-ble-prime-minister-shri-narendra-modi-and-prime-minister-of-japan-h-e-ms-sanae-takaichi",
   "added": "2026-12-27",
   "detail": "It can make 5 lakh vehicles a year, and up to 10 lakh later.",
   "detailHi": "यहां साल में 5 लाख गाड़ियां बन सकती हैं, आगे 10 लाख तक।",
@@ -116,6 +116,23 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0704-3",
+  "month": 7,
+  "day": 4,
+  "states": [
+   "GJ"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "CG Semi opens a chip packaging plant at Sanand",
+  "hi": "CG सेमी ने साणंद में चिप पैकेजिंग प्लांट खोला",
+  "url": "https://newsonair.gov.in/pm-modi-inaugurates-%e2%82%b97500-crore-semiconductor-osat-facility-in-gujarat/",
+  "added": "2026-12-27",
+  "districts": [
+   "GJ:Ahmedabad"
+  ]
+ },
+ {
   "id": "0704-1",
   "month": 7,
   "day": 4,
@@ -144,7 +161,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0704-3",
+  "id": "0704-4",
   "month": 7,
   "day": 4,
   "states": [
@@ -160,7 +177,7 @@
   "detailHi": "दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।"
  },
  {
-  "id": "0704-4",
+  "id": "0704-5",
   "month": 7,
   "day": 4,
   "states": [
@@ -269,23 +286,6 @@
   ]
  },
  {
-  "id": "0707-3",
-  "month": 7,
-  "day": 7,
-  "states": [
-   "GJ"
-  ],
-  "sector": "S",
-  "major": true,
-  "title": "CG Semi opens a chip packaging plant at Sanand",
-  "hi": "CG सेमी ने साणंद में चिप पैकेजिंग प्लांट खोला",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "districts": [
-   "GJ:Ahmedabad"
-  ]
- },
- {
   "id": "0707-2",
   "month": 7,
   "day": 7,
@@ -360,9 +360,9 @@
   ],
   "sector": "D",
   "major": true,
-  "title": "Stealth frigate INS Mahendragiri joins the Eastern Fleet at Visakhapatnam",
-  "hi": "स्टेल्थ फ्रिगेट INS महेंद्रगिरि विशाखापत्तनम में पूर्वी बेड़े में शामिल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "title": "Stealth frigate INS Mahendragiri is commissioned at Visakhapatnam for the Eastern Fleet",
+  "hi": "स्टेल्थ फ्रिगेट INS महेंद्रगिरि विशाखापत्तनम में नौसेना में शामिल, पूर्वी बेड़े के लिए",
+  "url": "https://www.marineinsight.com/indian-navy-commissions-sixth-indigenous-project-17a-stealth-guided-missile-frigate-ins-mahendragiri/",
   "added": "2026-12-27",
   "detail": "It is the sixth ship of Project 17A, built by Mazagon Dock.",
   "detailHi": "यह प्रोजेक्ट 17A का छठा जहाज़ है, जिसे मझगांव डॉक ने बनाया।",
@@ -886,7 +886,7 @@
   "major": true,
   "title": "Nandan Nilekani is asked to lead a six-member task force on exam reform",
   "hi": "परीक्षा सुधार पर छह सदस्यों की टास्क फोर्स की कमान नंदन नीलेकणि को",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://www.businesstoday.in/india/story/tech-titan-nandan-nilekani-picked-by-pm-modi-to-fix-national-public-examination-system-545293-2026-07-26",
   "added": "2026-12-27",
   "detail": "Former ISRO chief S. Somanath and IIT Madras director V. Kamakoti are members.",
   "detailHi": "इसरो के पूर्व प्रमुख एस. सोमनाथ और IIT मद्रास के निदेशक वी. कामकोटि सदस्य हैं।"
