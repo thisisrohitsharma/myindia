@@ -899,8 +899,10 @@
   "major": true,
   "title": "The 57th International Film Festival of India opens in Goa",
   "hi": "गोवा में भारत का 57वां अंतरराष्ट्रीय फिल्म महोत्सव शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-27"
+  "url": "https://newsonair.gov.in/57th-iffi-opens-in-goa-to-celebrate-diverse-cinema-and-storytelling-traditions-from-across-the-world/",
+  "added": "2026-12-27",
+  "detail": "It opened with the Indian premiere of Pawel Pawlikowski's Fatherland. Poland was the country of focus.",
+  "detailHi": "यह पावेल पावलिकोव्स्की की फिल्म फादरलैंड के भारतीय प्रीमियर से शुरू हुआ। पोलैंड फोकस देश था।"
  },
  {
   "id": "1121-1",
@@ -1016,8 +1018,10 @@
   "major": true,
   "title": "India and Nepal flag off the Ayodhya-Janakpur Saryu-Kamala Express",
   "hi": "भारत और नेपाल ने अयोध्या-जनकपुर सरयू-कमला एक्सप्रेस को हरी झंडी दिखाई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/pm-modi-nepal-pm-balendra-shah-jointly-flagged-off-new-weekly-train-between-uttar-pradesh-nepal/",
   "added": "2026-12-27",
+  "detail": "PM Modi and Nepal's PM Balendra Shah flagged it off by video. It runs once a week over 604 km.",
+  "detailHi": "प्रधानमंत्री मोदी और नेपाल के प्रधानमंत्री बालेंद्र शाह ने वीडियो से हरी झंडी दिखाई। यह हफ्ते में एक बार 604 किमी चलती है।",
   "districts": [
    "UP:Ayodhya"
   ]
@@ -1097,8 +1101,10 @@
   "major": true,
   "title": "A ₹2,014 crore airport at Doloo in Cachar is approved",
   "hi": "कछार के डोलू में ₹2,014 करोड़ का हवाई अड्डा मंज़ूर",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://theprint.in/india/cabinet-clears-rs-2014-cr-greenfield-airport-in-doloo-2nd-for-assams-barak-valley/3108892/",
   "added": "2026-12-27",
+  "detail": "The Cabinet Committee on Economic Affairs cleared it. The Airports Authority of India will pay from its own funds.",
+  "detailHi": "आर्थिक मामलों की कैबिनेट समिति ने इसे मंज़ूरी दी। भारतीय विमानपत्तन प्राधिकरण इसे अपने पैसे से बनाएगा।",
   "districts": [
    "AS:Cachar"
   ]
