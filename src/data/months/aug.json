@@ -59,6 +59,37 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0802-2",
+  "month": 8,
+  "day": 2,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Rajsamand gets 347 projects worth ₹491 crore",
+  "hi": "राजसमंद को ₹491 करोड़ की 347 परियोजनाएं",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "RJ:Rajsamand"
+  ]
+ },
+ {
+  "id": "0803-2",
+  "month": 8,
+  "day": 3,
+  "states": [
+   "AR"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "Glaw Lake becomes Arunachal's first Ramsar wetland, India's 101st",
+  "hi": "ग्लॉ झील अरुणाचल का पहला और भारत का 101वां रामसर स्थल बनी",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0803-1",
   "month": 8,
   "day": 3,
@@ -104,6 +135,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0804-3",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "MP"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "An African swine fever vaccine for pigs is announced in Bhopal",
+  "hi": "भोपाल में सूअरों के लिए अफ्रीकन स्वाइन फीवर के टीके की घोषणा",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "MP:Bhopal"
+  ]
+ },
+ {
   "id": "0805-1",
   "month": 8,
   "day": 5,
@@ -116,6 +164,20 @@
   "hi": "RBI दो दशक बाद नए शहरी सहकारी बैंकों को लाइसेंस देगा",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0805-2",
+  "month": 8,
+  "day": 5,
+  "states": [
+   "CG"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Chhattisgarh approves a ₹500 crore AI mission",
+  "hi": "छत्तीसगढ़ ने ₹500 करोड़ का AI मिशन मंज़ूर किया",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0806-1",
@@ -311,6 +373,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0812-3",
+  "month": 8,
+  "day": 12,
+  "states": [
+   "AR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A rare Himalayan bee is recorded in India for the first time, in Tawang",
+  "hi": "तवांग में एक दुर्लभ हिमालयी मधुमक्खी भारत में पहली बार दर्ज",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28",
+  "districts": [
+   "AR:Tawang"
+  ]
+ },
+ {
   "id": "0813-1",
   "month": 8,
   "day": 13,
@@ -353,6 +432,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0814-1",
+  "month": 8,
+  "day": 14,
+  "states": [
+   "DL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Power Grid gets a government award for its internship programme in New Delhi",
+  "hi": "नई दिल्ली में पावर ग्रिड को इंटर्नशिप कार्यक्रम के लिए सरकारी सम्मान",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "0815-1",
   "month": 8,
   "day": 15,
@@ -388,6 +484,23 @@
   ]
  },
  {
+  "id": "0817-2",
+  "month": 8,
+  "day": 17,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "QpiAI opens a quantum chip facility in Bengaluru",
+  "hi": "QpiAI ने बेंगलुरु में क्वांटम चिप केंद्र खोला",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
   "id": "0818-1",
   "month": 8,
   "day": 18,
@@ -420,6 +533,20 @@
   "districts": [
    "WB:Kolkata"
   ]
+ },
+ {
+  "id": "0819-2",
+  "month": 8,
+  "day": 19,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ₹3,590.73 crore stretch of NH-22 is approved in Bihar",
+  "hi": "बिहार में NH-22 के ₹3,590.73 करोड़ के हिस्से को मंज़ूरी",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0820-2",
@@ -588,6 +715,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0826-2",
+  "month": 8,
+  "day": 26,
+  "states": [
+   "DL"
+  ],
+  "sector": "Y",
+  "major": true,
+  "title": "Delhi launches the Lakshmi Yojana, which pays ₹2,500 a month",
+  "hi": "दिल्ली में ₹2,500 महीने की लक्ष्मी योजना शुरू",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "0826-1",
   "month": 8,
   "day": 26,
@@ -631,6 +775,23 @@
   "hi": "भारतीय मानक समय पूरे देश में कानूनी समय बना",
   "url": "https://www.examveda.com/current-affair-of-august-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0827-3",
+  "month": 8,
+  "day": 27,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Hindalco opens a plant in Belagavi",
+  "hi": "हिंडाल्को ने बेलगावी में संयंत्र शुरू किया",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "KA:Belagavi"
+  ]
  },
  {
   "id": "0828-1",
@@ -706,6 +867,23 @@
   "added": "2026-12-27",
   "districts": [
    "LD:Lakshadweep"
+  ]
+ },
+ {
+  "id": "0831-3",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "PB"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "The Green Forge complex opens in Mohali",
+  "hi": "मोहाली में ग्रीन फोर्ज परिसर शुरू",
+  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "PB:S.A.S. Nagar"
   ]
  },
  {

@@ -189,6 +189,20 @@
   ]
  },
  {
+  "id": "1106-3",
+  "month": 11,
+  "day": 6,
+  "states": [
+   "AR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Rajesh Kumar takes over as police chief of Arunachal Pradesh",
+  "hi": "राजेश कुमार ने अरुणाचल प्रदेश के पुलिस प्रमुख का पद संभाला",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1107-1",
   "month": 11,
   "day": 7,
@@ -679,6 +693,23 @@
   ]
  },
  {
+  "id": "1122-4",
+  "month": 11,
+  "day": 22,
+  "states": [
+   "AR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Amit Shah opens a disaster response battalion campus at Hollongi, Papum Pare",
+  "hi": "अमित शाह ने पापुम पारे के होलोंगी में आपदा मोचन बल का परिसर खोला",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28",
+  "districts": [
+   "AR:Papum Pare"
+  ]
+ },
+ {
   "id": "1123-1",
   "month": 11,
   "day": 23,
@@ -909,6 +940,8 @@
   "hi": "दिल्ली का नौ साल का सबसे साफ नवंबर, औसत AQI 299",
   "url": "https://www.thestatesman.com/cities/delhi/delhi-records-lowest-november-average-aqi-in-nine-years-at-299-january-november-average-improves-to-179-1503668966.html",
   "added": "2026-12-27",
+  "detail": "The average for January to November was 179, against 187 in 2025.",
+  "detailHi": "जनवरी से नवंबर का औसत 179 रहा, 2025 में 187 था।",
   "districts": [
    "DL:Delhi"
   ]

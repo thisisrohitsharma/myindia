@@ -35,3 +35,10 @@ export const bills: Bill[] = [
   { name: "GST amendment Bills, 2026 (three)", what: "Change central, integrated and union territory GST law. Still being debated on 23 December; the outcome is not recorded here.", introduced: "2026-12-21", status: "Pending", session: "Winter", url: L },
   { name: "National Anti Doping (Amendment) Bill, 2026", what: "Reported as passed by the Rajya Sabha on 23 December. The Lok Sabha stage is not recorded here.", rs: "2026-12-23", status: "Pending", session: "Winter", url: L },
 ];
+/* Recorded votes that a source gives. No count was found for the other bills. */
+export const votes = [
+  { bill: "Constitution (131st Amendment) Bill", house: "Lok Sabha", date: "2026-04-17", yes: 298, no: 230, result: "Failed" },
+  { bill: "Constitution (132nd Amendment) Bill", house: "Lok Sabha", date: "2026-12-01", yes: 363, no: 166, result: "Passed" },
+  { bill: "Constitution (132nd Amendment) Bill", house: "Rajya Sabha", date: "2026-12-03", yes: 177, no: 65, result: "Passed" },
+];
+export const votesUrl = "https://delimitation.in/delimitation-bill-vote-count/";

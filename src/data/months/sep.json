@@ -17,6 +17,23 @@
   ]
  },
  {
+  "id": "0901-2",
+  "month": 9,
+  "day": 1,
+  "states": [
+   "KL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Vizhinjam port near Thiruvananthapuram sends its first export consignment",
+  "hi": "तिरुवनंतपुरम के पास विझिंजम बंदरगाह से पहली निर्यात खेप रवाना",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
+ },
+ {
   "id": "0902-1",
   "month": 9,
   "day": 2,
@@ -46,6 +63,20 @@
   "districts": [
    "GJ:Ahmedabad"
   ]
+ },
+ {
+  "id": "0902-3",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "TR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Organic rice from Tripura is shipped to Austria and the Netherlands",
+  "hi": "त्रिपुरा का जैविक चावल ऑस्ट्रिया और नीदरलैंड भेजा गया",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28"
  },
  {
   "id": "0903-1",
@@ -130,6 +161,20 @@
   ]
  },
  {
+  "id": "0906-2",
+  "month": 9,
+  "day": 6,
+  "states": [
+   "AR"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Indian and Chinese corps commanders meet in Arunachal Pradesh for the first time",
+  "hi": "भारत और चीन के कोर कमांडरों की अरुणाचल प्रदेश में पहली बैठक",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0907-2",
   "month": 9,
   "day": 7,
@@ -192,6 +237,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0908-3",
+  "month": 9,
+  "day": 8,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Vadodara gets projects worth ₹35,000 crore",
+  "hi": "वडोदरा को ₹35,000 करोड़ की परियोजनाएं",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "GJ:Vadodara"
+  ]
+ },
+ {
   "id": "0909-1",
   "month": 9,
   "day": 9,
@@ -223,6 +285,34 @@
    "RJ:Bikaner",
    "UK:Chamoli"
   ]
+ },
+ {
+  "id": "0909-3",
+  "month": 9,
+  "day": 9,
+  "states": [
+   "CG"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Chhattisgarh sets up a five-year, ₹500 crore startup mission",
+  "hi": "छत्तीसगढ़ ने पांच साल का ₹500 करोड़ का स्टार्टअप मिशन बनाया",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0909-4",
+  "month": 9,
+  "day": 9,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Karnataka brings an aerospace policy aiming for ₹60,000 crore",
+  "hi": "कर्नाटक की ₹60,000 करोड़ के लक्ष्य वाली एयरोस्पेस नीति",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0910-1",
@@ -292,6 +382,34 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "0913-1",
+  "month": 9,
+  "day": 13,
+  "states": [
+   "MZ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A new toad, Duttaphrynus phawngpui, is described from Mizoram",
+  "hi": "मिज़ोरम से टोड की नई प्रजाति डटाफ्राइनस फॉन्गपुई दर्ज",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0913-2",
+  "month": 9,
+  "day": 13,
+  "states": [
+   "TR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Tripura finds 19 illegal rehabilitation centres and sends them notices",
+  "hi": "त्रिपुरा में 19 अवैध पुनर्वास केंद्र मिले, नोटिस जारी",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28"
  },
  {
   "id": "0914-1",
@@ -432,6 +550,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0918-2",
+  "month": 9,
+  "day": 18,
+  "states": [
+   "OD"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "ONGC finds gas off Konark in Puri district",
+  "hi": "ONGC को पुरी ज़िले के कोणार्क के पास समुद्र में गैस मिली",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "OD:Puri"
+  ]
+ },
+ {
   "id": "0919-1",
   "month": 9,
   "day": 19,
@@ -446,6 +581,23 @@
   "added": "2026-12-27",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0920-2",
+  "month": 9,
+  "day": 20,
+  "states": [
+   "AS"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Dhubri is to get a ₹48,000 crore, 3,200 MW thermal power plant",
+  "hi": "धुबरी में ₹48,000 करोड़ का 3,200 मेगावाट ताप बिजलीघर बनेगा",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "AS:Dhubri"
   ]
  },
  {
@@ -480,6 +632,25 @@
   "added": "2026-12-27",
   "districts": [
    "UP:Lakhimpur Kheri"
+  ]
+ },
+ {
+  "id": "0921-2",
+  "month": 9,
+  "day": 21,
+  "states": [
+   "KL",
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A ₹2,448.70 crore Kochi-Thoothukudi gas pipeline is cleared",
+  "hi": "₹2,448.70 करोड़ की कोच्चि-तूतुकुड़ी गैस पाइपलाइन मंज़ूर",
+  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "KL:Ernakulam",
+   "TN:Thoothukkudi"
   ]
  },
  {
@@ -559,7 +730,26 @@
   "title": "The National Stock Exchange lists after a ₹22,562 crore share sale",
   "hi": "₹22,562 करोड़ के IPO के बाद नेशनल स्टॉक एक्सचेंज सूचीबद्ध",
   "url": "https://yourarmor.ai/ipo/year/2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The shares gained 1.85% on listing day.",
+  "detailHi": "सूचीबद्ध होने के दिन शेयर 1.85% चढ़ा।"
+ },
+ {
+  "id": "0924-2",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "MZ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A farmer from Sangau in Lawngtlai is picked for a UN women's award",
+  "hi": "लॉन्गतलाई के सांगाउ की किसान संयुक्त राष्ट्र महिला पुरस्कार के लिए चुनी गईं",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28",
+  "districts": [
+   "MZ:Lawngtlai"
+  ]
  },
  {
   "id": "0925-2",
@@ -661,6 +851,20 @@
   "districts": [
    "PB:Kapurthala"
   ]
+ },
+ {
+  "id": "0927-2",
+  "month": 9,
+  "day": 27,
+  "states": [
+   "CG"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "NMDC commissions a ₹5,427 crore iron ore and pellet project in Chhattisgarh",
+  "hi": "NMDC ने छत्तीसगढ़ में ₹5,427 करोड़ की लौह अयस्क और पेलेट परियोजना शुरू की",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28"
  },
  {
   "id": "0928-1",

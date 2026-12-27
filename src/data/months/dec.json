@@ -1,5 +1,21 @@
 [
  {
+  "id": "1201-5",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Lok Sabha passes the delimitation amendment by 363 votes to 166",
+  "hi": "लोकसभा ने परिसीमन संशोधन 166 के मुकाबले 363 मतों से पारित किया",
+  "url": "https://delimitation.in/delimitation-bill-vote-count/",
+  "added": "2026-12-28",
+  "detail": "The Rajya Sabha followed on 3 December by 177 votes to 65.",
+  "detailHi": "राज्यसभा ने 3 दिसंबर को 65 के मुकाबले 177 मतों से पारित किया।"
+ },
+ {
   "id": "1201-1",
   "month": 12,
   "day": 1,
@@ -39,7 +55,9 @@
   "title": "Ormax names Pritam and Pedro the most-watched web series of the year, with 23.5 million viewers",
   "hi": "ऑरमैक्स: 2.35 करोड़ दर्शकों के साथ प्रीतम एंड पेड्रो साल की सबसे ज़्यादा देखी गई वेब सीरीज़",
   "url": "https://telugurise.com/en/ormax-2026-ott-report-new-series",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Made In India: A Titan Story was second with 16.7 million and Chiraiya third with 16.3 million.",
+  "detailHi": "मेड इन इंडिया: अ टाइटन स्टोरी 1.67 करोड़ के साथ दूसरे और चिरैया 1.63 करोड़ के साथ तीसरे स्थान पर रही।"
  },
  {
   "id": "1201-4",
@@ -56,6 +74,25 @@
   "added": "2026-12-27",
   "districts": [
    "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "1201-6",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The 27th Hornbill Festival opens at Kisama near Kohima",
+  "hi": "कोहिमा के पास किसामा में 27वां हॉर्नबिल महोत्सव शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "added": "2026-12-28",
+  "detail": "The venue is about 12 km south of Kohima, and the festival runs to 10 December.",
+  "detailHi": "आयोजन स्थल कोहिमा से करीब 12 किमी दक्षिण में है और महोत्सव 10 दिसंबर तक है।",
+  "districts": [
+   "NL:Kohima"
   ]
  },
  {
@@ -87,7 +124,9 @@
   "title": "Parliament clears the delimitation amendment that enables women's reservation",
   "hi": "महिला आरक्षण का रास्ता खोलने वाला परिसीमन संशोधन संसद से पारित",
   "url": "https://avenuemail.in/parliament-passes-delimitation-bill-rajya-sabha-vote-177-votes/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Rajya Sabha vote was 177 to 65, after 363 to 166 in the Lok Sabha.",
+  "detailHi": "राज्यसभा में 177 के मुकाबले 65 और लोकसभा में 363 के मुकाबले 166 मत पड़े।"
  },
  {
   "id": "1203-2",
@@ -146,6 +185,23 @@
   "added": "2026-12-27",
   "districts": [
    "MP:Sheopur"
+  ]
+ },
+ {
+  "id": "1204-4",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "CG"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Raipur ships its first organic chamomile, about 910 kg, to Germany",
+  "hi": "रायपुर से जैविक कैमोमाइल की पहली खेप, करीब 910 किलो, जर्मनी भेजी गई",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28",
+  "districts": [
+   "CG:Raipur"
   ]
  },
  {
@@ -222,6 +278,23 @@
   "added": "2026-12-27",
   "districts": [
    "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "1208-4",
+  "month": 12,
+  "day": 8,
+  "states": [
+   "CG"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "An Indian grey wolf is recorded in Bijapur's Indravati reserve after nearly 60 years",
+  "hi": "बीजापुर के इंद्रावती रिज़र्व में करीब 60 साल बाद भारतीय भेड़िया दर्ज",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28",
+  "districts": [
+   "CG:Bijapur"
   ]
  },
  {
@@ -440,6 +513,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1214-3",
+  "month": 12,
+  "day": 14,
+  "states": [
+   "CG"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chhattisgarh launches five state missions worth ₹2,500 crore in Raipur",
+  "hi": "छत्तीसगढ़ ने रायपुर में ₹2,500 करोड़ के पांच मिशन शुरू किए",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28",
+  "districts": [
+   "CG:Raipur"
+  ]
+ },
+ {
   "id": "1215-1",
   "month": 12,
   "day": 15,
@@ -565,6 +655,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1217-3",
+  "month": 12,
+  "day": 17,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Bilaspur gets two road crossings worth ₹584 crore, one with a 5 km flyover",
+  "hi": "बिलासपुर को ₹584 करोड़ के दो रोड क्रॉसिंग, एक में 5 किमी फ्लाईओवर",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28",
+  "districts": [
+   "CG:Bilaspur"
+  ]
+ },
+ {
   "id": "1218-1",
   "month": 12,
   "day": 18,
@@ -597,6 +704,21 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "1219-1",
+  "month": 12,
+  "day": 19,
+  "states": [
+   "CG",
+   "UP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Centre clears buying over 3 lakh tonnes of pulses and oilseeds from farmers in two states",
+  "hi": "केंद्र ने दो राज्यों के किसानों से 3 लाख टन से ज़्यादा दालें और तिलहन खरीदने की मंज़ूरी दी",
+  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "added": "2026-12-28"
  },
  {
   "id": "1220-1",
@@ -690,6 +812,25 @@
   "hi": "संसद का शीतकालीन सत्र शुरू; 30 दिसंबर तक चलना तय",
   "url": "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1221-5",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Arunachal's first toy train starts at Tezu in Lohit district",
+  "hi": "अरुणाचल की पहली टॉय ट्रेन लोहित ज़िले के तेजू में शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Pema Khandu opened the train, called the Lohit Express, at Tezu Botanical Park.",
+  "detailHi": "मुख्यमंत्री पेमा खांडू ने तेजू बॉटनिकल पार्क में लोहित एक्सप्रेस नाम की ट्रेन शुरू की।",
+  "districts": [
+   "AR:Lohit"
+  ]
  },
  {
   "id": "1222-1",

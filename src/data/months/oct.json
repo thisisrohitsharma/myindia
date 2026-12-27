@@ -14,6 +14,22 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1001-2",
+  "month": 10,
+  "day": 1,
+  "states": [
+   "MN",
+   "NL",
+   "AR"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "AFSPA is extended by six months in parts of Manipur, Nagaland and Arunachal Pradesh",
+  "hi": "मणिपुर, नागालैंड और अरुणाचल के कुछ हिस्सों में AFSPA छह महीने बढ़ा",
+  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1002-1",
   "month": 10,
   "day": 2,
@@ -158,6 +174,23 @@
   ]
  },
  {
+  "id": "1007-4",
+  "month": 10,
+  "day": 7,
+  "states": [
+   "DL"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "India Mobile Congress opens in New Delhi, running to 10 October",
+  "hi": "नई दिल्ली में इंडिया मोबाइल कांग्रेस शुरू, 10 अक्टूबर तक",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "1008-1",
   "month": 10,
   "day": 8,
@@ -170,6 +203,20 @@
   "hi": "निफ्टी 22,231.80 पर बंद, 18 महीने का सबसे निचला स्तर",
   "url": "https://thewealthpalette.substack.com/p/2026-wrap-up-the-nifty-fell-to-an",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1009-1",
+  "month": 10,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India is 84th on the Henley passport index, with 55 visa-free destinations",
+  "hi": "हेनली पासपोर्ट सूचकांक में भारत 84वें स्थान पर, 55 जगह वीज़ा-मुक्त यात्रा",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-28"
  },
  {
   "id": "1010-1",
@@ -362,6 +409,25 @@
   ]
  },
  {
+  "id": "1015-3",
+  "month": 10,
+  "day": 15,
+  "states": [
+   "MZ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Mizoram moves benefit payments and budgets online from Aizawl",
+  "hi": "मिज़ोरम ने आइज़ोल से लाभ भुगतान और बजट ऑनलाइन किए",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Lalduhoma launched four systems, including e-Budget and full direct benefit transfer.",
+  "detailHi": "मुख्यमंत्री लालदुहोमा ने चार प्रणालियां शुरू कीं, जिनमें ई-बजट और पूरा प्रत्यक्ष लाभ अंतरण शामिल है।",
+  "districts": [
+   "MZ:Aizawl"
+  ]
+ },
+ {
   "id": "1016-1",
   "month": 10,
   "day": 16,
@@ -478,6 +544,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1019-2",
+  "month": 10,
+  "day": 19,
+  "states": [
+   "MZ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Mizoram's Chinmay Sutar makes an unbeaten 400 in the Ranji Trophy",
+  "hi": "मिज़ोरम के चिन्मय सुतार ने रणजी ट्रॉफी में नाबाद 400 रन बनाए",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1020-1",
   "month": 10,
   "day": 20,
@@ -521,6 +601,27 @@
   "districts": [
    "CG:Koriya"
   ]
+ },
+ {
+  "id": "1023-2",
+  "month": 10,
+  "day": 23,
+  "states": [
+   "LA",
+   "UK",
+   "HP",
+   "AR",
+   "SK",
+   "JK"
+  ],
+  "sector": "N",
+  "major": true,
+  "title": "India counts 718 snow leopards, 477 of them in Ladakh",
+  "hi": "भारत में 718 हिम तेंदुए गिने गए, इनमें 477 लद्दाख में",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "added": "2026-12-28",
+  "detail": "Uttarakhand has 124, Himachal Pradesh 51, Arunachal Pradesh 36, Sikkim 21, and Jammu and Kashmir 9.",
+  "detailHi": "उत्तराखंड में 124, हिमाचल में 51, अरुणाचल में 36, सिक्किम में 21 और जम्मू-कश्मीर में 9 हैं।"
  },
  {
   "id": "1023-1",
@@ -723,6 +824,56 @@
   ]
  },
  {
+  "id": "1029-2",
+  "month": 10,
+  "day": 29,
+  "states": [
+   "TR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tripura opens its first tea auction centre in Agartala",
+  "hi": "त्रिपुरा का पहला चाय नीलामी केंद्र अगरतला में शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28",
+  "districts": [
+   "TR:West Tripura"
+  ]
+ },
+ {
+  "id": "1029-3",
+  "month": 10,
+  "day": 29,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Tawang hosts the International Tourism Mart",
+  "hi": "तवांग में अंतरराष्ट्रीय पर्यटन मेला",
+  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "added": "2026-12-28",
+  "districts": [
+   "AR:Tawang"
+  ]
+ },
+ {
+  "id": "1029-4",
+  "month": 10,
+  "day": 29,
+  "states": [
+   "MZ"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Asian Development Bank releases the first $21.6 million for Mizoram's health scheme",
+  "hi": "एशियाई विकास बैंक ने मिज़ोरम की स्वास्थ्य योजना के लिए पहले 2.16 करोड़ डॉलर जारी किए",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28",
+  "detail": "The full loan is $108 million.",
+  "detailHi": "पूरा कर्ज़ 10.8 करोड़ डॉलर का है।"
+ },
+ {
   "id": "1030-1",
   "month": 10,
   "day": 30,
@@ -753,7 +904,9 @@
   "title": "Dhurandhar takes 12 prizes at the IIFA Awards, including best film",
   "hi": "IIFA पुरस्कारों में धुरंधर को सर्वश्रेष्ठ फिल्म समेत 12 पुरस्कार",
   "url": "https://www.india.com/entertainment/iifa-awards-2026-winners-list-dhurandhar-ranveer-singh-aditya-dhar-saiyaara-aneet-padda-ahaan-panday-rasha-thadani-take-home-top-honours-8540907/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Ranveer Singh won best actor, Aneet Padda best actress for Saiyaara and Aditya Dhar best director.",
+  "detailHi": "रणवीर सिंह सर्वश्रेष्ठ अभिनेता, सैयारा के लिए अनीत पड्डा सर्वश्रेष्ठ अभिनेत्री और आदित्य धर सर्वश्रेष्ठ निर्देशक रहे।"
  },
  {
   "id": "1030-2",
@@ -818,7 +971,9 @@
   "title": "Jio Platforms raises about ₹30,188 crore in India's largest IPO",
   "hi": "जियो प्लेटफॉर्म्स ने भारत के सबसे बड़े IPO से करीब ₹30,188 करोड़ जुटाए",
   "url": "https://www.tldr.money/articles/ipo/biggest-ipos-in-india",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The shares gained 26.68% on listing day.",
+  "detailHi": "सूचीबद्ध होने के दिन शेयर 26.68% चढ़ा।"
  },
  {
   "id": "1000-2",
@@ -847,5 +1002,21 @@
   "hi": "लद्दाख भारत का पहला पूर्ण प्रमाणित जैविक केंद्र शासित प्रदेश घोषित",
   "url": "https://www.gktoday.in/daily-current-affairs-quiz-october-28-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1000-4",
+  "month": 10,
+  "day": null,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Phone shipments for July to September fall about a quarter; Samsung is back in the lead",
+  "hi": "जुलाई-सितंबर में फोन की खेप करीब एक चौथाई घटी; सैमसंग फिर सबसे आगे",
+  "url": "https://indianopinion.org/india-smartphone-shipments-plunge-26-in-q3-2026-samsung-tops/",
+  "added": "2026-12-28",
+  "detail": "Omdia counts 3.58 crore phones, down 26%, with 67 lakh of them from Samsung.",
+  "detailHi": "ओम्डिया के अनुसार 3.58 करोड़ फोन बिके, 26% कम; इनमें 67 लाख सैमसंग के थे।"
  }
 ]

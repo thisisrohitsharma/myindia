@@ -90,6 +90,23 @@
   ]
  },
  {
+  "id": "0604-2",
+  "month": 6,
+  "day": 4,
+  "states": [
+   "TS"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "T-Mobile opens a technology centre in Hyderabad",
+  "hi": "टी-मोबाइल ने हैदराबाद में टेक्नोलॉजी सेंटर खोला",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "TS:Hyderabad"
+  ]
+ },
+ {
   "id": "0605-1",
   "month": 6,
   "day": 5,
@@ -201,6 +218,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0608-2",
+  "month": 6,
+  "day": 8,
+  "states": [
+   "AN"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "An airport costing up to ₹13,000 crore is approved for Great Nicobar",
+  "hi": "ग्रेट निकोबार के लिए ₹13,000 करोड़ तक का हवाई अड्डा मंज़ूर",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "AN:Nicobars"
+  ]
+ },
+ {
   "id": "0608-1",
   "month": 6,
   "day": 8,
@@ -213,6 +247,34 @@
   "hi": "भारत ने एकमात्र टेस्ट में अफगानिस्तान को पारी से हराया; पारी के अंतर से उसकी सबसे बड़ी जीत",
   "url": "https://en.wikipedia.org/wiki/Afghan_cricket_team_in_India_in_2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0608-3",
+  "month": 6,
+  "day": 8,
+  "states": [
+   "WB"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "West Bengal joins the Ayushman Bharat health insurance scheme",
+  "hi": "पश्चिम बंगाल आयुष्मान भारत स्वास्थ्य बीमा योजना में शामिल",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
+ },
+ {
+  "id": "0608-4",
+  "month": 6,
+  "day": 8,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "State Bank of India pays the government a dividend of ₹8,813 crore",
+  "hi": "भारतीय स्टेट बैंक ने सरकार को ₹8,813 करोड़ का लाभांश दिया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0609-1",
@@ -280,6 +342,41 @@
   ]
  },
  {
+  "id": "0610-4",
+  "month": 6,
+  "day": 10,
+  "states": [
+   "GJ"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Meta and Reliance announce a 168 MW data centre in Jamnagar",
+  "hi": "मेटा और रिलायंस ने जामनगर में 168 मेगावाट के डेटा सेंटर की घोषणा की",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "GJ:Jamnagar"
+  ]
+ },
+ {
+  "id": "0610-5",
+  "month": 6,
+  "day": 10,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ₹1,359 crore upgrade of the Nagaur-Bikaner highway is cleared",
+  "hi": "नागौर-बीकानेर राजमार्ग के लिए ₹1,359 करोड़ मंज़ूर",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "RJ:Nagaur",
+   "RJ:Bikaner"
+  ]
+ },
+ {
   "id": "0611-1",
   "month": 6,
   "day": 11,
@@ -341,6 +438,20 @@
   "districts": [
    "TS:Hyderabad"
   ]
+ },
+ {
+  "id": "0612-2",
+  "month": 6,
+  "day": 12,
+  "states": [
+   "OD"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Odisha makes education free from kindergarten to postgraduate level",
+  "hi": "ओडिशा में केजी से पीजी तक शिक्षा मुफ्त",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0613-1",
@@ -417,6 +528,37 @@
   "hi": "LNG जहाज़ दिशा तीन महीने में होर्मुज़ से निकलने वाला पहला भारतीय LNG जहाज़ बना",
   "url": "https://www.telegraphindia.com/india/indian-lng-carrier-disha-safely-transits-strait-of-hormuz-first-in-three-months-after-us-iran-peace-deal/cid/2165658",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0615-3",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "GJ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Gujarat unveils a new industrial policy in Gandhinagar",
+  "hi": "गुजरात ने गांधीनगर में नई औद्योगिक नीति जारी की",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "GJ:Gandhinagar"
+  ]
+ },
+ {
+  "id": "0615-4",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "TS"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Telangana starts a breakfast scheme",
+  "hi": "तेलंगाना में नाश्ता योजना शुरू",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
  },
  {
   "id": "0616-1",
@@ -498,6 +640,37 @@
   ]
  },
  {
+  "id": "0618-3",
+  "month": 6,
+  "day": 18,
+  "states": [
+   "OD"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Fossils about 15 million years old are found at Baripada, Mayurbhanj",
+  "hi": "मयूरभंज के बारीपदा में करीब 1.5 करोड़ साल पुराने जीवाश्म मिले",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "OD:Mayurbhanj"
+  ]
+ },
+ {
+  "id": "0618-4",
+  "month": 6,
+  "day": 18,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "IIT Delhi leads the IITs in the QS 2027 rankings at 118, ahead of Bombay at 134",
+  "hi": "QS 2027 रैंकिंग में IIT दिल्ली 118वें और IIT बॉम्बे 134वें स्थान पर",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0619-1",
   "month": 6,
   "day": 19,
@@ -512,6 +685,25 @@
   "added": "2026-12-27",
   "districts": [
    "ML:Ribhoi"
+  ]
+ },
+ {
+  "id": "0620-1",
+  "month": 6,
+  "day": 20,
+  "states": [
+   "GJ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "The AVC volleyball cup opens in Ahmedabad; India go on to win bronze",
+  "hi": "अहमदाबाद में एवीसी वॉलीबॉल कप शुरू; भारत ने आगे कांस्य जीता",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "detail": "The event ran to 28 June. India beat Bahrain 3-1 for third place.",
+  "detailHi": "प्रतियोगिता 28 जून तक चली। भारत ने बहरीन को 3-1 से हराकर तीसरा स्थान पाया।",
+  "districts": [
+   "GJ:Ahmedabad"
   ]
  },
  {
@@ -614,6 +806,20 @@
   ]
  },
  {
+  "id": "0624-2",
+  "month": 6,
+  "day": 24,
+  "states": [
+   "TN"
+  ],
+  "sector": "C",
+  "major": true,
+  "title": "ISRO test-fires a semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri",
+  "hi": "इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन का परीक्षण किया",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0625-1",
   "month": 6,
   "day": 25,
@@ -665,6 +871,20 @@
   ]
  },
  {
+  "id": "0625-4",
+  "month": 6,
+  "day": 25,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "CBI searches more than 80 places in 16 states in Operation Chakra-VI",
+  "hi": "ऑपरेशन चक्र-6 में सीबीआई की 16 राज्यों में 80 से ज़्यादा जगह तलाशी",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0626-1",
   "month": 6,
   "day": 26,
@@ -677,6 +897,23 @@
   "hi": "असम में छोटे चाय उत्पादक अब किसान आईडी के लिए पंजीकरण कर सकेंगे",
   "url": "https://www.examveda.com/current-affair-of-june-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0626-2",
+  "month": 6,
+  "day": 26,
+  "states": [
+   "TN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "A hydrogen plant opens at Kalpakkam, Chengalpattu",
+  "hi": "चेंगलपट्टू के कलपक्कम में हाइड्रोजन संयंत्र शुरू",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "TN:Chengalpattu"
+  ]
  },
  {
   "id": "0627-1",
@@ -723,6 +960,23 @@
   "hi": "लीक के शक में राज्य शिक्षक पात्रता परीक्षा एक दिन पहले टाली गई",
   "url": "https://www.freepressjournal.in/education/maharashtra-teachers-eligibility-test-2026-postponed-after-alleged-paper-leak-official-msce-notice-issued",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0627-4",
+  "month": 6,
+  "day": 27,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "India's first landing approach guided by GAGAN satellites is flown at Udaipur",
+  "hi": "उदयपुर में गगन उपग्रह प्रणाली से भारत का पहला लैंडिंग एप्रोच",
+  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "added": "2026-12-28",
+  "districts": [
+   "RJ:Udaipur"
+  ]
  },
  {
   "id": "0628-1",

@@ -14,6 +14,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0503-1",
+  "month": 5,
+  "day": 3,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "NEET-UG is held, nine days before it is cancelled",
+  "hi": "NEET-UG परीक्षा हुई; नौ दिन बाद रद्द कर दी गई",
+  "url": "https://www.bbc.com/news/articles/cwy2gd508n9o",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0504-1",
   "month": 5,
   "day": 4,
@@ -282,6 +296,20 @@
   ]
  },
  {
+  "id": "0513-5",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "MZ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "The Centre launches a ₹189.79 crore ginger mission for Mizoram",
+  "hi": "केंद्र ने मिज़ोरम के लिए ₹189.79 करोड़ का अदरक मिशन शुरू किया",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0514-1",
   "month": 5,
   "day": 14,
@@ -426,6 +454,25 @@
   "hi": "ओडिशा कक्षा 12 के नतीजे घोषित",
   "url": "https://blog.indiaresults.com/news/upcoming-results/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0521-2",
+  "month": 5,
+  "day": 21,
+  "states": [
+   "WB"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "East Bengal win the Indian Super League for the first time, beating Inter Kashi 2-1 in Kolkata",
+  "hi": "ईस्ट बंगाल ने कोलकाता में इंटर काशी को 2-1 से हराकर पहली बार इंडियन सुपर लीग जीती",
+  "url": "https://www.indiansuperleague.com/news/painted-red-and-gold-east-bengal-won-maiden-isl-title",
+  "added": "2026-12-28",
+  "detail": "The match was played at Kishore Bharati Krirangan.",
+  "detailHi": "मैच किशोर भारती क्रीड़ांगन में खेला गया।",
+  "districts": [
+   "WB:Kolkata"
+  ]
  },
  {
   "id": "0521-1",
@@ -680,6 +727,23 @@
   "added": "2026-12-27",
   "districts": [
    "PY:Puducherry"
+  ]
+ },
+ {
+  "id": "0529-4",
+  "month": 5,
+  "day": 29,
+  "states": [
+   "NL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A new cascade frog is described from Kiphire district",
+  "hi": "किफिरे ज़िले से झरने में रहने वाले मेंढक की नई प्रजाति दर्ज",
+  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "added": "2026-12-28",
+  "districts": [
+   "NL:Kiphire"
   ]
  },
  {

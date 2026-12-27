@@ -144,3 +144,12 @@ Mysuru|KA|Mysuru
 Andhra coast|AP|East Godavari
 Chamoli|UK|Chamoli
 Dhar|MP|Dhar
+Rüsoma|NL|Kohima
+Kisama|NL|Kohima
+Silchar|AS|Cachar
+Sairang|MZ|Aizawl
+Great Nicobar|AN|Nicobars
+Hollongi|AR|Papum Pare
+Konark|OD|Puri
+Tezu|AR|Lohit
+Tawang|AR|Tawang

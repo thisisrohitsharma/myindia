@@ -45,6 +45,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0102-3",
+  "month": 1,
+  "day": 2,
+  "states": [
+   "TR"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Tripura's power control centre gets a cyber security certificate, a first for the North-East",
+  "hi": "त्रिपुरा के बिजली नियंत्रण केंद्र को साइबर सुरक्षा प्रमाणपत्र, पूर्वोत्तर में पहली बार",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0103-1",
   "month": 1,
   "day": 3,
@@ -306,6 +320,20 @@
   ]
  },
  {
+  "id": "0115-2",
+  "month": 1,
+  "day": 15,
+  "states": [
+   "TR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tripura Gramin Bank rolls out a solar-powered ATM van",
+  "hi": "त्रिपुरा ग्रामीण बैंक ने सौर ऊर्जा से चलने वाली एटीएम वैन शुरू की",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0116-1",
   "month": 1,
   "day": 16,
@@ -529,7 +557,23 @@
   "title": "Padma Awards go to 131 people, with Dharmendra and V. S. Achuthanandan among five Padma Vibhushan names",
   "hi": "131 पद्म पुरस्कार घोषित; पांच पद्म विभूषण में धर्मेंद्र और वी. एस. अच्युतानंदन के नाम",
   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2218547",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The other three Padma Vibhushan names are K. T. Thomas, N. Rajam and P. Narayanan.",
+  "detailHi": "बाकी तीन पद्म विभूषण नाम के. टी. थॉमस, एन. राजम और पी. नारायणन हैं।"
+ },
+ {
+  "id": "0125-2",
+  "month": 1,
+  "day": 25,
+  "states": [
+   "TR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Work begins on an ₹80 crore agarwood scheme at North Fulkabari",
+  "hi": "उत्तर फुलकाबाड़ी में ₹80 करोड़ की अगरवुड योजना का काम शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28"
  },
  {
   "id": "0126-1",
@@ -590,6 +634,23 @@
   "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौता पूरा किया (हस्ताक्षर 16 दिसंबर को)",
   "url": "https://www.bbc.com/news/articles/crrnee01r9jo",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0127-2",
+  "month": 1,
+  "day": 27,
+  "states": [
+   "AS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Two bamboo projects worth ₹82.5 crore are launched in Guwahati",
+  "hi": "गुवाहाटी में ₹82.5 करोड़ की दो बांस परियोजनाएं शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "added": "2026-12-28",
+  "districts": [
+   "AS:Kamrup Metropolitan"
+  ]
  },
  {
   "id": "0128-1",
@@ -685,6 +746,23 @@
   "added": "2026-12-27",
   "districts": [
    "HR:Gurugram"
+  ]
+ },
+ {
+  "id": "0131-3",
+  "month": 1,
+  "day": 31,
+  "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The orange festival opens at Rüsoma village near Kohima",
+  "hi": "कोहिमा के पास रुसोमा गांव में संतरा महोत्सव शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "added": "2026-12-28",
+  "districts": [
+   "NL:Kohima"
   ]
  },
  {

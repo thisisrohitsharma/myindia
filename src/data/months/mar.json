@@ -31,6 +31,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0302-2",
+  "month": 3,
+  "day": 2,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "India signs a C$2.6 billion uranium supply deal with Canada's Cameco",
+  "hi": "भारत ने कनाडा की कैमेको से 2.6 अरब कनाडाई डॉलर का यूरेनियम समझौता किया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0303-1",
   "month": 3,
   "day": 3,
@@ -101,6 +115,23 @@
   "added": "2026-12-27",
   "districts": [
    "AS:Karbi Anglong"
+  ]
+ },
+ {
+  "id": "0305-3",
+  "month": 3,
+  "day": 5,
+  "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "The Raisina Dialogue opens in New Delhi, running to 7 March",
+  "hi": "नई दिल्ली में रायसीना डायलॉग शुरू, 7 मार्च तक",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
   ]
  },
  {
@@ -378,6 +409,20 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0315-2",
+  "month": 3,
+  "day": 15,
+  "states": [
+   "IN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Shubman Gill and Smriti Mandhana are honoured at the BCCI awards",
+  "hi": "बीसीसीआई पुरस्कारों में शुभमन गिल और स्मृति मंधाना सम्मानित",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0316-1",
   "month": 3,
   "day": 16,
@@ -519,6 +564,20 @@
   "hi": "हिमाचल का ₹54,928 करोड़ का बजट; ₹6,577 करोड़ राजस्व घाटे का अनुमान",
   "url": "https://theprint.in/india/political-controversies-financial-crisis-firing-incidents-marked-2026-in-himachal-pradesh/3131221/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0322-1",
+  "month": 3,
+  "day": 22,
+  "states": [
+   "IN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "World Water Day is marked",
+  "hi": "विश्व जल दिवस मनाया गया",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "added": "2026-12-28"
  },
  {
   "id": "0323-2",
@@ -712,6 +771,20 @@
   "districts": [
    "BR:Nalanda"
   ]
+ },
+ {
+  "id": "0331-3",
+  "month": 3,
+  "day": 31,
+  "states": [
+   "NL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Nagaland is allotted ₹3,880 crore under the Pride of Hills scheme",
+  "hi": "प्राइड ऑफ हिल्स योजना में नागालैंड को ₹3,880 करोड़",
+  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "added": "2026-12-28"
  },
  {
   "id": "0300-7",

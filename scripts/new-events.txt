@@ -326,3 +326,86 @@
 1218|DL|I|0|Japan lends about ₹6,624 crore for 16 km of new Delhi Metro lines|https://www.handwrittennotes.store/current-affairs/state-pcs|दिल्ली मेट्रो की 16 किमी नई लाइनों के लिए जापान से करीब ₹6,624 करोड़ का कर्ज़
 1220|RJ|W|0|India hands the BRICS chair to China at a meeting in Jaipur|https://www.handwrittennotes.store/current-affairs/state-pcs|जयपुर की बैठक में भारत ने ब्रिक्स की अध्यक्षता चीन को सौंपी
 1226|CH|Y|0|A national youth volunteer training programme opens in Chandigarh|https://testbook.com/prep/current-affairs-27-december-2026|चंडीगढ़ में राष्ट्रीय युवा स्वयंसेवक प्रशिक्षण कार्यक्रम शुरू
+0102|TR|S|0|Tripura's power control centre gets a cyber security certificate, a first for the North-East|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा के बिजली नियंत्रण केंद्र को साइबर सुरक्षा प्रमाणपत्र, पूर्वोत्तर में पहली बार
+0115|TR|E|0|Tripura Gramin Bank rolls out a solar-powered ATM van|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा ग्रामीण बैंक ने सौर ऊर्जा से चलने वाली एटीएम वैन शुरू की
+0125|TR|E|0|Work begins on an ₹80 crore agarwood scheme at North Fulkabari|https://www.gktoday.in/current-affairs/category/tripura/|उत्तर फुलकाबाड़ी में ₹80 करोड़ की अगरवुड योजना का काम शुरू
+0127|AS|E|0|Two bamboo projects worth ₹82.5 crore are launched in Guwahati|https://www.gktoday.in/current-affairs/category/nagaland/|गुवाहाटी में ₹82.5 करोड़ की दो बांस परियोजनाएं शुरू
+0131|NL|K|0|The orange festival opens at Rüsoma village near Kohima|https://www.gktoday.in/current-affairs/category/nagaland/|कोहिमा के पास रुसोमा गांव में संतरा महोत्सव शुरू
+0202|MZ|E|0|Mizoram starts buying ginger and broomsticks straight from farmers|https://www.gktoday.in/current-affairs/category/mizoram/|मिज़ोरम ने किसानों से सीधे अदरक और झाड़ू खरीदना शुरू किया
+0203|TR|P|0|Tripura tops the national index of village council progress|https://www.gktoday.in/current-affairs/category/tripura/|पंचायत प्रगति के राष्ट्रीय सूचकांक में त्रिपुरा सबसे ऊपर
+0205|IN|W|0|The Seychelles president begins a six-day visit and India announces $175 million of support|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|सेशेल्स के राष्ट्रपति का छह दिन का दौरा शुरू; भारत ने 17.5 करोड़ डॉलर की मदद घोषित की
+0214|DL|W|0|New Delhi hosts the first BRICS sherpas' meeting of India's year in the chair|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|भारत की अध्यक्षता में ब्रिक्स शेरपाओं की पहली बैठक नई दिल्ली में
+0215|XX|W|0|The Munich Security Conference ends; External Affairs Minister S. Jaishankar took part|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|म्यूनिख सुरक्षा सम्मेलन समाप्त; विदेश मंत्री एस. जयशंकर शामिल हुए
+0217|IN|W|0|French President Emmanuel Macron starts a three-day visit to India|https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026|फ्रांस के राष्ट्रपति इमैनुएल मैक्रों का तीन दिन का भारत दौरा शुरू
+0220|AS/MZ|I|0|A passenger train starts between Silchar in Cachar and Sairang near Aizawl|https://www.gktoday.in/current-affairs/category/mizoram/|कछार के सिलचर और आइज़ोल के पास सायरंग के बीच यात्री ट्रेन शुरू
+0302|IN|E|1|India signs a C$2.6 billion uranium supply deal with Canada's Cameco|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|भारत ने कनाडा की कैमेको से 2.6 अरब कनाडाई डॉलर का यूरेनियम समझौता किया
+0305|DL|W|0|The Raisina Dialogue opens in New Delhi, running to 7 March|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|नई दिल्ली में रायसीना डायलॉग शुरू, 7 मार्च तक
+0322|IN|N|0|World Water Day is marked|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|विश्व जल दिवस मनाया गया
+0331|NL|E|0|Nagaland is allotted ₹3,880 crore under the Pride of Hills scheme|https://www.gktoday.in/current-affairs/category/nagaland/|प्राइड ऑफ हिल्स योजना में नागालैंड को ₹3,880 करोड़
+0418|TR|P|1|Tipra Motha wins a second term in the Tripura tribal council|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा जनजातीय परिषद में टिपरा मोथा लगातार दूसरी बार जीती
+0503|IN|Y|0|NEET-UG is held, nine days before it is cancelled|https://www.bbc.com/news/articles/cwy2gd508n9o|NEET-UG परीक्षा हुई; नौ दिन बाद रद्द कर दी गई
+0513|MZ|E|0|The Centre launches a ₹189.79 crore ginger mission for Mizoram|https://www.gktoday.in/current-affairs/category/mizoram/|केंद्र ने मिज़ोरम के लिए ₹189.79 करोड़ का अदरक मिशन शुरू किया
+0521|WB|G|1|East Bengal win the Indian Super League for the first time, beating Inter Kashi 2-1 in Kolkata|https://www.indiansuperleague.com/news/painted-red-and-gold-east-bengal-won-maiden-isl-title|ईस्ट बंगाल ने कोलकाता में इंटर काशी को 2-1 से हराकर पहली बार इंडियन सुपर लीग जीती
+0529|NL|N|0|A new cascade frog is described from Kiphire district|https://www.gktoday.in/current-affairs/category/nagaland/|किफिरे ज़िले से झरने में रहने वाले मेंढक की नई प्रजाति दर्ज
+0604|TS|S|0|T-Mobile opens a technology centre in Hyderabad|https://www.examveda.com/current-affair-of-june-2026/|टी-मोबाइल ने हैदराबाद में टेक्नोलॉजी सेंटर खोला
+0608|AN|I|1|An airport costing up to ₹13,000 crore is approved for Great Nicobar|https://www.examveda.com/current-affair-of-june-2026/|ग्रेट निकोबार के लिए ₹13,000 करोड़ तक का हवाई अड्डा मंज़ूर
+0608|WB|H|0|West Bengal joins the Ayushman Bharat health insurance scheme|https://www.examveda.com/current-affair-of-june-2026/|पश्चिम बंगाल आयुष्मान भारत स्वास्थ्य बीमा योजना में शामिल
+0610|GJ|S|0|Meta and Reliance announce a 168 MW data centre in Jamnagar|https://www.examveda.com/current-affair-of-june-2026/|मेटा और रिलायंस ने जामनगर में 168 मेगावाट के डेटा सेंटर की घोषणा की
+0618|OD|C|0|Fossils about 15 million years old are found at Baripada, Mayurbhanj|https://www.examveda.com/current-affair-of-june-2026/|मयूरभंज के बारीपदा में करीब 1.5 करोड़ साल पुराने जीवाश्म मिले
+0620|GJ|G|0|The AVC volleyball cup opens in Ahmedabad; India go on to win bronze|https://www.examveda.com/current-affair-of-june-2026/|अहमदाबाद में एवीसी वॉलीबॉल कप शुरू; भारत ने आगे कांस्य जीता
+0626|TN|C|0|A hydrogen plant opens at Kalpakkam, Chengalpattu|https://www.examveda.com/current-affair-of-june-2026/|चेंगलपट्टू के कलपक्कम में हाइड्रोजन संयंत्र शुरू
+0627|RJ|I|0|India's first landing approach guided by GAGAN satellites is flown at Udaipur|https://www.examveda.com/current-affair-of-june-2026/|उदयपुर में गगन उपग्रह प्रणाली से भारत का पहला लैंडिंग एप्रोच
+0703|NL|G|0|Hokato Sema of Nagaland becomes world number one in para shot put F57|https://www.gktoday.in/current-affairs/category/nagaland/|नागालैंड के होकातो सेमा पैरा शॉटपुट F57 में दुनिया के नंबर एक बने
+0803|AR|N|1|Glaw Lake becomes Arunachal's first Ramsar wetland, India's 101st|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|ग्लॉ झील अरुणाचल का पहला और भारत का 101वां रामसर स्थल बनी
+0805|CG|S|0|Chhattisgarh approves a ₹500 crore AI mission|https://www.examveda.com/current-affair-of-august-2026/|छत्तीसगढ़ ने ₹500 करोड़ का AI मिशन मंज़ूर किया
+0812|AR|N|0|A rare Himalayan bee is recorded in India for the first time, in Tawang|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|तवांग में एक दुर्लभ हिमालयी मधुमक्खी भारत में पहली बार दर्ज
+0814|DL|E|0|Power Grid gets a government award for its internship programme in New Delhi|https://www.examveda.com/current-affair-of-august-2026/|नई दिल्ली में पावर ग्रिड को इंटर्नशिप कार्यक्रम के लिए सरकारी सम्मान
+0817|KA|S|0|QpiAI opens a quantum chip facility in Bengaluru|https://www.examveda.com/current-affair-of-august-2026/|QpiAI ने बेंगलुरु में क्वांटम चिप केंद्र खोला
+0826|DL|Y|1|Delhi launches the Lakshmi Yojana, which pays ₹2,500 a month|https://www.examveda.com/current-affair-of-august-2026/|दिल्ली में ₹2,500 महीने की लक्ष्मी योजना शुरू
+0831|PB|S|0|The Green Forge complex opens in Mohali|https://www.examveda.com/current-affair-of-august-2026/|मोहाली में ग्रीन फोर्ज परिसर शुरू
+0902|TR|E|0|Organic rice from Tripura is shipped to Austria and the Netherlands|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा का जैविक चावल ऑस्ट्रिया और नीदरलैंड भेजा गया
+0906|AR|D|0|Indian and Chinese corps commanders meet in Arunachal Pradesh for the first time|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|भारत और चीन के कोर कमांडरों की अरुणाचल प्रदेश में पहली बैठक
+0908|GJ|I|0|Vadodara gets projects worth ₹35,000 crore|https://www.examveda.com/current-affair-of-september-2026/|वडोदरा को ₹35,000 करोड़ की परियोजनाएं
+0909|CG|S|0|Chhattisgarh sets up a five-year, ₹500 crore startup mission|https://www.gktoday.in/current-affairs/category/chhattisgarh/|छत्तीसगढ़ ने पांच साल का ₹500 करोड़ का स्टार्टअप मिशन बनाया
+0913|MZ|N|0|A new toad, Duttaphrynus phawngpui, is described from Mizoram|https://www.examveda.com/current-affair-of-september-2026/|मिज़ोरम से टोड की नई प्रजाति डटाफ्राइनस फॉन्गपुई दर्ज
+0913|TR|H|0|Tripura finds 19 illegal rehabilitation centres and sends them notices|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा में 19 अवैध पुनर्वास केंद्र मिले, नोटिस जारी
+0918|OD|E|0|ONGC finds gas off Konark in Puri district|https://www.examveda.com/current-affair-of-september-2026/|ONGC को पुरी ज़िले के कोणार्क के पास समुद्र में गैस मिली
+0920|AS|E|1|Dhubri is to get a ₹48,000 crore, 3,200 MW thermal power plant|https://www.examveda.com/current-affair-of-september-2026/|धुबरी में ₹48,000 करोड़ का 3,200 मेगावाट ताप बिजलीघर बनेगा
+0924|MZ|E|0|A farmer from Sangau in Lawngtlai is picked for a UN women's award|https://www.gktoday.in/current-affairs/category/mizoram/|लॉन्गतलाई के सांगाउ की किसान संयुक्त राष्ट्र महिला पुरस्कार के लिए चुनी गईं
+0927|CG|E|0|NMDC commissions a ₹5,427 crore iron ore and pellet project in Chhattisgarh|https://www.gktoday.in/current-affairs/category/chhattisgarh/|NMDC ने छत्तीसगढ़ में ₹5,427 करोड़ की लौह अयस्क और पेलेट परियोजना शुरू की
+1001|MN/NL/AR|D|0|AFSPA is extended by six months in parts of Manipur, Nagaland and Arunachal Pradesh|https://www.gktoday.in/current-affairs/category/nagaland/|मणिपुर, नागालैंड और अरुणाचल के कुछ हिस्सों में AFSPA छह महीने बढ़ा
+1009|IN|W|0|India is 84th on the Henley passport index, with 55 visa-free destinations|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|हेनली पासपोर्ट सूचकांक में भारत 84वें स्थान पर, 55 जगह वीज़ा-मुक्त यात्रा
+1015|MZ|I|0|Mizoram moves benefit payments and budgets online from Aizawl|https://www.gktoday.in/current-affairs/category/mizoram/|मिज़ोरम ने आइज़ोल से लाभ भुगतान और बजट ऑनलाइन किए
+1019|MZ|G|0|Mizoram's Chinmay Sutar makes an unbeaten 400 in the Ranji Trophy|https://www.gktoday.in/current-affairs/category/mizoram/|मिज़ोरम के चिन्मय सुतार ने रणजी ट्रॉफी में नाबाद 400 रन बनाए
+1023|LA/UK/HP/AR/SK/JK|N|1|India counts 718 snow leopards, 477 of them in Ladakh|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|भारत में 718 हिम तेंदुए गिने गए, इनमें 477 लद्दाख में
+1029|TR|E|0|Tripura opens its first tea auction centre in Agartala|https://www.gktoday.in/current-affairs/category/tripura/|त्रिपुरा का पहला चाय नीलामी केंद्र अगरतला में शुरू
+1029|AR|K|0|Tawang hosts the International Tourism Mart|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|तवांग में अंतरराष्ट्रीय पर्यटन मेला
+1029|MZ|H|0|Asian Development Bank releases the first $21.6 million for Mizoram's health scheme|https://www.gktoday.in/current-affairs/category/mizoram/|एशियाई विकास बैंक ने मिज़ोरम की स्वास्थ्य योजना के लिए पहले 2.16 करोड़ डॉलर जारी किए
+1000|IN|S|0|Phone shipments for July to September fall about a quarter; Samsung is back in the lead|https://indianopinion.org/india-smartphone-shipments-plunge-26-in-q3-2026-samsung-tops/|जुलाई-सितंबर में फोन की खेप करीब एक चौथाई घटी; सैमसंग फिर सबसे आगे
+1106|AR|L|0|Rajesh Kumar takes over as police chief of Arunachal Pradesh|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|राजेश कुमार ने अरुणाचल प्रदेश के पुलिस प्रमुख का पद संभाला
+1122|AR|A|0|Amit Shah opens a disaster response battalion campus at Hollongi, Papum Pare|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|अमित शाह ने पापुम पारे के होलोंगी में आपदा मोचन बल का परिसर खोला
+1201|IN|P|1|Lok Sabha passes the delimitation amendment by 363 votes to 166|https://delimitation.in/delimitation-bill-vote-count/|लोकसभा ने परिसीमन संशोधन 166 के मुकाबले 363 मतों से पारित किया
+1201|NL|K|0|The 27th Hornbill Festival opens at Kisama near Kohima|https://www.gktoday.in/current-affairs/category/nagaland/|कोहिमा के पास किसामा में 27वां हॉर्नबिल महोत्सव शुरू
+1204|CG|E|0|Raipur ships its first organic chamomile, about 910 kg, to Germany|https://www.gktoday.in/current-affairs/category/chhattisgarh/|रायपुर से जैविक कैमोमाइल की पहली खेप, करीब 910 किलो, जर्मनी भेजी गई
+1208|CG|N|0|An Indian grey wolf is recorded in Bijapur's Indravati reserve after nearly 60 years|https://www.gktoday.in/current-affairs/category/chhattisgarh/|बीजापुर के इंद्रावती रिज़र्व में करीब 60 साल बाद भारतीय भेड़िया दर्ज
+1214|CG|P|0|Chhattisgarh launches five state missions worth ₹2,500 crore in Raipur|https://www.gktoday.in/current-affairs/category/chhattisgarh/|छत्तीसगढ़ ने रायपुर में ₹2,500 करोड़ के पांच मिशन शुरू किए
+1217|CG|I|0|Bilaspur gets two road crossings worth ₹584 crore, one with a 5 km flyover|https://www.gktoday.in/current-affairs/category/chhattisgarh/|बिलासपुर को ₹584 करोड़ के दो रोड क्रॉसिंग, एक में 5 किमी फ्लाईओवर
+1219|CG/UP|E|0|Centre clears buying over 3 lakh tonnes of pulses and oilseeds from farmers in two states|https://www.gktoday.in/current-affairs/category/chhattisgarh/|केंद्र ने दो राज्यों के किसानों से 3 लाख टन से ज़्यादा दालें और तिलहन खरीदने की मंज़ूरी दी
+1221|AR|K|0|Arunachal's first toy train starts at Tezu in Lohit district|https://www.gktoday.in/current-affairs/category/arunachal-pradesh/|अरुणाचल की पहली टॉय ट्रेन लोहित ज़िले के तेजू में शुरू
+0608|IN|E|0|State Bank of India pays the government a dividend of ₹8,813 crore|https://www.examveda.com/current-affair-of-june-2026/|भारतीय स्टेट बैंक ने सरकार को ₹8,813 करोड़ का लाभांश दिया
+0610|RJ|I|0|A ₹1,359 crore upgrade of the Nagaur-Bikaner highway is cleared|https://www.examveda.com/current-affair-of-june-2026/|नागौर-बीकानेर राजमार्ग के लिए ₹1,359 करोड़ मंज़ूर
+0612|OD|Y|0|Odisha makes education free from kindergarten to postgraduate level|https://www.examveda.com/current-affair-of-june-2026/|ओडिशा में केजी से पीजी तक शिक्षा मुफ्त
+0615|GJ|E|0|Gujarat unveils a new industrial policy in Gandhinagar|https://www.examveda.com/current-affair-of-june-2026/|गुजरात ने गांधीनगर में नई औद्योगिक नीति जारी की
+0615|TS|Y|0|Telangana starts a breakfast scheme|https://www.examveda.com/current-affair-of-june-2026/|तेलंगाना में नाश्ता योजना शुरू
+0618|IN|Y|0|IIT Delhi leads the IITs in the QS 2027 rankings at 118, ahead of Bombay at 134|https://www.examveda.com/current-affair-of-june-2026/|QS 2027 रैंकिंग में IIT दिल्ली 118वें और IIT बॉम्बे 134वें स्थान पर
+0624|TN|C|1|ISRO test-fires a semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri|https://www.examveda.com/current-affair-of-june-2026/|इसरो ने महेंद्रगिरि में 175 टन थ्रस्ट पर सेमी-क्रायोजेनिक इंजन का परीक्षण किया
+0625|IN|L|0|CBI searches more than 80 places in 16 states in Operation Chakra-VI|https://www.examveda.com/current-affair-of-june-2026/|ऑपरेशन चक्र-6 में सीबीआई की 16 राज्यों में 80 से ज़्यादा जगह तलाशी
+0802|RJ|I|0|Rajsamand gets 347 projects worth ₹491 crore|https://www.examveda.com/current-affair-of-august-2026/|राजसमंद को ₹491 करोड़ की 347 परियोजनाएं
+0804|MP|C|0|An African swine fever vaccine for pigs is announced in Bhopal|https://www.examveda.com/current-affair-of-august-2026/|भोपाल में सूअरों के लिए अफ्रीकन स्वाइन फीवर के टीके की घोषणा
+0819|BR|I|0|A ₹3,590.73 crore stretch of NH-22 is approved in Bihar|https://www.examveda.com/current-affair-of-august-2026/|बिहार में NH-22 के ₹3,590.73 करोड़ के हिस्से को मंज़ूरी
+0827|KA|E|0|Hindalco opens a plant in Belagavi|https://www.examveda.com/current-affair-of-august-2026/|हिंडाल्को ने बेलगावी में संयंत्र शुरू किया
+0901|KL|E|0|Vizhinjam port near Thiruvananthapuram sends its first export consignment|https://www.examveda.com/current-affair-of-september-2026/|तिरुवनंतपुरम के पास विझिंजम बंदरगाह से पहली निर्यात खेप रवाना
+0909|KA|E|0|Karnataka brings an aerospace policy aiming for ₹60,000 crore|https://www.examveda.com/current-affair-of-september-2026/|कर्नाटक की ₹60,000 करोड़ के लक्ष्य वाली एयरोस्पेस नीति
+0921|KL/TN|E|0|A ₹2,448.70 crore Kochi-Thoothukudi gas pipeline is cleared|https://www.examveda.com/current-affair-of-september-2026/|₹2,448.70 करोड़ की कोच्चि-तूतुकुड़ी गैस पाइपलाइन मंज़ूर
+1007|DL|S|0|India Mobile Congress opens in New Delhi, running to 10 October|https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026|नई दिल्ली में इंडिया मोबाइल कांग्रेस शुरू, 10 अक्टूबर तक
+0315|IN|G|0|Shubman Gill and Smriti Mandhana are honoured at the BCCI awards|https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026|बीसीसीआई पुरस्कारों में शुभमन गिल और स्मृति मंधाना सम्मानित

@@ -12,7 +12,9 @@
   "hi": "केंद्रीय बजट 2026-27: ₹53.5 लाख करोड़ खर्च, 4.3% घाटे का लक्ष्य, आयकर स्लैब में बदलाव नहीं",
   "url": "https://scroll.in/latest/1090413/scroll_in",
   "added": "2026-12-27",
-  "time": "11:00"
+  "time": "11:00",
+  "detail": "Capital spending is ₹12.2 lakh crore and gross borrowing ₹17.2 lakh crore.",
+  "detailHi": "पूंजीगत खर्च ₹12.2 लाख करोड़ और कुल उधारी ₹17.2 लाख करोड़ है।"
  },
  {
   "id": "0202-1",
@@ -27,6 +29,20 @@
   "hi": "राष्ट्रपति ट्रंप के घोषित व्यापार समझौते में अमेरिका ने भारतीय सामान पर शुल्क घटाकर 18% किया",
   "url": "https://www.france24.com/en/live-news/20260202-trump-cuts-india-tariffs-says-modi-will-stop-buying-russian-oil",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0202-2",
+  "month": 2,
+  "day": 2,
+  "states": [
+   "MZ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Mizoram starts buying ginger and broomsticks straight from farmers",
+  "hi": "मिज़ोरम ने किसानों से सीधे अदरक और झाड़ू खरीदना शुरू किया",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28"
  },
  {
   "id": "0203-1",
@@ -58,6 +74,20 @@
   "hi": "पेनिसिलिन G, 6-APA और एमोक्सिसिलिन पर एक साल के लिए न्यूनतम आयात मूल्य तय",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0203-3",
+  "month": 2,
+  "day": 3,
+  "states": [
+   "TR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Tripura tops the national index of village council progress",
+  "hi": "पंचायत प्रगति के राष्ट्रीय सूचकांक में त्रिपुरा सबसे ऊपर",
+  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "added": "2026-12-28"
  },
  {
   "id": "0204-1",
@@ -106,6 +136,20 @@
   "districts": [
    "GJ:Vadodara"
   ]
+ },
+ {
+  "id": "0205-3",
+  "month": 2,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "The Seychelles president begins a six-day visit and India announces $175 million of support",
+  "hi": "सेशेल्स के राष्ट्रपति का छह दिन का दौरा शुरू; भारत ने 17.5 करोड़ डॉलर की मदद घोषित की",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28"
  },
  {
   "id": "0206-1",
@@ -305,6 +349,37 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0214-2",
+  "month": 2,
+  "day": 14,
+  "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "New Delhi hosts the first BRICS sherpas' meeting of India's year in the chair",
+  "hi": "भारत की अध्यक्षता में ब्रिक्स शेरपाओं की पहली बैठक नई दिल्ली में",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0215-1",
+  "month": 2,
+  "day": 15,
+  "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "The Munich Security Conference ends; External Affairs Minister S. Jaishankar took part",
+  "hi": "म्यूनिख सुरक्षा सम्मेलन समाप्त; विदेश मंत्री एस. जयशंकर शामिल हुए",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0216-1",
   "month": 2,
   "day": 16,
@@ -355,6 +430,20 @@
   "districts": [
    "PB:Ludhiana"
   ]
+ },
+ {
+  "id": "0217-3",
+  "month": 2,
+  "day": 17,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "French President Emmanuel Macron starts a three-day visit to India",
+  "hi": "फ्रांस के राष्ट्रपति इमैनुएल मैक्रों का तीन दिन का भारत दौरा शुरू",
+  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "added": "2026-12-28"
  },
  {
   "id": "0218-1",
@@ -451,6 +540,25 @@
   "hi": "कृत्रिम सामग्री पर नए IT नियम लागू; कुछ सामग्री दो घंटे में हटानी होगी",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0220-4",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "AS",
+   "MZ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A passenger train starts between Silchar in Cachar and Sairang near Aizawl",
+  "hi": "कछार के सिलचर और आइज़ोल के पास सायरंग के बीच यात्री ट्रेन शुरू",
+  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "added": "2026-12-28",
+  "districts": [
+   "AS:Cachar",
+   "MZ:Aizawl"
+  ]
  },
  {
   "id": "0221-1",

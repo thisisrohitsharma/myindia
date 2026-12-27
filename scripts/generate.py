@@ -35,6 +35,13 @@ for f in ('events.txt','extra-events.txt','new-events.txt'):
         if (d,c) in VID:e['video']=VID[d,c]
         if u.startswith('https://www.youtube.com/watch?v='):e['video']=VURL.get(u.split('=')[1],u.split('=')[1])
         ev.append(e)
+late=set(open('added-2026-12-28.txt',encoding='utf8').read().split('\n'))
+for e in ev:
+    if e['title'] in late:e['added']='2026-12-28'
+for l in open('details.txt',encoding='utf8'):
+    if l[0]=='#' or not l.strip():continue
+    a,b,c=l.rstrip('\n').split('|');m=[e for e in ev if e['title'].startswith(a)]
+    assert len(m)==1,('details.txt',a,len(m));m[0]['detail'],m[0]['detailHi']=b,c
 ev.sort(key=lambda e:(e['month'],e['day'] or 99,not e['major']))
 os.makedirs(D+'months',exist_ok=True)
 for m,n in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split(),1): w(D+f'months/{n}.json',[e for e in ev if e['month']==m],1)
@@ -92,5 +99,9 @@ for e in ev:
     if ds:e['districts']=ds;hit+=1
     elif any(c in dist for c in e['states']):miss.append((e['id'],'/'.join(e['states']),e['title']))
 for m,n in enumerate('jan feb mar apr may jun jul aug sep oct nov dec'.split(),1): w(D+f'months/{n}.json',[e for e in ev if e['month']==m],1)
+od={}
+for e in ev:
+    if e['day']:od.setdefault(f"{e['month']:02}-{e['day']:02}",[]).append({'t':e['title'],'h':e['hi']})
+w(D+'../../public/on-this-day.json',od)
 print(hit,'events placed in a district;',len(miss),'state events without one')
 if '--miss' in __import__('sys').argv: print('\n'.join(' | '.join(x) for x in miss))
