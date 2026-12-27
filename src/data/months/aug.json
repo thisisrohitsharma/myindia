@@ -12,6 +12,8 @@
   "hi": "भोगापुरम में अल्लूरी सीताराम राजू अंतरराष्ट्रीय हवाई अड्डा खुला",
   "url": "https://ddnews.gov.in/en/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-at-bhogapuram-in-andhra-pradesh/",
   "added": "2026-12-27",
+  "detail": "It cost over ₹5,640 crore and can handle 60 lakh passengers a year.",
+  "detailHi": "इसकी लागत ₹5,640 करोड़ से ज़्यादा है और यह साल में 60 लाख यात्री संभाल सकता है।",
   "districts": [
    "AP:Vizianagaram"
   ]
@@ -458,7 +460,9 @@
   "title": "Parliament clears the bill to rename Kerala as Keralam",
   "hi": "केरल का नाम केरलम करने का विधेयक संसद से पारित",
   "url": "https://prsindia.org/sessiontrack/monsoon-session-2026/plan-performance",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Lok Sabha had passed it the day before.",
+  "detailHi": "लोकसभा ने इसे एक दिन पहले पारित किया था।"
  },
  {
   "id": "0812-1",
@@ -533,7 +537,10 @@
   "title": "Monsoon Session closes after Parliament passes the mines and minerals amendment",
   "hi": "खान और खनिज संशोधन पारित होने के बाद मानसून सत्र समाप्त",
   "url": "https://www.business-standard.com/india-news/parliament-monsoon-session-12-bills-introduced-11-passed-33-hrs-spent-126081300890_1.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Counting the special sitting from 30 November to 3 December, the Lok Sabha worked 31% of its scheduled time and the Rajya Sabha 44%.",
+  "detailHi": "30 नवंबर से 3 दिसंबर की विशेष बैठक मिलाकर लोकसभा ने तय समय का 31% और राज्यसभा ने 44% काम किया।",
+  "detailUrl": "https://prsindia.org/sessiontrack/monsoon-session-2026/plan-performance"
  },
  {
   "id": "0814-1",

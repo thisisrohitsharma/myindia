@@ -116,6 +116,8 @@
   "hi": "राजनाथ सिंह ने दस साल की रक्षा कूटनीति योजना जारी की",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The plan is called RAKSHA and also covers defence manufacturing.",
+  "detailHi": "योजना का नाम रक्षा है और इसमें रक्षा निर्माण भी शामिल है।",
   "districts": [
    "DL:Delhi"
   ]
@@ -232,7 +234,9 @@
   "title": "Defence purchases of about ₹1.10 lakh crore get a first clearance",
   "hi": "करीब ₹1.10 लाख करोड़ की रक्षा खरीद को शुरुआती मंज़ूरी",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "About 98% of the value is to come from Indian industry.",
+  "detailHi": "करीब 98% मूल्य की खरीद भारतीय उद्योग से होनी है।"
  },
  {
   "id": "0907-1",
@@ -356,6 +360,8 @@
   "hi": "बीकानेर और औली में भारत-अमेरिका युद्ध अभ्यास शुरू",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "It is the 22nd edition. The source gives both 9 and 15 September as the start.",
+  "detailHi": "यह 22वां संस्करण है। स्रोत शुरुआत की तारीख 9 और 15 सितंबर, दोनों बताता है।",
   "districts": [
    "RJ:Bikaner",
    "UK:Chamoli"
@@ -404,6 +410,8 @@
   "hi": "नई दिल्ली में शुष्क खेती पर वैश्विक सम्मेलन शुरू",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "ICAR and ICRISAT organised it.",
+  "detailHi": "इसे ICAR और ICRISAT ने आयोजित किया।",
   "districts": [
    "DL:Delhi"
   ]
@@ -505,6 +513,8 @@
   "hi": "जैसलमेर के पोकरण में वायुसेना की ड्रोनाथन प्रतियोगिता",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "It was planned for three days and also covered ways to stop drones.",
+  "detailHi": "यह तीन दिन के लिए तय था और इसमें ड्रोन रोकने के तरीके भी थे।",
   "districts": [
    "RJ:Jaisalmer"
   ]
@@ -654,6 +664,8 @@
   "hi": "विशाखापत्तनम में भारत-श्रीलंका नौसैनिक अभ्यास स्लिनेक्स शुरू",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "It was the 13th edition and ran to 21 September.",
+  "detailHi": "यह 13वां संस्करण था और 21 सितंबर तक चला।",
   "districts": [
    "AP:Visakhapatnam"
   ]
@@ -939,6 +951,8 @@
   "hi": "लक्षद्वीप के पश्चिम में समुद्र से करीब 526 किलो नशीले पदार्थ ज़ब्त, मुंबई लाए गए",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The Coast Guard took it from an Iranian dhow and detained five Pakistani nationals.",
+  "detailHi": "तटरक्षक बल ने इसे एक ईरानी नाव से पकड़ा और पांच पाकिस्तानी नागरिकों को हिरासत में लिया।",
   "districts": [
    "LD:Lakshadweep",
    "MH:Mumbai"
@@ -957,6 +971,8 @@
   "hi": "जगतसिंहपुर का पारादीप मेगा पोर्ट घोषित",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "The status comes under the Indian Ports Act of 2025.",
+  "detailHi": "यह दर्जा 2025 के भारतीय बंदरगाह कानून के तहत है।",
   "districts": [
    "OD:Jagatsinghpur"
   ]
@@ -1007,6 +1023,8 @@
   "hi": "जोधपुर में बहुराष्ट्रीय वायु अभ्यास तरंग शक्ति शुरू",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "It was planned to run to 12 October, with more than 40 countries expected.",
+  "detailHi": "इसे 12 अक्टूबर तक चलना था और 40 से ज़्यादा देशों की उम्मीद थी।",
   "districts": [
    "RJ:Jodhpur"
   ]
@@ -1095,6 +1113,8 @@
   "hi": "दरांग के ओरांग राष्ट्रीय उद्यान में पहली बार मोर दर्ज",
   "url": "https://www.examveda.com/current-affair-of-september-2026/",
   "added": "2026-12-27",
+  "detail": "They were seen near the Rowmari and Hazaribagh camps.",
+  "detailHi": "ये रोमारी और हज़ारीबाग शिविरों के पास दिखे।",
   "districts": [
    "AS:Darrang"
   ]

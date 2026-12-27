@@ -9,7 +9,7 @@ As of 28 December 2026.
 | Events | 801 | 801 |
 | Days with an event | 358 | 358 |
 | Districts named by an event | 190 of 724 | 190 of 724 |
-| Events with a second line of detail | 212 | 305 |
+| Events with a second line of detail | 305 | 344 |
 
 Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
@@ -32,8 +32,9 @@ Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had 
 
 ## What this round added
 
-- A second line of detail on 93 more events.
-- A test of the GitHub Pages build from a clean copy of the code. It builds and runs under /myindia/. The site is live on Vercel at https://myindia-seven.vercel.app.
+- A second line of detail on 39 more events, mostly big ones: elections, the IPL and Ranji finals, court rulings and the exam reform panel.
+- Two more rows on the 2025 and 2026 page: renewable power, and Delhi's October air.
+- The site is live on Vercel at https://myindia-seven.vercel.app.
 
 ## How far to trust it
 
@@ -46,7 +47,7 @@ Days still empty: 4/1, 18/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had 
 ## Still open
 
 1. 4 January, 18 January and 1 May. No event dated to them was found.
-2. The second line for 496 events. Many are on news sites that the build machine cannot open (16 of 20 failed in the last round), so these need another source or a person to read them.
+2. The second line for 457 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has two events. A search returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

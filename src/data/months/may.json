@@ -191,7 +191,9 @@
   "title": "Actor-politician C. Joseph Vijay takes oath as chief minister",
   "hi": "अभिनेता से नेता बने सी. जोसेफ विजय ने मुख्यमंत्री पद की शपथ ली",
   "url": "https://www.thenewsminute.com/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "His TVK has 108 of 234 seats. The Congress, CPI, CPI(M) and VCK back his government.",
+  "detailHi": "उनकी TVK के पास 234 में से 108 सीटें हैं। कांग्रेस, CPI, CPI(M) और VCK सरकार को समर्थन दे रही हैं।"
  },
  {
   "id": "0510-2",
@@ -651,7 +653,9 @@
   "title": "Supreme Court upholds the Election Commission's special revision of voter rolls",
   "hi": "सुप्रीम कोर्ट ने मतदाता सूची के विशेष पुनरीक्षण को सही ठहराया",
   "url": "https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The court said a deletion over citizenship is not a final finding on it. Such cases go to the Union government.",
+  "detailHi": "कोर्ट ने कहा कि नागरिकता पर नाम हटना अंतिम फैसला नहीं है। ऐसे मामले केंद्र सरकार के पास जाएंगे।"
  },
  {
   "id": "0527-2",
@@ -814,6 +818,8 @@
   "hi": "रॉयल चैलेंजर्स बेंगलुरु ने गुजरात टाइटंस को पांच विकेट से हराकर लगातार दूसरा IPL खिताब जीता",
   "url": "https://www.iplt20.com/news/4377/tata-ipl-2026-final-rcb-v-gt-match-report",
   "added": "2026-12-27",
+  "detail": "Gujarat made 155 for 8. Virat Kohli's 75 not out took Bengaluru home with 12 balls left.",
+  "detailHi": "गुजरात ने 8 विकेट पर 155 बनाए। विराट कोहली के नाबाद 75 रन से बेंगलुरु 12 गेंद रहते जीता।",
   "districts": [
    "KA:Bengaluru Urban"
   ]

@@ -306,6 +306,8 @@
   "hi": "जम्मू में शादी के दौरान पूर्व मुख्यमंत्री फारूक अब्दुल्ला पर जानलेवा हमला, वे बच गए",
   "url": "https://www.newsonair.gov.in/farooq-abdullah-survives-assassination-attempt-in-jammu-gunman-arrested/",
   "added": "2026-12-27",
+  "detail": "He was not hurt. Police arrested a 63-year-old Jammu man at the spot.",
+  "detailHi": "उन्हें चोट नहीं आई। पुलिस ने मौके से जम्मू के 63 साल के व्यक्ति को गिरफ्तार किया।",
   "districts": [
    "JK:Jammu"
   ]
@@ -680,7 +682,9 @@
   "title": "Telangana presents a budget with ₹3.01 lakh crore of net spending",
   "hi": "तेलंगाना का ₹3.01 लाख करोड़ के शुद्ध खर्च वाला बजट पेश",
   "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Capital spending is put at ₹47,267 crore.",
+  "detailHi": "पूंजीगत खर्च ₹47,267 करोड़ रखा गया है।"
  },
  {
   "id": "0321-1",

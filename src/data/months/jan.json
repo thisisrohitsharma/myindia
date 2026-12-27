@@ -278,6 +278,8 @@
   "hi": "PSLV-C62 उपग्रह EOS-N1 को कक्षा में नहीं पहुंचा सका; यह इसरो का साल का पहला प्रक्षेपण था",
   "url": "https://shattered.io/isro-2026-launches-three-confirmed-pslv-c62-miss-gaganyaan-queue-dec-13/",
   "added": "2026-12-27",
+  "detail": "The source found no published cause for the failure.",
+  "detailHi": "स्रोत को विफलता का कोई प्रकाशित कारण नहीं मिला।",
   "districts": [
    "AP:S.P.S. Nellore"
   ]

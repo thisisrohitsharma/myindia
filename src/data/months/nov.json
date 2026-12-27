@@ -480,6 +480,8 @@
   "hi": "नवी मुंबई सबसे साफ शहर, इंदौर का आठ साल का सिलसिला टूटा; सूरत और विजयवाड़ा अगले स्थानों पर",
   "url": "https://utkarsh.com/current-affairs/national/award-n-honour/cleanest-cities-in-india",
   "added": "2026-12-27",
+  "detail": "President Droupadi Murmu gave the awards; 4,751 towns and cities took part.",
+  "detailHi": "राष्ट्रपति द्रौपदी मुर्मू ने पुरस्कार दिए; 4,751 शहरी निकाय शामिल हुए।",
   "districts": [
    "MH:Mumbai",
    "MH:Thane",
@@ -695,7 +697,9 @@
   "title": "India win the Under-19 Asia Cup in Oman, beating Pakistan by one wicket",
   "hi": "भारत ने ओमान में पाकिस्तान को एक विकेट से हराकर अंडर-19 एशिया कप जीता",
   "url": "https://currentaffairs.adda247.com/sports-rewind-2026-winners-hosts-indian-medallists-and-major-records/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Pakistan made 337 for 9 and India 339 for 9. Mohit Ulva was 49 not out.",
+  "detailHi": "पाकिस्तान ने 9 विकेट पर 337 और भारत ने 9 विकेट पर 339 बनाए। मोहित उल्वा 49 पर नाबाद रहे।"
  },
  {
   "id": "1115-1",
@@ -795,7 +799,9 @@
   "title": "India beat Pakistan 2-1 to win the SAFF Championship in men's football",
   "hi": "भारत ने पाकिस्तान को 2-1 से हराकर पुरुष फुटबॉल की सैफ चैंपियनशिप जीती",
   "url": "https://currentaffairs.adda247.com/sports-rewind-2026-winners-hosts-indian-medallists-and-major-records/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Suhail Ahmad Bhat and Sandip Mandi scored. It is India's tenth title.",
+  "detailHi": "सुहैल अहमद भट और संदीप मंडी ने गोल किए। यह भारत का दसवां खिताब है।"
  },
  {
   "id": "1117-1",
@@ -920,6 +926,8 @@
   "hi": "प्रधानमंत्री मोदी ने वैशाली में गंगा पर छह लेन के नीतीश सेतु समेत ₹34,470 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://organiser.org/2026/11/22/428219/bharat/pm-modi-launches-projects-worth-rs-34470-crore-in-bihar-inaugurates-six-lane-nitish-setu-over-ganga/",
   "added": "2026-12-27",
+  "detail": "The bridge links Patna and Vaishali.",
+  "detailHi": "पुल पटना और वैशाली को जोड़ता है।",
   "districts": [
    "BR:Vaishali"
   ]
