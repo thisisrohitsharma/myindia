@@ -42,10 +42,11 @@
   "major": true,
   "title": "India's women win Asian Games hockey gold, 1-0 against China",
   "hi": "एशियाई खेलों में भारतीय महिला हॉकी टीम ने चीन को 1-0 से हराकर स्वर्ण जीता",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://www.outlookindia.com/sports/hockey/india-vs-china-ind-vs-chn-gold-medal-44-year-womens-hockey-match-asian-games-2026-match-report",
   "added": "2026-12-27",
-  "detail": "Lalremsiami scored the goal, in her 200th international.",
-  "detailHi": "लालरेमसियामी ने अपने 200वें अंतरराष्ट्रीय मैच में गोल किया।"
+  "detail": "Lalremsiami scored the goal, in her 200th international. India's only earlier gold was in 1982.",
+  "detailHi": "लालरेमसियामी ने अपने 200वें अंतरराष्ट्रीय मैच में गोल किया। इससे पहले भारत का इकलौता स्वर्ण 1982 में था।",
+  "detailUrl": "https://www.nationalheraldindia.com/sports/asian-games-2026-india-win-womens-hockey-gold-after-44-years-qualify-for-la-2028"
  },
  {
   "id": "1003-1",
@@ -666,27 +667,6 @@
   "hi": "पंजाब ने 40 कॉलेजों में मानसिक स्वास्थ्य क्लब शुरू किए",
   "url": "https://www.gktoday.in/current-affairs/category/punjab/",
   "added": "2026-12-28"
- },
- {
-  "id": "1023-2",
-  "month": 10,
-  "day": 23,
-  "states": [
-   "LA",
-   "UK",
-   "HP",
-   "AR",
-   "SK",
-   "JK"
-  ],
-  "sector": "N",
-  "major": true,
-  "title": "India counts 718 snow leopards, 477 of them in Ladakh",
-  "hi": "भारत में 718 हिम तेंदुए गिने गए, इनमें 477 लद्दाख में",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
-  "added": "2026-12-28",
-  "detail": "Uttarakhand has 124, Himachal Pradesh 51, Arunachal Pradesh 36, Sikkim 21, and Jammu and Kashmir 9.",
-  "detailHi": "उत्तराखंड में 124, हिमाचल में 51, अरुणाचल में 36, सिक्किम में 21 और जम्मू-कश्मीर में 9 हैं।"
  },
  {
   "id": "1023-1",

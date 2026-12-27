@@ -131,7 +131,7 @@
   "major": true,
   "title": "The fast breeder reactor at Kalpakkam reaches first criticality",
   "hi": "कलपक्कम के फास्ट ब्रीडर रिएक्टर में पहली बार नियंत्रित श्रृंखला अभिक्रिया शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://www.pib.gov.in/FactsheetDetails.aspx?id=150617",
   "added": "2026-12-28",
   "detail": "It is a key step in the second stage of India's nuclear programme.",
   "detailHi": "यह भारत के परमाणु कार्यक्रम के दूसरे चरण का अहम कदम है।"
@@ -358,10 +358,10 @@
   "major": true,
   "title": "Singer Asha Bhosle dies in Mumbai at 92",
   "hi": "गायिका आशा भोसले का मुंबई में 92 साल की उम्र में निधन",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://www.aljazeera.com/news/2026/4/12/legendary-bollywood-singer-asha-bhosle-dies-aged-92",
   "added": "2026-12-27",
-  "detail": "She began singing in 1943 and won the Dadasaheb Phalke Award in 2000.",
-  "detailHi": "उन्होंने 1943 में गाना शुरू किया और 2000 में दादासाहेब फाल्के पुरस्कार पाया।",
+  "detail": "She recorded more than 12,000 songs over seven decades.",
+  "detailHi": "उन्होंने सात दशक में 12,000 से ज़्यादा गाने रिकॉर्ड किए।",
   "districts": [
    "MH:Mumbai"
   ]
@@ -716,10 +716,11 @@
   "major": true,
   "title": "RBI cancels the licence of Paytm Payments Bank",
   "hi": "RBI ने पेटीएम पेमेंट्स बैंक का लाइसेंस रद्द किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://rbi.org.in/Scripts/BS_PressReleaseDisplay.aspx?prid=62621",
   "added": "2026-12-27",
-  "detail": "It cited persistent rule-breaking and said depositors can be repaid in full.",
-  "detailHi": "कारण लगातार नियम उल्लंघन बताया गया; जमाकर्ताओं को पूरा पैसा मिल सकता है।"
+  "detail": "RBI said the bank has enough money to repay all its deposits, and that it would ask the High Court to wind it up.",
+  "detailHi": "RBI ने कहा कि बैंक के पास सारी जमा राशि लौटाने लायक पैसा है और वह इसे बंद कराने के लिए हाई कोर्ट जाएगा।",
+  "detailUrl": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx/BS_PressReleaseDisplay.aspx?prid=62621"
  },
  {
   "id": "0425-1",
@@ -834,7 +835,7 @@
   "major": true,
   "title": "PM Modi opens the 594 km Ganga Expressway at Hardoi",
   "hi": "प्रधानमंत्री मोदी ने हरदोई में 594 किमी के गंगा एक्सप्रेसवे का उद्घाटन किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://www.newsonair.gov.in/pm-narendra-modi-inaugurates-ganga-expressway-in-hardoi-district",
   "added": "2026-12-28",
   "detail": "It links Meerut and Prayagraj through 12 districts.",
   "detailHi": "यह 12 ज़िलों से होकर मेरठ और प्रयागराज को जोड़ता है।",

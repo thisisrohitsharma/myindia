@@ -216,22 +216,6 @@
   "month": 2,
   "day": 6,
   "states": [
-   "IN"
-  ],
-  "sector": "I",
-  "major": true,
-  "title": "Railways switch on a record 472 km of Kavach 4.0 in one day, taking the total to 1,306 km",
-  "hi": "रेलवे ने एक दिन में रिकॉर्ड 472 किमी कवच 4.0 चालू किया, कुल 1,306 किमी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "The system now covers five railway zones.",
-  "detailHi": "यह प्रणाली अब पांच रेल ज़ोन में है।"
- },
- {
-  "id": "0206-2",
-  "month": 2,
-  "day": 6,
-  "states": [
    "KA"
   ],
   "sector": "C",
@@ -404,10 +388,11 @@
   "major": true,
   "title": "PM Modi opens Seva Teerth, the new home of his office, and Kartavya Bhavan",
   "hi": "प्रधानमंत्री मोदी ने अपने कार्यालय के नए भवन सेवा तीर्थ और कर्तव्य भवन का उद्घाटन किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2227768",
   "added": "2026-12-27",
   "detail": "His office moves there from South Block.",
   "detailHi": "उनका कार्यालय साउथ ब्लॉक से यहां आया।",
+  "detailUrl": "https://english.gujaratsamachar.com/news/national/seva-teerth-unveiled-pm-modi-inaugurates-new-pmo-office-housing-cabinet-secretariat-72971777206.html",
   "districts": [
    "DL:Delhi"
   ]
@@ -635,8 +620,11 @@
   "major": true,
   "title": "Amit Shah launches the second Vibrant Villages Programme in Cachar, for 1,954 border villages",
   "hi": "अमित शाह ने कछार में 1,954 सीमावर्ती गांवों के लिए वाइब्रेंट विलेज कार्यक्रम-2 शुरू किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2307094",
   "added": "2026-12-27",
+  "detail": "It covers 334 blocks along the land border and has ₹6,839 crore up to 2028-29.",
+  "detailHi": "यह ज़मीनी सीमा से लगे 334 ब्लॉक में चलेगा; 2028-29 तक ₹6,839 करोड़ का प्रावधान है।",
+  "detailUrl": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/sep/doc_9806_20260906_10533201.pdf",
   "districts": [
    "AS:Cachar"
   ]
@@ -717,8 +705,10 @@
   "major": true,
   "title": "PM Modi opens the last Namo Bharat stretches in Delhi and Meerut",
   "hi": "प्रधानमंत्री मोदी ने दिल्ली और मेरठ में नमो भारत के नए हिस्से खोले",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "url": "https://www.railwaygazette.com/passenger/modi-inaugurates-completed-delhi-meerut-rrts/70512.article",
   "added": "2026-12-27",
+  "detail": "The full line is 82 km. Meerut Metro shares 23 km of its track.",
+  "detailHi": "पूरी लाइन 82 किमी की है। मेरठ मेट्रो इसकी 23 किमी पटरी साझा करती है।",
   "districts": [
    "DL:Delhi",
    "UP:Meerut"
@@ -735,8 +725,11 @@
   "major": true,
   "title": "Manipuri film Boong wins the BAFTA for best children's and family film",
   "hi": "मणिपुरी फिल्म बूंग को सर्वश्रेष्ठ बाल और पारिवारिक फिल्म का बाफ्टा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "url": "https://www.deccanchronicle.com/entertainment/manipuri-film-boong-scripts-history-wins-best-childrens-film-at-bafta-2026-1939178",
+  "added": "2026-12-27",
+  "detail": "It is Lakshmipriya Devi's first film as director, about a young boy named Boong.",
+  "detailHi": "यह निर्देशक लक्ष्मीप्रिया देवी की पहली फिल्म है, जो बूंग नाम के एक लड़के की कहानी है।",
+  "detailUrl": "https://www.outlookindia.com/art-entertainment/boong-wins-bafta-2026-for-best-childrens-film"
  },
  {
   "id": "0223-1",

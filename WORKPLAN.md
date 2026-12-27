@@ -1,10 +1,10 @@
 # Work sheet
 
-824 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
+823 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 824 of 824 |
+| 1 | Event text in Hindi for every entry | Done | 823 of 823 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -35,7 +35,7 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Partly | Every state has a district map. 191 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 413 of 824 |
+| 32 | Two-line summaries for each event | Partly | 415 of 823 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -55,18 +55,18 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Manipur | 10 | 2 of 16 |
 | Jharkhand | 11 | 7 of 24 |
 | Nagaland | 11 | 4 of 11 |
+| Sikkim | 12 | 2 of 4 |
+| Arunachal Pradesh | 13 | 3 of 25 |
 | Goa | 13 | 2 of 2 |
 | Mizoram | 13 | 3 of 10 |
-| Sikkim | 13 | 2 of 4 |
 | Tripura | 13 | 2 of 8 |
-| Arunachal Pradesh | 14 | 3 of 25 |
+| Uttarakhand | 13 | 5 of 13 |
 | Chhattisgarh | 14 | 6 of 27 |
 | Haryana | 14 | 4 of 22 |
-| Uttarakhand | 14 | 5 of 13 |
-| Ladakh | 15 | 2 of 2 |
+| Ladakh | 14 | 2 of 2 |
+| Himachal Pradesh | 15 | 4 of 12 |
 | Bihar | 16 | 7 of 38 |
-| Himachal Pradesh | 16 | 4 of 12 |
-| Jammu and Kashmir | 17 | 6 of 22 |
+| Jammu and Kashmir | 16 | 6 of 22 |
 | Telangana | 19 | 3 of 33 |
 | West Bengal | 19 | 5 of 23 |
 | Punjab | 20 | 6 of 22 |

@@ -845,6 +845,22 @@
   "month": 1,
   "day": 30,
   "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": true,
+  "title": "Railways switch on a record 472 km of Kavach 4.0 in one day, taking the total to 1,306 km",
+  "hi": "रेलवे ने एक दिन में रिकॉर्ड 472 किमी कवच 4.0 चालू किया, कुल 1,306 किमी",
+  "url": "https://ddnews.gov.in/en/indian-railways-commissions-record-472-km-of-kavach-4-0-in-a-single-day/",
+  "added": "2026-12-27",
+  "detail": "The old one-day record was 324 km. The system now covers five railway zones.",
+  "detailHi": "एक दिन का पुराना रिकॉर्ड 324 किमी था। यह प्रणाली अब पांच रेल ज़ोन में है।"
+ },
+ {
+  "id": "0130-3",
+  "month": 1,
+  "day": 30,
+  "states": [
    "AS"
   ],
   "sector": "P",

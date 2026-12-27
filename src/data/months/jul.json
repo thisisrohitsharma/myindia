@@ -466,7 +466,7 @@
   "major": true,
   "title": "Cabinet clears Semicon 2.0, worth ₹1.27 lakh crore",
   "hi": "कैबिनेट ने ₹1.27 लाख करोड़ का सेमीकॉन 2.0 मंज़ूर किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://newsonair.gov.in/govt-approves-semicon-2-0-to-strengthen-semiconductor-ecosystem/",
   "added": "2026-12-27",
   "detail": "A ₹62,500 crore scheme for making mobile phones was cleared the same day.",
   "detailHi": "उसी दिन मोबाइल फोन बनाने की ₹62,500 करोड़ की योजना भी मंज़ूर हुई।"
@@ -498,10 +498,11 @@
   "major": true,
   "title": "India's first hydrogen train starts on the Jind-Sonipat line",
   "hi": "जींद-सोनीपत लाइन पर भारत की पहली हाइड्रोजन ट्रेन शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://www.aljazeera.com/economy/2026/7/17/india-debuts-hydrogen-powered-train-as-part-of-sustainability-drive",
   "added": "2026-12-27",
-  "detail": "The train has 10 coaches and a top speed of 75 km/h.",
-  "detailHi": "ट्रेन में 10 डिब्बे हैं और अधिकतम रफ्तार 75 किमी प्रति घंटा है।",
+  "detail": "The train has 10 coaches and runs at up to 75 km/h on this 89 km line.",
+  "detailHi": "ट्रेन में 10 डिब्बे हैं और इस 89 किमी लाइन पर यह 75 किमी प्रति घंटा तक चलती है।",
+  "detailUrl": "https://yourstory.com/2026/07/india-first-hydrogen-train-jind-sonipat-explained",
   "districts": [
    "HR:Jind",
    "HR:Sonipat"
