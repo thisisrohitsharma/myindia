@@ -121,6 +121,26 @@
   ]
  },
  {
+  "id": "0103-3",
+  "month": 1,
+  "day": 3,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The year's first jallikattu is held at Thatchankurichi in Pudukkottai",
+  "hi": "साल का पहला जल्लीकट्टू पुदुक्कोट्टई के तच्चनकुरिची में हुआ",
+  "url": "https://www.dtnext.in/news/tamilnadu/tamil-nadu-1st-vaadivaasal-opens-in-thatchankurichi",
+  "added": "2026-12-28",
+  "detail": "There were 361 tamers and 500 bulls. Fourteen tamers were hurt.",
+  "detailHi": "इसमें 361 खिलाड़ी और 500 सांड थे। चौदह खिलाड़ी घायल हुए।",
+  "detailUrl": "https://www.dtnext.in/amp/story/news/tamilnadu/tamil-nadu-1st-vaadivaasal-opens-in-thatchankurichi",
+  "districts": [
+   "TN:Pudukkottai"
+  ]
+ },
+ {
   "id": "0105-1",
   "month": 1,
   "day": 5,
@@ -331,6 +351,26 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0111-2",
+  "month": 1,
+  "day": 11,
+  "states": [
+   "GJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "PM Modi joins events at Somnath marking 1,000 years since the first attack on the temple",
+  "hi": "सोमनाथ मंदिर पर पहले हमले के 1,000 साल पर प्रधानमंत्री मोदी कार्यक्रमों में शामिल हुए",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jan/doc2026110754401.pdf",
+  "added": "2026-12-28",
+  "detail": "The events ran from 8 to 11 January. The rebuilt temple reopened in 1951.",
+  "detailHi": "कार्यक्रम 8 से 11 जनवरी तक चले। दोबारा बना मंदिर 1951 में खुला था।",
+  "detailUrl": "https://www.indiatvnews.com/gujarat/pm-modi-somnath-live-updates-temple-swabhiman-parv-shaurya-yatra-darshan-puja-speech-latest-news-1025352",
+  "districts": [
+   "GJ:Gir Somnath"
+  ]
+ },
+ {
   "id": "0112-1",
   "month": 1,
   "day": 12,
@@ -460,6 +500,47 @@
   "detail": "The PM marked ten years of Startup India at Bharat Mandapam. In 2014 there were four unicorns.",
   "detailHi": "प्रधानमंत्री ने भारत मंडपम में स्टार्टअप इंडिया के दस साल मनाए। 2014 में चार यूनिकॉर्न थे।",
   "detailUrl": "https://www.newsonair.gov.in/pm-modi-to-attend-event-marking-10-years-of-startup-india/"
+ },
+ {
+  "id": "0116-2",
+  "month": 1,
+  "day": 16,
+  "states": [
+   "OD"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Coffee growers in Kandhamal object as their beans are sold as Koraput Coffee",
+  "hi": "कंधमाल के कॉफी किसानों की आपत्ति, उनकी फसल कोरापुट कॉफी के नाम से बिकती है",
+  "url": "https://www.orissapost.com/resentment-brews-as-daringbadi-beans-branded-as-koraput-coffee/",
+  "added": "2026-12-28",
+  "detail": "The beans come from Daringbadi, where coffee has been grown since the 1970s.",
+  "detailHi": "यह कॉफी दारिंगबाड़ी की है, जहां 1970 के दशक से इसकी खेती हो रही है।",
+  "detailUrl": "https://www.orissapost.com/?p=854617",
+  "districts": [
+   "OD:Kandhamal",
+   "OD:Koraput"
+  ]
+ },
+ {
+  "id": "0116-3",
+  "month": 1,
+  "day": 16,
+  "states": [
+   "WB"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Gangasagar fair ends after about 1.3 crore pilgrims visit, a record",
+  "hi": "करीब 1.3 करोड़ श्रद्धालुओं के रिकॉर्ड के साथ गंगासागर मेला संपन्न",
+  "url": "https://www.millenniumpost.in/bengal/after-13-crore-pilgrims-gangasagar-mela-ends-with-beach-clean-up-644396",
+  "added": "2026-12-28",
+  "detail": "Nearly 3,000 workers then cleaned six beaches.",
+  "detailHi": "इसके बाद करीब 3,000 कर्मचारियों ने छह तटों की सफाई की।",
+  "detailUrl": "https://www.millenniumpost.in/bengal/gangasagar-mela-2026-sets-new-record-with-about-13-cr-pilgrims-644256",
+  "districts": [
+   "WB:South 24 Parganas"
+  ]
  },
  {
   "id": "0117-1",
@@ -1155,6 +1236,25 @@
   "detailHi": "कुछ का उद्घाटन हुआ और कुछ की नींव रखी गई।",
   "districts": [
    "CG:Balrampur"
+  ]
+ },
+ {
+  "id": "0100-3",
+  "month": 1,
+  "day": null,
+  "states": [
+   "AR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A statue of the endangered Mishmi takin is unveiled at Anini",
+  "hi": "अनिनी में संकटग्रस्त मिश्मी ताकिन की प्रतिमा का अनावरण",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/01/Itanagarenglish-1.pdf",
+  "added": "2026-12-28",
+  "detail": "The aim is to promote eco-tourism in the Dibang Valley.",
+  "detailHi": "मकसद दिबांग घाटी में पर्यावरण पर्यटन को बढ़ावा देना है।",
+  "districts": [
+   "AR:Upper Dibang Valley"
   ]
  }
 ]

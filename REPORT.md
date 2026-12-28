@@ -6,29 +6,29 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1085 |
+| Events | 823 | 1109 |
 | Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 313 of 724 |
-| Events with a second line of detail | 417 | 710 |
+| Districts named by an event | 191 of 724 | 355 of 724 |
+| Events with a second line of detail | 417 | 736 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 145 |
+| Economy | 148 |
 | Politics | 91 |
-| Accidents, disasters | 81 |
-| Infrastructure | 176 |
+| Accidents, disasters | 86 |
+| Infrastructure | 177 |
 | Defence | 74 |
 | Society, education | 75 |
 | Law, crime | 61 |
-| Culture, film | 63 |
-| Environment | 73 |
+| Culture, film | 72 |
+| Environment | 77 |
 | World, trade | 52 |
-| Sport | 64 |
+| Sport | 65 |
 | Startups, tech | 48 |
 | Science, space | 44 |
-| Health | 38 |
+| Health | 39 |
 
 ## What the night of 28 December added
 
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 313 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 355 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -160,6 +160,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 
 ## How far to trust it
 
+- Two entries link to a list of headlines instead of one report: the Balaghat visit (1 October) and the Dubare elephant camp death (18 May). The start of the Khajuraho festival (20 February) and the Ziro festival (24 September) rest on schedules published before the events.
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
@@ -168,7 +169,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## Still open
 
 1. 4 January and 1 May. No event with a source that can be linked was found for them.
-2. The second line for 375 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 373 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

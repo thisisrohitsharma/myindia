@@ -626,6 +626,45 @@
   ]
  },
  {
+  "id": "0518-5",
+  "month": 5,
+  "day": 18,
+  "states": [
+   "KA"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A tourist dies when two elephants fight at the Dubare camp in Kodagu",
+  "hi": "कोडगु के दुबारे शिविर में दो हाथियों की लड़ाई में पर्यटक की मौत",
+  "url": "https://www.newsbytesapp.com/news/india/karnataka/44",
+  "added": "2026-12-28",
+  "detail": "She was 33 and from Tamil Nadu. An elephant fell on her.",
+  "detailHi": "वे 33 साल की थीं और तमिलनाडु से थीं। एक हाथी उन पर गिर गया।",
+  "detailUrl": "https://coastaldigest.com/category/karnataka/",
+  "districts": [
+   "KA:Kodagu"
+  ]
+ },
+ {
+  "id": "0518-6",
+  "month": 5,
+  "day": 18,
+  "states": [
+   "MH"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Jalgaon stays above 45°C as a heatwave grips parts of Maharashtra",
+  "hi": "महाराष्ट्र के कुछ हिस्सों में लू, जलगांव में पारा 45 डिग्री से ऊपर",
+  "url": "https://www.lokmattimes.com/maharashtra/maharashtra-weather-update-heatwave-grips-several-districts-as-rain-thunderstorms-expected-in-parts-of-state-a475/amp/",
+  "added": "2026-12-28",
+  "detail": "Rain was forecast in other districts at the same time.",
+  "detailHi": "उसी समय दूसरे ज़िलों में बारिश का अनुमान था।",
+  "districts": [
+   "MH:Jalgaon"
+  ]
+ },
+ {
   "id": "0519-1",
   "month": 5,
   "day": 19,

@@ -41,10 +41,19 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Extremely heavy rain leads to eight deaths across Kerala",
-  "hi": "केरल में बेहद भारी बारिश से आठ की मौत",
+  "title": "Extremely heavy rain leads to eight deaths across Kerala; Idukki, Kottayam, Malappuram and Kannur are badly hit",
+  "hi": "केरल में बेहद भारी बारिश से आठ की मौत; इडुक्की, कोट्टायम, मलप्पुरम और कन्नूर में भारी असर",
   "url": "https://www.thehindu.com/news/national/kerala/many-killed-as-extremely-heavy-rain-batters-kerala/article71295091.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Landslides hit homes in Idukki and Kottayam. Parts of Ranni in Pathanamthitta were cut off.",
+  "detailHi": "इडुक्की और कोट्टायम में भूस्खलन से घर दबे। पथनमथिट्टा में रान्नी के कुछ हिस्से कट गए।",
+  "detailUrl": "https://keralakaumudi.com/en/kerala/general/heavy-rain-claims-nine-lives-in-kerala-1786720",
+  "districts": [
+   "KL:Malappuram",
+   "KL:Idukki",
+   "KL:Kottayam",
+   "KL:Kannur"
+  ]
  },
  {
   "id": "0801-4",
@@ -477,6 +486,26 @@
   "added": "2026-12-27",
   "districts": [
    "UK:Nainital"
+  ]
+ },
+ {
+  "id": "0808-2",
+  "month": 8,
+  "day": 8,
+  "states": [
+   "BR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Makhana from Darbhanga's farmers goes to Australia by sea for the first time",
+  "hi": "दरभंगा के किसानों का मखाना पहली बार समुद्र के रास्ते ऑस्ट्रेलिया गया",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2296498",
+  "added": "2026-12-28",
+  "detail": "The load was 18 tonnes. Farmers earned about 18% more on it.",
+  "detailHi": "खेप 18 टन की थी। किसानों को इस पर करीब 18% ज़्यादा कमाई हुई।",
+  "detailUrl": "https://www.businesstoday.in/latest/trends/story/bihars-gi-tagged-mithila-makhana-reaches-australia-by-sea-for-first-time-piyush-goyal-announces-major-export-boost-548277-2026-08-10",
+  "districts": [
+   "BR:Darbhanga"
   ]
  },
  {
@@ -1114,6 +1143,26 @@
   "added": "2026-12-28",
   "detail": "The money comes from firms that use India's plants and animals. It went to 27 states and three Union Territories.",
   "detailHi": "यह रकम भारत के पौधों और जीवों का इस्तेमाल करने वाली कंपनियों से आती है। यह 27 राज्यों और तीन केंद्र शासित प्रदेशों को मिली।"
+ },
+ {
+  "id": "0822-2",
+  "month": 8,
+  "day": 22,
+  "states": [
+   "KL"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Aroma Boat Club wins the Nehru Trophy boat race in Alappuzha on its debut",
+  "hi": "अरोमा बोट क्लब ने पहली ही बार में अलप्पुझा की नेहरू ट्रॉफी नौका दौड़ जीती",
+  "url": "https://thesouthfirst.com/kerala/debutant-aroma-chundan-rows-to-thrilling-finish-lifts-nehru-trophy/",
+  "added": "2026-12-28",
+  "detail": "It was the 72nd race. The winning time was 4 minutes 23.328 seconds, just ahead of Nadubhagam.",
+  "detailHi": "यह 72वीं दौड़ थी। जीत का समय 4 मिनट 23.328 सेकंड रहा, नडुभागम से ज़रा सा आगे।",
+  "detailUrl": "https://keralakaumudi.com/en/kerala/general/aroma-touched-glory-in-nehru-trophy-boat-race-1794918",
+  "districts": [
+   "KL:Alappuzha"
+  ]
  },
  {
   "id": "0823-1",

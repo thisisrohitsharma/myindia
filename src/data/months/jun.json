@@ -1468,6 +1468,29 @@
   ]
  },
  {
+  "id": "0626-5",
+  "month": 6,
+  "day": 26,
+  "states": [
+   "WB"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Heavy rain warning for Darjeeling, Jalpaiguri, Cooch Behar and Alipurduar, with a landslide alert in Kalimpong",
+  "hi": "दार्जिलिंग, जलपाईगुड़ी, कूचबिहार और अलीपुरद्वार में भारी बारिश की चेतावनी, कालिम्पोंग में भूस्खलन अलर्ट",
+  "url": "https://dailypioneer.com/news/slug-lite/imd-forecasts-heavy-rain-in-north-bengal-issues-landslide-alert-for-darjeeling-and-kalimpong?year=2026",
+  "added": "2026-12-28",
+  "detail": "The most rain, 13 cm, fell at the NH-31 bridge in Jalpaiguri.",
+  "detailHi": "सबसे ज़्यादा 13 सेमी बारिश जलपाईगुड़ी में एनएच-31 पुल पर हुई।",
+  "districts": [
+   "WB:Darjeeling",
+   "WB:Jalpaiguri",
+   "WB:Alipurduar",
+   "WB:Kalimpong",
+   "WB:Cooch Behar"
+  ]
+ },
+ {
   "id": "0627-1",
   "month": 6,
   "day": 27,

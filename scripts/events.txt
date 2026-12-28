@@ -168,7 +168,7 @@
 0731|IN|G|0|Cabinet approves ₹36,441 crore for Khelo India and national federations up to 2030-31|https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/
 0801|AP|I|1|Alluri Sitarama Raju International Airport opens at Bhogapuram|https://ddnews.gov.in/en/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-at-bhogapuram-in-andhra-pradesh/
 0801|IN|K|0|NSA Ajit Doval receives the Lokmanya Tilak National Award|https://www.thehindu.com/news/national/amit-shah-presents-lokmanya-tilak-national-award-to-nsa-ajit-doval/article71293918.ece
-0801|KL|A|0|Extremely heavy rain leads to eight deaths across Kerala|https://www.thehindu.com/news/national/kerala/many-killed-as-extremely-heavy-rain-batters-kerala/article71295091.ece
+0801|KL|A|0|Extremely heavy rain leads to eight deaths across Kerala; Idukki, Kottayam, Malappuram and Kannur are badly hit|https://www.thehindu.com/news/national/kerala/many-killed-as-extremely-heavy-rain-batters-kerala/article71295091.ece
 0802|XX|G|1|India finish fourth at the Glasgow Commonwealth Games with 39 medals, 13 of them gold|https://www.tribuneindia.com/news/sports/year-end-review-2026-major-achievements-milestones-of-department-of-sports
 0803|DL|L|0|Court acquits former wrestling chief Brij Bhushan Sharan Singh of sexual assault charges|https://www.bbc.com/news/articles/c0rd0r055nqo
 0808|UK|P|0|Row over a "purification" ritual at a Haldwani ground after Mallikarjun Kharge's rally|https://www.thehindu.com/news/national/uttarakhand/row-erupts-over-shuddhikaran-of-venue-after-mallikarjun-kharges-rally-in-haldwani-uttarakhand/article71337907.ece
@@ -221,7 +221,7 @@
 1025|GA|C|0|Goa hosts a UN-backed committee on satellite navigation, 25 to 30 October|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
 1026|TN|L|0|Seventeen inmates break out of a Theni prison and are caught within two days|https://www.bbc.com/news/articles/cmx2qrgy591ro
 1026|AS|L|0|Five people shot dead at a Guwahati hotel after a business dispute|https://www.ndtv.com/india-news/four-shot-dead-two-critically-injured-at-guwahati-hotel-12239778
-1028|AP|A|1|Cyclone Arnab hits the Andhra coast; three dead, thousands moved to safety|https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/
+1028|AP|A|1|Cyclone Arnab hits the Andhra coast and uproots trees in Machilipatnam; three dead, thousands moved to safety|https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/
 1030|AP|C|1|GSLV-F18 launches the NVS-03 navigation satellite|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
 1030|UK|A|0|Helicopter with six people on board crashes in Chamoli|https://www.bbc.com/news/articles/cr93zxyn9eqeo
 1030|DL|A|0|Shoe factory fire in Delhi kills four|https://indianexpress.com/article/cities/delhi/fire-breaks-out-at-shoe-factory-in-delhi-10944137/lite/

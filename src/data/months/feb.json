@@ -878,6 +878,26 @@
   "detailUrl": "https://www.outlookindia.com/national/ai-anonymity-and-accountability-what-the-new-it-rules-change"
  },
  {
+  "id": "0220-3",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "MP"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The week-long Khajuraho Dance Festival opens among the temples",
+  "hi": "मंदिरों के बीच हफ्ते भर का खजुराहो नृत्य महोत्सव शुरू",
+  "url": "https://traveltriangle.com/blog/?p=875764",
+  "added": "2026-12-28",
+  "detail": "Classical dancers perform there each year. Khajuraho is in Chhatarpur district.",
+  "detailHi": "यहां हर साल शास्त्रीय नर्तक प्रस्तुति देते हैं। खजुराहो छतरपुर ज़िले में है।",
+  "detailUrl": "https://www.mptourism.com/khajuraho-dance-festival.htm",
+  "districts": [
+   "MP:Chhatarpur"
+  ]
+ },
+ {
   "id": "0221-1",
   "month": 2,
   "day": 21,

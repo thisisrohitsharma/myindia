@@ -847,6 +847,26 @@
   ]
  },
  {
+  "id": "0419-3",
+  "month": 4,
+  "day": 19,
+  "states": [
+   "UK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Char Dham pilgrimage begins as Gangotri and Yamunotri open",
+  "hi": "गंगोत्री और यमुनोत्री के कपाट खुलने के साथ चारधाम यात्रा शुरू",
+  "url": "https://newsonair.gov.in/portals-of-gangotri-dham-and-yamunotri-dham-open-for-devotees-on-akshaya-tritiya/",
+  "added": "2026-12-28",
+  "detail": "Both shrines are in Uttarkashi district. They had been shut for the winter.",
+  "detailHi": "दोनों धाम उत्तरकाशी ज़िले में हैं। सर्दियों में ये बंद थे।",
+  "detailUrl": "https://telanganatoday.com/char-dham-yatra-begins-as-portals-of-gangotri-yamunotri-temples-open",
+  "districts": [
+   "UK:Uttarkashi"
+  ]
+ },
+ {
   "id": "0420-1",
   "month": 4,
   "day": 20,

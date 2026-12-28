@@ -1322,6 +1322,26 @@
   ]
  },
  {
+  "id": "1220-3",
+  "month": 12,
+  "day": 20,
+  "states": [
+   "HR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "About 27,000 students recite the Bhagavad Gita together in Kurukshetra",
+  "hi": "कुरुक्षेत्र में करीब 27,000 छात्रों ने एक साथ भगवद्गीता का पाठ किया",
+  "url": "https://newsonair.gov.in/around-27000-students-recite-bhagavad-gita-verses-at-kurukshetra-during-international-gita-jayanti-festival/",
+  "added": "2026-12-28",
+  "detail": "It was part of a 21-day festival that began on 5 December. The President of Mauritius was invited to open its main events.",
+  "detailHi": "यह 5 दिसंबर को शुरू हुए 21 दिन के महोत्सव का हिस्सा था। मुख्य कार्यक्रमों के उद्घाटन के लिए मॉरिशस के राष्ट्रपति को बुलाया गया था।",
+  "detailUrl": "https://newsonair.gov.in/mauritius-president-to-inaugurate-main-events-of-international-gita-mahotsav-in-haryana/",
+  "districts": [
+   "HR:Kurukshetra"
+  ]
+ },
+ {
   "id": "1221-3",
   "month": 12,
   "day": 21,
@@ -1417,6 +1437,27 @@
   "added": "2026-12-28",
   "districts": [
    "AR:Lohit"
+  ]
+ },
+ {
+  "id": "1221-7",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "KA"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Elephants living among coffee farms in Chikkamagaluru, Kodagu and Hassan are a growing challenge",
+  "hi": "चिक्कमगलुरु, कोडगु और हासन के कॉफी बागानों में रहने वाले हाथी बढ़ती चुनौती बने",
+  "url": "https://www.deccanherald.com/india/karnataka/bengaluru/jumbos-on-crop-diet-pose-big-challenge-to-conflict-managementin-karnataka-4261779",
+  "added": "2026-12-28",
+  "detail": "The three districts had 1,057 elephants in 2023. Karnataka has 6,013, the most in India.",
+  "detailHi": "2023 में इन तीन ज़िलों में 1,057 हाथी थे। कर्नाटक में 6,013 हाथी हैं, देश में सबसे ज़्यादा।",
+  "districts": [
+   "KA:Chikkamagaluru",
+   "KA:Hassan",
+   "KA:Kodagu"
   ]
  },
  {

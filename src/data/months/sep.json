@@ -255,6 +255,28 @@
   "detailUrl": "https://www.nationalheraldindia.com/amp/story/national/cbi-raids-89-locations-across-20-states-in-digital-arrest-crackdown"
  },
  {
+  "id": "0904-4",
+  "month": 9,
+  "day": 4,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Floods spread to 16 districts of Bihar, among them Bhojpur, Bhagalpur and Madhepura",
+  "hi": "बिहार के 16 ज़िलों में बाढ़, इनमें भोजपुर, भागलपुर और मधेपुरा शामिल",
+  "url": "https://newsonair.gov.in/flood-situation-remains-grim-in-bihar-as-major-rivers-in-spate/",
+  "added": "2026-12-28",
+  "detail": "The Ganga, Gandak, Son and Kosi rivers were all high. Low areas of Patna were under water too.",
+  "detailHi": "गंगा, गंडक, सोन और कोसी सभी नदियां उफान पर थीं। पटना के निचले इलाके भी पानी में थे।",
+  "detailUrl": "https://www.india.com/news/india/bihar-flood-alert-danger-5-bihar-districts-rivers-breach-danger-mark-cm-samrat-choudhary-surveys-ganga-gandak-kosi-burhi-gandak-bagmati-punpun-patna-vaishali-muzaffarpur-bhagalpur-bhojpur-khagari-8516724/amp/",
+  "districts": [
+   "BR:Bhojpur",
+   "BR:Bhagalpur",
+   "BR:Madhepura"
+  ]
+ },
+ {
   "id": "0905-1",
   "month": 9,
   "day": 5,
@@ -690,6 +712,26 @@
   "added": "2026-12-28",
   "detail": "They are for Hisar, Kurukshetra, Narnaul, Jind and Sohna-Palwal.",
   "detailHi": "ये हिसार, कुरुक्षेत्र, नारनौल, जींद और सोहना-पलवल के लिए हैं।"
+ },
+ {
+  "id": "0912-3",
+  "month": 9,
+  "day": 12,
+  "states": [
+   "OD"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Coffee grown by tribal farmers in Koraput is given to delegates at the BRICS summit",
+  "hi": "कोरापुट के आदिवासी किसानों की कॉफी ब्रिक्स सम्मेलन के प्रतिनिधियों को दी गई",
+  "url": "https://www.orissapost.com/?p=895003",
+  "added": "2026-12-28",
+  "detail": "More than 1,500 packets were sent to New Delhi.",
+  "detailHi": "1,500 से ज़्यादा पैकेट नई दिल्ली भेजे गए।",
+  "detailUrl": "https://www.orissapost.com/?p=894885",
+  "districts": [
+   "OD:Koraput"
+  ]
  },
  {
   "id": "0913-1",
@@ -1412,6 +1454,26 @@
   ]
  },
  {
+  "id": "0924-6",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The four-day Ziro Festival of Music opens with over 40 artists on the bill",
+  "hi": "चार दिन का ज़ीरो संगीत महोत्सव शुरू, 40 से ज़्यादा कलाकार शामिल",
+  "url": "https://theprint.in/india/ziro-festival-of-music-2026-to-feature-over-40-global-indian-artists/3047675/",
+  "added": "2026-12-28",
+  "detail": "It is the 13th edition. The site is among the rice fields of the Ziro valley.",
+  "detailHi": "यह 13वां संस्करण है। आयोजन ज़ीरो घाटी के धान के खेतों के बीच होता है।",
+  "detailUrl": "https://www.uniindia.com/east-india/music-festival-arunachal-governor/192772",
+  "districts": [
+   "AR:Lower Subansiri"
+  ]
+ },
+ {
   "id": "0925-2",
   "month": 9,
   "day": 25,
@@ -1881,6 +1943,28 @@
   "added": "2026-12-28",
   "detail": "Uttar Pradesh gets the largest share, ₹3,993 crore.",
   "detailHi": "सबसे बड़ा हिस्सा, ₹3,993 करोड़, उत्तर प्रदेश का है।"
+ },
+ {
+  "id": "0930-8",
+  "month": 9,
+  "day": 30,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "The Gandak breaks its embankment in West Champaran; Samastipur, Supaul and Saharsa see flooding too",
+  "hi": "गंडक ने पश्चिम चंपारण में तटबंध तोड़ा; समस्तीपुर, सुपौल और सहरसा में भी बाढ़",
+  "url": "https://newsonair.gov.in/flood-situation-worsens-in-north-bihar-following-continuous-rainfall-in-nepals-gandak-basin/",
+  "added": "2026-12-28",
+  "detail": "The embankment broke in four places. At Bagaha the river reached a record 91.25 metres.",
+  "detailHi": "तटबंध चार जगह टूटा। बगहा में नदी रिकॉर्ड 91.25 मीटर तक पहुंची।",
+  "districts": [
+   "BR:West Champaran",
+   "BR:Samastipur",
+   "BR:Saharsa",
+   "BR:Supaul"
+  ]
  },
  {
   "id": "0900-1",

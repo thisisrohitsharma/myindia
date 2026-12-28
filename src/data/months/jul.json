@@ -420,6 +420,28 @@
   "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026"
  },
  {
+  "id": "0706-5",
+  "month": 7,
+  "day": 6,
+  "states": [
+   "MH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Schools close in coastal Maharashtra, from Palghar to Raigad, Ratnagiri and Sindhudurg, as rain goes on",
+  "hi": "बारिश जारी रहने से पालघर से रायगढ़, रत्नागिरी और सिंधुदुर्ग तक तटीय महाराष्ट्र में स्कूल बंद",
+  "url": "https://newsonair.gov.in/incessant-rain-continues-lash-mumbai-coastal-maharashtra/",
+  "added": "2026-12-28",
+  "detail": "Mumbai and Thane schools were shut that day too.",
+  "detailHi": "उस दिन मुंबई और ठाणे के स्कूल भी बंद रहे।",
+  "districts": [
+   "MH:Ratnagiri",
+   "MH:Sindhudurg",
+   "MH:Palghar",
+   "MH:Raigad"
+  ]
+ },
+ {
   "id": "0707-1",
   "month": 7,
   "day": 7,
@@ -1580,6 +1602,26 @@
   "added": "2026-12-27",
   "districts": [
    "JH:Ranchi"
+  ]
+ },
+ {
+  "id": "0729-2",
+  "month": 7,
+  "day": 29,
+  "states": [
+   "JH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The month-long Shravani Mela begins in Deoghar",
+  "hi": "देवघर में महीने भर का श्रावणी मेला शुरू",
+  "url": "https://theprint.in/india/jharkhand-month-long-shravani-mela-starts-in-deoghar/3000179/",
+  "added": "2026-12-28",
+  "detail": "Officials expected 55 lakh pilgrims.",
+  "detailHi": "अधिकारियों को 55 लाख श्रद्धालुओं के आने की उम्मीद थी।",
+  "detailUrl": "https://www.prabhatkhabar.com/state/jharkhand/deoghar/shravani-mela-2026-inaugurated-by-sudivya-kumar-sonu-and-deepika-singh-pandey-know-the-facility-of-baba-baidyanath-dham",
+  "districts": [
+   "JH:Deoghar"
   ]
  },
  {

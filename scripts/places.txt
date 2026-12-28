@@ -211,3 +211,10 @@ Kanpur|UP|Kanpur Nagar
 Kodangal|TS|Vikarabad
 Bagra|AR|West Siang
 Satpuli|UK|Pauri Garhwal
+Machilipatnam|AP|Krishna
+Ziro|AR|Lower Subansiri
+Anini|AR|Upper Dibang Valley
+Somnath|GJ|Gir Somnath
+Gangotri|UK|Uttarkashi
+Gangasagar|WB|South 24 Parganas
+Khajuraho|MP|Chhatarpur

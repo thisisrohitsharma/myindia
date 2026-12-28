@@ -40,6 +40,48 @@
   ]
  },
  {
+  "id": "1001-3",
+  "month": 10,
+  "day": 1,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Floods affect two lakh people in Bihar, with Saran, Gopalganj and Muzaffarpur badly hit",
+  "hi": "बिहार में बाढ़ से दो लाख लोग प्रभावित, सारण, गोपालगंज और मुज़फ्फरपुर में भारी असर",
+  "url": "https://www.thehansindia.com/amp/news/national/flood-crisis-deepens-in-bihar-as-embankments-breached-by-gandak-river-across-multiple-districts-1127584",
+  "added": "2026-12-28",
+  "detail": "Many people took shelter on roads and embankments.",
+  "detailHi": "कई लोगों ने सड़कों और तटबंधों पर शरण ली।",
+  "detailUrl": "https://telanganatoday.com/flood-crisis-deepens-in-bihar-as-embankments-breached-by-gandak-river-across-multiple-districts",
+  "districts": [
+   "BR:Gopalganj",
+   "BR:Saran",
+   "BR:Muzaffarpur"
+  ]
+ },
+ {
+  "id": "1001-4",
+  "month": 10,
+  "day": 1,
+  "states": [
+   "MP"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Rahul Gandhi meets families in Balaghat after 32 tribal children die",
+  "hi": "बालाघाट में 32 आदिवासी बच्चों की मौत के बाद राहुल गांधी परिवारों से मिले",
+  "url": "https://www.business-standard.com/author/sandeep-kumar",
+  "added": "2026-12-28",
+  "detail": "He said he would raise it in the Lok Sabha. The state's deputy chief minister called the visit a political stunt.",
+  "detailHi": "उन्होंने कहा कि वे इसे लोकसभा में उठाएंगे। राज्य के उपमुख्यमंत्री ने दौरे को राजनीतिक दिखावा बताया।",
+  "detailUrl": "https://www.thehansindia.com/tags/madhya-pradesh",
+  "districts": [
+   "MP:Balaghat"
+  ]
+ },
+ {
   "id": "1002-1",
   "month": 10,
   "day": 2,
@@ -427,6 +469,25 @@
   "detail": "The 20% share of posts announced in June stays.",
   "detailHi": "जून में घोषित 20% आरक्षण जारी रहेगा।",
   "detailUrl": "https://newsable.asianetnews.com/india/gujarat-police-to-recruit-ex-agniveers-without-written-exam-sanghavi-articleshow-ygfupxa"
+ },
+ {
+  "id": "1010-5",
+  "month": 10,
+  "day": 10,
+  "states": [
+   "BR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "More than 51 lakh pilgrims visit Gaya for the Pitru Paksha fair, a record",
+  "hi": "गया के पितृपक्ष मेले में 51 लाख से ज़्यादा श्रद्धालु आए, जो रिकॉर्ड है",
+  "url": "https://patnapress.com/?p=85671",
+  "added": "2026-12-28",
+  "detail": "People come to Gaya to pray for their ancestors.",
+  "detailHi": "लोग गया में अपने पूर्वजों के लिए पूजा करने आते हैं।",
+  "districts": [
+   "BR:Gaya"
+  ]
  },
  {
   "id": "1011-1",
@@ -1177,6 +1238,26 @@
   ]
  },
  {
+  "id": "1026-4",
+  "month": 10,
+  "day": 26,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "IndiGo starts the first direct flight from Gaya to Bangkok",
+  "hi": "इंडिगो ने गया से बैंकॉक की पहली सीधी उड़ान शुरू की",
+  "url": "https://www.newkerala.com/news/a/bihar-cm-inaugurates-first-direct-indigo-international-flight-246.htm",
+  "added": "2026-12-28",
+  "detail": "It should help Buddhist pilgrims on their way to Bodh Gaya.",
+  "detailHi": "इससे बोधगया आने वाले बौद्ध श्रद्धालुओं को सुविधा होगी।",
+  "detailUrl": "https://swarajyamag.com/news-brief/gaya-airport-restores-international-flights-for-winter-season-with-connections-to-bangkok-yangon-and-paro",
+  "districts": [
+   "BR:Gaya"
+  ]
+ },
+ {
   "id": "1027-1",
   "month": 10,
   "day": 27,
@@ -1242,12 +1323,16 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Cyclone Arnab hits the Andhra coast; three dead, thousands moved to safety",
-  "hi": "चक्रवात अर्नब आंध्र तट से टकराया; तीन की मौत, हज़ारों सुरक्षित जगह पहुंचाए गए",
+  "title": "Cyclone Arnab hits the Andhra coast and uproots trees in Machilipatnam; three dead, thousands moved to safety",
+  "hi": "चक्रवात अर्नब आंध्र तट से टकराया, मछलीपट्टनम में पेड़ उखड़े; तीन की मौत, हज़ारों सुरक्षित जगह पहुंचाए गए",
   "url": "https://www.reuters.com/business/environment/cyclone-arnab-begins-making-landfall-indias-andhra-pradesh-state-2026-10-27/",
   "added": "2026-12-27",
+  "detail": "It began crossing the coast near Kakinada at 1:20 am. Very heavy rain was recorded at 161 places.",
+  "detailHi": "इसने रात 1:20 बजे काकीनाडा के पास तट पार करना शुरू किया। 161 जगहों पर बहुत भारी बारिश दर्ज हुई।",
+  "detailUrl": "https://newsonair.gov.in/cyclone-arnab-extremely-heavy-rainfall-recorded-across-161-locations-in-andhra-pradesh/",
   "districts": [
-   "AP:East Godavari"
+   "AP:East Godavari",
+   "AP:Krishna"
   ]
  },
  {
