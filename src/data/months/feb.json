@@ -209,10 +209,13 @@
   ],
   "sector": "W",
   "major": false,
-  "title": "The Seychelles president begins a six-day visit and India announces $175 million of support",
-  "hi": "सेशेल्स के राष्ट्रपति का छह दिन का दौरा शुरू; भारत ने 17.5 करोड़ डॉलर की मदद घोषित की",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28"
+  "title": "Seychelles President Patrick Herminie begins a six-day state visit to India",
+  "hi": "सेशेल्स के राष्ट्रपति पैट्रिक हर्मिनी का छह दिन का भारत दौरा शुरू",
+  "url": "https://www.pmindia.gov.in/en/news_updates/india-seychelles-joint-vision-for-sustainability-economic-growth-and-security-through-enhanced-linkages/",
+  "added": "2026-12-28",
+  "detail": "It was his first visit since taking office. He met PM Modi in New Delhi on 9 February.",
+  "detailHi": "पद संभालने के बाद यह उनका पहला दौरा था। 9 फरवरी को नई दिल्ली में वे प्रधानमंत्री मोदी से मिले।",
+  "detailUrl": "https://www.tribuneindia.com/news/india/175-million-package-digital-push-anchor-new-phase-in-india-seychelles-ties/"
  },
  {
   "id": "0206-1",
@@ -387,6 +390,23 @@
   "districts": [
    "AR:Upper Subansiri"
   ]
+ },
+ {
+  "id": "0209-5",
+  "month": 2,
+  "day": 9,
+  "states": [
+   "IN"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India announces a $175 million support package for Seychelles",
+  "hi": "भारत ने सेशेल्स के लिए 17.5 करोड़ डॉलर की मदद घोषित की",
+  "url": "https://www.pmindia.gov.in/?p=16789181",
+  "added": "2026-12-28",
+  "detail": "Of this, $125 million is a loan in rupees and $50 million a grant.",
+  "detailHi": "इसमें 12.5 करोड़ डॉलर रुपये में कर्ज़ और 5 करोड़ डॉलर अनुदान है।",
+  "detailUrl": "https://www.tribuneindia.com/news/world/from-joint-vision-to-economic-package-india-reinforces-seychelles-as-a-key-pillar-of-mahasagar/"
  },
  {
   "id": "0210-1",
@@ -764,6 +784,26 @@
   "month": 2,
   "day": 18,
   "states": [
+   "CH"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "DRDO tests the Gaganyaan drogue parachute on a rocket sled in Chandigarh",
+  "hi": "DRDO ने चंडीगढ़ में रॉकेट स्लेड पर गगनयान के ड्रोग पैराशूट का परीक्षण किया",
+  "url": "https://www.newsonair.gov.in/drdo-conducts-successful-qualification-test-for-gaganyaan-drogue-parachute",
+  "added": "2026-12-27",
+  "detail": "This small parachute steadies and slows the crew capsule before the main ones open. It was tested beyond the load expected in flight.",
+  "detailHi": "यह छोटा पैराशूट मुख्य पैराशूट खुलने से पहले यान को स्थिर और धीमा करता है। इसे उड़ान में अपेक्षित भार से ज़्यादा पर परखा गया।",
+  "detailUrl": "https://www.constructionworld.in/amp/policy-updates-and-economic-news/drdo-qualifies-gaganyaan-drogue-parachute/86643",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "0218-4",
+  "month": 2,
+  "day": 18,
+  "states": [
    "NL"
   ],
   "sector": "S",
@@ -817,31 +857,17 @@
   "month": 2,
   "day": 20,
   "states": [
-   "CH"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "DRDO tests the Gaganyaan drogue parachute on a rocket sled in Chandigarh",
-  "hi": "DRDO ने चंडीगढ़ में रॉकेट स्लेड पर गगनयान के ड्रोग पैराशूट का परीक्षण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "districts": [
-   "CH:Chandigarh"
-  ]
- },
- {
-  "id": "0220-3",
-  "month": 2,
-  "day": 20,
-  "states": [
    "IN"
   ],
   "sector": "S",
   "major": false,
   "title": "New IT rules on synthetic content take effect, with takedown times as short as two hours",
   "hi": "कृत्रिम सामग्री पर नए IT नियम लागू; कुछ सामग्री दो घंटे में हटानी होगी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "url": "https://www.livelaw.in/top-stories/centre-notifies-it-rules-amendment-to-regulate-ai-generated-content-522623",
+  "added": "2026-12-27",
+  "detail": "AI-made content must be labelled. Lawful takedown orders must be met in three hours, down from 36. Sexual and impersonation content gets two.",
+  "detailHi": "AI से बनी सामग्री पर लेबल ज़रूरी है। हटाने के कानूनी आदेश 36 की जगह तीन घंटे में मानने होंगे। यौन और नकली पहचान वाली सामग्री के लिए दो घंटे हैं।",
+  "detailUrl": "https://www.outlookindia.com/national/ai-anonymity-and-accountability-what-the-new-it-rules-change"
  },
  {
   "id": "0221-1",
@@ -940,8 +966,11 @@
   "major": false,
   "title": "Chhattisgarh presents a ₹1.72 lakh crore budget for 2026-27",
   "hi": "छत्तीसगढ़ का 2026-27 का ₹1.72 लाख करोड़ का बजट पेश",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
+  "url": "https://prsindia.org/budgets/states/chhattisgarh-budget-analysis-2026-27",
+  "added": "2026-12-27",
+  "detail": "The year before it was ₹1.65 lakh crore. ₹26,500 crore is set aside for capital spending.",
+  "detailHi": "पिछले साल यह ₹1.65 लाख करोड़ था। ₹26,500 करोड़ पूंजीगत खर्च के लिए हैं।",
+  "detailUrl": "https://www.indiatvnews.com/chhattisgarh/chhattisgarh-govt-presents-rs-1-72-lakh-crore-budget-announces-rani-durgavati-scheme-for-girls-2026-02-24-1031511"
  },
  {
   "id": "0225-1",

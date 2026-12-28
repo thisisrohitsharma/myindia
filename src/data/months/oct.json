@@ -234,8 +234,11 @@
   "major": false,
   "title": "India Mobile Congress opens in New Delhi, running to 10 October",
   "hi": "नई दिल्ली में इंडिया मोबाइल कांग्रेस शुरू, 10 अक्टूबर तक",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://newsonair.gov.in/10th-edition-of-india-mobile-congress-to-begin-today-at-yashobhoomi-new-delhi/",
   "added": "2026-12-28",
+  "detail": "It was the tenth edition, held at Yashobhoomi in Dwarka.",
+  "detailHi": "यह दसवां संस्करण था, जो द्वारका के यशोभूमि में हुआ।",
+  "detailUrl": "https://openthemagazine.com/india/india-mobile-congress-the-show-where-india-launched-5g-and-is-now-betting-on-6g",
   "districts": [
    "DL:Delhi"
   ]
@@ -253,6 +256,26 @@
   "hi": "निफ्टी 22,231.80 पर बंद, 18 महीने का सबसे निचला स्तर",
   "url": "https://thewealthpalette.substack.com/p/2026-wrap-up-the-nifty-fell-to-an",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1008-2",
+  "month": 10,
+  "day": 8,
+  "states": [
+   "DL"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "PM Modi inaugurates the tenth India Mobile Congress",
+  "hi": "प्रधानमंत्री मोदी ने दसवीं इंडिया मोबाइल कांग्रेस का उद्घाटन किया",
+  "url": "https://www.tribuneindia.com/news/business/pm-modi-inaugurates-10th-edition-of-india-mobile-congress/",
+  "added": "2026-12-28",
+  "detail": "He said 5G now reaches every district, from more than 5.5 lakh base stations.",
+  "detailHi": "उन्होंने कहा कि 5.5 लाख से ज़्यादा बेस स्टेशनों से 5G हर ज़िले में पहुंच चुका है।",
+  "detailUrl": "https://www.ibef.org/news/prime-minister-mr-narendra-modi-inaugurates-10th-edition-of-india-mobile-congress",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "1009-1",
@@ -298,6 +321,26 @@
   "hi": "उड़ान के दौरान फ्लाईदुबई के कैप्टन पर हमले की जांच NIA को",
   "url": "https://www.thehindu.com/news/national/nia-to-probe-mid-air-attack-on-captain-smit-machchhar-aboard-flydubai-flight/article71567788.ece/amp/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1010-3",
+  "month": 10,
+  "day": 10,
+  "states": [
+   "WB"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Patrol ship Shreyas is launched in Kolkata",
+  "hi": "गश्ती जहाज़ श्रेयस का कोलकाता में जलावतरण",
+  "url": "https://swarajyamag.com/defence/grse-launches-shreyas-third-next-generation-offshore-patrol-vessel-for-indian-navy",
+  "added": "2026-12-28",
+  "detail": "It is about 113 metres long and displaces 3,000 tonnes.",
+  "detailHi": "यह करीब 113 मीटर लंबा और 3,000 टन का है।",
+  "detailUrl": "https://ddnews.gov.in/en/tag/yard-3040/",
+  "districts": [
+   "WB:Kolkata"
+  ]
  },
  {
   "id": "1011-1",
@@ -735,6 +778,22 @@
   ]
  },
  {
+  "id": "1020-3",
+  "month": 10,
+  "day": 20,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Hokato Sema wins shot put bronze at the Asian Para Games",
+  "hi": "होकातो सेमा ने एशियाई पैरा खेलों में शॉटपुट का कांस्य जीता",
+  "url": "https://www.newkerala.com/news/a/asian-para-games-hokato-hotozhe-bags-shot-put-882.htm",
+  "added": "2026-12-28",
+  "detail": "His best throw was 14.65 metres. Yasin Khosravi of Iran won gold.",
+  "detailHi": "उनका सबसे अच्छा थ्रो 14.65 मीटर था। ईरान के यासीन खोसरावी ने स्वर्ण जीता।"
+ },
+ {
   "id": "1021-1",
   "month": 10,
   "day": 21,
@@ -982,8 +1041,11 @@
   "major": false,
   "title": "Goa Shipyard launches patrol vessel Srishti",
   "hi": "गोवा शिपयार्ड ने गश्ती जहाज़ सृष्टि का जलावतरण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://www.marineinsight.com/indian-navys-next-gen-offshore-patrol-vessel-ins-srishti-launched-at-goa-shipyard-limited/",
   "added": "2026-12-27",
+  "detail": "The Navy has ordered 11 ships of this kind, seven from Goa and four from Kolkata.",
+  "detailHi": "नौसेना ने ऐसे 11 जहाज़ मंगाए हैं, सात गोवा से और चार कोलकाता से।",
+  "detailUrl": "https://clarityupsc.com/news/article/srishti-patrol-vessel-launch-the-journey-towards-naval-service-4609",
   "districts": [
    "GA:South Goa"
   ]

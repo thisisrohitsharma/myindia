@@ -1,10 +1,10 @@
 # Work sheet
 
-944 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
+954 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 944 of 944 |
+| 1 | Event text in Hindi for every entry | Done | 954 of 954 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -35,7 +35,7 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Partly | Every state has a district map. 216 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 518 of 944 |
+| 32 | Two-line summaries for each event | Partly | 542 of 954 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -55,10 +55,10 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Puducherry | 13 | 1 of 4 |
 | Ladakh | 14 | 2 of 2 |
 | Jharkhand | 15 | 8 of 24 |
-| Goa | 16 | 2 of 2 |
 | Jammu and Kashmir | 16 | 6 of 22 |
 | Mizoram | 16 | 4 of 10 |
 | Sikkim | 16 | 3 of 4 |
+| Goa | 17 | 2 of 2 |
 | Haryana | 17 | 5 of 22 |
 | Bihar | 18 | 9 of 38 |
 | Chhattisgarh | 18 | 8 of 27 |
@@ -70,15 +70,15 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Himachal Pradesh | 20 | 7 of 12 |
 | Punjab | 20 | 6 of 22 |
 | Kerala | 23 | 6 of 14 |
-| West Bengal | 23 | 6 of 23 |
 | Rajasthan | 24 | 13 of 33 |
 | Andhra Pradesh | 25 | 8 of 13 |
+| West Bengal | 25 | 6 of 23 |
 | Odisha | 26 | 11 of 30 |
-| Karnataka | 27 | 8 of 30 |
+| Karnataka | 28 | 8 of 30 |
 | Madhya Pradesh | 28 | 12 of 52 |
 | Assam | 30 | 10 of 33 |
 | Uttar Pradesh | 30 | 13 of 75 |
 | Tamil Nadu | 34 | 11 of 37 |
-| Maharashtra | 36 | 8 of 35 |
+| Maharashtra | 37 | 8 of 35 |
 | Gujarat | 38 | 10 of 34 |
-| Delhi | 59 | 1 of 1 |
+| Delhi | 62 | 1 of 1 |

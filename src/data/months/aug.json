@@ -779,10 +779,13 @@
   ],
   "sector": "E",
   "major": false,
-  "title": "Chhattisgarh ships 382 tonnes of tilapia to the US, a first for a landlocked state",
-  "hi": "छत्तीसगढ़ ने अमेरिका को 382 टन तिलापिया भेजी; किसी भू-आबद्ध राज्य का पहला निर्यात",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "title": "Chhattisgarh is reported as the first inland state to export processed tilapia fish",
+  "hi": "छत्तीसगढ़ प्रसंस्कृत तिलापिया मछली निर्यात करने वाला पहला भू-आबद्ध राज्य बताया गया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2301530",
+  "added": "2026-12-27",
+  "detail": "The Centre said so on the day of a meeting with fish farmers in Raipur. By then 382 tonnes had gone to the United States.",
+  "detailHi": "केंद्र ने रायपुर में मछली पालकों के साथ बैठक के दिन यह बताया। तब तक 382 टन अमेरिका जा चुकी थी।",
+  "detailUrl": "https://www.drishtiias.com/statepcs/22-08-2026/chhatisgarh"
  },
  {
   "id": "0820-3",
@@ -913,10 +916,11 @@
   "major": false,
   "title": "India lifts its ban on wheat exports",
   "hi": "भारत ने गेहूं निर्यात पर रोक हटाई",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://theprint.in/economy/govt-lifts-export-ban-on-wheat-and-its-products/3023504/",
   "added": "2026-12-27",
-  "detail": "The limits had been in place since 13 May 2022.",
-  "detailHi": "यह रोक 13 मई 2022 से थी।"
+  "detail": "The ban had been in place since May 2022. Flour, maida and semolina can be exported freely again too.",
+  "detailHi": "यह रोक मई 2022 से थी। आटा, मैदा और सूजी का निर्यात भी फिर खुल गया।",
+  "detailUrl": "https://www.freepressjournal.in/business/government-lifts-export-restrictions-on-wheat-flour-maida-and-semolina"
  },
  {
   "id": "0824-4",

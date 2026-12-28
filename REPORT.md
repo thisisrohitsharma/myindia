@@ -6,10 +6,10 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 944 |
+| Events | 823 | 954 |
 | Days with an event | 359 | 359 |
 | Districts named by an event | 191 of 724 | 216 of 724 |
-| Events with a second line of detail | 417 | 518 |
+| Events with a second line of detail | 417 | 542 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
@@ -18,15 +18,15 @@ Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not en
 | Economy | 129 |
 | Politics | 89 |
 | Accidents, disasters | 80 |
-| Infrastructure | 117 |
-| Defence | 68 |
+| Infrastructure | 120 |
+| Defence | 71 |
 | Society, education | 68 |
 | Law, crime | 56 |
 | Culture, film | 57 |
 | Environment | 61 |
-| World, trade | 49 |
-| Sport | 58 |
-| Startups, tech | 43 |
+| World, trade | 51 |
+| Sport | 59 |
+| Startups, tech | 44 |
 | Science, space | 41 |
 | Health | 28 |
 
@@ -34,7 +34,7 @@ Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not en
 
 The "before" column is the state at 02:20 that night.
 
-- 121 more events (six of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
+- 131 more events (16 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
 - New pages: 37 topics, 29 ministries, 216 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
@@ -55,18 +55,25 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Twenty more small events were moved from exam-preparation sites to original reports. Four were wrong:
+Forty more small events were moved from exam-preparation sites to original reports. Eleven were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
 - The Golaghat foundation stone was laid on 24 November, not 25 November. The plant will make raw materials for medicines.
 - Chandigarh was declared fully literate on 31 December 2025. The March event, now dated 10 March, was a ceremony for new learners.
+- The Gaganyaan drogue parachute was tested on 18 February, not 20 February.
+- Cabinet approved the BHAVYA industrial parks on 18 March, not 19 March.
+- The Quad foreign ministers met on 26 May. 23 May was the day Marco Rubio arrived in India.
+- Hokato Sema was reported as world number one on 2 July, not 3 July.
+- India joined the WTO fishing subsidies pact on 20 July, not 21 July.
+- India's $175 million package for Seychelles was announced on 9 February, not at the start of the visit on 5 February.
+- The 382 tonnes of tilapia from Chhattisgarh was the total sent by 20 August, not one shipment that day.
 
 The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it.
 
 ## How far to trust it
 
-- 272 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 85 entries against original sources, 13 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 252 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 105 entries against original sources, 20 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -74,7 +81,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 ## Still open
 
 1. 4 January and 1 May. No event dated to them was found.
-2. The second line for 426 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 412 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

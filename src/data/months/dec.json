@@ -483,10 +483,11 @@
   "major": false,
   "title": "Dholavira in Kutch is named a best tourism village by the UN",
   "hi": "कच्छ का धोलावीरा संयुक्त राष्ट्र का सर्वश्रेष्ठ पर्यटन गांव",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.untourism.int/news/un-tourism-announces-best-tourism-villages-2026",
   "added": "2026-12-27",
-  "detail": "Ahobilam in Andhra Pradesh was picked for the same body's upgrade programme.",
-  "detailHi": "आंध्र प्रदेश का अहोबिलम इसी संस्था के सुधार कार्यक्रम के लिए चुना गया।",
+  "detail": "It is one of 49 villages from 26 countries. Dholavira is an ancient Harappan site.",
+  "detailHi": "यह 26 देशों के 49 गांवों में से एक है। धोलावीरा हड़प्पा काल का प्राचीन स्थल है।",
+  "detailUrl": "https://www.businesstoday.in/india/story/gujarats-dholavira-named-best-tourism-village-2026-by-un-tourism-572711-2026-12-12",
   "districts": [
    "GJ:Kutch"
   ]
@@ -887,10 +888,11 @@
   "major": false,
   "title": "Coast Guard inducts ICGS Samudra Prachet in Goa",
   "hi": "तटरक्षक बल ने गोवा में ICGS समुद्र प्रचेत शामिल किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.bairdmaritime.com/security/emergency-services/pollution-control/indian-coast-guard-takes-delivery-of-second-pollution-control-ship-in-series",
   "added": "2026-12-27",
-  "detail": "The ship will be based in Chennai.",
-  "detailHi": "जहाज़ चेन्नई में रहेगा।"
+  "detail": "It is built to tackle oil spills and will be based in Chennai. Its sister ship is Samudra Pratap.",
+  "detailHi": "यह तेल रिसाव से निपटने के लिए बना है और चेन्नई में रहेगा। समुद्र प्रताप इसका साथी जहाज़ है।",
+  "detailUrl": "https://www.indiandefensenews.in/2026/12/coast-guard-inducts-second-indigenous.html"
  },
  {
   "id": "1217-3",
@@ -955,10 +957,11 @@
   "major": false,
   "title": "Japan lends about ₹6,624 crore for 16 km of new Delhi Metro lines",
   "hi": "दिल्ली मेट्रो की 16 किमी नई लाइनों के लिए जापान से करीब ₹6,624 करोड़ का कर्ज़",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.jica.go.jp/english/overseas/india/information/press/2026/1588372_70871.html",
   "added": "2026-12-27",
-  "detail": "The lines have 13 stations and cost about ₹12,015 crore.",
-  "detailHi": "इन लाइनों में 13 स्टेशन हैं और लागत करीब ₹12,015 करोड़ है।",
+  "detail": "The three lines will reach Central Vista, Airport Terminal 1 and Kalindi Kunj.",
+  "detailHi": "तीन लाइनें सेंट्रल विस्टा, हवाई अड्डे के टर्मिनल 1 और कालिंदी कुंज तक जाएंगी।",
+  "detailUrl": "https://www.policyedge.in/p/japan-signs-6624-crore-loan-for-three-delhi-metro-extensions",
   "districts": [
    "DL:Delhi"
   ]

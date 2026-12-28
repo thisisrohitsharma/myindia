@@ -618,6 +618,26 @@
   ]
  },
  {
+  "id": "0520-3",
+  "month": 5,
+  "day": 20,
+  "states": [
+   "WB"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Patrol ship Sanghmitra is launched in Kolkata",
+  "hi": "गश्ती जहाज़ संघमित्रा का कोलकाता में जलावतरण",
+  "url": "https://www.bairdmaritime.com/security/naval/naval-ships/grse-launches-third-offshore-patrol-vessel",
+  "added": "2026-12-28",
+  "detail": "It is the first of four patrol ships the Navy ordered from the Kolkata yard.",
+  "detailHi": "नौसेना ने कोलकाता के यार्ड से चार गश्ती जहाज़ मंगाए हैं; यह उनमें पहला है।",
+  "detailUrl": "https://www.manoramayearbook.in/current-affairs/india/2026/08/12/ngopv-shruti.html",
+  "districts": [
+   "WB:Kolkata"
+  ]
+ },
+ {
   "id": "0521-2",
   "month": 5,
   "day": 21,
@@ -721,17 +741,16 @@
   "month": 5,
   "day": 23,
   "states": [
-   "DL"
+   "IN"
   ],
   "sector": "W",
   "major": false,
-  "title": "Quad foreign ministers' meeting brings US Secretary of State Marco Rubio to New Delhi",
-  "hi": "क्वाड विदेश मंत्रियों की बैठक के लिए अमेरिकी विदेश मंत्री मार्को रूबियो नई दिल्ली में",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "title": "US Secretary of State Marco Rubio arrives in India for a four-day visit",
+  "hi": "अमेरिकी विदेश मंत्री मार्को रूबियो चार दिन के भारत दौरे पर पहुंचे",
+  "url": "https://www.dawn.com/news/2003217",
   "added": "2026-12-27",
-  "districts": [
-   "DL:Delhi"
-  ]
+  "detail": "The Quad foreign ministers met in New Delhi on 26 May, during the visit.",
+  "detailHi": "इसी दौरे में 26 मई को नई दिल्ली में क्वाड विदेश मंत्रियों की बैठक हुई।"
  },
  {
   "id": "0524-1",
@@ -803,6 +822,26 @@
   "added": "2026-12-27",
   "detail": "It asked for faster ambulance and emergency care reforms.",
   "detailHi": "कोर्ट ने एंबुलेंस और आपात सेवा में तेज़ सुधार मांगे।"
+ },
+ {
+  "id": "0526-2",
+  "month": 5,
+  "day": 26,
+  "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "Quad foreign ministers meet in New Delhi",
+  "hi": "क्वाड के विदेश मंत्रियों की नई दिल्ली में बैठक",
+  "url": "https://www.foreignminister.gov.au/minister/penny-wong/transcript/media-address-quad-foreign-ministers-meeting",
+  "added": "2026-12-28",
+  "detail": "India, the US, Japan and Australia agreed plans on sea surveillance, critical minerals and energy.",
+  "detailHi": "भारत, अमेरिका, जापान और ऑस्ट्रेलिया ने समुद्री निगरानी, अहम खनिज और ऊर्जा पर योजनाएं तय कीं।",
+  "detailUrl": "https://www.khaleejtimes.com/world/quad-meet-energy-security-critical-minerals-initiatives",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0527-1",

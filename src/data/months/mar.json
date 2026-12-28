@@ -185,8 +185,11 @@
   "major": false,
   "title": "The Raisina Dialogue opens in New Delhi, running to 7 March",
   "hi": "नई दिल्ली में रायसीना डायलॉग शुरू, 7 मार्च तक",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "url": "https://newsonair.gov.in/11th-edition-of-raisina-dialogue-begins-in-new-delhi-finland-president-alexander-stubb-says-india-will-play-crucial-role-in-deciding-next-world-order/",
   "added": "2026-12-28",
+  "detail": "PM Modi opened it. President Alexander Stubb of Finland was chief guest.",
+  "detailHi": "प्रधानमंत्री मोदी ने इसका उद्घाटन किया। फिनलैंड के राष्ट्रपति अलेक्जेंडर स्टब मुख्य अतिथि थे।",
+  "detailUrl": "https://www.business-standard.com/india-news/india-hosts-global-leaders-as-raisina-dialogue-2026-focuses-on-ai-security-126030500123_1.html",
   "districts": [
    "DL:Delhi"
   ]
@@ -325,6 +328,25 @@
   "detailHi": "इनमें शहर के लिए स्मार्ट ग्रिड का काम शामिल है।",
   "districts": [
    "HP:Sirmaur"
+  ]
+ },
+ {
+  "id": "0308-3",
+  "month": 3,
+  "day": 8,
+  "states": [
+   "DL"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "New sections of Delhi Metro phase 4 open",
+  "hi": "दिल्ली मेट्रो के चौथे चरण के नए हिस्से खुले",
+  "url": "https://www.jica.go.jp/english/overseas/india/information/press/2025/1579308_59609.html",
+  "added": "2026-12-28",
+  "detail": "Japan's development agency lent money for the project.",
+  "detailHi": "इस परियोजना के लिए जापान की विकास एजेंसी ने कर्ज़ दिया है।",
+  "districts": [
+   "DL:Delhi"
   ]
  },
  {
@@ -677,14 +699,20 @@
   "month": 3,
   "day": 15,
   "states": [
-   "IN"
+   "DL"
   ],
   "sector": "G",
   "major": false,
   "title": "Shubman Gill and Smriti Mandhana are honoured at the BCCI awards",
   "hi": "बीसीसीआई पुरस्कारों में शुभमन गिल और स्मृति मंधाना सम्मानित",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-28"
+  "url": "https://www.outlookindia.com/sports/cricket/bcci-naman-awards-2026-full-list-shubman-gill-smriti-mandhana-rahul-dravid",
+  "added": "2026-12-28",
+  "detail": "They were named best international cricketers. Rahul Dravid, Roger Binny and Mithali Raj got lifetime awards.",
+  "detailHi": "दोनों सर्वश्रेष्ठ अंतरराष्ट्रीय खिलाड़ी चुने गए। राहुल द्रविड़, रोजर बिन्नी और मिताली राज को लाइफटाइम सम्मान मिला।",
+  "detailUrl": "https://www.bcci.tv/articles/2026/news/55556330/bcci-to-honour-roger-binny-rahul-dravid-and-mithali-raj-with-lifetime-achievement-awards-at-naman-awards-2026",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0316-1",
@@ -832,6 +860,23 @@
   "states": [
    "IN"
   ],
+  "sector": "E",
+  "major": false,
+  "title": "Cabinet approves 100 ready-to-use industrial parks under the BHAVYA scheme",
+  "hi": "कैबिनेट ने भव्य योजना में 100 तैयार औद्योगिक पार्क मंज़ूर किए",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2241785",
+  "added": "2026-12-28",
+  "detail": "The outlay is ₹33,660 crore over six years. The first phase covers 50 parks.",
+  "detailHi": "छह साल में ₹33,660 करोड़ खर्च होंगे। पहले चरण में 50 पार्क बनेंगे।",
+  "detailUrl": "https://ground.news/article/cabinet-clears-rs-33-660-cr-bhavya-scheme-to-accelerate-industrial-development"
+ },
+ {
+  "id": "0318-6",
+  "month": 3,
+  "day": 18,
+  "states": [
+   "IN"
+  ],
   "sector": "N",
   "major": false,
   "title": "Cabinet approves a ₹2,584.60 crore scheme for small hydropower",
@@ -872,22 +917,6 @@
    "UP:Mathura",
    "UP:Ayodhya"
   ]
- },
- {
-  "id": "0319-3",
-  "month": 3,
-  "day": 19,
-  "states": [
-   "IN"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Cabinet approves 100 ready-to-use industrial parks under the BHAVYA scheme",
-  "hi": "कैबिनेट ने भव्य योजना में 100 तैयार औद्योगिक पार्क मंज़ूर किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-28",
-  "detail": "The outlay is ₹33,660 crore.",
-  "detailHi": "इसका खर्च ₹33,660 करोड़ है।"
  },
  {
   "id": "0320-1",
@@ -1002,6 +1031,25 @@
   "hi": "NIA मामले में अलगाववादी आसिया अंद्राबी को उम्रकैद",
   "url": "https://www.ndtv.com/india-news/separatist-asiya-andrabi-gets-life-term-under-anti-terror-law-uapa-11259531",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0324-2",
+  "month": 3,
+  "day": 24,
+  "states": [
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Japan signs a loan for phase 3 of the Bengaluru metro",
+  "hi": "जापान ने बेंगलुरु मेट्रो के तीसरे चरण के लिए कर्ज़ समझौता किया",
+  "url": "https://www.jica.go.jp/english/overseas/india/information/press/2025/1579721_59609.html",
+  "added": "2026-12-28",
+  "detail": "The loan is for 102.48 billion yen.",
+  "detailHi": "कर्ज़ 102.48 अरब येन का है।",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0325-1",
@@ -1194,6 +1242,26 @@
   "hi": "प्राइड ऑफ हिल्स योजना में नागालैंड को ₹3,880 करोड़",
   "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0331-4",
+  "month": 3,
+  "day": 31,
+  "states": [
+   "GA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Goa Shipyard launches Shachi, first of 11 new patrol ships for the Navy",
+  "hi": "गोवा शिपयार्ड ने नौसेना के 11 नए गश्ती जहाज़ों में से पहले, शची का जलावतरण किया",
+  "url": "https://www.bairdmaritime.com/security/naval/naval-ships/grse-launches-third-offshore-patrol-vessel",
+  "added": "2026-12-28",
+  "detail": "The ships were ordered in March 2023.",
+  "detailHi": "ये जहाज़ मार्च 2023 में मंगाए गए थे।",
+  "detailUrl": "https://clarityupsc.com/news/article/srishti-patrol-vessel-launch-the-journey-towards-naval-service-4609",
+  "districts": [
+   "GA:South Goa"
+  ]
  },
  {
   "id": "0300-5",

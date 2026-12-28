@@ -229,10 +229,11 @@
   "major": false,
   "title": "Work begins in Mumbai on India's first driverless pod taxi",
   "hi": "मुंबई में भारत की पहली बिना चालक वाली पॉड टैक्सी का काम शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://theprint.in/india/indias-first-driverless-pod-taxi-system-to-decongest-bkc-in-mumbai-1st-phase-within-ten-months/2898660",
   "added": "2026-12-28",
-  "detail": "The 8.85 km line links Kurla and the Bandra Kurla Complex.",
-  "detailHi": "8.85 किमी की लाइन कुर्ला को बांद्रा कुर्ला कॉम्प्लेक्स से जोड़ेगी।",
+  "detail": "The 8.85 km line will link Kurla and the Bandra Kurla Complex. Transport experts questioned its fares and safety.",
+  "detailHi": "8.85 किमी की लाइन कुर्ला को बांद्रा कुर्ला कॉम्प्लेक्स से जोड़ेगी। परिवहन विशेषज्ञों ने किराये और सुरक्षा पर सवाल उठाए।",
+  "detailUrl": "https://www.freepressjournal.in/mumbai/mumbais-pod-taxi-project-faces-criticism-over-high-fares-safety-concerns-and-lack-of-public-consultation-after-bkc-bhoomipujan",
   "districts": [
    "MH:Mumbai"
   ]
@@ -252,6 +253,26 @@
   "added": "2026-12-28",
   "detail": "They set a junior world record.",
   "detailHi": "उन्होंने जूनियर विश्व रिकॉर्ड बनाया।"
+ },
+ {
+  "id": "0407-4",
+  "month": 4,
+  "day": 7,
+  "states": [
+   "MH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "First sections of Mumbai Metro lines 9 and 2B open",
+  "hi": "मुंबई मेट्रो लाइन 9 और 2B के पहले हिस्से खुले",
+  "url": "https://www.lokmattimes.com/business/maha-cm-opens-metro-9-2b-lays-bkc-pod-taxi-foundation-1/amp",
+  "added": "2026-12-28",
+  "detail": "They bring the metro into Thane district for the first time. Mumbai's network passed 100 km.",
+  "detailHi": "इनसे मेट्रो पहली बार ठाणे ज़िले में पहुंची। मुंबई का नेटवर्क 100 किमी पार कर गया।",
+  "detailUrl": "https://theprint.in/india/connectivity-bonanza-for-mumbai-satellite-towns-1st-metro-link-to-thane-pod-taxi-project-in-motion/2898635",
+  "districts": [
+   "MH:Mumbai"
+  ]
  },
  {
   "id": "0408-1",
@@ -616,10 +637,13 @@
   ],
   "sector": "Y",
   "major": false,
-  "title": "CBSE Class 10 results are declared",
-  "hi": "CBSE कक्षा 10 के नतीजे घोषित",
-  "url": "https://www.merishiksha.org/news/exam-news-updates-may-neet-jee-cuet-upsc-cbse",
-  "added": "2026-12-27"
+  "title": "CBSE Class 10 results are out with a 93.70% pass rate",
+  "hi": "CBSE कक्षा 10 के नतीजे घोषित, 93.70% पास",
+  "url": "https://www.freepressjournal.in/education/cbse-class-10th-result-2026-declared-overall-pass-percentage-stands-at9370",
+  "added": "2026-12-27",
+  "detail": "Girls did better, at 94.99% against 92.69% for boys. A second round of exams was planned for May.",
+  "detailHi": "लड़कियां 94.99% के साथ आगे रहीं, लड़के 92.69% पास हुए। दूसरे दौर की परीक्षा मई में तय थी।",
+  "detailUrl": "https://news.careers360.com/cbse-10th-result-2026-link-out-live-class-10-board-april-exam-results-cbseresults-cbse-gov-in-digilocker-umang-toppers-updates/amp"
  },
  {
   "id": "0416-1",
