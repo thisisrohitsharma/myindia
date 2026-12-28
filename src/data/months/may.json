@@ -1058,6 +1058,22 @@
   "detailHi": "यह 16 राज्यों और तीन केंद्र शासित प्रदेशों वाले तीसरे चरण का हिस्सा है।"
  },
  {
+  "id": "0530-2",
+  "month": 5,
+  "day": 30,
+  "states": [
+   "PB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Punjab clears seven special courts for corruption cases",
+  "hi": "पंजाब में भ्रष्टाचार के मामलों के लिए सात विशेष अदालतों को मंज़ूरी",
+  "url": "https://english.hindusthansamachar.in//Encyc/2026/5/30/Punjab-Cabinet-Approves-Seven-.php",
+  "added": "2026-12-28",
+  "detail": "They will be in SAS Nagar, Jalandhar, Ludhiana, Amritsar and Patiala.",
+  "detailHi": "ये एसएएस नगर, जालंधर, लुधियाना, अमृतसर और पटियाला में होंगी।"
+ },
+ {
   "id": "0531-1",
   "month": 5,
   "day": 31,

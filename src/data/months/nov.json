@@ -607,10 +607,11 @@
   "major": false,
   "title": "Punjab opens 1,000 more village sports grounds, at an event in Fatehgarh Sahib",
   "hi": "पंजाब ने फतेहगढ़ साहिब के कार्यक्रम में गांवों के 1,000 और खेल मैदान शुरू किए",
-  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "url": "https://www.newkerala.com/news/a/punjab-cm-opens-1000-more-pendu-khed-maidan-502.htm",
   "added": "2026-12-28",
-  "detail": "The event was in Shahpur village.",
-  "detailHi": "कार्यक्रम शाहपुर गांव में हुआ।",
+  "detail": "That makes 1,764 open out of a target of 3,100.",
+  "detailHi": "3,100 के लक्ष्य में से अब 1,764 मैदान खुल चुके हैं।",
+  "detailUrl": "https://indianmasterminds.com/news/bhagwant-mann-inaugurates-1000-rural-sports-grounds-punjab-249881/",
   "districts": [
    "PB:Fatehgarh Sahib"
   ]
@@ -681,10 +682,10 @@
   "major": false,
   "title": "ISRO tests an upgraded PSLV third stage at Sriharikota",
   "hi": "इसरो ने श्रीहरिकोटा में PSLV के उन्नत तीसरे चरण का परीक्षण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://www.isro.gov.in/Ground_test_of_third_stage_of_PSLV_PS3.html",
   "added": "2026-12-27",
-  "detail": "The work follows the PSLV failures of May 2025 and January 2026.",
-  "detailHi": "यह मई 2025 और जनवरी 2026 की PSLV विफलताओं के बाद का काम है।",
+  "detail": "This stage had trouble on the last two PSLV flights. ISRO plans more tests.",
+  "detailHi": "पिछली दो PSLV उड़ानों में इसी चरण में गड़बड़ी आई थी। ISRO और परीक्षण करेगा।",
   "districts": [
    "AP:S.P.S. Nellore"
   ]
@@ -1358,6 +1359,25 @@
   "month": 11,
   "day": 26,
   "states": [
+   "PB"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Punjab launches a smart ration card scheme in Moga",
+  "hi": "पंजाब ने मोगा में स्मार्ट राशन कार्ड योजना शुरू की",
+  "url": "https://www.newkerala.com/news/a/punjab-cm-launches-smart-ration-card-scheme-10-578.htm",
+  "added": "2026-12-28",
+  "detail": "It is meant for 10 lakh new beneficiaries, with 5 kg of free wheat a month for each person.",
+  "detailHi": "यह 10 लाख नए लाभार्थियों के लिए है। हर व्यक्ति को महीने में 5 किलो मुफ्त गेहूं मिलेगा।",
+  "districts": [
+   "PB:Moga"
+  ]
+ },
+ {
+  "id": "1126-2",
+  "month": 11,
+  "day": 26,
+  "states": [
    "IN"
   ],
   "sector": "P",
@@ -1370,7 +1390,7 @@
   "detailHi": "क्विज़ और 786 ज़िलों में युवा संवाद हुए।"
  },
  {
-  "id": "1126-2",
+  "id": "1126-3",
   "month": 11,
   "day": 26,
   "states": [
@@ -1430,25 +1450,6 @@
  },
  {
   "id": "1127-3",
-  "month": 11,
-  "day": 27,
-  "states": [
-   "PB"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Punjab launches a smart ration card scheme in Moga",
-  "hi": "पंजाब ने मोगा में स्मार्ट राशन कार्ड योजना शुरू की",
-  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
-  "added": "2026-12-28",
-  "detail": "It aims to reach 10 lakh people.",
-  "detailHi": "लक्ष्य 10 लाख लोगों तक पहुंचना है।",
-  "districts": [
-   "PB:Moga"
-  ]
- },
- {
-  "id": "1127-4",
   "month": 11,
   "day": 27,
   "states": [

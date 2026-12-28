@@ -29,10 +29,11 @@
   "major": false,
   "title": "Vizhinjam port near Thiruvananthapuram sends its first export consignment",
   "hi": "तिरुवनंतपुरम के पास विझिंजम बंदरगाह से पहली निर्यात खेप रवाना",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.theweek.in/news/maritime/2026/11/01/vizhinjam-port-receives-first-import-container-exim.html",
   "added": "2026-12-28",
-  "detail": "MSC Beryl left for Valencia in Spain with eight containers of food.",
-  "detailHi": "MSC बेरिल आठ कंटेनर खाद्य सामान लेकर स्पेन के वेलेंसिया रवाना हुआ।",
+  "detail": "The ship MSC Beryl took eight containers to Valencia in Spain.",
+  "detailHi": "एमएससी बेरिल जहाज़ आठ कंटेनर लेकर स्पेन के वालेंसिया गया।",
+  "detailUrl": "https://www.logisticsinsider.in/vizhinjam-port-opens-new-chapter-as-keralas-gateway-for-exim-trade/",
   "districts": [
    "KL:Thiruvananthapuram"
   ]
@@ -99,10 +100,11 @@
   "major": false,
   "title": "Gujarati composer Gaurang Vyas dies in Ahmedabad at 87",
   "hi": "गुजराती संगीतकार गौरांग व्यास का अहमदाबाद में 87 साल की उम्र में निधन",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.freepressjournal.in/entertainment/gujarati-music-composer-and-singer-gaurang-vyas-dies-at-87-prime-minister-narendra-modi-mourns-his-death",
   "added": "2026-12-27",
-  "detail": "He wrote music for more than 100 films.",
-  "detailHi": "उन्होंने 100 से ज़्यादा फिल्मों में संगीत दिया।",
+  "detail": "He scored more than 100 films. His father was the composer Avinash Vyas.",
+  "detailHi": "उन्होंने 100 से ज़्यादा फिल्मों में संगीत दिया। उनके पिता संगीतकार अविनाश व्यास थे।",
+  "detailUrl": "https://www.newkerala.com/news/a/gujarati-music-maestro-gaurang-vyas-passes-away-pm-690.htm",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -222,6 +224,26 @@
   "hi": "ऑरोविल में श्री अरबिंदो पर ऑनलाइन संग्रहालय शुरू",
   "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0904-3",
+  "month": 9,
+  "day": 4,
+  "states": [
+   "TN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Bodhan AI of IIT Madras, Chennai, releases four open AI models for Indian languages",
+  "hi": "चेन्नई के IIT मद्रास के बोधन AI ने भारतीय भाषाओं के लिए चार ओपन AI मॉडल जारी किए",
+  "url": "https://news.careers360.com/iit-madras-bodhan-ai-ai4bharat-launches-four-open-models-indian-languages-digital-public-goods-sovereign-ai-student-teacher-bot/amp",
+  "added": "2026-12-28",
+  "detail": "They turn speech into text, text into speech, translate, and read printed text.",
+  "detailHi": "ये बोली को लिखत में और लिखत को बोली में बदलते हैं, अनुवाद करते हैं और छपा पाठ पढ़ते हैं।",
+  "detailUrl": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/it-ms-coe-rolls-out-four-ai-models-for-indian-languages-1985013",
+  "districts": [
+   "TN:Chennai"
+  ]
  },
  {
   "id": "0905-1",
@@ -1509,10 +1531,10 @@
   "major": false,
   "title": "Peafowl are recorded for the first time in Orang National Park, Darrang",
   "hi": "दरांग के ओरांग राष्ट्रीय उद्यान में पहली बार मोर दर्ज",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://nenews.in/assam/indian-peafowl-recorded-in-assams-orang-national-park-for-first-time/65893/",
   "added": "2026-12-27",
-  "detail": "They were seen near the Rowmari and Hazaribagh camps.",
-  "detailHi": "ये रोमारी और हज़ारीबाग शिविरों के पास दिखे।",
+  "detail": "Forest staff had seen the bird for several days before two photographers confirmed it.",
+  "detailHi": "दो फोटोग्राफरों की पुष्टि से पहले वनकर्मी कई दिनों से यह पक्षी देख रहे थे।",
   "districts": [
    "AS:Darrang"
   ]

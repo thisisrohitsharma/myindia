@@ -6,28 +6,28 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 978 |
+| Events | 823 | 985 |
 | Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 217 of 724 |
-| Events with a second line of detail | 417 | 582 |
+| Districts named by an event | 191 of 724 | 218 of 724 |
+| Events with a second line of detail | 417 | 594 |
 
 Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 133 |
+| Economy | 135 |
 | Politics | 90 |
 | Accidents, disasters | 81 |
-| Infrastructure | 122 |
+| Infrastructure | 123 |
 | Defence | 71 |
 | Society, education | 70 |
-| Law, crime | 58 |
-| Culture, film | 59 |
+| Law, crime | 59 |
+| Culture, film | 60 |
 | Environment | 63 |
 | World, trade | 51 |
 | Sport | 63 |
-| Startups, tech | 44 |
-| Science, space | 42 |
+| Startups, tech | 45 |
+| Science, space | 43 |
 | Health | 31 |
 
 ## What the night of 28 December added
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 217 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 218 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-One hundred and fifty more small events were moved from exam-preparation sites to original reports. Forty-five were wrong:
+One hundred and sixty-nine more small events were moved from exam-preparation sites to original reports. Fifty-one were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -104,6 +104,14 @@ Puducherry's budget approval (12 July) was checked but its day could not be sett
 - Pranos Fusion showed its test machine in early September, not on 9 November.
 - Cheruvayal Raman died in a hospital in Kozhikode, not in Wayanad.
 - The World Landslide Forum opened on 23 November, not 22 November.
+- PARAM Shakti at IIT Madras was inaugurated on 3 January by the institute's own account, not 13 January. Some reports give 8 January.
+- The first BRICS sherpas' meeting was on 9 and 10 February, not 14 February.
+- Bodhan AI was launched in New Delhi on 12 February, not in Chennai on 18 February.
+- The Census 2027 mascots were unveiled on 5 March, not 6 March.
+- Varkala was named to the UN zero-waste list on 27 March, not 3 April.
+- Punjab's smart ration card scheme was launched on 26 November, not 27 November.
+
+The award of the 2028 World Athletics Indoor Championships to Bhubaneswar had only a month and now has its day, 19 March.
 
 Bilaspur's road crossings (17 December) and Punjab's medal count (22 December) were looked for, but no original report was found, so they keep their old sources.
 
@@ -115,7 +123,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 
 ## How far to trust it
 
-- 142 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 215 entries against original sources, 54 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 123 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 234 entries against original sources, 60 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -123,7 +131,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 ## Still open
 
 1. 4 January and 1 May. No event with a source that can be linked was found for them.
-2. The second line for 396 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 391 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

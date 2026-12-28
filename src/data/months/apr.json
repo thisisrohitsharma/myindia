@@ -40,25 +40,6 @@
   "month": 4,
   "day": 3,
   "states": [
-   "KL"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "Varkala joins the UN's 20 Cities Towards Zero Waste",
-  "hi": "वर्कला संयुक्त राष्ट्र की \"शून्य कचरे की ओर 20 शहर\" पहल में शामिल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27",
-  "detail": "UN-Habitat and the UN Environment Programme back the initiative.",
-  "detailHi": "इस पहल को यूएन-हैबिटेट और यूएन पर्यावरण कार्यक्रम का समर्थन है।",
-  "districts": [
-   "KL:Thiruvananthapuram"
-  ]
- },
- {
-  "id": "0403-2",
-  "month": 4,
-  "day": 3,
-  "states": [
    "IN"
   ],
   "sector": "E",
@@ -71,7 +52,7 @@
   "detailHi": "योजना 2019 में शुरू हुई थी।"
  },
  {
-  "id": "0403-3",
+  "id": "0403-2",
   "month": 4,
   "day": 3,
   "states": [

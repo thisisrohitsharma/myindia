@@ -81,6 +81,26 @@
   ]
  },
  {
+  "id": "0103-2",
+  "month": 1,
+  "day": 3,
+  "states": [
+   "TN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "PARAM Shakti, a 3.1 petaflop supercomputer, is inaugurated at IIT Madras in Chennai",
+  "hi": "चेन्नई के IIT मद्रास में 3.1 पेटाफ्लॉप सुपरकंप्यूटर परम शक्ति का उद्घाटन",
+  "url": "https://www.iitm.ac.in/happenings/press-releases-and-coverages/meity-secretary-shri-s-krishnan-launches-param-shakti",
+  "added": "2026-12-27",
+  "detail": "C-DAC built it in India. It had been running since May 2025.",
+  "detailHi": "इसे C-DAC ने भारत में बनाया। यह मई 2025 से चल रहा था।",
+  "detailUrl": "https://www.dtnext.in/news/chennai/param-shakti-iit-m-switches-on-one-of-indias-most-powerful-academic-supercomputers",
+  "districts": [
+   "TN:Chennai"
+  ]
+ },
+ {
   "id": "0105-1",
   "month": 1,
   "day": 5,
@@ -342,25 +362,6 @@
   "month": 1,
   "day": 13,
   "states": [
-   "TN"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "IIT Madras in Chennai switches on PARAM Shakti, a 3.1 petaflop supercomputer",
-  "hi": "चेन्नई के IIT मद्रास में 3.1 पेटाफ्लॉप का सुपरकंप्यूटर परम शक्ति शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27",
-  "detail": "It is the 37th machine built under the national supercomputing programme.",
-  "detailHi": "यह राष्ट्रीय सुपरकंप्यूटिंग कार्यक्रम की 37वीं मशीन है।",
-  "districts": [
-   "TN:Chennai"
-  ]
- },
- {
-  "id": "0113-2",
-  "month": 1,
-  "day": 13,
-  "states": [
    "TR"
   ],
   "sector": "E",
@@ -373,7 +374,7 @@
   "detailHi": "बैंक के पास ऐसी तीन वैन हैं। इस सेवा को स्कोच रजत पुरस्कार मिला।"
  },
  {
-  "id": "0113-3",
+  "id": "0113-2",
   "month": 1,
   "day": 13,
   "states": [
@@ -421,10 +422,11 @@
   "major": false,
   "title": "Dehradun gets a dolphin rescue ambulance and other river wildlife projects under Namami Gange",
   "hi": "नमामि गंगे के तहत देहरादून में डॉल्फिन बचाव एंबुलेंस और नदी वन्यजीव परियोजनाएं",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "url": "https://ddindia.co.in/2026/01/jal-shakti-minister-inaugurates-new-aquatic-biodiversity-conservation-initiatives-under-namami-gange-mission/",
   "added": "2026-12-27",
-  "detail": "The event was at the Wildlife Institute of India.",
-  "detailHi": "कार्यक्रम भारतीय वन्यजीव संस्थान में हुआ।",
+  "detail": "By May the ambulance had rescued eight Ganga dolphins.",
+  "detailHi": "मई तक एम्बुलेंस आठ गंगा डॉल्फिन बचा चुकी थी।",
+  "detailUrl": "https://theprint.in/india/namami-ganges-dolphin-ambulance-rescues-eight-dolphins-in-four-months/2925155/",
   "districts": [
    "UK:Dehradun"
   ]

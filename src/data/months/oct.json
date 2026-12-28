@@ -613,10 +613,11 @@
   "major": false,
   "title": "ISRO completes Gaganyaan module separation tests in Thiruvananthapuram",
   "hi": "इसरो ने तिरुवनंतपुरम में गगनयान मॉड्यूल अलगाव परीक्षण पूरे किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://www.isro.gov.in/ISRO_EN/Crew_Module_Service_Module_Separation_Tests.html",
   "added": "2026-12-27",
-  "detail": "The next step is a flight without crew, carrying the robot Vyommitra.",
-  "detailHi": "अगला कदम बिना यात्री की उड़ान है, जिसमें रोबोट व्योममित्र होगी।",
+  "detail": "The crew capsule must break away from the service module before it comes back to Earth.",
+  "detailHi": "धरती पर लौटने से पहले चालक दल के कैप्सूल को सर्विस मॉड्यूल से अलग होना पड़ता है।",
+  "detailUrl": "https://openthemagazine.com/technology/gaganyaan-clears-module-separation-tests-ahead-of-first-uncrewed-mission",
   "districts": [
    "KL:Thiruvananthapuram"
   ]
@@ -1102,10 +1103,11 @@
   "major": false,
   "title": "Government announces a low-cost yearly toll pass for people who live near a plaza",
   "hi": "टोल प्लाज़ा के पास रहने वालों के लिए सस्ते सालाना पास की घोषणा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://swarajyamag.com/infrastructure/local-residents-living-within-20-km-of-national-highway-toll-plazas-to-get-concessional-annual-passes-from-1-november",
   "added": "2026-12-28",
-  "detail": "It costs ₹1,500 to ₹3,000 for private vehicles within 20 km, from 1 November.",
-  "detailHi": "20 किमी के भीतर के निजी वाहनों के लिए यह 1 नवंबर से ₹1,500 से ₹3,000 का है।"
+  "detail": "It costs ₹1,500 a year outside town limits and ₹3,000 inside. People within 20 km can buy it from 1 November.",
+  "detailHi": "शहर की सीमा के बाहर इसकी कीमत ₹1,500 और अंदर ₹3,000 सालाना है। 20 किमी के भीतर रहने वाले इसे 1 नवंबर से ले सकते हैं।",
+  "detailUrl": "https://www.oneindia.com/india/new-toll-rules-from-november-1-local-residents-can-get-annual-pass-for-1-500-8243455.html"
  },
  {
   "id": "1028-1",
@@ -1154,8 +1156,11 @@
   "major": false,
   "title": "A new gecko species is described from Dima Hasao",
   "hi": "दीमा हसाओ से छिपकली की नई प्रजाति दर्ज",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://www.theweek.in/wire-updates/national/2026/10/29/mizoram-university-researchers-find-new-gecko-species-in-assam-s-dima-hasao.html",
   "added": "2026-12-27",
+  "detail": "It was found on rocky ground around Umrangso and is named after the district. Mizoram University led the study.",
+  "detailHi": "यह उमरांग्सो के पथरीले इलाके में मिली और इसका नाम ज़िले पर रखा गया। अध्ययन मिज़ोरम विश्वविद्यालय ने किया।",
+  "detailUrl": "https://nenow.in/environment/new-gecko-species-discovered-in-assams-dima-hasao-hills.html",
   "districts": [
    "AS:Dima Hasao"
   ]
@@ -1315,8 +1320,30 @@
   "major": false,
   "title": "Punjab approves 35 special courts for drug cases",
   "hi": "पंजाब ने नशे के मामलों के लिए 35 विशेष अदालतें मंज़ूर कीं",
-  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
-  "added": "2026-12-28"
+  "url": "https://www.uniindia.com/north-india/punjab-to-set-up-35-special-drug-courts-52000-cases-pending-for-trial/232082",
+  "added": "2026-12-28",
+  "detail": "More than 52,000 drug cases are waiting for trial in the state.",
+  "detailHi": "राज्य में नशे से जुड़े 52,000 से ज़्यादा मामले सुनवाई के इंतज़ार में हैं।"
+ },
+ {
+  "id": "1031-3",
+  "month": 10,
+  "day": 31,
+  "states": [
+   "KL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Vizhinjam port near Thiruvananthapuram receives its first import container",
+  "hi": "तिरुवनंतपुरम के पास विझिंजम बंदरगाह पर पहला आयात कंटेनर पहुंचा",
+  "url": "https://www.maritimegateway.com/vizhinjam-handles-first-import-container-expands-gateway-role-for-kerala-trade/",
+  "added": "2026-12-28",
+  "detail": "The ship MSC Sabrina III brought it for a company in the city.",
+  "detailHi": "एमएससी सबरीना III जहाज़ इसे शहर की एक कंपनी के लिए लाया।",
+  "detailUrl": "https://www.theweek.in/news/maritime/2026/11/01/vizhinjam-port-receives-first-import-container-exim.html",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
  },
  {
   "id": "1000-1",

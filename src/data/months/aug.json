@@ -453,6 +453,25 @@
   ]
  },
  {
+  "id": "0809-4",
+  "month": 8,
+  "day": 9,
+  "states": [
+   "PB"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Work begins on a Guru Ravidas study centre at Dera Sachkhand Ballan, Jalandhar",
+  "hi": "जालंधर के डेरा सचखंड बल्लां में गुरु रविदास अध्ययन केंद्र का काम शुरू",
+  "url": "https://theprint.in/india/mann-lays-foundation-stone-of-guru-ravidas-bani-adhyayan-centre-in-jalandhar/3009887/",
+  "added": "2026-12-28",
+  "detail": "It will cost ₹37 crore, land included, and cover more than 10 acres.",
+  "detailHi": "ज़मीन समेत इसकी लागत ₹37 करोड़ है और यह 10 एकड़ से ज़्यादा में बनेगा।",
+  "districts": [
+   "PB:Jalandhar"
+  ]
+ },
+ {
   "id": "0810-1",
   "month": 8,
   "day": 10,
@@ -777,6 +796,26 @@
   ]
  },
  {
+  "id": "0818-3",
+  "month": 8,
+  "day": 18,
+  "states": [
+   "KL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Vizhinjam port near Thiruvananthapuram opens for direct exports and imports",
+  "hi": "तिरुवनंतपुरम के पास विझिंजम बंदरगाह से सीधा निर्यात-आयात शुरू",
+  "url": "https://newsonair.gov.in/keralam-direct-export-import-operations-begin-at-vizhinjam-international-seaport/",
+  "added": "2026-12-28",
+  "detail": "Until then it only moved containers from one ship to another.",
+  "detailHi": "तब तक यहां कंटेनर सिर्फ एक जहाज़ से दूसरे जहाज़ पर जाते थे।",
+  "detailUrl": "https://swarajyamag.com/amp/story/news-brief/vizhinjam-seaport-secures-final-customs-clearance-to-launch-exim-operations-from-18th-august",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
+ },
+ {
   "id": "0819-1",
   "month": 8,
   "day": 19,
@@ -1078,10 +1117,11 @@
   "major": false,
   "title": "Singareni Collieries begins gold and copper exploration in Raichur",
   "hi": "सिंगरेनी कोलियरीज़ ने रायचूर में सोने और तांबे की खोज शुरू की",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://www.siasat.com/telangana-dy-cm-launches-gold-copper-mining-programme-in-karnataka-3532035/amp/",
   "added": "2026-12-27",
-  "detail": "The area is 199 sq km, at Lingadahalli.",
-  "detailHi": "लिंगदहल्ली में यह इलाका 199 वर्ग किमी का है।",
+  "detail": "Work began at Lingadahalli village in Devadurga taluk. The Telangana company has mined coal until now.",
+  "detailHi": "काम देवदुर्गा तालुक के लिंगदहल्ली गांव में शुरू हुआ। तेलंगाना की यह कंपनी अब तक कोयला निकालती रही है।",
+  "detailUrl": "https://theprint.in/india/telangana-dy-cm-asks-officials-to-explore-sccl-hutti-gold-mines-partnership/3027797/",
   "districts": [
    "KA:Raichur"
   ]

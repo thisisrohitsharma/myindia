@@ -339,6 +339,26 @@
   "month": 2,
   "day": 9,
   "states": [
+   "DL"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "New Delhi hosts the first BRICS sherpas' meeting of India's year in the chair",
+  "hi": "भारत की अध्यक्षता में ब्रिक्स शेरपाओं की पहली बैठक नई दिल्ली में",
+  "url": "https://ddnews.gov.in/en/first-meeting-of-brics-sherpas-under-indias-chairship-held-in-new-delhi/",
+  "added": "2026-12-28",
+  "detail": "Sherpas are the officials who prepare a summit. India set out its plans for the year over two days.",
+  "detailHi": "शेरपा वे अधिकारी हैं जो शिखर बैठक की तैयारी करते हैं। भारत ने दो दिन में साल की योजना रखी।",
+  "detailUrl": "https://www.business-standard.com/world-news/india-hosts-meeting-brics-sherpas-sous-sherpas-126021101787_1.html",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0209-4",
+  "month": 2,
+  "day": 9,
+  "states": [
    "AS",
    "MZ"
   ],
@@ -357,7 +377,7 @@
   ]
  },
  {
-  "id": "0209-4",
+  "id": "0209-5",
   "month": 2,
   "day": 9,
   "states": [
@@ -376,7 +396,7 @@
   ]
  },
  {
-  "id": "0209-5",
+  "id": "0209-6",
   "month": 2,
   "day": 9,
   "states": [
@@ -486,6 +506,28 @@
   "month": 2,
   "day": 12,
   "states": [
+   "TN",
+   "DL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "IIT Madras launches Bodhan AI, a project for AI in education, at a meeting in New Delhi",
+  "hi": "IIT मद्रास ने नई दिल्ली की बैठक में शिक्षा के लिए बोधन AI शुरू किया",
+  "url": "https://thenewsmill.com/2026/02/iit-madras-launches-bodhan-ai-to-create-sovereign-ai-education-system-for-india/",
+  "added": "2026-12-27",
+  "detail": "It is to build shared tools that schools, states and companies can use.",
+  "detailHi": "यह ऐसे साझा टूल बनाएगा जिन्हें स्कूल, राज्य और कंपनियां इस्तेमाल कर सकें।",
+  "detailUrl": "https://news.careers360.com/iit-madras-bharat-bodhan-ai-in-education-chatgpt-artificial-intelligence-llm-director-explains-work-use-edtech-teaching-learning",
+  "districts": [
+   "TN:Chennai",
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0212-4",
+  "month": 2,
+  "day": 12,
+  "states": [
    "DL"
   ],
   "sector": "G",
@@ -555,23 +597,6 @@
  },
  {
   "id": "0214-2",
-  "month": 2,
-  "day": 14,
-  "states": [
-   "DL"
-  ],
-  "sector": "W",
-  "major": false,
-  "title": "New Delhi hosts the first BRICS sherpas' meeting of India's year in the chair",
-  "hi": "भारत की अध्यक्षता में ब्रिक्स शेरपाओं की पहली बैठक नई दिल्ली में",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28",
-  "districts": [
-   "DL:Delhi"
-  ]
- },
- {
-  "id": "0214-3",
   "month": 2,
   "day": 14,
   "states": [
@@ -754,23 +779,6 @@
   "month": 2,
   "day": 18,
   "states": [
-   "TN"
-  ],
-  "sector": "Y",
-  "major": false,
-  "title": "IIT Madras launches Bodhan AI, a not-for-profit for AI in education, in Chennai",
-  "hi": "IIT मद्रास ने चेन्नई में शिक्षा के लिए गैर-लाभकारी बोधन AI शुरू किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "districts": [
-   "TN:Chennai"
-  ]
- },
- {
-  "id": "0218-3",
-  "month": 2,
-  "day": 18,
-  "states": [
    "CH"
   ],
   "sector": "C",
@@ -787,7 +795,7 @@
   ]
  },
  {
-  "id": "0218-4",
+  "id": "0218-3",
   "month": 2,
   "day": 18,
   "states": [

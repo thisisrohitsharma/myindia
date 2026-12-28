@@ -197,6 +197,23 @@
   "detailUrl": "https://theprint.in/india/sonowal-lays-foundation-for-indias-first-river-lighthouses-in-assam/2870523"
  },
  {
+  "id": "0305-5",
+  "month": 3,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Amit Shah unveils Pragati and Vikas, the mascots of Census 2027",
+  "hi": "अमित शाह ने जनगणना 2027 के शुभंकर प्रगति और विकास जारी किए",
+  "url": "https://www.newsonair.gov.in/union-minister-amit-shah-soft-launches-four-digital-tools-formally-unveiled-mascots-pragati-vikas",
+  "added": "2026-12-28",
+  "detail": "The two are shown as a woman and a man collecting census data. Four digital tools came out the same day.",
+  "detailHi": "दोनों को जनगणना करने वाली महिला और पुरुष के रूप में दिखाया गया है। उसी दिन चार डिजिटल टूल भी जारी हुए।",
+  "detailUrl": "https://assamtribune.com/centre-unveils-mascots-digital-tools-for-indias-1st-fully-digital-census-2027"
+ },
+ {
   "id": "0306-1",
   "month": 3,
   "day": 6,
@@ -214,22 +231,6 @@
  },
  {
   "id": "0306-2",
-  "month": 3,
-  "day": 6,
-  "states": [
-   "IN"
-  ],
-  "sector": "Y",
-  "major": false,
-  "title": "Amit Shah unveils Pragati and Vikas, the mascots of Census 2027",
-  "hi": "अमित शाह ने जनगणना 2027 के शुभंकर प्रगति और विकास जारी किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-28",
-  "detail": "The census will count castes, for the first time since 1931.",
-  "detailHi": "इसमें 1931 के बाद पहली बार जातियों की गिनती होगी।"
- },
- {
-  "id": "0306-3",
   "month": 3,
   "day": 6,
   "states": [
@@ -906,6 +907,26 @@
   ]
  },
  {
+  "id": "0319-3",
+  "month": 3,
+  "day": 19,
+  "states": [
+   "OD"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Bhubaneswar picked to host the 2028 World Athletics Indoor Championships",
+  "hi": "भुवनेश्वर 2028 विश्व एथलेटिक्स इंडोर चैंपियनशिप की मेज़बानी के लिए चुना गया",
+  "url": "https://www.newsonair.gov.in/india-to-host-world-indoor-athletics-championships-in-2028",
+  "added": "2026-12-27",
+  "detail": "It will be India's first time as host. The venue is the Kalinga Stadium complex.",
+  "detailHi": "भारत पहली बार इसकी मेज़बानी करेगा। आयोजन कलिंगा स्टेडियम परिसर में होगा।",
+  "detailUrl": "https://thebridge.in/athletics/india-host-2028-world-indoor-cships-56155",
+  "districts": [
+   "OD:Khordha"
+  ]
+ },
+ {
   "id": "0320-1",
   "month": 3,
   "day": 20,
@@ -1117,6 +1138,26 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0327-2",
+  "month": 3,
+  "day": 27,
+  "states": [
+   "KL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Varkala joins the UN's 20 Cities Towards Zero Waste",
+  "hi": "वर्कला संयुक्त राष्ट्र की \"शून्य कचरे की ओर 20 शहर\" पहल में शामिल",
+  "url": "https://unhabitat.org/media/news/un-advisory-board-names-20-city-leaders-in-zero-waste",
+  "added": "2026-12-27",
+  "detail": "This is the first such list. It names cities that are cutting waste in new ways.",
+  "detailHi": "यह ऐसी पहली सूची है। इसमें नए तरीकों से कचरा घटाने वाले शहर हैं।",
+  "detailUrl": "https://www.onmanorama.com/upsc/current-affairs/2026/03/30/varkala-in-20-cities-towards-zero-waste-initiative.html",
+  "districts": [
+   "KL:Thiruvananthapuram"
+  ]
+ },
+ {
   "id": "0328-1",
   "month": 3,
   "day": 28,
@@ -1254,7 +1295,7 @@
   ]
  },
  {
-  "id": "0300-5",
+  "id": "0300-4",
   "month": 3,
   "day": null,
   "states": [
@@ -1277,23 +1318,6 @@
   "month": 3,
   "day": null,
   "states": [
-   "OD"
-  ],
-  "sector": "G",
-  "major": false,
-  "title": "Bhubaneswar picked to host the 2028 World Athletics Indoor Championships",
-  "hi": "भुवनेश्वर 2028 विश्व एथलेटिक्स इंडोर चैंपियनशिप की मेज़बानी के लिए चुना गया",
-  "url": "https://testbook.com/current-affairs/21-march-2026-daily-current-affairs",
-  "added": "2026-12-27",
-  "districts": [
-   "OD:Khordha"
-  ]
- },
- {
-  "id": "0300-2",
-  "month": 3,
-  "day": null,
-  "states": [
    "MH"
   ],
   "sector": "S",
@@ -1304,7 +1328,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0300-3",
+  "id": "0300-2",
   "month": 3,
   "day": null,
   "states": [
@@ -1318,7 +1342,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0300-4",
+  "id": "0300-3",
   "month": 3,
   "day": null,
   "states": [

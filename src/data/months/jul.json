@@ -530,6 +530,23 @@
   ]
  },
  {
+  "id": "0712-2",
+  "month": 7,
+  "day": 12,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "ISRO reports three key ground tests of the Gaganyaan crew module",
+  "hi": "ISRO ने गगनयान क्रू मॉड्यूल के तीन अहम ज़मीनी परीक्षणों की जानकारी दी",
+  "url": "https://www.isro.gov.in/ISRO_EN/Tests_Crew_Module_systems_of_Gaganyaan_Mission.html",
+  "added": "2026-12-28",
+  "detail": "They covered the floats, the cable link between modules and the top cover.",
+  "detailHi": "इनमें फ्लोट, मॉड्यूलों के बीच का केबल जोड़ और ऊपरी ढक्कन शामिल थे।",
+  "detailUrl": "https://www.oneindia.com/india/gaganyaan-update-isro-completes-three-major-crew-module-tests-before-manned-mission-8144625.html"
+ },
+ {
   "id": "0713-1",
   "month": 7,
   "day": 13,
@@ -954,6 +971,25 @@
   "detail": "The pact bars state support for illegal fishing and for fishing overused stocks. Fish farming is not covered.",
   "detailHi": "समझौता अवैध मछली पकड़ने और घटते भंडारों के दोहन पर सरकारी मदद रोकता है। मछली पालन इसमें शामिल नहीं है।",
   "detailUrl": "https://www.outlookbusiness.com/news/india-joins-wto-fisheries-subsidies-pact-becomes-123rd-member-to-ratify"
+ },
+ {
+  "id": "0720-6",
+  "month": 7,
+  "day": 20,
+  "states": [
+   "DL"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A phone app starts selling local toll passes, first at the Mundka-Bakkarwala plaza in Delhi",
+  "hi": "फोन ऐप से लोकल टोल पास की बिक्री शुरू, पहले दिल्ली के मुंडका-बक्करवाला प्लाज़ा पर",
+  "url": "https://theprint.in/economy/residents-living-within-20-km-of-toll-plazas-can-now-buy-local-passes-through-rajmargyatra-app-nhai/2991447/",
+  "added": "2026-12-28",
+  "detail": "The pass is for people who live within 20 km. The app is called Rajmargyatra.",
+  "detailHi": "पास 20 किमी के भीतर रहने वालों के लिए है। ऐप का नाम राजमार्गयात्रा है।",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0721-3",
