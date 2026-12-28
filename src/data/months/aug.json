@@ -298,10 +298,11 @@
   "major": false,
   "title": "Microsoft opens its fourth Indian cloud region, in Hyderabad",
   "hi": "माइक्रोसॉफ्ट ने हैदराबाद में भारत का चौथा क्लाउड केंद्र शुरू किया",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://news.microsoft.com/source/asia/features/microsofts-newest-india-datacenter-region-goes-live-to-power-the-countrys-ai-economy-and-enable-frontier-firms/",
   "added": "2026-12-27",
-  "detail": "The other three are in Pune, Chennai and Mumbai.",
-  "detailHi": "बाकी तीन पुणे, चेन्नई और मुंबई में हैं।",
+  "detail": "It is the company's largest in India. The other three are in Pune, Chennai and Mumbai.",
+  "detailHi": "यह भारत में कंपनी का सबसे बड़ा है। बाकी तीन पुणे, चेन्नई और मुंबई में हैं।",
+  "detailUrl": "https://www.eweek.com/news/microsoft-hyderabad-india-ai-data-center-apac/",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -695,10 +696,11 @@
   "major": false,
   "title": "Karnataka bans imitation paneer for a year",
   "hi": "कर्नाटक में नकली पनीर पर एक साल की रोक",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://thesouthfirst.com/karnataka/karnataka-imposes-one-year-ban-on-analogue-paneer/",
   "added": "2026-12-28",
-  "detail": "The ban runs to 17 August 2027.",
-  "detailHi": "रोक 17 अगस्त 2027 तक है।"
+  "detail": "It covers products not made from milk but sold as paneer. The ban runs to 17 August 2027.",
+  "detailHi": "यह दूध से न बने पर पनीर के नाम से बिकने वाले उत्पादों पर है। रोक 17 अगस्त 2027 तक है।",
+  "detailUrl": "https://thelogicalindian.com/karnataka-bans-analogue-paneer-123905/"
  },
  {
   "id": "0818-1",

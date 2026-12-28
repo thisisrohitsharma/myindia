@@ -315,10 +315,11 @@
   "major": false,
   "title": "Amit Shah chairs the Western Zonal Council in Panaji",
   "hi": "अमित शाह ने पणजी में पश्चिमी क्षेत्रीय परिषद की अध्यक्षता की",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://newsonair.gov.in/hm-amit-shah-says-zonal-councils-become-instrumental-for-development-and-public-welfare/",
   "added": "2026-12-27",
-  "detail": "The council covers Maharashtra, Gujarat, Goa, and Dadra and Nagar Haveli and Daman and Diu.",
-  "detailHi": "परिषद में महाराष्ट्र, गुजरात, गोवा और दादरा-नगर हवेली एवं दमन-दीव हैं।",
+  "detail": "The council brings together Goa, Gujarat, Maharashtra, and Dadra and Nagar Haveli and Daman and Diu. Its role is advisory.",
+  "detailHi": "परिषद में गोवा, गुजरात, महाराष्ट्र और दादरा नगर हवेली व दमन दीव हैं। इसकी भूमिका सलाह देने की है।",
+  "detailUrl": "https://ddindia.co.in/2026/09/amit-shah-chairs-28th-western-zonal-council-meeting-in-goa/",
   "districts": [
    "GA:North Goa"
   ]
@@ -358,6 +359,22 @@
   "added": "2026-12-28",
   "detail": "One is an ₹850.58 crore water supply for New Shillong and 32 nearby villages.",
   "detailHi": "इनमें न्यू शिलांग और पास की 32 बस्तियों के लिए ₹850.58 करोड़ की जल योजना है।"
+ },
+ {
+  "id": "0907-5",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "GA"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Goa Police receive the President's Colour",
+  "hi": "गोवा पुलिस को राष्ट्रपति का निशान मिला",
+  "url": "https://newsonair.gov.in/union-home-minister-amit-shah-chairs-28th-meeting-of-western-zonal-council-in-goa/",
+  "added": "2026-12-28",
+  "detail": "Amit Shah presented it at Taleigao.",
+  "detailHi": "अमित शाह ने इसे तालेगांव में प्रदान किया।"
  },
  {
   "id": "0908-1",
@@ -511,6 +528,22 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "0910-2",
+  "month": 9,
+  "day": 10,
+  "states": [
+   "TS"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Telangana bans imitation paneer for a year",
+  "hi": "तेलंगाना में नकली पनीर पर एक साल की रोक",
+  "url": "https://thesouthfirst.com/telangana/after-karnataka-telangana-bans-manufacture-sale-of-analogue-paneer-for-one-year/",
+  "added": "2026-12-28",
+  "detail": "It followed Karnataka and several other states.",
+  "detailHi": "कर्नाटक और कई दूसरे राज्य पहले ही यह रोक लगा चुके थे।"
  },
  {
   "id": "0911-1",

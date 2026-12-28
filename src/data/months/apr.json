@@ -190,6 +190,23 @@
   "month": 4,
   "day": 6,
   "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Menaka Guruswamy takes her seat in the Rajya Sabha as India's first openly queer MP",
+  "hi": "मेनका गुरुस्वामी ने भारत की पहली खुलकर क्वीयर सांसद के रूप में राज्यसभा की शपथ ली",
+  "url": "https://www.newsonair.gov.in/vp-radhakrishnan-administers-oath-to-nineteen-newly-elected-members-of-upper-house",
+  "added": "2026-12-28",
+  "detail": "She represents West Bengal for the Trinamool Congress. Eighteen others took the oath that day.",
+  "detailHi": "वे तृणमूल कांग्रेस से पश्चिम बंगाल का प्रतिनिधित्व करती हैं। उस दिन 18 और सदस्यों ने शपथ ली।",
+  "detailUrl": "https://openthemagazine.com/india/menaka-guruswamy-the-queer-mp-who-changed-a-law-now-goes-to-make-one"
+ },
+ {
+  "id": "0406-5",
+  "month": 4,
+  "day": 6,
+  "states": [
    "IN"
   ],
   "sector": "P",
@@ -356,22 +373,6 @@
  },
  {
   "id": "0409-4",
-  "month": 4,
-  "day": 9,
-  "states": [
-   "WB"
-  ],
-  "sector": "P",
-  "major": false,
-  "title": "Menaka Guruswamy takes her seat in the Rajya Sabha as India's first openly queer MP",
-  "hi": "मेनका गुरुस्वामी ने भारत की पहली खुलकर क्वीयर सांसद के रूप में राज्यसभा की शपथ ली",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-28",
-  "detail": "She represents West Bengal for the Trinamool Congress.",
-  "detailHi": "वे तृणमूल कांग्रेस से पश्चिम बंगाल का प्रतिनिधित्व करती हैं।"
- },
- {
-  "id": "0409-5",
   "month": 4,
   "day": 9,
   "states": [
@@ -797,10 +798,11 @@
   "major": false,
   "title": "Work begins in Bhubaneswar on India's first 3D chip packaging plant",
   "hi": "भुवनेश्वर में भारत के पहले 3D चिप पैकेजिंग संयंत्र का काम शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2253549",
   "added": "2026-12-28",
-  "detail": "It is planned to make about 5 crore units a year.",
-  "detailHi": "यहां साल में करीब 5 करोड़ इकाइयां बनाने की योजना है।",
+  "detail": "The US firm 3D Glass Solutions is investing ₹1,943 crore. It will mount chips on glass.",
+  "detailHi": "अमेरिकी कंपनी 3D ग्लास सॉल्यूशंस ₹1,943 करोड़ लगा रही है। यहां चिप कांच के आधार पर जोड़े जाएंगे।",
+  "detailUrl": "https://english.gujaratsamachar.com/news/science-technology/india-launches-first-3d-glass-semiconductor-packaging-unit-in-odisha-57729941252.html",
   "districts": [
    "OD:Khordha"
   ]

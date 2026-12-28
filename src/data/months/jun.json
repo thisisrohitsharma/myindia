@@ -679,25 +679,6 @@
   ]
  },
  {
-  "id": "0614-1",
-  "month": 6,
-  "day": 14,
-  "states": [
-   "KL"
-  ],
-  "sector": "D",
-  "major": false,
-  "title": "Navy re-forms helicopter squadron The Harpoons at INS Garuda, Kochi",
-  "hi": "नौसेना ने कोच्चि के INS गरुड़ में \"द हार्पून्स\" स्क्वाड्रन को नया रूप दिया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27",
-  "detail": "The squadron, INAS 330, was first formed there on 17 April 1971.",
-  "detailHi": "यह स्क्वाड्रन, INAS 330, पहली बार यहीं 17 अप्रैल 1971 को बना था।",
-  "districts": [
-   "KL:Ernakulam"
-  ]
- },
- {
   "id": "0615-1",
   "month": 6,
   "day": 15,
@@ -730,6 +711,26 @@
   "month": 6,
   "day": 15,
   "states": [
+   "MH"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Navy retires its Sea King 42B helicopters with a last flight in Mumbai",
+  "hi": "नौसेना ने मुंबई में आखिरी उड़ान के साथ सी किंग 42B हेलीकॉप्टर सेवामुक्त किए",
+  "url": "https://www.rnamedia.in/?p=17167",
+  "added": "2026-12-27",
+  "detail": "Their squadron, The Harpoons, was closed too. It had been formed at Kochi in April 1971.",
+  "detailHi": "इनका स्क्वाड्रन द हार्पून्स भी बंद हुआ। यह अप्रैल 1971 में कोच्चि में बना था।",
+  "detailUrl": "https://ssbcrackexams.com/indian-navy-retires-iconic-sea-king-mk-42b-helicopter-fleet-and-decommissions-inas-330/",
+  "districts": [
+   "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0615-4",
+  "month": 6,
+  "day": 15,
+  "states": [
    "GJ"
   ],
   "sector": "E",
@@ -746,7 +747,7 @@
   ]
  },
  {
-  "id": "0615-4",
+  "id": "0615-5",
   "month": 6,
   "day": 15,
   "states": [
@@ -762,7 +763,7 @@
   "detailHi": "यह सरकारी स्कूलों और जूनियर कॉलेजों में पूर्व-प्राथमिक से 12वीं तक है।"
  },
  {
-  "id": "0615-5",
+  "id": "0615-6",
   "month": 6,
   "day": 15,
   "states": [
@@ -781,7 +782,7 @@
   ]
  },
  {
-  "id": "0615-6",
+  "id": "0615-7",
   "month": 6,
   "day": 15,
   "states": [
@@ -881,10 +882,11 @@
   "major": false,
   "title": "Coast Guard takes its first Indian-built hovercraft, made in Goa",
   "hi": "तटरक्षक बल को गोवा में बना पहला स्वदेशी होवरक्राफ्ट मिला",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.indiancoastguard.gov.in/sites/default/files/PRESS%20RELEASE%20DATED%2018%20JUN%2026.pdf",
   "added": "2026-12-27",
-  "detail": "H-561 is the first of six, built at Chowgule's yard.",
-  "detailHi": "H-561 छह में से पहला है, जिसे चौगुले के यार्ड में बनाया गया।"
+  "detail": "It is the first of six from the Chowgule yard. A hovercraft can cross shallow water, mud and beaches.",
+  "detailHi": "यह चौगुले यार्ड के छह में से पहला है। होवरक्राफ्ट उथले पानी, कीचड़ और रेत पर चल सकता है।",
+  "detailUrl": "https://www.devdiscourse.com/article/law-order/3936835-indian-coast-guard-inducts-first-indigenous-hovercraft"
  },
  {
   "id": "0618-2",
@@ -1383,12 +1385,13 @@
   ],
   "sector": "I",
   "major": false,
-  "title": "India's first landing approach guided by GAGAN satellites is flown at Udaipur",
-  "hi": "उदयपुर में गगन उपग्रह प्रणाली से भारत का पहला लैंडिंग एप्रोच",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "India's first jet landing guided by GAGAN satellites is flown at Udaipur",
+  "hi": "उदयपुर में गगन उपग्रह प्रणाली से किसी जेट विमान की भारत में पहली लैंडिंग",
+  "url": "https://telanganatoday.com/homegrown-gagan-guides-indias-first-satellite-guided-commercial-jet-landing",
   "added": "2026-12-28",
-  "detail": "An IndiGo Airbus A320 flew it.",
-  "detailHi": "यह इंडिगो के एयरबस A320 ने किया।",
+  "detail": "An IndiGo Airbus A320 flew it. IndiGo's smaller propeller planes have used the system since 2022.",
+  "detailHi": "यह इंडिगो के एयरबस A320 ने किया। इंडिगो के छोटे प्रोपेलर विमान 2022 से यह प्रणाली इस्तेमाल करते हैं।",
+  "detailUrl": "https://www.outlookbusiness.com/industry/indigo-a320-makes-history-becomes-first-passenger-jet-to-land-using-gagan-system-in-india",
   "districts": [
    "RJ:Udaipur"
   ]

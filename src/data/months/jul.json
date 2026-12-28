@@ -152,25 +152,6 @@
   "month": 7,
   "day": 3,
   "states": [
-   "MH",
-   "GJ",
-   "RJ",
-   "MP"
-  ],
-  "sector": "I",
-  "major": false,
-  "title": "Four states settle their Sardar Sarovar cost disputes; Gujarat's share rises to 75%",
-  "hi": "चार राज्यों ने सरदार सरोवर का खर्च विवाद सुलझाया; गुजरात का हिस्सा 75%",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "detail": "Its share had been 50%.",
-  "detailHi": "उसका हिस्सा पहले 50% था।"
- },
- {
-  "id": "0703-3",
-  "month": 7,
-  "day": 3,
-  "states": [
    "NL"
   ],
   "sector": "G",
@@ -257,10 +238,11 @@
   "major": false,
   "title": "A new investment treaty between India and Israel takes effect",
   "hi": "भारत और इज़राइल की नई निवेश संधि लागू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://newsonair.gov.in/bilateral-investment-agreement-between-india-and-israel-comes-into-force-today/",
   "added": "2026-12-28",
-  "detail": "It replaces the 1996 treaty, which India ended in 2017.",
-  "detailHi": "यह 1996 की संधि की जगह है, जिसे भारत ने 2017 में खत्म किया था।"
+  "detail": "It replaces the 1996 treaty, which India ended in 2017. The new one was signed in September 2025.",
+  "detailHi": "यह 1996 की संधि की जगह है, जिसे भारत ने 2017 में खत्म किया था। नई संधि सितंबर 2025 में हुई थी।",
+  "detailUrl": "https://jpost.com/defense-and-tech/article-903391"
  },
  {
   "id": "0704-6",
@@ -407,6 +389,26 @@
   ]
  },
  {
+  "id": "0707-3",
+  "month": 7,
+  "day": 7,
+  "states": [
+   "MH",
+   "GJ",
+   "RJ",
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Four states settle their Sardar Sarovar cost disputes; Gujarat's share rises to 75%",
+  "hi": "चार राज्यों ने सरदार सरोवर का खर्च विवाद सुलझाया; गुजरात का हिस्सा 75%",
+  "url": "https://www.freepressjournal.in/bhopal/sardar-sarovar-project-mps-rehabilitation-dues-to-gujarat-reduced-to-23180-crore-from-1500-crore",
+  "added": "2026-12-27",
+  "detail": "The share is for resettling people the dam displaced. Madhya Pradesh's dues to Gujarat fall from ₹1,500 crore to ₹231.80 crore.",
+  "detailHi": "यह हिस्सा बांध से विस्थापित लोगों के पुनर्वास का है। गुजरात को मध्य प्रदेश का बकाया ₹1,500 करोड़ से घटकर ₹231.80 करोड़ रह गया।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2330127"
+ },
+ {
   "id": "0708-1",
   "month": 7,
   "day": 8,
@@ -525,6 +527,59 @@
   "added": "2026-12-27",
   "districts": [
    "PY:Puducherry"
+  ]
+ },
+ {
+  "id": "0713-1",
+  "month": 7,
+  "day": 13,
+  "states": [
+   "AS"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court sets aside 27 Gauhati High Court rulings on citizenship tribunals",
+  "hi": "सुप्रीम कोर्ट ने नागरिकता न्यायाधिकरणों पर गुवाहाटी हाई कोर्ट के 27 फैसले रद्द किए",
+  "url": "https://newsonair.gov.in/supreme-court-stresses-fair-process-in-citizenship-determination/",
+  "added": "2026-12-27",
+  "detail": "Those rulings had upheld orders calling 27 people foreigners. Tribunals must now hear the cases again.",
+  "detailHi": "उन फैसलों में 27 लोगों को विदेशी बताने वाले आदेश सही माने गए थे। अब न्यायाधिकरण इन मामलों को फिर सुनेंगे।",
+  "detailUrl": "https://www.livelaw.in/supreme-court/citizenship-status-through-fair-process-supreme-court-sets-aside-foreigner-declarations-by-assam-tribunals-540909"
+ },
+ {
+  "id": "0713-2",
+  "month": 7,
+  "day": 13,
+  "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Ladakh is told all seven of its districts will get hill councils",
+  "hi": "लद्दाख के सभी सात ज़िलों में पर्वतीय परिषदें बनाने की घोषणा",
+  "url": "https://kashmirlife.net/ladakh-lg-approves-notification-for-autonomous-hill-councils-in-all-seven-districts-450134/",
+  "added": "2026-12-28",
+  "detail": "Five of the districts were new, created in April. An eighth, Sankoo, followed in October.",
+  "detailHi": "इनमें पांच ज़िले अप्रैल में बने थे। आठवां ज़िला सांकू अक्टूबर में बना।",
+  "detailUrl": "https://www.greaterkashmir.com/ladakh/lg-ladakh-notifies-amendment-in-record-6-days-council-seats-rationalised-12705731"
+ },
+ {
+  "id": "0713-3",
+  "month": 7,
+  "day": 13,
+  "states": [
+   "DL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Delhi launches an AI-based portal to watch dust from building sites",
+  "hi": "दिल्ली ने निर्माण स्थलों की धूल पर नज़र के लिए AI आधारित पोर्टल शुरू किया",
+  "url": "https://www.uniindia.com/delhi-launches-ai-powered-dust-portal-2-0-to-monitor-construction-dust/india/news/3908597.html",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Rekha Gupta launched it. Builders can also assess their own sites on it.",
+  "detailHi": "मुख्यमंत्री रेखा गुप्ता ने इसे शुरू किया। निर्माता इस पर अपनी साइट का आकलन भी कर सकते हैं।",
+  "districts": [
+   "DL:Delhi"
   ]
  },
  {
@@ -658,22 +713,6 @@
   "districts": [
    "NL:Kohima"
   ]
- },
- {
-  "id": "0716-1",
-  "month": 7,
-  "day": 16,
-  "states": [
-   "AS"
-  ],
-  "sector": "L",
-  "major": false,
-  "title": "Supreme Court sets aside 27 Gauhati High Court rulings on citizenship tribunals",
-  "hi": "सुप्रीम कोर्ट ने नागरिकता न्यायाधिकरणों पर गुवाहाटी हाई कोर्ट के 27 फैसले रद्द किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "detail": "The cases go back for fresh hearings.",
-  "detailHi": "इन मामलों की फिर से सुनवाई होगी।"
  },
  {
   "id": "0717-1",
@@ -1312,12 +1351,13 @@
   ],
   "sector": "L",
   "major": false,
-  "title": "Maharashtra's anti-conversion law takes effect",
-  "hi": "महाराष्ट्र का धर्मांतरण विरोधी कानून लागू",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "title": "Maharashtra's anti-conversion law is published in the state gazette",
+  "hi": "महाराष्ट्र का धर्मांतरण विरोधी कानून राजपत्र में प्रकाशित",
+  "url": "https://prsindia.org/files/bills_acts/acts_states/maharashtra/2026/Act47of2026MH.pdf",
   "added": "2026-12-28",
-  "detail": "Both houses had passed it in March.",
-  "detailHi": "दोनों सदनों ने इसे मार्च में पारित किया था।"
+  "detail": "Reports differ on when it took effect. Two say the state later set the date as 28 August. Church leaders fear misuse.",
+  "detailHi": "यह कब लागू हुआ, इस पर रिपोर्टें अलग हैं। दो के अनुसार राज्य ने बाद में 28 अगस्त की तारीख तय की। चर्च के नेताओं को दुरुपयोग की आशंका है।",
+  "detailUrl": "https://www.siasat.com/maharashtra-anti-conversion-law-to-come-into-force-on-aug-28-3526850/amp/"
  },
  {
   "id": "0731-1",

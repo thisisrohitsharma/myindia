@@ -6,29 +6,29 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 960 |
-| Days with an event | 359 | 358 |
+| Events | 823 | 964 |
+| Days with an event | 359 | 357 |
 | Districts named by an event | 191 of 724 | 216 of 724 |
-| Events with a second line of detail | 417 | 548 |
+| Events with a second line of detail | 417 | 552 |
 
 Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
 | Economy | 131 |
-| Politics | 89 |
+| Politics | 90 |
 | Accidents, disasters | 80 |
 | Infrastructure | 122 |
 | Defence | 71 |
 | Society, education | 68 |
-| Law, crime | 56 |
+| Law, crime | 57 |
 | Culture, film | 58 |
-| Environment | 61 |
+| Environment | 62 |
 | World, trade | 51 |
 | Sport | 59 |
 | Startups, tech | 44 |
 | Science, space | 42 |
-| Health | 28 |
+| Health | 29 |
 
 ## What the night of 28 December added
 
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Sixty more small events were moved from exam-preparation sites to original reports. Fourteen were wrong:
+Seventy-nine more small events were moved from exam-preparation sites to original reports. Twenty-one were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -68,22 +68,31 @@ Sixty more small events were moved from exam-preparation sites to original repor
 - India joined the WTO fishing subsidies pact on 20 July, not 21 July.
 - India's $175 million package for Seychelles was announced on 9 February, not at the start of the visit on 5 February.
 - The 382 tonnes of tilapia from Chhattisgarh was the total sent by 20 August, not one shipment that day.
-- Film Satluj was taken off ZEE5 on 5 July, not 13 July. That leaves 13 July without an event.
+- Film Satluj was taken off ZEE5 on 5 July, not 13 July.
 - Cabinet cleared the extra ₹30,000 crore for the infrastructure fund in the week before 29 June, the day it was announced.
 - Guwahati airport's design prize is now on 11 December. News agencies give that day; an exam-preparation site says the 10th.
+- Menaka Guruswamy took her Rajya Sabha oath on 6 April, not 9 April.
+- The Navy did not re-form its Harpoons helicopter squadron in Kochi. It closed the squadron and retired the Sea King 42B helicopters in Mumbai on 15 June.
+- Four states signed the Sardar Sarovar cost settlement on 7 July, not 3 July.
+- The Supreme Court ruled on the 27 Assam citizenship cases on 13 July, not 16 July.
+- The GAGAN landing at Udaipur was the first by a jet. Propeller planes had used the system since 2022.
+- Maharashtra's anti-conversion law was published on 30 July. Reports differ on the day it took effect, so the entry no longer gives one.
+- The AFSPA extension was announced on 25 September, not 26 September.
+
+These moves fill 13 July but leave 14 June and 16 July without an event.
 
 The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it.
 
 ## How far to trust it
 
-- 232 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 125 entries against original sources, 23 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 213 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 144 entries against original sources, 30 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
 
 ## Still open
 
-1. 4 January, 1 May and 13 July. No event dated to them was found.
+1. 4 January, 1 May, 14 June and 16 July. No event dated to the first two was found. The last two have not been searched yet.
 2. The second line for 412 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
