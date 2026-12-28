@@ -266,6 +266,22 @@
   "detailHi": "राज्य में अब 585 केंद्र हैं।"
  },
  {
+  "id": "1204-7",
+  "month": 12,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Government says onion prices are easing as the new crop arrives",
+  "hi": "सरकार ने कहा, नई फसल आने से प्याज सस्ता हो रहा है",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2345576",
+  "added": "2026-12-28",
+  "detail": "Wholesale prices fell about 41% in a month. The average shop price was still ₹51.63 a kg.",
+  "detailHi": "थोक दाम एक महीने में करीब 41% गिरे। दुकानों पर औसत दाम फिर भी ₹51.63 किलो था।"
+ },
+ {
   "id": "1205-1",
   "month": 12,
   "day": 5,
@@ -1011,6 +1027,22 @@
   "month": 12,
   "day": 18,
   "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "President Droupadi Murmu opens a virtual museum on Sri Aurobindo at Auroville",
+  "hi": "राष्ट्रपति द्रौपदी मुर्मू ने ऑरोविल में श्री अरबिंदो पर वर्चुअल संग्रहालय का उद्घाटन किया",
+  "url": "https://www.theweek.in/leisure/society/2026/12/18/president-murmu-visits-auroville-second-time.html",
+  "added": "2026-12-28",
+  "detail": "She opened the third Auroville Literature Festival as well.",
+  "detailHi": "उन्होंने तीसरे ऑरोविल साहित्य उत्सव का भी उद्घाटन किया।"
+ },
+ {
+  "id": "1218-4",
+  "month": 12,
+  "day": 18,
+  "states": [
    "PY"
   ],
   "sector": "Y",
@@ -1026,7 +1058,7 @@
   ]
  },
  {
-  "id": "1218-4",
+  "id": "1218-5",
   "month": 12,
   "day": 18,
   "states": [
@@ -1043,7 +1075,7 @@
   ]
  },
  {
-  "id": "1218-5",
+  "id": "1218-6",
   "month": 12,
   "day": 18,
   "states": [
@@ -1325,6 +1357,22 @@
   "added": "2026-12-28",
   "detail": "The scheme is PM-JANMAN. Andhra Pradesh has 44 of the finished hostels.",
   "detailHi": "योजना का नाम पीएम-जनमन है। पूरे हुए छात्रावासों में से 44 आंध्र प्रदेश में हैं।"
+ },
+ {
+  "id": "1223-4",
+  "month": 12,
+  "day": 23,
+  "states": [
+   "IN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Kavach train protection reaches 4,309 km of track",
+  "hi": "कवच सुरक्षा प्रणाली 4,309 किमी रेल मार्ग तक पहुंची",
+  "url": "https://swarajyamag.com/infrastructure/indian-railways-expands-kavach-coverage-to-4309-route-km-implementation-underway-across-another-22267-km",
+  "added": "2026-12-28",
+  "detail": "The railway minister told the Lok Sabha. Work is on along another 22,267 km.",
+  "detailHi": "रेल मंत्री ने लोकसभा को बताया। और 22,267 किमी पर काम चल रहा है।"
  },
  {
   "id": "1224-1",

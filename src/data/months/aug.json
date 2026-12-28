@@ -692,10 +692,11 @@
   "major": false,
   "title": "Power Grid gets a government award for its internship programme in New Delhi",
   "hi": "नई दिल्ली में पावर ग्रिड को इंटर्नशिप कार्यक्रम के लिए सरकारी सम्मान",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://dailypioneer.com/news/powergrid-wins-pmis-partner-company-award",
   "added": "2026-12-28",
-  "detail": "The award was for how it helps interns move on to work.",
-  "detailHi": "पुरस्कार इंटर्न को आगे काम तक पहुंचाने के तरीके के लिए था।",
+  "detail": "It has offered 6,265 places under the PM Internship Scheme. The prize was for helping interns move on to jobs.",
+  "detailHi": "इसने पीएम इंटर्नशिप योजना में 6,265 जगहें दी हैं। पुरस्कार इंटर्न को नौकरी तक पहुंचाने में मदद के लिए मिला।",
+  "detailUrl": "https://psuwatch.com/events-reports/power-grid-receives-pmis-award-for-innovation-in-exit-pathways",
   "districts": [
    "DL:Delhi"
   ]
@@ -983,14 +984,14 @@
   "states": [
    "IN"
   ],
-  "sector": "E",
+  "sector": "N",
   "major": false,
-  "title": "Onions average ₹42 a kg, 45% more than a year ago",
-  "hi": "प्याज़ औसतन ₹42 किलो, एक साल पहले से 45% महंगा",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27",
-  "detail": "That was 19% above the month before.",
-  "detailHi": "यह एक महीने पहले से 19% ज़्यादा था।"
+  "title": "Biodiversity authority pays ₹2.82 crore to state boards",
+  "hi": "जैव विविधता प्राधिकरण ने राज्य बोर्डों को ₹2.82 करोड़ दिए",
+  "url": "https://newsonair.gov.in/national-biodiversity-authority-disburses-%e2%82%b92-82-crore-under-access-and-benefit-sharing-mechanism/",
+  "added": "2026-12-28",
+  "detail": "The money comes from firms that use India's plants and animals. It went to 27 states and three Union Territories.",
+  "detailHi": "यह रकम भारत के पौधों और जीवों का इस्तेमाल करने वाली कंपनियों से आती है। यह 27 राज्यों और तीन केंद्र शासित प्रदेशों को मिली।"
  },
  {
   "id": "0823-1",
@@ -1031,6 +1032,23 @@
   "month": 8,
   "day": 24,
   "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Onions average ₹43.53 a kg, 59% more than a year ago",
+  "hi": "प्याज औसतन ₹43.53 किलो, एक साल पहले से 59% महंगा",
+  "url": "https://theprint.in/economy/onion-prices-up-59-pc-govt-ramps-up-kanda-express-supplies-to-cool-market/3023586/",
+  "added": "2026-12-27",
+  "detail": "The Centre began sending its own stock by rail to big cities. It was to be sold at ₹35 a kg.",
+  "detailHi": "केंद्र ने अपना भंडार रेल से बड़े शहरों में भेजना शुरू किया। इसे ₹35 किलो बेचा जाना था।",
+  "detailUrl": "https://telanganatoday.com/centre-launches-kanda-express-to-check-rising-onion-prices"
+ },
+ {
+  "id": "0824-2",
+  "month": 8,
+  "day": 24,
+  "states": [
    "HR"
   ],
   "sector": "D",
@@ -1047,7 +1065,7 @@
   ]
  },
  {
-  "id": "0824-2",
+  "id": "0824-3",
   "month": 8,
   "day": 24,
   "states": [
@@ -1064,7 +1082,7 @@
   "detailUrl": "https://www.freepressjournal.in/business/government-lifts-export-restrictions-on-wheat-flour-maida-and-semolina"
  },
  {
-  "id": "0824-3",
+  "id": "0824-4",
   "month": 8,
   "day": 24,
   "states": [
@@ -1083,7 +1101,7 @@
   ]
  },
  {
-  "id": "0824-4",
+  "id": "0824-5",
   "month": 8,
   "day": 24,
   "states": [
@@ -1298,8 +1316,11 @@
   "major": false,
   "title": "Biodiversity authority pays out ₹5.68 crore to state boards and a research body",
   "hi": "जैव विविधता प्राधिकरण ने राज्य बोर्डों और एक शोध संस्था को ₹5.68 करोड़ बांटे",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27"
+  "url": "https://fintechbiznews.com/govtregulators-authorities/national-biodiversity-authority-disburses-rs568-cr-",
+  "added": "2026-12-27",
+  "detail": "Seed companies pay this money for using India's plants. Okra, cucumber and watermelon brought most of it.",
+  "detailHi": "बीज कंपनियां भारत के पौधों के इस्तेमाल के लिए यह रकम देती हैं। ज़्यादातर रकम भिंडी, खीरे और तरबूज से आई।",
+  "detailUrl": "https://newsonair.gov.in/nba-achieves-milestone-with-over-%E2%82%B9200-crore-abs-disbursements/"
  },
  {
   "id": "0830-2",
@@ -1368,16 +1389,37 @@
   "major": false,
   "title": "The Green Forge complex opens in Mohali",
   "hi": "मोहाली में ग्रीन फोर्ज परिसर शुरू",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://www.newkerala.com/news/a/union-minister-opens-green-forge-genetically-modified-cultivation-300.htm",
   "added": "2026-12-28",
-  "detail": "It is at a biotechnology institute and works on plant genes and traits.",
-  "detailHi": "यह एक जैव प्रौद्योगिकी संस्थान में है और पौधों के जीन और गुणों पर काम करता है।",
+  "detail": "It has chambers where light, heat and damp can be set. Scientists will grow genetically modified crops in them.",
+  "detailHi": "इसमें ऐसे कक्ष हैं जहां रोशनी, गर्मी और नमी तय की जा सकती है। वैज्ञानिक इनमें जीन बदली फसलें उगाएंगे।",
+  "detailUrl": "https://www.dailyexcelsior.com/dr-jitendra-inaugurates-green-forge-complex-at-chandigarh-milestone-in-genetic-crop-revolution/",
   "districts": [
    "PB:S.A.S. Nagar"
   ]
  },
  {
   "id": "0831-4",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "TS"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Gollala Gudi temple in Mulugu becomes a monument of national importance",
+  "hi": "मुलुगु का गोल्लाला गुड़ी मंदिर राष्ट्रीय महत्व का स्मारक बना",
+  "url": "https://telanganatoday.com/historic-gollala-gudi-temple-in-mulugu-added-to-indias-national-monuments-list",
+  "added": "2026-12-28",
+  "detail": "It dates from the Kakatiya kings and has three shrines. The well-known Ramappa temple is close by.",
+  "detailHi": "यह काकतीय राजाओं के समय का है और इसमें तीन गर्भगृह हैं। मशहूर रामप्पा मंदिर पास में है।",
+  "detailUrl": "https://www.deccanchronicle.com/amp/southern-states/telangana/ancient-gollala-gudi-temple-in-telangana-declared-monument-of-national-importance-1984289",
+  "districts": [
+   "TS:Mulugu"
+  ]
+ },
+ {
+  "id": "0831-5",
   "month": 8,
   "day": 31,
   "states": [

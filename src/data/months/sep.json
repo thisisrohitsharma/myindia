@@ -43,25 +43,6 @@
   "month": 9,
   "day": 1,
   "states": [
-   "TS"
-  ],
-  "sector": "K",
-  "major": false,
-  "title": "Gollalagudi temple in Mulugu becomes a monument of national importance",
-  "hi": "मुलुगु का गोल्लालागुडी मंदिर राष्ट्रीय महत्व का स्मारक बना",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-28",
-  "detail": "Telangana now has 10 centrally protected monuments.",
-  "detailHi": "तेलंगाना में अब 10 केंद्रीय संरक्षित स्मारक हैं।",
-  "districts": [
-   "TS:Mulugu"
-  ]
- },
- {
-  "id": "0901-4",
-  "month": 9,
-  "day": 1,
-  "states": [
    "GA"
   ],
   "sector": "L",
@@ -84,10 +65,11 @@
   "major": false,
   "title": "Supreme Court tells Tamil Nadu to frame rules for fishing boats going to deep waters",
   "hi": "सुप्रीम कोर्ट ने तमिलनाडु से गहरे समुद्र जाने वाली नौकाओं के नियम बनाने को कहा",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.verdictum.in/amp/supreme-court/fisherman-care-v-the-government-of-india-department-of-animal-husbandry-dairying-and-fisheries-2026-insc-937-1621274",
   "added": "2026-12-27",
-  "detail": "The court wants a set route for boats through nearer waters.",
-  "detailHi": "कोर्ट चाहता है कि नावों के लिए पास के पानी से गुज़रने का तय रास्ता हो।"
+  "detail": "The case is about boats with large purse seine nets, banned near the coast. Only 6 of 257 permit requests had been cleared.",
+  "detailHi": "मामला बड़े पर्स सीन जाल वाली नावों का है, जो तट के पास मना हैं। 257 में से सिर्फ 6 आवेदन मंज़ूर हुए थे।",
+  "detailUrl": "https://www.scconline.com/blog/post/2026/09/05/supreme-court-purse-seine-fishing-eez-tamil-nadu-access-pass/"
  },
  {
   "id": "0902-2",
@@ -120,8 +102,11 @@
   "major": false,
   "title": "Organic rice from Tripura is shipped to Austria and the Netherlands",
   "hi": "त्रिपुरा का जैविक चावल ऑस्ट्रिया और नीदरलैंड भेजा गया",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28"
+  "url": "https://swarajyamag.com/business/tripura-ships-187-tonnes-of-organic-rice-to-austria-and-the-netherlands-in-first-european-export",
+  "added": "2026-12-28",
+  "detail": "About 18 tonnes of four local kinds were sent. Farmers may earn up to 40% more.",
+  "detailHi": "चार स्थानीय किस्मों का करीब 18 टन चावल भेजा गया। किसानों को 40% तक ज़्यादा कमाई हो सकती है।",
+  "detailUrl": "https://www.sentinelassam.com/topheadlines/18-mt-of-organic-ethnic-rice-from-tripura-exported-to-austria-netherlands"
  },
  {
   "id": "0902-4",
@@ -164,10 +149,11 @@
   "major": false,
   "title": "Rajnath Singh releases a ten-year defence diplomacy plan",
   "hi": "राजनाथ सिंह ने दस साल की रक्षा कूटनीति योजना जारी की",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2306256",
   "added": "2026-12-27",
-  "detail": "The plan is called RAKSHA and also covers defence manufacturing.",
-  "detailHi": "योजना का नाम रक्षा है और इसमें रक्षा निर्माण भी शामिल है।",
+  "detail": "The document is called RAKSHA. It covers partnerships, training, arms exports and safety at sea.",
+  "detailHi": "इस दस्तावेज़ का नाम रक्षा है। इसमें साझेदारी, प्रशिक्षण, हथियारों का निर्यात और समुद्री सुरक्षा शामिल हैं।",
+  "detailUrl": "https://newsonair.gov.in/defence-minister-rajnath-singh-releases-raksha-document-on-defence-diplomacy-in-new-delhi/",
   "districts": [
    "DL:Delhi"
   ]
@@ -218,20 +204,6 @@
   "states": [
    "TN"
   ],
-  "sector": "K",
-  "major": false,
-  "title": "An online museum on Sri Aurobindo opens at Auroville",
-  "hi": "ऑरोविल में श्री अरबिंदो पर ऑनलाइन संग्रहालय शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
-  "added": "2026-12-28"
- },
- {
-  "id": "0904-3",
-  "month": 9,
-  "day": 4,
-  "states": [
-   "TN"
-  ],
   "sector": "S",
   "major": false,
   "title": "Bodhan AI of IIT Madras, Chennai, releases four open AI models for Indian languages",
@@ -246,7 +218,7 @@
   ]
  },
  {
-  "id": "0904-4",
+  "id": "0904-3",
   "month": 9,
   "day": 4,
   "states": [
@@ -537,8 +509,10 @@
   "major": false,
   "title": "Chhattisgarh sets up a five-year, ₹500 crore startup mission",
   "hi": "छत्तीसगढ़ ने पांच साल का ₹500 करोड़ का स्टार्टअप मिशन बनाया",
-  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
-  "added": "2026-12-28"
+  "url": "https://www.outlookbusiness.com/news/chhattisgarh-cabinet-approves-500-crore-startup-mission-also-clears-export-promotion-policy",
+  "added": "2026-12-28",
+  "detail": "It is meant to help young people learn skills and start firms. The cabinet passed an export policy too.",
+  "detailHi": "इसका मकसद युवाओं को हुनर सीखने और कंपनी शुरू करने में मदद करना है। मंत्रिमंडल ने निर्यात नीति भी मंज़ूर की।"
  },
  {
   "id": "0909-3",
@@ -551,10 +525,11 @@
   "major": false,
   "title": "Karnataka brings an aerospace policy aiming for ₹60,000 crore",
   "hi": "कर्नाटक की ₹60,000 करोड़ के लक्ष्य वाली एयरोस्पेस नीति",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.thepeoplesboard.com/news/karnataka-aerospace-policy-2026-31-investment-jobs/",
   "added": "2026-12-28",
-  "detail": "The policy runs to 2031 and looks beyond Bengaluru.",
-  "detailHi": "नीति 2031 तक है और बेंगलुरु के बाहर विस्तार चाहती है।"
+  "detail": "It runs to 2031 and aims for 60,000 jobs.",
+  "detailHi": "यह 2031 तक चलेगी और 60,000 नौकरियों का लक्ष्य है।",
+  "detailUrl": "https://newsable.asianetnews.com/india/karnataka-unveils-aerospace-policy-aims-for-rs-60-000-cr-investment-articleshow-14gowpb"
  },
  {
   "id": "0909-4",
@@ -581,10 +556,11 @@
   "major": false,
   "title": "A global congress on dryland farming opens in New Delhi",
   "hi": "नई दिल्ली में शुष्क खेती पर वैश्विक सम्मेलन शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://newsonair.gov.in/global-dryland-congress-2026-is-underway-in-new-delhi/",
   "added": "2026-12-27",
-  "detail": "ICAR and ICRISAT organised it.",
-  "detailHi": "इसे ICAR और ICRISAT ने आयोजित किया।",
+  "detail": "More than 800 experts were expected. It ended with a Delhi Declaration on drylands.",
+  "detailHi": "800 से ज़्यादा विशेषज्ञों के आने की उम्मीद थी। अंत में सूखी ज़मीनों पर दिल्ली घोषणा जारी हुई।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2309628",
   "districts": [
    "DL:Delhi"
   ]
@@ -721,12 +697,13 @@
   ],
   "sector": "H",
   "major": false,
-  "title": "Tripura finds 19 illegal rehabilitation centres and sends them notices",
-  "hi": "त्रिपुरा में 19 अवैध पुनर्वास केंद्र मिले, नोटिस जारी",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
+  "title": "Tripura sends notices to 19 unregistered rehabilitation centres",
+  "hi": "त्रिपुरा ने 19 अपंजीकृत पुनर्वास केंद्रों को नोटिस भेजे",
+  "url": "https://www.uniindia.com/east-india/administration-tripura-notice/178127",
   "added": "2026-12-28",
-  "detail": "They dealt with addiction and mental health.",
-  "detailHi": "ये नशा मुक्ति और मानसिक स्वास्थ्य के केंद्र थे।"
+  "detail": "It followed the death of a patient at a centre in Agartala. Twelve people were arrested in that case.",
+  "detailHi": "यह कदम अगरतला के एक केंद्र में मरीज की मौत के बाद उठा। उस मामले में 12 लोग गिरफ्तार हुए।",
+  "detailUrl": "https://newsable.asianetnews.com/india/tripura-cracks-down-on-19-illegal-mental-health-rehab-centres-articleshow-7taswf5"
  },
  {
   "id": "0913-3",
@@ -779,6 +756,22 @@
   "added": "2026-12-27",
   "detail": "The two also agreed to accept electronic certificates of origin.",
   "detailHi": "दोनों ने मूल देश के इलेक्ट्रॉनिक प्रमाणपत्र मानने पर भी सहमति दी।"
+ },
+ {
+  "id": "0914-3",
+  "month": 9,
+  "day": 14,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Retail inflation rises to 4.82% in August",
+  "hi": "अगस्त में खुदरा महंगाई बढ़कर 4.82% हुई",
+  "url": "https://www.businesstoday.in/latest/economy/story/retail-inflation-climbs-to-4-82-in-august-as-food-prices-rise-555451-2026-09-14",
+  "added": "2026-12-28",
+  "detail": "It was 4.45% in July. Onions cost about 48% more than a year earlier, and ginger about 74% more.",
+  "detailHi": "जुलाई में यह 4.45% थी। प्याज एक साल पहले से करीब 48% और अदरक करीब 74% महंगी थी।"
  },
  {
   "id": "0915-1",
@@ -854,55 +847,20 @@
   "month": 9,
   "day": 16,
   "states": [
-   "OD"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "India's 51st Doppler weather radar starts work in Sambalpur",
-  "hi": "संबलपुर में भारत का 51वां डॉप्लर मौसम रडार शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-27",
-  "detail": "It tracks storms and estimates rainfall.",
-  "detailHi": "यह तूफानों पर नज़र रखता है और बारिश का अनुमान लगाता है।",
-  "districts": [
-   "OD:Sambalpur"
-  ]
- },
- {
-  "id": "0916-2",
-  "month": 9,
-  "day": 16,
-  "states": [
    "IN"
   ],
   "sector": "K",
   "major": false,
   "title": "The film certification board is re-formed with 18 members",
   "hi": "फिल्म प्रमाणन बोर्ड 18 सदस्यों के साथ फिर से गठित",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://newsonair.gov.in/government-reconstitutes-cbfc-for-three-year-term/",
   "added": "2026-12-27",
-  "detail": "The term is three years.",
-  "detailHi": "कार्यकाल तीन साल का है।"
+  "detail": "Actors Preity Zinta, Pankaj Tripathi and Suniel Shetty are on it. The last full change was in 2017.",
+  "detailHi": "इसमें अभिनेता प्रीति ज़िंटा, पंकज त्रिपाठी और सुनील शेट्टी हैं। पिछला पूरा बदलाव 2017 में हुआ था।",
+  "detailUrl": "https://gulfnews.com/amp/story/entertainment%2Fbollywood%2Fpreity-zinta-priyadarshan-pankaj-tripathi-suniel-shetty-join-reconstituted-cbfc-1.500677474"
  },
  {
-  "id": "0916-3",
-  "month": 9,
-  "day": 16,
-  "states": [
-   "PB",
-   "HR"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "Farmers in Punjab and Haryana get the first direct payments for soil carbon credits",
-  "hi": "पंजाब और हरियाणा के किसानों को मिट्टी के कार्बन क्रेडिट का पहला सीधा भुगतान",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-28",
-  "detail": "More than 2,500 smallholders shared over ₹2.9 crore.",
-  "detailHi": "2,500 से ज़्यादा छोटे किसानों को ₹2.9 करोड़ से ज़्यादा मिले।"
- },
- {
-  "id": "0917-3",
+  "id": "0917-4",
   "month": 9,
   "day": 17,
   "states": [
@@ -923,6 +881,26 @@
   "month": 9,
   "day": 17,
   "states": [
+   "OD"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "India's 51st Doppler weather radar starts work in Sambalpur",
+  "hi": "संबलपुर में भारत का 51वां डॉप्लर मौसम रडार शुरू",
+  "url": "https://newsonair.gov.in/expansion-of-doppler-weather-radars-strengthens-indias-capacity-to-understand-extreme-weather-conditions-dr-jitendra-singh/",
+  "added": "2026-12-27",
+  "detail": "India had 14 such radars twelve years earlier. More are planned at Balasore, Puri and Bhubaneswar.",
+  "detailHi": "बारह साल पहले भारत में ऐसे 14 रडार थे। बालासोर, पुरी और भुवनेश्वर में और लगाने की योजना है।",
+  "detailUrl": "https://www.tripurastarnews.com/?p=125002",
+  "districts": [
+   "OD:Sambalpur"
+  ]
+ },
+ {
+  "id": "0917-2",
+  "month": 9,
+  "day": 17,
+  "states": [
    "TN"
   ],
   "sector": "K",
@@ -939,7 +917,7 @@
   ]
  },
  {
-  "id": "0917-2",
+  "id": "0917-3",
   "month": 9,
   "day": 17,
   "states": [
@@ -956,6 +934,46 @@
   "detailUrl": "https://newsable.asianetnews.com/world/slinex-26-concludes-off-visakhapatnam-deepens-india-sl-naval-ties-articleshow-u7b8gne",
   "districts": [
    "AP:Visakhapatnam"
+  ]
+ },
+ {
+  "id": "0917-5",
+  "month": 9,
+  "day": 17,
+  "states": [
+   "PB",
+   "HR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Farmers in Punjab and Haryana get the first direct payments for soil carbon credits",
+  "hi": "पंजाब और हरियाणा के किसानों को मिट्टी के कार्बन क्रेडिट का पहला सीधा भुगतान",
+  "url": "https://ddnews.gov.in/en/india-makes-first-soil-carbon-payments-to-farmers-in-punjab-haryana/",
+  "added": "2026-12-28",
+  "detail": "About 2,550 farmers share more than ₹2.9 crore. Each gets roughly ₹3,000 to ₹15,000.",
+  "detailHi": "करीब 2,550 किसानों में ₹2.9 करोड़ से ज़्यादा बंटेंगे। हर एक को करीब ₹3,000 से ₹15,000 मिलेंगे।",
+  "detailUrl": "https://knnindia.co.in/news/newsdetails/sectors/first-soil-carbon-payments-released-to-2550-farmers-through-dbt"
+ },
+ {
+  "id": "0917-6",
+  "month": 9,
+  "day": 17,
+  "states": [
+   "PB",
+   "GJ"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Chip plants in Mohali and Surat begin production as PM Modi opens Semicon India",
+  "hi": "पीएम मोदी ने सेमीकॉन इंडिया का उद्घाटन किया; मोहाली और सूरत के चिप कारखानों में उत्पादन शुरू",
+  "url": "https://www.thehansindia.com/news/cities/new-delhi/indias-chips-will-go-global-pm-modi-1123017",
+  "added": "2026-12-28",
+  "detail": "CDIL runs the Mohali plant and Suchi Semicon the one at Palsana. Both pack and test chips.",
+  "detailHi": "मोहाली का कारखाना CDIL और पलसाना वाला सूची सेमीकॉन चलाती है। दोनों में चिप की पैकिंग और जांच होती है।",
+  "detailUrl": "https://www.businesstoday.in/technology/story/semicon-india-2026-factories-funding-and-fresh-faces-indias-chip-dream-getting-real-556272-2026-09-17",
+  "districts": [
+   "PB:S.A.S. Nagar",
+   "GJ:Surat"
   ]
  },
  {
@@ -1261,6 +1279,26 @@
   "detailHi": "शुरुआत छह शहरों में 237 वाहनों से है।"
  },
  {
+  "id": "0923-3",
+  "month": 9,
+  "day": 23,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Kavach 4.0 starts on 108 km between Malkajgiri and Kamareddi",
+  "hi": "मलकाजगिरि और कामारेड्डी के बीच 108 किमी पर कवच 4.0 शुरू",
+  "url": "https://newsonair.gov.in/indian-railways-commissions-kavach-4-0-for-first-time-on-south-central-railway/",
+  "added": "2026-12-28",
+  "detail": "This is its first use on South Central Railway. It takes the place of an older version there.",
+  "detailHi": "दक्षिण मध्य रेलवे में इसका यह पहला इस्तेमाल है। इसने वहां पुराने संस्करण की जगह ली।",
+  "detailUrl": "https://www.uniindia.com/south-india/railways-scr-kavach-upgradation/189459",
+  "districts": [
+   "TS:Kamareddy"
+  ]
+ },
+ {
   "id": "0924-1",
   "month": 9,
   "day": 24,
@@ -1529,10 +1567,10 @@
   "major": false,
   "title": "Varanasi rail division gets ₹223 crore for Kavach safety equipment",
   "hi": "वाराणसी रेल मंडल को कवच सुरक्षा के लिए ₹223 करोड़",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://newsonair.gov.in/indian-railways-approves-%e2%82%b9223-crore-for-kavach-4-0-across-614-route-kilometres/",
   "added": "2026-12-27",
-  "detail": "The work covers 614.75 km of route.",
-  "detailHi": "काम 614.75 किमी मार्ग पर होगा।",
+  "detail": "It covers more than 614 km of line. Kavach stops a train by itself if the driver misses a signal.",
+  "detailHi": "यह 614 किमी से ज़्यादा लाइन के लिए है। चालक सिग्नल चूके तो कवच ट्रेन को खुद रोक देता है।",
   "districts": [
    "UP:Varanasi"
   ]
