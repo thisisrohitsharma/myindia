@@ -352,6 +352,28 @@
   "month": 2,
   "day": 9,
   "states": [
+   "AS",
+   "MZ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A passenger train starts between Silchar in Cachar and Sairang near Aizawl",
+  "hi": "कछार के सिलचर और आइज़ोल के पास सायरंग के बीच यात्री ट्रेन शुरू",
+  "url": "https://www.newsonair.gov.in/union-minister-ashwini-vaishnaw-virtually-flags-off-new-passenger-train-services-between-mizoram-assam",
+  "added": "2026-12-28",
+  "detail": "It runs five days a week and takes about five and a half hours from Silchar.",
+  "detailHi": "यह हफ्ते में पांच दिन चलती है और सिलचर से करीब साढ़े पांच घंटे लेती है।",
+  "detailUrl": "https://www.newsonair.gov.in/union-ashwini-vaishnaw-virtually-flags-off-new-passenger-train-services-between-mizoram-assam-from-new-delhi/",
+  "districts": [
+   "AS:Cachar",
+   "MZ:Aizawl"
+  ]
+ },
+ {
+  "id": "0209-4",
+  "month": 2,
+  "day": 9,
+  "states": [
    "AR"
   ],
   "sector": "I",
@@ -822,25 +844,6 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0220-4",
-  "month": 2,
-  "day": 20,
-  "states": [
-   "AS",
-   "MZ"
-  ],
-  "sector": "I",
-  "major": false,
-  "title": "A passenger train starts between Silchar in Cachar and Sairang near Aizawl",
-  "hi": "कछार के सिलचर और आइज़ोल के पास सायरंग के बीच यात्री ट्रेन शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
-  "added": "2026-12-28",
-  "districts": [
-   "AS:Cachar",
-   "MZ:Aizawl"
-  ]
- },
- {
   "id": "0221-1",
   "month": 2,
   "day": 21,
@@ -853,6 +856,23 @@
   "hi": "भारत और ब्राज़ील अहम खनिजों और रेयर अर्थ पर साथ काम करने को राज़ी",
   "url": "https://www.aljazeera.com/news/2026/2/21/india-brazil-sign-critical-minerals-deal-as-partners-seek-trade-growth",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0221-2",
+  "month": 2,
+  "day": 21,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Adani Defence and Embraer agree to set up an E175 jet assembly line in India",
+  "hi": "अदाणी डिफेंस और एम्ब्रेयर भारत में E175 विमान की असेंबली लाइन लगाने पर सहमत",
+  "url": "https://www.outlookbusiness.com/corporate/india-moves-closer-to-assembling-commercial-jets-as-adani-embraer-sign-e175-mou",
+  "added": "2026-12-27",
+  "detail": "It widens a first agreement signed on 27 January. The line still depends on winning aircraft orders.",
+  "detailHi": "यह 27 जनवरी के पहले समझौते को आगे बढ़ाता है। असेंबली लाइन अब भी विमानों के ऑर्डर मिलने पर निर्भर है।",
+  "detailUrl": "https://www.asdnews.com/news/aerospace/2026/02/21/adani-defence-aerospace-embraer-propose-e175-final-assembly-line-india"
  },
  {
   "id": "0222-1",
@@ -920,20 +940,6 @@
   "major": false,
   "title": "Chhattisgarh presents a ₹1.72 lakh crore budget for 2026-27",
   "hi": "छत्तीसगढ़ का 2026-27 का ₹1.72 लाख करोड़ का बजट पेश",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27"
- },
- {
-  "id": "0224-2",
-  "month": 2,
-  "day": 24,
-  "states": [
-   "IN"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Adani Defence and Embraer agree to set up an E175 jet assembly line in India",
-  "hi": "अदाणी डिफेंस और एम्ब्रेयर भारत में E175 विमान की असेंबली लाइन लगाने पर सहमत",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
   "added": "2026-12-27"
  },

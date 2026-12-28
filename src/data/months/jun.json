@@ -131,6 +131,26 @@
   "detailHi": "दुनिया में विमान ईंधन का दाम मार्च के ₹60.50 प्रति लीटर से मई में ₹142 हो गया।"
  },
  {
+  "id": "0603-4",
+  "month": 6,
+  "day": 3,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet clears a ₹3,936 crore four-lane highway from Khagaria to Purnia",
+  "hi": "कैबिनेट ने खगड़िया से पूर्णिया तक ₹3,936 करोड़ के चार लेन राजमार्ग को मंज़ूरी दी",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2268349",
+  "added": "2026-12-28",
+  "detail": "It covers about 144 km. A private company will build it and recover the cost through tolls.",
+  "detailHi": "यह करीब 144 किमी लंबा है। निजी कंपनी इसे बनाएगी और टोल से लागत निकालेगी।",
+  "districts": [
+   "BR:Khagaria",
+   "BR:Purnia"
+  ]
+ },
+ {
   "id": "0604-1",
   "month": 6,
   "day": 4,
@@ -490,8 +510,11 @@
   "major": false,
   "title": "A ₹1,359 crore upgrade of the Nagaur-Bikaner highway is cleared",
   "hi": "नागौर-बीकानेर राजमार्ग के लिए ₹1,359 करोड़ मंज़ूर",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.newkerala.com/news/a/nh-62-four-laning-project-worth-rs-1359-crore-nagaur-bikaner-935.htm",
   "added": "2026-12-28",
+  "detail": "About 107 km of National Highway 62 will be widened to four lanes.",
+  "detailHi": "राष्ट्रीय राजमार्ग 62 का करीब 107 किमी हिस्सा चार लेन का होगा।",
+  "detailUrl": "https://swarajyamag.com/amp/story/news-brief/centre-approves-rs-3022-crore-highway-upgrades-in-kerala-and-rajasthan",
   "districts": [
    "RJ:Nagaur",
    "RJ:Bikaner"
@@ -542,8 +565,11 @@
   "major": false,
   "title": "Mand singer Gavri Devi dies in Pali at 98",
   "hi": "मांड गायिका गवरी देवी का पाली में 98 साल की उम्र में निधन",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://telanganatoday.com/renowned-mand-folk-singer-gavri-devi-dies",
   "added": "2026-12-27",
+  "detail": "Mand is one of Rajasthan's oldest singing styles. Its best-known song is Kesariya Balam.",
+  "detailHi": "मांड राजस्थान की सबसे पुरानी गायन शैलियों में से है। इसका सबसे मशहूर गीत केसरिया बालम है।",
+  "detailUrl": "https://www.dtnext.in/entertainment/cinema/renowned-mand-folk-singer-gavri-devi-dies",
   "districts": [
    "RJ:Pali"
   ]
@@ -559,8 +585,11 @@
   "major": false,
   "title": "Rajnath Singh opens an advanced weapons complex at DRDL, Hyderabad",
   "hi": "राजनाथ सिंह ने हैदराबाद के DRDL में उन्नत हथियार परिसर का उद्घाटन किया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2272327",
   "added": "2026-12-27",
+  "detail": "DRDL is the DRDO laboratory that develops missiles.",
+  "detailHi": "DRDL, DRDO की वह प्रयोगशाला है जहां मिसाइलें विकसित होती हैं।",
+  "detailUrl": "https://newsonair.gov.in/exceptional-performance-of-indigenous-missile-systems-during-op-sindoor-is-testimony-to-growing-strength-of-our-defence-rd-ecosystem-defence-minister/",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -1017,8 +1046,14 @@
   "major": false,
   "title": "Haldia becomes India's 41st seaport immigration post",
   "hi": "हल्दिया भारत का 41वां बंदरगाह इमिग्रेशन केंद्र बना",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28"
+  "url": "https://www.business-standard.com/immigration/haldia-seaport-gets-immigration-checkpost-status-what-it-means-for-travel-126062400318_1.html",
+  "added": "2026-12-28",
+  "detail": "Travellers and ship crews can now clear immigration there. The port is about 120 km from Kolkata.",
+  "detailHi": "अब यात्री और जहाज़ के कर्मचारी वहीं इमिग्रेशन करा सकते हैं। बंदरगाह कोलकाता से करीब 120 किमी दूर है।",
+  "detailUrl": "https://dailypioneer.com/india/mha-names-haldia-as-41st-immigration-seaport",
+  "districts": [
+   "WB:Purba Medinipur"
+  ]
  },
  {
   "id": "0622-3",

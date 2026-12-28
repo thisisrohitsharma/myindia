@@ -195,3 +195,10 @@ Kolaghat|WB|Purba Medinipur
 Kolkata|WB|Kolkata
 Lachen|SK|North Sikkim
 Namchi|SK|South Sikkim
+Haldia|WB|Purba Medinipur
+Dahej|GJ|Bharuch
+Sikka|GJ|Jamnagar
+Tuna Tekra|GJ|Kutch
+Nellore|AP|S.P.S. Nellore
+Wacha|AR|Anjaw
+Pokhran|RJ|Jaisalmer

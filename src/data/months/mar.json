@@ -408,6 +408,26 @@
   ]
  },
  {
+  "id": "0310-5",
+  "month": 3,
+  "day": 10,
+  "states": [
+   "CH"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Chandigarh reports 99.93% literacy and honours its new learners",
+  "hi": "चंडीगढ़ में साक्षरता 99.93%, नए साक्षरों का सम्मान",
+  "url": "https://www.tribuneindia.com/news/chandigarh/chandigarh-achieves-full-literacy-touches-99-93-milestone/",
+  "added": "2026-12-28",
+  "detail": "The city had already been declared fully literate on 31 December 2025. Of 15,556 people who joined the programme, 14,711 passed the test.",
+  "detailHi": "शहर को 31 दिसंबर 2025 को ही पूर्ण साक्षर घोषित किया जा चुका था। कार्यक्रम में शामिल 15,556 लोगों में से 14,711 परीक्षा में पास हुए।",
+  "detailUrl": "https://thevoiceofchandigarh.com/?p=66564",
+  "districts": [
+   "CH:Chandigarh"
+  ]
+ },
+ {
   "id": "0311-1",
   "month": 3,
   "day": 11,
@@ -600,23 +620,6 @@
   "districts": [
    "AS:Kokrajhar",
    "AS:Kamrup Metropolitan"
-  ]
- },
- {
-  "id": "0313-4",
-  "month": 3,
-  "day": 13,
-  "states": [
-   "CH"
-  ],
-  "sector": "Y",
-  "major": false,
-  "title": "Chandigarh is declared fully literate, at 99.93%",
-  "hi": "चंडीगढ़ 99.93% के साथ पूर्ण साक्षर घोषित",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-28",
-  "districts": [
-   "CH:Chandigarh"
   ]
  },
  {
@@ -931,6 +934,26 @@
   "hi": "विश्व जल दिवस मनाया गया",
   "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0322-2",
+  "month": 3,
+  "day": 22,
+  "states": [
+   "MH"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Abhay Singh and Anahat Singh win the Indian Open squash titles in Mumbai",
+  "hi": "अभय सिंह और अनाहत सिंह ने मुंबई में इंडियन ओपन स्क्वैश खिताब जीते",
+  "url": "https://telanganatoday.com/abhay-singh-and-anahat-singh-win-indian-open-2026-titles",
+  "added": "2026-12-28",
+  "detail": "Abhay beat fellow Indian Veer Chotrani. Anahat beat Hana Moataz of Egypt.",
+  "detailHi": "अभय ने भारत के ही वीर चोटरानी को हराया। अनाहत ने मिस्र की हाना मोआताज़ को हराया।",
+  "detailUrl": "https://www.freepressjournal.in/sports/indian-squash-stars-abhay-anahat-singh-clinch-mens-womens-titles-at-jsw-indian-open-2026",
+  "districts": [
+   "MH:Mumbai"
+  ]
  },
  {
   "id": "0323-2",

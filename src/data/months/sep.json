@@ -282,8 +282,11 @@
   "major": false,
   "title": "Indian and Chinese corps commanders meet in Arunachal Pradesh for the first time",
   "hi": "भारत और चीन के कोर कमांडरों की अरुणाचल प्रदेश में पहली बैठक",
-  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
-  "added": "2026-12-28"
+  "url": "https://theprint.in/defence/amid-taksing-tensions-india-and-china-hold-2-corps-commander-level-talks-in-eastern-sector/3036997/",
+  "added": "2026-12-28",
+  "detail": "They met at Wacha in Anjaw, and at Damai on the Chinese side the next day. The talks followed tension near Taksing.",
+  "detailHi": "बैठक अंजॉ के वाचा में और अगले दिन चीन की ओर दमाई में हुई। इससे पहले तक्सिंग के पास तनाव था।",
+  "detailUrl": "https://www.tribuneindia.com/news/defence/india-and-china-hold-2-corps-commander-level-talks-amid-tension-in-arunachal-pradeshs-taksing/"
  },
  {
   "id": "0907-2",
@@ -520,10 +523,11 @@
   "major": false,
   "title": "The Rishikesh-Karnaprayag railway completes its 41st tunnel breakthrough",
   "hi": "ऋषिकेश-कर्णप्रयाग रेल लाइन की 41वीं सुरंग आर-पार",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/rishikesh-karnaprayag-rail-project-completes-41st-tunnel-breakthrough/97540",
   "added": "2026-12-27",
-  "detail": "The 125 km line costs ₹37,000 crore and is due in December 2029.",
-  "detailHi": "125 किमी की लाइन ₹37,000 करोड़ की है और दिसंबर 2029 तक पूरी होनी है।",
+  "detail": "This one is a 10.8 km escape tunnel starting at Dhalwala in Tehri.",
+  "detailHi": "यह टिहरी के ढालवाला से शुरू होने वाली 10.8 किमी लंबी निकास सुरंग है।",
+  "detailUrl": "https://theprint.in/india/first-tunnel-breakthrough-achieved-on-rishikesh-karnaprayag-rail-line-at-dhalwala/3040762/",
   "districts": [
    "UK:Rudraprayag"
   ]
@@ -539,8 +543,11 @@
   "major": false,
   "title": "Tamil scholar Solomon Pappaiah dies in Madurai at 90",
   "hi": "तमिल विद्वान सोलोमन पप्पैया का मदुरै में 90 साल की उम्र में निधन",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://theprint.in/india/eminent-tamil-scholar-debate-moderator-solomon-pappaiah-dies-at-90-leaders-condole/3040190/",
   "added": "2026-12-27",
+  "detail": "He made pattimandram, the Tamil stage debate, popular on television. He was cremated with state honours the next day.",
+  "detailHi": "उन्होंने तमिल मंचीय बहस पट्टिमंड्रम को टीवी पर लोकप्रिय बनाया। अगले दिन राजकीय सम्मान से उनका अंतिम संस्कार हुआ।",
+  "detailUrl": "https://theprint.in/india/eminent-tamil-scholar-debate-moderator-solomon-pappaiah-cremated-with-state-honours/3041362/",
   "districts": [
    "TN:Madurai"
   ]

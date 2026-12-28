@@ -502,8 +502,11 @@
   "major": false,
   "title": "A Kuno cheetah crosses the Chambal into Karauli",
   "hi": "कूनो का एक चीता चंबल पार कर करौली पहुंचा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://theprint.in/india/cheetah-from-mps-kuno-crosses-chambal-enters-rajasthans-karauli/3096107/",
   "added": "2026-12-27",
+  "detail": "The animal, known as KOMG-4, crossed near Gota Ghat. Kuno cheetahs had walked into Rajasthan several times earlier in the year.",
+  "detailHi": "KOMG-4 नाम का यह चीता गोटा घाट के पास नदी पार कर आया। साल में पहले भी कूनो के चीते कई बार राजस्थान पहुंचे थे।",
+  "detailUrl": "https://www.freepressjournal.in/bhopal/kuno-cheetah-komg-4-crosses-chambal-enters-rajasthans-karauli",
   "districts": [
    "RJ:Karauli"
   ]
@@ -519,8 +522,11 @@
   "major": false,
   "title": "Barefoot College founder Bunker Roy dies at Tilonia, Ajmer, at 81",
   "hi": "बेयरफुट कॉलेज के संस्थापक बंकर रॉय का अजमेर के तिलोनिया में 81 साल की उम्र में निधन",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://thewire.in/rights/activist-bunker-roy-founder-of-the-barefoot-college-dies-at-81",
   "added": "2026-12-27",
+  "detail": "He set up the college in the village in 1972 to teach practical skills to rural people.",
+  "detailHi": "उन्होंने 1972 में इसी गांव में ग्रामीणों को व्यावहारिक हुनर सिखाने के लिए कॉलेज शुरू किया था।",
+  "detailUrl": "https://www.downtoearth.org.in/governance/rural-development-pioneer-bunker-roy-dies-at-81",
   "districts": [
    "RJ:Ajmer"
   ]
@@ -779,6 +785,26 @@
   "detail": "Pakistan made 337 for 9 and India 339 for 9, off the last ball. Mohit Ulva was 49 not out.",
   "detailHi": "पाकिस्तान ने 9 विकेट पर 337 और भारत ने आखिरी गेंद पर 9 विकेट पर 339 बनाए। मोहित उल्वा 49 पर नाबाद रहे।",
   "detailUrl": "https://www.qatar-tribune.com/article/264301/sports/india-u-19-pull-off-1-wkt-cliffhanger-vs-pakistan-to-clinch-asia-cup-title"
+ },
+ {
+  "id": "1114-2",
+  "month": 11,
+  "day": 14,
+  "states": [
+   "AP"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Andhra Pradesh signs a pact with IG Defence for a missile factory in Nellore",
+  "hi": "आंध्र प्रदेश ने नेल्लोर में मिसाइल कारखाने के लिए IG डिफेंस से समझौता किया",
+  "url": "https://www.indiasentinels.com/defence-industry/private/indias-first-private-sector-micro-missile-jwala-mk-1-flight-tested-at-pokhran-7724",
+  "added": "2026-12-28",
+  "detail": "It is planned on 200 acres and will make the JWALA counter-drone missile.",
+  "detailHi": "यह 200 एकड़ में बनेगा और ड्रोन-रोधी मिसाइल ज्वाला बनाएगा।",
+  "detailUrl": "https://www.thedefensenews.com/amp/IG-Defence-Successfully-Test-Fires-JWALA-MK-1-Counter-Drone-Missile-at-Pokhran/",
+  "districts": [
+   "AP:S.P.S. Nellore"
+  ]
  },
  {
   "id": "1115-1",
@@ -1046,8 +1072,11 @@
   "major": false,
   "title": "A national jobs portal, NCS ONE, is launched in Gandhinagar",
   "hi": "गांधीनगर में राष्ट्रीय रोज़गार पोर्टल NCS ONE शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://telanganatoday.com/centre-unveils-ncs-one-platform-occupational-shortage-index-912566e1",
   "added": "2026-12-27",
+  "detail": "It links jobseekers, employers and private job sites. An index of occupations short of workers was launched with it.",
+  "detailHi": "यह नौकरी खोजने वालों, कंपनियों और निजी जॉब साइटों को जोड़ता है। साथ में कामगारों की कमी वाले पेशों का सूचकांक भी शुरू हुआ।",
+  "detailUrl": "https://dailypioneer.com/india/labour-ministry-ncs-one-portal-occupational-shortage-index",
   "districts": [
    "GJ:Gandhinagar"
   ]
@@ -1078,10 +1107,13 @@
   ],
   "sector": "G",
   "major": false,
-  "title": "Abhay Singh wins the national squash title in Mumbai",
-  "hi": "अभय सिंह ने मुंबई में राष्ट्रीय स्क्वैश खिताब जीता",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "title": "Abhay Singh and Akanksha Salunkhe win the national squash titles in Mumbai",
+  "hi": "अभय सिंह और आकांक्षा सालुंखे ने मुंबई में राष्ट्रीय स्क्वैश खिताब जीते",
+  "url": "https://newsonair.gov.in/abhay-singh-akanksha-salunkhe-clinch-singles-titles-at-national-squash-championships-2026/",
   "added": "2026-12-27",
+  "detail": "It was Abhay's third national title. Akanksha's was her first.",
+  "detailHi": "अभय का यह तीसरा राष्ट्रीय खिताब था, आकांक्षा का पहला।",
+  "detailUrl": "https://newsable.asianetnews.com/sports/abhay-singh-and-akanksha-salunkhe-win-2026-national-squash-titles-articleshow-6ol2dl1",
   "districts": [
    "MH:Mumbai"
   ]
@@ -1153,8 +1185,11 @@
   "major": false,
   "title": "Counter-drone micro-missile JWALA is tested at Pokhran, Jaisalmer",
   "hi": "जैसलमेर के पोकरण में ड्रोन-रोधी सूक्ष्म मिसाइल ज्वाला का परीक्षण",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://theprint.in/defence/india-successfully-test-fires-jwala-mk-1-small-cost-effective-smart-anti-drone-missile-from-pvt-sector/3106401/",
   "added": "2026-12-27",
+  "detail": "A private company, IG Defence of Noida, built and tested it. It gives the range as 5 km.",
+  "detailHi": "इसे नोएडा की निजी कंपनी IG डिफेंस ने बनाया और परखा। कंपनी इसकी मारक दूरी 5 किमी बताती है।",
+  "detailUrl": "https://www.indiasentinels.com/defence-industry/private/indias-first-private-sector-micro-missile-jwala-mk-1-flight-tested-at-pokhran-7724",
   "districts": [
    "RJ:Jaisalmer"
   ]
@@ -1178,6 +1213,26 @@
  },
  {
   "id": "1124-2",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "AS"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Foundation stone laid for a ₹750 crore plant for medicine raw materials in Golaghat",
+  "hi": "गोलाघाट में दवाओं के कच्चे माल के ₹750 करोड़ के संयंत्र की आधारशिला रखी गई",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-cm-lays-foundation-stone-for-750-crore-numaligarh-industrial-project",
+  "added": "2026-12-27",
+  "detail": "The RLG Group will build it in two phases, near the Numaligarh refinery.",
+  "detailHi": "RLG समूह इसे नुमालीगढ़ रिफाइनरी के पास दो चरणों में बनाएगा।",
+  "detailUrl": "https://propnewstime.com/latestnewsstories/NDEwOTI=/assam-cm-lays-foundation-of-inr-750-crore-pharma-raw-material-plant",
+  "districts": [
+   "AS:Golaghat"
+  ]
+ },
+ {
+  "id": "1124-3",
   "month": 11,
   "day": 24,
   "states": [
@@ -1217,23 +1272,6 @@
   "month": 11,
   "day": 25,
   "states": [
-   "AS"
-  ],
-  "sector": "H",
-  "major": false,
-  "title": "Work starts on a ₹750 crore medicine plant in Golaghat",
-  "hi": "गोलाघाट में ₹750 करोड़ के दवा संयंत्र का काम शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-27",
-  "districts": [
-   "AS:Golaghat"
-  ]
- },
- {
-  "id": "1125-3",
-  "month": 11,
-  "day": 25,
-  "states": [
    "TN"
   ],
   "sector": "I",
@@ -1247,7 +1285,7 @@
   ]
  },
  {
-  "id": "1125-4",
+  "id": "1125-3",
   "month": 11,
   "day": 25,
   "states": [
@@ -1326,8 +1364,11 @@
   "major": false,
   "title": "A 6.59 km rail tunnel breaks through in Rudraprayag",
   "hi": "रुद्रप्रयाग में 6.59 किमी लंबी रेल सुरंग आर-पार",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/indian-railways-achieves-breakthrough-in-6-59-km-tunnel-in-uttarakhand/",
   "added": "2026-12-27",
+  "detail": "It is Tunnel-14 on the 125 km Rishikesh-Karnaprayag line, most of which runs underground.",
+  "detailHi": "यह 125 किमी की ऋषिकेश-कर्णप्रयाग लाइन की सुरंग-14 है। इस लाइन का ज़्यादातर हिस्सा सुरंगों में है।",
+  "detailUrl": "https://www.psuconnect.in/railway-news/rishikesh-karnaprayag-rail-6-59-km-tunnel-14-breakthrough-achieved-in-rudraprayag",
   "districts": [
    "UK:Rudraprayag"
   ]

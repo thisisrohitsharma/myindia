@@ -501,12 +501,16 @@
   ],
   "sector": "N",
   "major": false,
-  "title": "Chandigarh's Sukhna and Sauj Jheel in Uttar Pradesh become Ramsar wetlands, for a total of 103",
-  "hi": "चंडीगढ़ की सुखना और उत्तर प्रदेश की सौज झील रामसर स्थल बनीं, कुल 103",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "title": "Chandigarh's Sukhna and Sauj Jheel in Mainpuri, Uttar Pradesh, become Ramsar wetlands, for a total of 103",
+  "hi": "चंडीगढ़ की सुखना और उत्तर प्रदेश के मैनपुरी की सौज झील रामसर स्थल बनीं, कुल 103",
+  "url": "https://newsonair.gov.in/with-inclusion-of-sukhna-lake-and-sauj-jheel-indias-ramsar-tally-reaches-103/",
   "added": "2026-12-27",
+  "detail": "Sauj Jheel regularly hosts more than 30,000 waterbirds. India had 26 Ramsar sites in 2014.",
+  "detailHi": "सौज झील में नियमित रूप से 30,000 से ज़्यादा जलपक्षी आते हैं। 2014 में भारत में 26 रामसर स्थल थे।",
+  "detailUrl": "https://www.policyedge.in/p/sukhna-and-sauj-jheel-join-ramsar-list-as-indias-wetland-count-reaches-103",
   "districts": [
-   "CH:Chandigarh"
+   "CH:Chandigarh",
+   "UP:Mainpuri"
   ]
  },
  {

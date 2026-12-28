@@ -971,6 +971,28 @@
   ]
  },
  {
+  "id": "0529-5",
+  "month": 5,
+  "day": 29,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Dahej, Sikka and Tuna Tekra ports in Gujarat become immigration posts",
+  "hi": "गुजरात के दहेज, सिक्का और टूना टेकरा बंदरगाह इमिग्रेशन केंद्र बने",
+  "url": "https://dailypioneer.com/india/mha-names-haldia-as-41st-immigration-seaport",
+  "added": "2026-12-28",
+  "detail": "International travellers and ship crews can clear immigration there.",
+  "detailHi": "अंतरराष्ट्रीय यात्री और जहाज़ के कर्मचारी वहां इमिग्रेशन करा सकते हैं।",
+  "detailUrl": "https://newsable.asianetnews.com/india/mha-designates-west-bengals-haldia-port-as-immigration-checkpoint-articleshow-0kfvlf5",
+  "districts": [
+   "GJ:Bharuch",
+   "GJ:Jamnagar",
+   "GJ:Kutch"
+  ]
+ },
+ {
   "id": "0530-1",
   "month": 5,
   "day": 30,
@@ -1066,6 +1088,26 @@
   "added": "2026-12-28",
   "districts": [
    "UK:Almora"
+  ]
+ },
+ {
+  "id": "0531-6",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "MH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Playback singer Suman Kalyanpur dies in Mumbai at 89",
+  "hi": "पार्श्व गायिका सुमन कल्याणपुर का मुंबई में 89 साल की उम्र में निधन",
+  "url": "https://newsonair.gov.in/renowned-singer-suman-kalyanpur-passes-away-at-89/",
+  "added": "2026-12-28",
+  "detail": "She sang in Hindi films and Marathi light music. Her last rites were held with state honours.",
+  "detailHi": "उन्होंने हिंदी फिल्मों और मराठी भावगीत में गाया। राजकीय सम्मान से उनका अंतिम संस्कार हुआ।",
+  "detailUrl": "https://newsonair.gov.in/veteran-playback-singer-suman-kalyanpur-laid-to-rest-with-full-state-honour/",
+  "districts": [
+   "MH:Mumbai"
   ]
  },
  {

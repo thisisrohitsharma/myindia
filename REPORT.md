@@ -6,10 +6,10 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 938 |
+| Events | 823 | 944 |
 | Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 212 of 724 |
-| Events with a second line of detail | 417 | 493 |
+| Districts named by an event | 191 of 724 | 216 of 724 |
+| Events with a second line of detail | 417 | 518 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
@@ -18,14 +18,14 @@ Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not en
 | Economy | 129 |
 | Politics | 89 |
 | Accidents, disasters | 80 |
-| Infrastructure | 115 |
-| Defence | 67 |
+| Infrastructure | 117 |
+| Defence | 68 |
 | Society, education | 68 |
 | Law, crime | 56 |
-| Culture, film | 56 |
+| Culture, film | 57 |
 | Environment | 61 |
 | World, trade | 49 |
-| Sport | 56 |
+| Sport | 58 |
 | Startups, tech | 43 |
 | Science, space | 41 |
 | Health | 28 |
@@ -34,9 +34,9 @@ Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not en
 
 The "before" column is the state at 02:20 that night.
 
-- 115 more events: Cabinet decisions, the Asian Para Games, and states and territories that had few.
+- 121 more events (six of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 212 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 216 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -53,9 +53,20 @@ Forty-five events were checked against original sources. These changed:
 - The rules on Indian Standard Time were only notified on 27 August. They take effect in 2027.
 - Mahesh Kakde's Ramanujan Prize was announced on 30 September, not 7 October.
 
+## Corrected the next morning
+
+Twenty more small events were moved from exam-preparation sites to original reports. Four were wrong:
+
+- The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
+- Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
+- The Golaghat foundation stone was laid on 24 November, not 25 November. The plant will make raw materials for medicines.
+- Chandigarh was declared fully literate on 31 December 2025. The March event, now dated 10 March, was a ceremony for new learners.
+
+The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it.
+
 ## How far to trust it
 
-- 292 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 65 big ones against original sources, nine needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 272 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 85 entries against original sources, 13 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -63,7 +74,7 @@ Forty-five events were checked against original sources. These changed:
 ## Still open
 
 1. 4 January and 1 May. No event dated to them was found.
-2. The second line for 445 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 426 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.
