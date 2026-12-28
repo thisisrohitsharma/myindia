@@ -338,10 +338,11 @@
   "major": false,
   "title": "Ladakh approves India's first guided high-altitude wildlife safari",
   "hi": "लद्दाख ने भारत की पहली ऊंचाई वाली गाइडेड वन्यजीव सफारी को मंज़ूरी दी",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://ladakh.gov.in/indias-first-high-altitude-wildlife-safari-to-begin-in-ladakh/",
   "added": "2026-12-28",
-  "detail": "The trails are for snow leopards and birds, in Hemis, Changthang, Nubra and other areas.",
-  "detailHi": "हेमिस, चांगथांग, नुब्रा और अन्य इलाकों में हिम तेंदुए और पक्षियों के रास्ते हैं।"
+  "detail": "The safari began on 7 October with six vehicles.",
+  "detailHi": "सफारी 7 अक्टूबर को छह वाहनों के साथ शुरू हुई।",
+  "detailUrl": "https://theprint.in/india/ladakh-launches-indias-first-high-altitude-snow-leopard-wildlife-safari/3064832/"
  },
  {
   "id": "0807-1",
@@ -387,10 +388,11 @@
   "major": false,
   "title": "Jammu and Kashmir sets aside ₹10 crore to restore Rattan Garh Fort in Doda",
   "hi": "जम्मू-कश्मीर ने डोडा के रतनगढ़ किले की मरम्मत के लिए ₹10 करोड़ रखे",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://kashmirlife.net/rattan-garh-fort-to-get-rs-10-crore-facelift-says-omar-abdullah-447199/",
   "added": "2026-12-27",
-  "detail": "The fort is at Bhaderwah.",
-  "detailHi": "किला भद्रवाह में है।",
+  "detail": "The fort at Bhaderwah was built in 1733 and later used as a prison.",
+  "detailHi": "भद्रवाह का यह किला 1733 में बना और बाद में जेल के रूप में इस्तेमाल हुआ।",
+  "detailUrl": "https://dailypioneer.com/news/jk-approves-rs-10-crore-for-rattan-garh-fort-restoration-in-doda",
   "districts": [
    "JK:Doda",
    "JK:Jammu"
@@ -1190,13 +1192,13 @@
   ],
   "sector": "N",
   "major": false,
-  "title": "A new plan for Lakshadweep is released at Agatti",
-  "hi": "लक्षद्वीप के लिए नई योजना अगत्ती में जारी",
-  "url": "https://www.gktoday.in/current-affairs/category/lakshadweep/",
+  "title": "A national plan for farming ornamental fish is released at Agatti, Lakshadweep",
+  "hi": "सजावटी मछली पालन की राष्ट्रीय योजना लक्षद्वीप के अगत्ती में जारी",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2304937",
   "added": "2026-12-27",
-  "detail": "Vice President C. P. Radhakrishnan released it. It is about ornamental fish.",
-  "detailHi": "इसे उपराष्ट्रपति सी. पी. राधाकृष्णन ने जारी किया। यह सजावटी मछलियों के बारे में है।",
-  "detailUrl": "https://www.examveda.com/current-affair-of-august-2026/",
+  "detail": "Vice President C. P. Radhakrishnan released it. It is called Mission Rangeen Machhli 2031.",
+  "detailHi": "उपराष्ट्रपति सी. पी. राधाकृष्णन ने इसे जारी किया। इसका नाम मिशन रंगीन मछली 2031 है।",
+  "detailUrl": "https://ddindia.co.in/2026/08/v-p-radhakrishnan-releases-mission-rangeen-machhli-2031-in-lakshadweep-calls-for-sustainable-fisheries-led-blue-economy/",
   "districts": [
    "LD:Lakshadweep"
   ]

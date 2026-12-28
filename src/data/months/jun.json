@@ -59,10 +59,10 @@
   "major": false,
   "title": "Ladakh opens 15 common facility centres",
   "hi": "लद्दाख में 15 साझा सुविधा केंद्र खुले",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://kashmirlife.net/lg-vinai-kumar-saxena-inaugurates-15-common-facility-centres-across-ladakh-438518/",
   "added": "2026-12-27",
-  "detail": "Diskit, Turtuk and Digger are among the places.",
-  "detailHi": "इनमें दिस्कित, तुरतुक और डिगर शामिल हैं।"
+  "detail": "These are shared workshops for weavers, tailors, artisans and women's groups.",
+  "detailHi": "ये बुनकरों, दर्जियों, कारीगरों और महिला समूहों के लिए साझा कार्यशालाएं हैं।"
  },
  {
   "id": "0602-2",
@@ -665,6 +665,20 @@
   ]
  },
  {
+  "id": "0614-1",
+  "month": 6,
+  "day": 14,
+  "states": [
+   "JH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Jharkhand gets GI tags for 11 traditional products",
+  "hi": "झारखंड के 11 पारंपरिक उत्पादों को GI टैग",
+  "url": "https://newsonair.gov.in/jharkhand-gets-gi-tags-for-11-traditional-products/",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0615-1",
   "month": 6,
   "day": 15,
@@ -848,12 +862,13 @@
   ],
   "sector": "N",
   "major": false,
-  "title": "Eight Mishmi takins are filmed in North Sikkim, the first video there in nearly 30 years",
-  "hi": "उत्तर सिक्किम में आठ मिशमी टाकिन कैमरे में; करीब 30 साल में पहला वीडियो",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "Video of eight Mishmi takins in North Sikkim is released",
+  "hi": "उत्तर सिक्किम में आठ मिशमी टाकिन का वीडियो जारी",
+  "url": "https://eastmojo.com/premium/2026/06/19/from-one-takin-in-1999-to-eight-in-2026-sikkims-remarkable-wildlife-discovery/",
   "added": "2026-12-27",
-  "detail": "They were seen in the Tingda Reserve Forest.",
-  "detailHi": "ये तिंगदा रिज़र्व फॉरेस्ट में दिखे।",
+  "detail": "They were filmed on 14 June in the Tingda Reserve Forest. The animal was first recorded in Sikkim in June 1999.",
+  "detailHi": "इन्हें 14 जून को तिंगदा रिज़र्व फॉरेस्ट में फिल्माया गया। सिक्किम में यह जानवर पहली बार जून 1999 में दर्ज हुआ था।",
+  "detailUrl": "https://theprint.in/india/elusive-mishmi-takin-caught-on-camera-in-north-sikkim-for-first-time/2962275/",
   "districts": [
    "SK:North Sikkim"
   ]

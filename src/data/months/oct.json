@@ -4,20 +4,6 @@
   "month": 10,
   "day": 1,
   "states": [
-   "JH"
-  ],
-  "sector": "K",
-  "major": false,
-  "title": "Jharkhand's Mandar drum gets a GI tag",
-  "hi": "झारखंड के मांदर को GI टैग",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
-  "added": "2026-12-28"
- },
- {
-  "id": "1001-2",
-  "month": 10,
-  "day": 1,
-  "states": [
    "MN",
    "NL",
    "AR"
@@ -126,12 +112,13 @@
   ],
   "sector": "E",
   "major": false,
-  "title": "SEBI starts its investor education project Jagrook at Panjab University, Chandigarh",
-  "hi": "SEBI ने चंडीगढ़ के पंजाब विश्वविद्यालय से निवेशक शिक्षा परियोजना जागरूक शुरू की",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "title": "SEBI launches an investor awareness campaign at Panjab University, Chandigarh",
+  "hi": "SEBI ने चंडीगढ़ के पंजाब विश्वविद्यालय में निवेशक जागरूकता अभियान शुरू किया",
+  "url": "https://www.sebi.gov.in/sebi_data/attachdocs/oct-2026/1791189500309.pdf",
   "added": "2026-12-27",
-  "detail": "It aims to warn young people about Ponzi schemes and fraud.",
-  "detailHi": "मकसद युवाओं को पोंज़ी योजनाओं और ठगी से सावधान करना है।",
+  "detail": "It is part of a wider project called Jagrook. The launch opened World Investor Week.",
+  "detailHi": "यह जागरूक नाम की बड़ी परियोजना का हिस्सा है। इसी से विश्व निवेशक सप्ताह की शुरुआत हुई।",
+  "detailUrl": "https://indiantelevision.com/regulators/sebi-launches-samajh-se-investing-simple-campaign-rolls-out-must-initiative/",
   "districts": [
    "CH:Chandigarh"
   ]
@@ -243,6 +230,23 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "1007-4",
+  "month": 10,
+  "day": 7,
+  "states": [
+   "LA"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "India's first high-altitude snow leopard safari is flagged off in Ladakh",
+  "hi": "लद्दाख में भारत की पहली ऊंचाई वाली हिम तेंदुआ सफारी को हरी झंडी",
+  "url": "https://www.greaterkashmir.com/ladakh/lg-saxena-flags-off-indias-first-high-altitude-ladakh-snow-leopard-safari-12635750",
+  "added": "2026-12-28",
+  "detail": "Six vehicles set out at the start. The plan had been announced in August.",
+  "detailHi": "शुरुआत छह वाहनों से हुई। योजना की घोषणा अगस्त में हुई थी।",
+  "detailUrl": "https://theprint.in/india/ladakh-launches-indias-first-high-altitude-snow-leopard-wildlife-safari/3064832/"
  },
  {
   "id": "1008-1",
@@ -967,6 +971,23 @@
   "month": 10,
   "day": 25,
   "states": [
+   "LA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Ladakh is declared India's first fully certified organic union territory",
+  "hi": "लद्दाख भारत का पहला पूर्ण प्रमाणित जैविक केंद्र शासित प्रदेश घोषित",
+  "url": "https://swarajyamag.com/amp/story/news-brief%2Fladakh-becomes-indias-first-fully-organic-ut-following-complete-ban-on-chemical-fertilisers",
+  "added": "2026-12-27",
+  "detail": "Its administration had banned chemical fertilisers in July.",
+  "detailHi": "प्रशासन ने जुलाई में रासायनिक खाद पर रोक लगाई थी।",
+  "detailUrl": "https://www.greaterkashmir.com/ladakh/ladakh-declared-indias-first-100-organic-union-territory-12749413/amp"
+ },
+ {
+  "id": "1025-4",
+  "month": 10,
+  "day": 25,
+  "states": [
    "UK"
   ],
   "sector": "I",
@@ -1328,20 +1349,6 @@
  },
  {
   "id": "1000-3",
-  "month": 10,
-  "day": null,
-  "states": [
-   "LA"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Ladakh is declared India's first fully certified organic union territory",
-  "hi": "लद्दाख भारत का पहला पूर्ण प्रमाणित जैविक केंद्र शासित प्रदेश घोषित",
-  "url": "https://www.gktoday.in/daily-current-affairs-quiz-october-28-2026/",
-  "added": "2026-12-27"
- },
- {
-  "id": "1000-4",
   "month": 10,
   "day": null,
   "states": [

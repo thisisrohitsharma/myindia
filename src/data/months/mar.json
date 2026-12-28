@@ -738,6 +738,27 @@
   "month": 3,
   "day": 16,
   "states": [
+   "LA"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Leh and Kargil groups protest for statehood and Sixth Schedule status",
+  "hi": "राज्य के दर्जे और छठी अनुसूची के लिए लेह और कारगिल के संगठनों का प्रदर्शन",
+  "url": "https://telanganatoday.com/rallies-held-in-leh-and-kargil-after-sonam-wangchuks-release",
+  "added": "2026-12-27",
+  "detail": "The rallies came two days after activist Sonam Wangchuk was released. They were peaceful.",
+  "detailHi": "रैलियां कार्यकर्ता सोनम वांगचुक की रिहाई के दो दिन बाद हुईं। वे शांतिपूर्ण रहीं।",
+  "detailUrl": "https://thewire.in/rights/thousands-protest-in-leh-kargil-demanding-sixth-schedule-status-and-statehood-for-ladakh",
+  "districts": [
+   "LA:Leh",
+   "LA:Kargil"
+  ]
+ },
+ {
+  "id": "0316-3",
+  "month": 3,
+  "day": 16,
+  "states": [
    "RJ"
   ],
   "sector": "N",
@@ -749,26 +770,6 @@
  },
  {
   "id": "0317-1",
-  "month": 3,
-  "day": 17,
-  "states": [
-   "LA"
-  ],
-  "sector": "P",
-  "major": false,
-  "title": "Leh and Kargil groups protest for statehood and Sixth Schedule status",
-  "hi": "राज्य के दर्जे और छठी अनुसूची के लिए लेह और कारगिल के संगठनों का प्रदर्शन",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-27",
-  "detail": "They also asked for a Public Service Commission and two seats in Parliament.",
-  "detailHi": "उन्होंने लोक सेवा आयोग और संसद में दो सीटें भी मांगीं।",
-  "districts": [
-   "LA:Leh",
-   "LA:Kargil"
-  ]
- },
- {
-  "id": "0317-2",
   "month": 3,
   "day": 17,
   "states": [
@@ -1185,6 +1186,23 @@
   "month": 3,
   "day": 30,
   "states": [
+   "NL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Nagaland is allotted ₹3,880 crore under the Pride of Hills scheme",
+  "hi": "प्राइड ऑफ हिल्स योजना में नागालैंड को ₹3,880 करोड़",
+  "url": "https://www.newsonair.gov.in/central-government-allocates-3880-crore-to-nagaland-under-pride-of-hills-special-development-assistance-for-hill-states-scheme",
+  "added": "2026-12-28",
+  "detail": "The scheme gives nine hill states ₹25,000 crore. Arunachal Pradesh gets the most, ₹4,900 crore.",
+  "detailHi": "योजना में नौ पहाड़ी राज्यों को ₹25,000 करोड़ मिलेंगे। सबसे ज़्यादा ₹4,900 करोड़ अरुणाचल प्रदेश को हैं।",
+  "detailUrl": "https://nagalandpost.com/nagaland-gets-rs-3880-cr-under-pride-of-hills-scheme/"
+ },
+ {
+  "id": "0330-3",
+  "month": 3,
+  "day": 30,
+  "states": [
    "AN"
   ],
   "sector": "H",
@@ -1233,20 +1251,6 @@
  },
  {
   "id": "0331-3",
-  "month": 3,
-  "day": 31,
-  "states": [
-   "NL"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Nagaland is allotted ₹3,880 crore under the Pride of Hills scheme",
-  "hi": "प्राइड ऑफ हिल्स योजना में नागालैंड को ₹3,880 करोड़",
-  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
-  "added": "2026-12-28"
- },
- {
-  "id": "0331-4",
   "month": 3,
   "day": 31,
   "states": [

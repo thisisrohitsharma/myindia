@@ -341,6 +341,22 @@
   "month": 1,
   "day": 13,
   "states": [
+   "TR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tripura Gramin Bank is reported as the first in India with a solar-powered ATM van",
+  "hi": "सौर ऊर्जा वाली एटीएम वैन चलाने वाला भारत का पहला बैंक बताया गया त्रिपुरा ग्रामीण बैंक",
+  "url": "https://newsable.asianetnews.com/amp/india/tripura-gramin-bank-first-in-india-with-solarpowered-atm-van-articleshow-gbkq35g",
+  "added": "2026-12-28",
+  "detail": "The bank has three such vans. The service won a Skoch silver award.",
+  "detailHi": "बैंक के पास ऐसी तीन वैन हैं। इस सेवा को स्कोच रजत पुरस्कार मिला।"
+ },
+ {
+  "id": "0113-3",
+  "month": 1,
+  "day": 13,
+  "states": [
    "GJ"
   ],
   "sector": "H",
@@ -412,22 +428,6 @@
   "districts": [
    "RJ:Jaipur"
   ]
- },
- {
-  "id": "0115-2",
-  "month": 1,
-  "day": 15,
-  "states": [
-   "TR"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Tripura Gramin Bank rolls out a solar-powered ATM van",
-  "hi": "त्रिपुरा ग्रामीण बैंक ने सौर ऊर्जा से चलने वाली एटीएम वैन शुरू की",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28",
-  "detail": "It is the first such van from any of India's gramin banks.",
-  "detailHi": "यह देश के किसी भी ग्रामीण बैंक की पहली ऐसी वैन है।"
  },
  {
   "id": "0116-1",
@@ -700,6 +700,23 @@
   ]
  },
  {
+  "id": "0124-2",
+  "month": 1,
+  "day": 24,
+  "states": [
+   "TR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Work begins on an ₹80 crore agarwood scheme at North Fulkabari",
+  "hi": "उत्तर फुलकाबाड़ी में ₹80 करोड़ की अगरवुड योजना का काम शुरू",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2218232",
+  "added": "2026-12-28",
+  "detail": "Union minister Jyotiraditya Scindia laid the foundation stone at North Fulkabari. The aim is to raise output by up to half.",
+  "detailHi": "केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने नॉर्थ फुलकाबाड़ी में शिलान्यास किया। लक्ष्य उत्पादन को 50% तक बढ़ाना है।",
+  "detailUrl": "https://theprint.in/india/tripuras-agarwood-based-economy-will-be-rs-2000-crore-in-coming-years-says-scindia/2835681"
+ },
+ {
   "id": "0125-1",
   "month": 1,
   "day": 25,
@@ -714,22 +731,6 @@
   "added": "2026-12-27",
   "detail": "The other three Padma Vibhushan names are K. T. Thomas, N. Rajam and P. Narayanan.",
   "detailHi": "बाकी तीन पद्म विभूषण नाम के. टी. थॉमस, एन. राजम और पी. नारायणन हैं।"
- },
- {
-  "id": "0125-2",
-  "month": 1,
-  "day": 25,
-  "states": [
-   "TR"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Work begins on an ₹80 crore agarwood scheme at North Fulkabari",
-  "hi": "उत्तर फुलकाबाड़ी में ₹80 करोड़ की अगरवुड योजना का काम शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28",
-  "detail": "Union minister Jyotiraditya Scindia laid the foundation stone.",
-  "detailHi": "शिलान्यास केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने किया।"
  },
  {
   "id": "0126-1",

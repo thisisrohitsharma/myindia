@@ -647,8 +647,11 @@
   "major": false,
   "title": "A new toad, Duttaphrynus phawngpui, is described from Mizoram",
   "hi": "मिज़ोरम से टोड की नई प्रजाति डटाफ्राइनस फॉन्गपुई दर्ज",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-28"
+  "url": "https://www.uniindia.com/east-india/science-mizoram-new-species-toad/182193",
+  "added": "2026-12-28",
+  "detail": "It was found above 2,000 metres in Phawngpui National Park. The finding was published in the journal Taprobanica.",
+  "detailHi": "यह फॉन्गपुई राष्ट्रीय उद्यान में 2,000 मीटर से ऊपर मिला। खोज टैप्रोबैनिका पत्रिका में छपी।",
+  "detailUrl": "https://theprint.in/environment/two-new-frog-species-mizoram-state-hotspot-amphibian/3043422/"
  },
  {
   "id": "0913-2",
@@ -1222,10 +1225,11 @@
   "major": false,
   "title": "A farmer from Sangau in Lawngtlai is picked for a UN women's award",
   "hi": "लॉन्गतलाई के सांगाउ की किसान संयुक्त राष्ट्र महिला पुरस्कार के लिए चुनी गईं",
-  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "url": "https://ddindia.co.in/2026/09/mizoram-woman-farmer-to-receive-fao-award/",
   "added": "2026-12-28",
-  "detail": "ZT Lalrithangi, 35, is on a list of 100 women made by the UN's food agency.",
-  "detailHi": "35 साल की ज़ेडटी लालरिथांगी संयुक्त राष्ट्र की खाद्य संस्था की 100 महिलाओं की सूची में हैं।",
+  "detail": "ZT Lalrithangi, 35, grows strawberries. The UN's food agency honoured her in Rome on 16 October.",
+  "detailHi": "35 साल की ज़ेडटी लालरिथांगी स्ट्रॉबेरी उगाती हैं। संयुक्त राष्ट्र की खाद्य संस्था ने 16 अक्टूबर को रोम में उन्हें सम्मानित किया।",
+  "detailUrl": "https://newsonair.gov.in/mizoram-strawberry-grower-pi-zt-lalrithangi-named-among-faos-100-women-heroes-in-agrifood-systems-rural-development/",
   "districts": [
    "MZ:Lawngtlai"
   ]
@@ -1525,6 +1529,23 @@
  },
  {
   "id": "0929-2",
+  "month": 9,
+  "day": 29,
+  "states": [
+   "JH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Jharkhand's Mandar drum gets a GI tag",
+  "hi": "झारखंड के मांदर को GI टैग",
+  "url": "https://newsonair.gov.in/jharkhands-traditional-musical-instrument-mandar-gets-geographical-indication-tag/",
+  "added": "2026-12-28",
+  "detail": "The drum is made of red clay. Artisans from Gumla district applied for the tag in 2021.",
+  "detailHi": "यह ढोल लाल मिट्टी का बनता है। गुमला ज़िले के कारीगरों ने 2021 में आवेदन किया था।",
+  "detailUrl": "https://thebetterindia.com/conservation/nature/jharkhand-mandar-drum-gi-tag-gumla-artisans-red-clay-craft-12671877/amp"
+ },
+ {
+  "id": "0929-3",
   "month": 9,
   "day": 29,
   "states": [
