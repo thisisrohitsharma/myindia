@@ -95,6 +95,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0105-2",
+  "month": 1,
+  "day": 5,
+  "states": [
+   "GA"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Pollution control ship ICGS Samudra Pratap is commissioned in Goa",
+  "hi": "प्रदूषण नियंत्रण जहाज़ ICGS समुद्र प्रताप गोवा में तटरक्षक बल में शामिल",
+  "url": "https://www.newsonair.gov.in/defence-minister-rajnath-singh-commissions-icgs-first-indigenously-designed-built-pollution-control-vessel-samudra-pratap-in-goa",
+  "added": "2026-12-27",
+  "detail": "Goa Shipyard built it. It is the largest ship in the Coast Guard's fleet.",
+  "detailHi": "इसे गोवा शिपयार्ड ने बनाया। यह तटरक्षक बल का सबसे बड़ा जहाज़ है।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2211397"
+ },
+ {
   "id": "0106-1",
   "month": 1,
   "day": 6,
@@ -129,26 +146,6 @@
  },
  {
   "id": "0107-1",
-  "month": 1,
-  "day": 7,
-  "states": [
-   "KL",
-   "GA"
-  ],
-  "sector": "D",
-  "major": false,
-  "title": "Pollution control ship ICGS Samudra Pratap, built in Goa, joins the Coast Guard at Kochi",
-  "hi": "गोवा में बना प्रदूषण नियंत्रण जहाज़ ICGS समुद्र प्रताप कोच्चि में तटरक्षक बल में शामिल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27",
-  "detail": "It is the largest ship in the Coast Guard fleet.",
-  "detailHi": "यह तटरक्षक बल का सबसे बड़ा जहाज़ है।",
-  "districts": [
-   "KL:Ernakulam"
-  ]
- },
- {
-  "id": "0107-2",
   "month": 1,
   "day": 7,
   "states": [

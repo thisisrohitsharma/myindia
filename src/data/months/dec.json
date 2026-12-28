@@ -492,6 +492,22 @@
   ]
  },
  {
+  "id": "1210-4",
+  "month": 12,
+  "day": 10,
+  "states": [
+   "KL"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Kerala assembly rejects the resolution to ratify the delimitation amendment",
+  "hi": "केरल विधानसभा ने परिसीमन संशोधन की पुष्टि का प्रस्ताव खारिज किया",
+  "url": "https://newsonair.gov.in/keralam-assembly-rejected-government-resolution-on-delimitation-bill/",
+  "added": "2026-12-28",
+  "detail": "The ruling UDF and the opposition Left voted together against it. Three BJP members backed it.",
+  "detailHi": "सत्तारूढ़ UDF और विपक्षी वाम मोर्चे ने मिलकर इसके खिलाफ वोट दिया। भाजपा के तीन सदस्यों ने समर्थन किया।"
+ },
+ {
   "id": "1211-1",
   "month": 12,
   "day": 11,
@@ -814,10 +830,11 @@
   "major": false,
   "title": "Puducherry assembly backs the delimitation bill",
   "hi": "पुडुचेरी विधानसभा ने परिसीमन विधेयक का समर्थन किया",
-  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "url": "https://theprint.in/india/pcherry-assembly-passes-resolution-supporting-delimitation-womens-reservation/3128225/",
   "added": "2026-12-27",
   "detail": "The Chief Minister moved the resolution in a special sitting.",
   "detailHi": "मुख्यमंत्री ने विशेष बैठक में प्रस्ताव रखा।",
+  "detailUrl": "https://www.thehansindia.com/news/cities/chennai/pcherry-passes-resolution-supporting-delimitation-womens-reservation-1152292",
   "districts": [
    "PY:Puducherry"
   ]
@@ -833,10 +850,10 @@
   "major": false,
   "title": "IPL's 2027 mini-auction in Goa sees Matheesha Pathirana go to Mumbai Indians for ₹28 crore",
   "hi": "गोवा में IPL 2027 की मिनी नीलामी: मथीशा पथिराना ₹28 करोड़ में मुंबई इंडियंस के",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://openthemagazine.com/sports/ipl-2027-auction-mumbai-indians-buy-matheesha-pathirana-for-a-record-28-crore-why-will-he-get-only-18-crore",
   "added": "2026-12-27",
-  "detail": "That beat Rishabh Pant's record of ₹27 crore.",
-  "detailHi": "इसने ऋषभ पंत का ₹27 करोड़ का रिकॉर्ड तोड़ा।"
+  "detail": "It is the highest price in any IPL auction. The rules let him keep ₹18 crore of it.",
+  "detailHi": "यह किसी भी IPL नीलामी की सबसे ऊंची बोली है। नियमों के अनुसार उन्हें इसमें से ₹18 करोड़ मिलेंगे।"
  },
  {
   "id": "1217-1",

@@ -6,20 +6,20 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 878 | 934 |
-| Days with an event | 358 | 359 |
-| Districts named by an event | 194 of 724 | 212 of 724 |
-| Events with a second line of detail | 459 | 487 |
+| Events | 823 | 938 |
+| Days with an event | 359 | 359 |
+| Districts named by an event | 191 of 724 | 212 of 724 |
+| Events with a second line of detail | 417 | 493 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 128 |
-| Politics | 87 |
+| Economy | 129 |
+| Politics | 89 |
 | Accidents, disasters | 80 |
 | Infrastructure | 115 |
-| Defence | 66 |
+| Defence | 67 |
 | Society, education | 68 |
 | Law, crime | 56 |
 | Culture, film | 56 |
@@ -30,16 +30,32 @@ Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not en
 | Science, space | 41 |
 | Health | 28 |
 
-## What this round added
+## What the night of 28 December added
 
-- Ministries: a page each for 29 central ministries, with the Budget amount where a source gives one, two charts and a timeline. One chart compares the Budget of 15 ministries. Events are sorted by words in their headlines, so a few may be missed.
-- 56 events, mostly in states and union territories that had few: Nagaland, Sikkim, Arunachal Pradesh, Andaman and Nicobar Islands, Himachal Pradesh, Tripura, Uttarakhand, Haryana, Manipur, Goa and others. Many are state projects announced by the state's own government.
-- The Prime Minister's visit to Kolkata (14 March).
-- 26 November, empty after the last round's correction, now has two events.
+The "before" column is the state at 02:20 that night.
+
+- 115 more events: Cabinet decisions, the Asian Para Games, and states and territories that had few.
+- A menu button with every page in it.
+- New pages: 37 topics, 29 ministries, 212 districts, and Proud India, a timeline of firsts and wins.
+- Charts by month and by state on every sector page.
+
+## Corrected that night
+
+Forty-five events were checked against original sources. These changed:
+
+- CG Semi's chip plant opened on 4 July, not 7 July, and the Prime Minister opened it.
+- Punjab's first place in the school index is now given as its education minister's statement.
+- The ramjet engine test was on 3 February, not 5 February.
+- Madurai airport got international status on 10 March, not 12 March.
+- India reached 62 cheetahs on 20 November, not 26 November, with four births that day, not nine.
+- Coast Guard ship Samudra Pratap was commissioned in Goa on 5 January, not in Kochi on 7 January.
+- Exercise Yudh Abhyas opened on 15 September, not 9 September.
+- The rules on Indian Standard Time were only notified on 27 August. They take effect in 2027.
+- Mahesh Kakde's Ramanujan Prize was announced on 30 September, not 7 October.
 
 ## How far to trust it
 
-- 312 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 65 big ones against original sources, nine needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 292 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 65 big ones against original sources, nine needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -47,7 +63,7 @@ Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not en
 ## Still open
 
 1. 4 January and 1 May. No event dated to them was found.
-2. The second line for 447 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 445 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

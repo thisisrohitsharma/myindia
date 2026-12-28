@@ -114,10 +114,11 @@
   "major": false,
   "title": "Uttar Pradesh's first Vande Bharat sleeper begins regular trips from Varanasi to New Delhi",
   "hi": "उत्तर प्रदेश की पहली वंदे भारत स्लीपर वाराणसी से नई दिल्ली नियमित चलने लगी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://www.sarkaritel.com/?p=420458",
   "added": "2026-12-28",
-  "detail": "Yogi Adityanath and Ashwini Vaishnaw flagged it off two days earlier.",
-  "detailHi": "योगी आदित्यनाथ और अश्विनी वैष्णव ने दो दिन पहले इसे हरी झंडी दिखाई थी।",
+  "detail": "It was flagged off two days earlier, on 31 October. It has 823 berths.",
+  "detailHi": "इसे दो दिन पहले, 31 अक्टूबर को हरी झंडी मिली थी। इसमें 823 बर्थ हैं।",
+  "detailUrl": "https://newsonair.gov.in/vande-bharat-sleeper-express-between-varanasi-and-delhi-flagged-off/",
   "districts": [
    "UP:Varanasi"
   ]
@@ -1135,8 +1136,11 @@
   "major": false,
   "title": "West Bengal cabinet clears renaming the state Paschim Banga",
   "hi": "पश्चिम बंगाल कैबिनेट ने राज्य का नाम पश्चिम बंग करने को मंज़ूरी दी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-27"
+  "url": "https://www.freepressjournal.in/india/west-bengal-set-for-name-change-cabinet-approves-paschim-banga-proposal",
+  "added": "2026-12-27",
+  "detail": "The state assembly later passed it. The Centre's approval is also needed.",
+  "detailHi": "बाद में विधानसभा ने इसे पास किया। केंद्र की मंज़ूरी भी ज़रूरी है।",
+  "detailUrl": "https://www.drishtiias.com/daily-updates/daily-news-analysis/renaming-west-bengal-as-paschimbanga-history-and-constitutional-procedure"
  },
  {
   "id": "1123-3",
@@ -1303,8 +1307,10 @@
   "major": false,
   "title": "Frigate INS Vindhyagiri is delivered in Kolkata, the last of its class",
   "hi": "कोलकाता में फ्रिगेट INS विंध्यगिरि सौंपा गया, अपनी श्रेणी का आखिरी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/indian-navy-receives-seventh-and-final-project-17a-frigate-vindhyagiri/",
   "added": "2026-12-27",
+  "detail": "It is the seventh Project 17A frigate. All seven came within 23 months.",
+  "detailHi": "यह प्रोजेक्ट 17A का सातवां फ्रिगेट है। सातों 23 महीनों में मिले।",
   "districts": [
    "WB:Kolkata"
   ]

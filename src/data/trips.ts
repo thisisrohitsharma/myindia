@@ -43,6 +43,7 @@ export const domestic: Trip[] = [
   t("07-17","07-17","Chandigarh","Chandigarh","Launched health, education and road projects","https://www.pmindia.gov.in/?p=16884261"),
   t("08-01","08-01","Andhra Pradesh","Bhogapuram","Opened Alluri Sitarama Raju International Airport","https://ddnews.gov.in/en/pm-modi-inaugurates-alluri-sitarama-raju-international-airport-at-bhogapuram-in-andhra-pradesh/"),
   t("08-15","08-15","Delhi","Red Fort","Independence Day address","https://www.youtube.com/watch?v=5fOWrGtaT0M"),
+  t("09-08","09-08","Gujarat","Vadodara","Opened the last sections of the Western freight railway","https://pib.gov.in/PressReleasePage.aspx?PRID=2307800"),
   t("09-12","09-13","Delhi","Bharat Mandapam","Hosted the BRICS summit","https://www.aljazeera.com/news/2026/9/13/brics-summit-2026-what-are-the-key-takeaways"),
   t("10-11","10-11","Tamil Nadu","Place not named in the source","Opened projects of ₹13,000 crore","https://www.nationpress.com/national/modi-launches-indian-rupee13000-crore-projects-in-tamil-nadu"),
   t("11-21","11-21","Bihar","Vaishali","Opened Nitish Setu and projects of ₹34,470 crore","https://organiser.org/2026/11/22/428219/bharat/pm-modi-launches-projects-worth-rs-34470-crore-in-bihar-inaugurates-six-lane-nitish-setu-over-ganga/"),

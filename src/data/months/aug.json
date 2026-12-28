@@ -712,7 +712,7 @@
   "major": false,
   "title": "A 56 km rail section from Kailaras in Morena to Birpur opens",
   "hi": "मुरैना के कैलारस से बीरपुर तक 56 किमी रेल खंड शुरू",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://newsonair.gov.in/gauge-converted-kailaras-sabalgarh-birpur-rail-section-a-significant-milestone-for-gwalior-chambal-region/",
   "added": "2026-12-28",
   "detail": "The Gwalior-Kailaras train now runs on to Birpur.",
   "detailHi": "ग्वालियर-कैलारस ट्रेन अब बीरपुर तक जाती है।",
@@ -1012,12 +1012,13 @@
   ],
   "sector": "C",
   "major": false,
-  "title": "Indian Standard Time becomes the legal time reference across the country",
-  "hi": "भारतीय मानक समय पूरे देश में कानूनी समय बना",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "title": "Rules are notified to make Indian Standard Time the legal time across the country",
+  "hi": "भारतीय मानक समय को पूरे देश का कानूनी समय बनाने के नियम जारी",
+  "url": "https://www.deccanchronicle.com/nation/one-nation-one-time-govt-mandates-ist-as-the-single-official-time-standard-1983514",
   "added": "2026-12-27",
-  "detail": "The rule was issued under the law on weights and measures.",
-  "detailHi": "नियम माप-तौल कानून के तहत जारी हुआ।"
+  "detail": "They take effect 180 days after being published in the gazette, so in 2027.",
+  "detailHi": "ये राजपत्र में छपने के 180 दिन बाद, यानी 2027 में लागू होंगे।",
+  "detailUrl": "https://newsonair.gov.in/dept-of-consumer-affairs-notifies-legal-metrology-indian-standard-time-rules-2026/"
  },
  {
   "id": "0827-3",
@@ -1106,12 +1107,13 @@
   ],
   "sector": "D",
   "major": false,
-  "title": "Diving support ship INS Nipun is due to be commissioned in Mumbai",
-  "hi": "गोताखोरी सहायता जहाज़ INS निपुण मुंबई में नौसेना में शामिल होना तय",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "title": "Diving support ship INS Nipun is commissioned in Mumbai",
+  "hi": "गोताखोरी सहायता जहाज़ INS निपुण मुंबई में नौसेना में शामिल",
+  "url": "https://newsonair.gov.in/indian-navy-commissions-ins-nipun-at-naval-dockyard-mumbai/",
   "added": "2026-12-27",
-  "detail": "Hindustan Shipyard built it, and delivered it on 30 July.",
-  "detailHi": "हिंदुस्तान शिपयार्ड ने इसे बनाकर 30 जुलाई को सौंपा।",
+  "detail": "Hindustan Shipyard built it. It can support dives to 300 metres and help rescue submarines.",
+  "detailHi": "इसे हिंदुस्तान शिपयार्ड ने बनाया। यह 300 मीटर तक की गोताखोरी और पनडुब्बी बचाव में मदद करता है।",
+  "detailUrl": "https://telanganatoday.com/indian-navy-commissions-deep-sea-diving-vessel-ins-nipun",
   "districts": [
    "MH:Mumbai"
   ]
@@ -1153,6 +1155,23 @@
   "detailHi": "यह एक जैव प्रौद्योगिकी संस्थान में है और पौधों के जीन और गुणों पर काम करता है।",
   "districts": [
    "PB:S.A.S. Nagar"
+  ]
+ },
+ {
+  "id": "0831-4",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "PY"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Puducherry assembly unanimously opposes the Mekedatu dam planned by Karnataka",
+  "hi": "पुदुचेरी विधानसभा ने कर्नाटक के प्रस्तावित मेकेदाटु बांध का एकमत से विरोध किया",
+  "url": "https://newsonair.gov.in/puducherry-assembly-unanimously-opposes-karnatakas-proposed-mekedatu-dam/",
+  "added": "2026-12-28",
+  "districts": [
+   "PY:Puducherry"
   ]
  },
  {

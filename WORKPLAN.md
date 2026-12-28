@@ -1,10 +1,10 @@
 # Work sheet
 
-934 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
+938 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 934 of 934 |
+| 1 | Event text in Hindi for every entry | Done | 938 of 938 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -35,7 +35,7 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Partly | Every state has a district map. 212 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 487 of 934 |
+| 32 | Two-line summaries for each event | Partly | 493 of 938 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -51,8 +51,8 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Chandigarh | 11 | 1 of 1 |
 | Meghalaya | 11 | 4 of 11 |
 | Andaman and Nicobar Islands | 12 | 2 of 3 |
-| Puducherry | 12 | 1 of 4 |
 | Manipur | 13 | 4 of 16 |
+| Puducherry | 13 | 1 of 4 |
 | Ladakh | 14 | 2 of 2 |
 | Jharkhand | 15 | 8 of 24 |
 | Goa | 16 | 2 of 2 |
@@ -78,7 +78,7 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Madhya Pradesh | 28 | 12 of 52 |
 | Assam | 30 | 10 of 33 |
 | Uttar Pradesh | 30 | 12 of 75 |
-| Maharashtra | 32 | 8 of 35 |
+| Maharashtra | 34 | 8 of 35 |
 | Tamil Nadu | 34 | 11 of 37 |
 | Gujarat | 37 | 9 of 34 |
 | Delhi | 59 | 1 of 1 |

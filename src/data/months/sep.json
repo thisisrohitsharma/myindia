@@ -245,10 +245,11 @@
   "major": false,
   "title": "An 11 km stretch of the Indore Metro opens",
   "hi": "इंदौर मेट्रो का 11 किमी हिस्सा शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.railjournal.com/passenger/metros/indore-metro-yellow-line-extension-opens/",
   "added": "2026-12-28",
-  "detail": "It runs from Super Corridor-3 to Malviya Nagar Chauraha.",
-  "detailHi": "यह सुपर कॉरिडोर-3 से मालवीय नगर चौराहे तक है।",
+  "detail": "It has 11 stations, from Super Corridor-3 to Malviya Nagar Chauraha. Regular trains began the next day.",
+  "detailHi": "इसमें सुपर कॉरिडोर-3 से मालवीय नगर चौराहे तक 11 स्टेशन हैं। नियमित ट्रेनें अगले दिन शुरू हुईं।",
+  "detailUrl": "https://swarajyamag.com/infrastructure/indore-metro-priority-corridor2-inaugurated-network-expands-to-16-operational-stations-covering-around-17-km",
   "districts": [
    "MP:Indore"
   ]
@@ -400,14 +401,32 @@
   ],
   "sector": "I",
   "major": false,
-  "title": "Vadodara gets projects worth ₹35,000 crore",
-  "hi": "वडोदरा को ₹35,000 करोड़ की परियोजनाएं",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "title": "PM Modi opens the last sections of the Western freight railway at Vadodara, among projects worth over ₹35,000 crore",
+  "hi": "प्रधानमंत्री मोदी ने वडोदरा में पश्चिमी मालगाड़ी रेल मार्ग के आखिरी हिस्से खोले, ₹35,000 करोड़ से ज़्यादा की परियोजनाओं के साथ",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2307800",
   "added": "2026-12-28",
-  "detail": "They include railway, freight and highway work.",
-  "detailHi": "इनमें रेल, माल ढुलाई और राजमार्ग के काम हैं।",
+  "detail": "The sections cover 326 km and cost over ₹20,700 crore.",
+  "detailHi": "ये हिस्से 326 किमी के हैं और इन पर ₹20,700 करोड़ से ज़्यादा खर्च हुए।",
+  "detailUrl": "https://dailypioneer.com/news/slug-lite/pm-modi-to-unveil-rs-35000-crore-projects-in-vadodara?year=2026",
   "districts": [
    "GJ:Vadodara"
+  ]
+ },
+ {
+  "id": "0908-4",
+  "month": 9,
+  "day": 8,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "The Global Fintech Fest is on in Mumbai, with PM Modi due to open it",
+  "hi": "मुंबई में ग्लोबल फिनटेक फेस्ट, प्रधानमंत्री मोदी के हाथों उद्घाटन तय",
+  "url": "https://www.pmindia.gov.in/?p=16920780",
+  "added": "2026-12-28",
+  "districts": [
+   "MH:Mumbai"
   ]
  },
  {
@@ -432,27 +451,6 @@
   "month": 9,
   "day": 9,
   "states": [
-   "RJ",
-   "UK"
-  ],
-  "sector": "D",
-  "major": false,
-  "title": "India-US exercise Yudh Abhyas begins in Bikaner and Auli",
-  "hi": "बीकानेर और औली में भारत-अमेरिका युद्ध अभ्यास शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
-  "added": "2026-12-27",
-  "detail": "It is the 22nd edition. The source gives both 9 and 15 September as the start.",
-  "detailHi": "यह 22वां संस्करण है। स्रोत शुरुआत की तारीख 9 और 15 सितंबर, दोनों बताता है।",
-  "districts": [
-   "RJ:Bikaner",
-   "UK:Chamoli"
-  ]
- },
- {
-  "id": "0909-3",
-  "month": 9,
-  "day": 9,
-  "states": [
    "CG"
   ],
   "sector": "S",
@@ -463,7 +461,7 @@
   "added": "2026-12-28"
  },
  {
-  "id": "0909-4",
+  "id": "0909-3",
   "month": 9,
   "day": 9,
   "states": [
@@ -479,7 +477,7 @@
   "detailHi": "नीति 2031 तक है और बेंगलुरु के बाहर विस्तार चाहती है।"
  },
  {
-  "id": "0909-5",
+  "id": "0909-4",
   "month": 9,
   "day": 9,
   "states": [
@@ -692,6 +690,28 @@
  },
  {
   "id": "0915-3",
+  "month": 9,
+  "day": 15,
+  "states": [
+   "RJ",
+   "UK"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "India-US exercise Yudh Abhyas opens at Auli and Bikaner",
+  "hi": "औली और बीकानेर में भारत-अमेरिका युद्ध अभ्यास शुरू",
+  "url": "https://www.army.mil/article/295425/us_indian_armies_open_exercise_yudh_abhyas_2026",
+  "added": "2026-12-27",
+  "detail": "It was the 22nd edition and was to run to 28 September.",
+  "detailHi": "यह 22वां संस्करण था और 28 सितंबर तक चलना था।",
+  "detailUrl": "https://www.wionews.com/india-news/1-200-indian-and-us-troops-begin-high-altitude-and-desert-drills-1789480802358",
+  "districts": [
+   "RJ:Bikaner",
+   "UK:Chamoli"
+  ]
+ },
+ {
+  "id": "0915-4",
   "month": 9,
   "day": 15,
   "states": [
@@ -1270,10 +1290,10 @@
   "major": false,
   "title": "Multinational air exercise Tarang Shakti begins in Jodhpur",
   "hi": "जोधपुर में बहुराष्ट्रीय वायु अभ्यास तरंग शक्ति शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://ddnews.gov.in/en/exercise-tarang-shakti-2026-begins-operational-phase-at-jodhpur-with-seven-foreign-air-forces/",
   "added": "2026-12-27",
-  "detail": "It was planned to run to 12 October, with more than 40 countries expected.",
-  "detailHi": "इसे 12 अक्टूबर तक चलना था और 40 से ज़्यादा देशों की उम्मीद थी।",
+  "detail": "Seven foreign air forces brought aircraft. It ran to 12 October.",
+  "detailHi": "सात विदेशी वायुसेनाएं विमान लेकर आईं। यह 12 अक्टूबर तक चला।",
   "districts": [
    "RJ:Jodhpur"
   ]
@@ -1542,6 +1562,25 @@
  },
  {
   "id": "0930-6",
+  "month": 9,
+  "day": 30,
+  "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Mahesh Kakde of IISc Bengaluru wins the 2026 Ramanujan Prize",
+  "hi": "IISc बेंगलुरु के महेश काकडे को 2026 का रामानुजन पुरस्कार",
+  "url": "https://theprint.in/feature/from-iisc-to-cambridge-mahesh-kakde-becomes-5th-indian-to-win-ramanujan-prize-for-mathematics/3064404/",
+  "added": "2026-12-27",
+  "detail": "He is the fifth Indian to win it, for work on number theory.",
+  "detailHi": "संख्या सिद्धांत पर काम के लिए यह पाने वाले वे पांचवें भारतीय हैं।",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
+  "id": "0930-7",
   "month": 9,
   "day": 30,
   "states": [

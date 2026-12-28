@@ -75,8 +75,11 @@
   "major": false,
   "title": "DRDO and the Air Force test the RudraM-II missile from a Su-30MKI",
   "hi": "DRDO और वायुसेना ने Su-30MKI से रुद्रम-2 मिसाइल का परीक्षण किया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-27"
+  "url": "https://newsonair.gov.in/india-successfully-flight-tests-indigenous-rudram-ii-air-to-surface-missile/",
+  "added": "2026-12-27",
+  "detail": "The missile is fired from the air at targets on the ground.",
+  "detailHi": "यह मिसाइल हवा से ज़मीन पर निशाना लगाती है।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/india/drdo-iaf-successfully-test-rudramii-missile-from-su30-mki-fighter-articleshow-xgmb3t5"
  },
  {
   "id": "0603-1",
@@ -410,10 +413,11 @@
   "major": false,
   "title": "Ahmedabad Metro phase 2A is approved: 6 km for ₹2,169 crore",
   "hi": "अहमदाबाद मेट्रो फेज़ 2A मंज़ूर: ₹2,169 करोड़ में 6 किमी",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2271056",
   "added": "2026-12-27",
-  "detail": "The line will run from Koteshwar Road to the airport.",
-  "detailHi": "लाइन कोटेश्वर रोड से हवाई अड्डे तक जाएगी।",
+  "detail": "The line will run from Koteshwar Road to the airport, with five stations.",
+  "detailHi": "लाइन कोटेश्वर रोड से हवाई अड्डे तक जाएगी, पांच स्टेशन होंगे।",
+  "detailUrl": "https://mohua.gov.in/static/uploads/2026/06/52728434ab6add8396d4fb99556cc919.pdf",
   "districts": [
    "GJ:Ahmedabad"
   ]

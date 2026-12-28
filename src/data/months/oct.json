@@ -209,25 +209,6 @@
   "month": 10,
   "day": 7,
   "states": [
-   "KA"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "Mahesh Kakde of IISc Bengaluru wins the 2026 Ramanujan Prize",
-  "hi": "IISc बेंगलुरु के महेश काकडे को 2026 का रामानुजन पुरस्कार",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
-  "added": "2026-12-27",
-  "detail": "He is the fifth Indian to win it, for work on number theory.",
-  "detailHi": "संख्या सिद्धांत पर काम के लिए यह पाने वाले वे पांचवें भारतीय हैं।",
-  "districts": [
-   "KA:Bengaluru Urban"
-  ]
- },
- {
-  "id": "1007-3",
-  "month": 10,
-  "day": 7,
-  "states": [
    "DL"
   ],
   "sector": "W",
@@ -243,7 +224,7 @@
   ]
  },
  {
-  "id": "1007-4",
+  "id": "1007-3",
   "month": 10,
   "day": 7,
   "states": [
@@ -401,6 +382,25 @@
   ]
  },
  {
+  "id": "1012-4",
+  "month": 10,
+  "day": 12,
+  "states": [
+   "MH"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Anti-submarine ship INS Mangrol is commissioned in Mumbai",
+  "hi": "पनडुब्बी-रोधी जहाज़ INS मांगरोल मुंबई में नौसेना में शामिल",
+  "url": "https://www.newkerala.com/news/a/indian-navy-commission-indigenous-multi-purpose-warship-samarthak-oct-797.htm",
+  "added": "2026-12-28",
+  "detail": "It is the third ship of the Mahe class, built for shallow water.",
+  "detailHi": "यह माहे श्रेणी का तीसरा जहाज़ है, जो उथले पानी के लिए बना है।",
+  "districts": [
+   "MH:Mumbai"
+  ]
+ },
+ {
   "id": "1013-1",
   "month": 10,
   "day": 13,
@@ -539,10 +539,11 @@
   "major": false,
   "title": "INS Samarthak is commissioned at Karwar, Uttara Kannada",
   "hi": "INS समर्थक उत्तर कन्नड़ के कारवार में नौसेना में शामिल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://openthemagazine.com/india/indian-navy-commissions-indigenous-multi-purpose-warship-ins-samarthak",
   "added": "2026-12-27",
-  "detail": "L&T built it, with over 75% Indian content.",
-  "detailHi": "इसे L&T ने 75% से ज़्यादा स्वदेशी सामग्री से बनाया।",
+  "detail": "L&T built it, with over 75% Indian content. It is meant for patrols and for testing weapons.",
+  "detailHi": "इसे L&T ने 75% से ज़्यादा स्वदेशी सामग्री से बनाया। यह गश्त और हथियारों के परीक्षण के लिए है।",
+  "detailUrl": "https://en.channeliam.com/?p=125208",
   "districts": [
    "KA:Uttara Kannada"
   ]
@@ -659,10 +660,11 @@
   "major": false,
   "title": "Mizoram's Chinmay Sutar makes an unbeaten 400 in the Ranji Trophy",
   "hi": "मिज़ोरम के चिन्मय सुतार ने रणजी ट्रॉफी में नाबाद 400 रन बनाए",
-  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "url": "https://www.outlookindia.com/sports/cricket/chinmay-sutar-400-mizoram-vs-nagaland-ranji-trophy-2026-27-record",
   "added": "2026-12-28",
-  "detail": "He made the runs against Nagaland in the Plate Division.",
-  "detailHi": "ये रन प्लेट डिवीज़न में नागालैंड के खिलाफ बने।"
+  "detail": "Only one other batter has made 400 in the Ranji Trophy: Bhausaheb Nimbalkar, in 1948.",
+  "detailHi": "रणजी ट्रॉफी में 400 रन बनाने वाले दूसरे बल्लेबाज़ सिर्फ भाऊसाहेब निंबालकर हैं, 1948 में।",
+  "detailUrl": "https://wisden.com/series/ranji-trophy-2026-27/cricket-news/400-off-517-indian-batter-chinmay-sutar-enters-elite-first-class-club-with-historic-ranji-knock"
  },
  {
   "id": "1019-3",
@@ -818,8 +820,11 @@
   "major": false,
   "title": "Sidhi gets its first rail link as 118 km of new line opens around Rewa and Satna",
   "hi": "रीवा और सतना के आसपास 118 किमी नई लाइन से सीधी को पहला रेल संपर्क",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://newsonair.gov.in/railway-minister-ashwini-vaishnaw-inaugurates-two-rail-sections-in-mp/",
   "added": "2026-12-27",
+  "detail": "The new lines are Rewa-Churhat, 65 km, and Satna-Devendranagar, 53 km.",
+  "detailHi": "नई लाइनें रीवा-चुरहट (65 किमी) और सतना-देवेंद्रनगर (53 किमी) हैं।",
+  "detailUrl": "https://swarajyamag.com/infrastructure/madhya-pradesh-gets-118-km-of-new-rail-connectivity-as-vaishnaw-yadav-inaugurate-two-sections",
   "districts": [
    "MP:Rewa",
    "MP:Satna",
