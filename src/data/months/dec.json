@@ -404,8 +404,11 @@
   "major": false,
   "title": "An Indian grey wolf is recorded in Bijapur's Indravati reserve after nearly 60 years",
   "hi": "बीजापुर के इंद्रावती रिज़र्व में करीब 60 साल बाद भारतीय भेड़िया दर्ज",
-  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "url": "https://www.natureworldnews.com/articles/74335/20261208/rare-indian-grey-wolf-filmed-chhattisgarhs-indravati-tiger-reserve-first-record-about-60-years.htm",
   "added": "2026-12-28",
+  "detail": "A forest guard on patrol filmed it. The area was long hard to survey because of the Maoist conflict.",
+  "detailHi": "गश्त पर निकले एक वनरक्षक ने इसे फिल्माया। माओवादी संघर्ष के कारण यहां सर्वे करना लंबे समय तक मुश्किल था।",
+  "detailUrl": "https://www.deccanchronicle.com/amp/nation/cgarh-endangered-indian-grey-wolf-spotted-in-cgarh-reserve-a-former-naxal-stronghold-2012034",
   "districts": [
    "CG:Bijapur"
   ]
@@ -667,6 +670,26 @@
   ]
  },
  {
+  "id": "1213-3",
+  "month": 12,
+  "day": 13,
+  "states": [
+   "CG"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chhattisgarh launches five state missions worth ₹2,500 crore in Raipur",
+  "hi": "छत्तीसगढ़ ने रायपुर में ₹2,500 करोड़ के पांच मिशन शुरू किए",
+  "url": "https://www.uniindia.com/north-india/event-cgrh-janadesh-parva/276345",
+  "added": "2026-12-28",
+  "detail": "They cover infrastructure, tourism, AI, start-ups and sport. The event marked three years of the state government.",
+  "detailHi": "ये बुनियादी ढांचे, पर्यटन, AI, स्टार्टअप और खेल पर हैं। कार्यक्रम राज्य सरकार के तीन साल पर हुआ।",
+  "detailUrl": "https://indianmasterminds.com/news/chhattisgarh-janadesh-parv-2026-five-development-missions-2500-crore-258300/",
+  "districts": [
+   "CG:Raipur"
+  ]
+ },
+ {
   "id": "1214-1",
   "month": 12,
   "day": 14,
@@ -696,23 +719,6 @@
  },
  {
   "id": "1214-3",
-  "month": 12,
-  "day": 14,
-  "states": [
-   "CG"
-  ],
-  "sector": "P",
-  "major": false,
-  "title": "Chhattisgarh launches five state missions worth ₹2,500 crore in Raipur",
-  "hi": "छत्तीसगढ़ ने रायपुर में ₹2,500 करोड़ के पांच मिशन शुरू किए",
-  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
-  "added": "2026-12-28",
-  "districts": [
-   "CG:Raipur"
-  ]
- },
- {
-  "id": "1214-4",
   "month": 12,
   "day": 14,
   "states": [
@@ -1003,10 +1009,10 @@
   "major": false,
   "title": "President Droupadi Murmu opens the national children's science exhibition in Puducherry",
   "hi": "राष्ट्रपति द्रौपदी मुर्मू ने पुदुचेरी में राष्ट्रीय बाल विज्ञान प्रदर्शनी का उद्घाटन किया",
-  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "url": "https://newsonair.gov.in/president-murmu-attends-31st-convocation-ceremony-of-pondicherry-university/",
   "added": "2026-12-28",
-  "detail": "It is the 53rd edition.",
-  "detailHi": "यह 53वां आयोजन है।",
+  "detail": "It was the 53rd edition, run by NCERT. She also attended Pondicherry University's convocation that day.",
+  "detailHi": "यह NCERT का 53वां आयोजन था। उसी दिन वे पांडिचेरी विश्वविद्यालय के दीक्षांत समारोह में भी गईं।",
   "districts": [
    "PY:Puducherry"
   ]
@@ -1452,6 +1458,27 @@
   "detailHi": "उन्होंने नशे के खिलाफ व्यापक अभियान और निर्यात के लिए ज़िला योजनाओं पर ज़ोर दिया।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "1227-5",
+  "month": 12,
+  "day": 27,
+  "states": [
+   "WB",
+   "PB"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Punjab win the senior women's national hockey title in Kolkata",
+  "hi": "पंजाब ने कोलकाता में सीनियर महिला राष्ट्रीय हॉकी खिताब जीता",
+  "url": "https://www.hockeyindia.org/news/final-day-results-16th-hockey-india-senior-women-national-championship-2026",
+  "added": "2026-12-28",
+  "detail": "They beat Odisha 1-0. Rajwinder Kaur scored the goal.",
+  "detailHi": "पंजाब ने ओडिशा को 1-0 से हराया। गोल राजविंदर कौर ने किया।",
+  "detailUrl": "https://www.thehawk.in/news/sports/hockey/punjab-crowned-champions-of-16th-hockey-india-sr-women-national-cship-2026",
+  "districts": [
+   "WB:Kolkata"
   ]
  },
  {

@@ -335,10 +335,11 @@
   "major": false,
   "title": "Srinagar hosts the first International Film Festival of Jammu and Kashmir",
   "hi": "श्रीनगर में जम्मू-कश्मीर का पहला अंतरराष्ट्रीय फिल्म महोत्सव",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://kashmirlife.net/first-international-film-festival-of-jammu-kashmir-begins-in-srinagar-450625/",
   "added": "2026-12-28",
-  "detail": "It ran for four days at the SKICC centre.",
-  "detailHi": "यह SKICC में चार दिन चला।",
+  "detail": "It ran for four days, with 135 films from about 40 countries chosen.",
+  "detailHi": "यह चार दिन चला और इसमें करीब 40 देशों की 135 फिल्में चुनी गईं।",
+  "detailUrl": "https://newsonair.gov.in/iffjk-to-showcase-135-films-from-40-countries-in-jammu-and-kashmir/",
   "districts": [
    "JK:Srinagar",
    "JK:Jammu"
@@ -666,6 +667,22 @@
   "detailHi": "ये नशा मुक्ति और मानसिक स्वास्थ्य के केंद्र थे।"
  },
  {
+  "id": "0913-3",
+  "month": 9,
+  "day": 13,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "India win both the men's and women's Junior Asia Cup hockey titles in China",
+  "hi": "भारत ने चीन में जूनियर एशिया कप हॉकी के पुरुष और महिला दोनों खिताब जीते",
+  "url": "https://www.olympics.com/en/news/junior-asia-cup-2026-hockey-india-men-women-champions-results",
+  "added": "2026-12-28",
+  "detail": "The women beat China 1-0. The men beat South Korea 4-1.",
+  "detailHi": "महिलाओं ने चीन को 1-0 और पुरुषों ने दक्षिण कोरिया को 4-1 से हराया।"
+ },
+ {
   "id": "0914-1",
   "month": 9,
   "day": 14,
@@ -761,10 +778,10 @@
   "major": false,
   "title": "Kumik in Zanskar is declared Ladakh's first heritage village",
   "hi": "ज़ंस्कार का कुमिक लद्दाख का पहला विरासत गांव घोषित",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://openthemagazine.com/art-culture/heritage/kumiks-past-gets-a-future-can-heritage-status-help-save-ladakhs-water-stressed-village",
   "added": "2026-12-28",
-  "detail": "It was announced during the Ladakh Zanskar Festival.",
-  "detailHi": "घोषणा लद्दाख ज़ंस्कार महोत्सव में हुई।",
+  "detail": "It has old houses and Buddhist manuscripts. The village is also short of water.",
+  "detailHi": "यहां पुराने घर और बौद्ध पांडुलिपियां हैं। गांव पानी की कमी से भी जूझ रहा है।",
   "districts": [
    "LA:Kargil"
   ]
@@ -1428,10 +1445,11 @@
   "major": false,
   "title": "NMDC commissions a ₹5,427 crore iron ore and pellet project in Chhattisgarh",
   "hi": "NMDC ने छत्तीसगढ़ में ₹5,427 करोड़ की लौह अयस्क और पेलेट परियोजना शुरू की",
-  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2315705",
   "added": "2026-12-28",
-  "detail": "It includes a pipeline that carries ore as slurry.",
-  "detailHi": "इसमें अयस्क को घोल के रूप में ले जाने वाली पाइपलाइन भी है।"
+  "detail": "A 135 km pipeline carries ore as slurry from Bacheli to Nagarnar in Bastar.",
+  "detailHi": "135 किमी लंबी पाइपलाइन अयस्क को घोल के रूप में बचेली से बस्तर के नगरनार ले जाती है।",
+  "detailUrl": "https://telanganatoday.com/nmdc-commissions-rs-5427-crore-iron-ore-project-in-chhattisgarh"
  },
  {
   "id": "0928-1",

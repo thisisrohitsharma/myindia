@@ -896,6 +896,26 @@
   "month": 1,
   "day": 30,
   "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The orange festival opens at Rüsoma village near Kohima",
+  "hi": "कोहिमा के पास रुसोमा गांव में संतरा महोत्सव शुरू",
+  "url": "https://www.newsonair.gov.in/5th-edition-of-rusoma-orange-festival-begins-in-nagaland",
+  "added": "2026-12-28",
+  "detail": "It was the fifth edition. About 470 of the village's 570 households grow oranges.",
+  "detailHi": "यह पांचवां आयोजन था। गांव के 570 में से करीब 470 घर संतरे उगाते हैं।",
+  "detailUrl": "https://morungexpress.com/5th-edition-of-rsoma-orange-festival-2026-commences",
+  "districts": [
+   "NL:Kohima"
+  ]
+ },
+ {
+  "id": "0130-4",
+  "month": 1,
+  "day": 30,
+  "states": [
    "UP",
    "GJ"
   ],
@@ -914,7 +934,7 @@
   ]
  },
  {
-  "id": "0130-4",
+  "id": "0130-5",
   "month": 1,
   "day": 30,
   "states": [
@@ -969,25 +989,6 @@
   "detailHi": "अमेरिका 2021 में इसमें शामिल हुआ था।",
   "districts": [
    "HR:Gurugram"
-  ]
- },
- {
-  "id": "0131-3",
-  "month": 1,
-  "day": 31,
-  "states": [
-   "NL"
-  ],
-  "sector": "K",
-  "major": false,
-  "title": "The orange festival opens at Rüsoma village near Kohima",
-  "hi": "कोहिमा के पास रुसोमा गांव में संतरा महोत्सव शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
-  "added": "2026-12-28",
-  "detail": "It was the fifth edition.",
-  "detailHi": "यह पांचवां आयोजन था।",
-  "districts": [
-   "NL:Kohima"
   ]
  },
  {

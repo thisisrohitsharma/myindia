@@ -275,25 +275,6 @@
   "detailHi": "लांग्सनिंग दूसरे स्थान पर रही। लीग में 33 टीमें थीं।"
  },
  {
-  "id": "0605-5",
-  "month": 6,
-  "day": 5,
-  "states": [
-   "LD"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "A coral colony of about 4,250 square metres is recorded near Kadmat island",
-  "hi": "कदमत द्वीप के पास करीब 4,250 वर्ग मीटर की मूंगा बस्ती दर्ज",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
-  "added": "2026-12-28",
-  "detail": "It is nicknamed the Potato Patch. The species is Pavona clavus.",
-  "detailHi": "इसका उपनाम पोटैटो पैच है। प्रजाति पवोना क्लेवस है।",
-  "districts": [
-   "LD:Lakshadweep"
-  ]
- },
- {
   "id": "0606-1",
   "month": 6,
   "day": 6,
@@ -337,8 +318,11 @@
   "major": false,
   "title": "A caracal is caught on camera in Kuno after several decades",
   "hi": "कूनो में कई दशकों बाद कैराकल कैमरे में कैद",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://newsonair.gov.in/rare-wild-cat-caracal-spotted-in-kuno-national-park-after-several-decades/",
   "added": "2026-12-28",
+  "detail": "A caracal is a rare wild cat. Experts say one photo does not prove that a group lives there.",
+  "detailHi": "कैराकल एक दुर्लभ जंगली बिल्ली है। विशेषज्ञों के अनुसार एक तस्वीर से वहां इनके बसे होने का प्रमाण नहीं मिलता।",
+  "detailUrl": "https://india.mongabay.com/2026/07/new-camera-trap-record-confirms-caracal-presence-in-kuno/",
   "districts": [
    "MP:Sheopur"
   ]
@@ -973,10 +957,11 @@
   "major": false,
   "title": "A large organic spice plant opens at Bhoirymbong in Ri Bhoi",
   "hi": "री-भोई के भोइरिम्बोंग में बड़ा जैविक मसाला संयंत्र शुरू",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2275112",
   "added": "2026-12-27",
-  "detail": "It can handle 10,346 tonnes a year. Nirmala Sitharaman opened it.",
-  "detailHi": "इसकी क्षमता सालाना 10,346 टन है। निर्मला सीतारमण ने उद्घाटन किया।",
+  "detail": "It can handle 10,346 tonnes a year and cost about ₹32 crore. Nirmala Sitharaman opened it.",
+  "detailHi": "इसकी क्षमता सालाना 10,346 टन और लागत करीब ₹32 करोड़ है। निर्मला सीतारमण ने उद्घाटन किया।",
+  "detailUrl": "https://newsonair.gov.in/meghalaya-fm-nirmala-sitharaman-to-inaugurate-northeasts-largest-organic-spice-processing-plant/",
   "districts": [
    "ML:Ribhoi"
   ]
@@ -1553,5 +1538,24 @@
   "hi": "प्रॉपर्टी प्लेटफॉर्म स्क्वायर यार्ड्स ₹900 करोड़ के दौर के बाद यूनिकॉर्न बना",
   "url": "https://yourstory.com/2026/06/square-yards-raises-rs-900-crore-at-unicorn-valuation",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0600-3",
+  "month": 6,
+  "day": null,
+  "states": [
+   "LD"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A coral colony of about 4,250 square metres is recorded near Kadmat island",
+  "hi": "कदमत द्वीप के पास करीब 4,250 वर्ग मीटर की मूंगा बस्ती दर्ज",
+  "url": "https://www.downtoearth.org.in/wildlife-biodiversity/newly-recorded-lakshadweep-potato-patch-coral-could-be-one-of-the-worlds-largest-living-colonies",
+  "added": "2026-12-28",
+  "detail": "It is nicknamed the Potato Patch. Researchers think it may be 700 to 1,800 years old.",
+  "detailHi": "इसका उपनाम पोटैटो पैच है। शोधकर्ताओं के अनुसार यह 700 से 1,800 साल पुरानी हो सकती है।",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
  }
 ]

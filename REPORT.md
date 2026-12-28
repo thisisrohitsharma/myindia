@@ -6,26 +6,26 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 967 |
+| Events | 823 | 971 |
 | Days with an event | 359 | 358 |
 | Districts named by an event | 191 of 724 | 217 of 724 |
-| Events with a second line of detail | 417 | 556 |
+| Events with a second line of detail | 417 | 565 |
 
 Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 131 |
+| Economy | 132 |
 | Politics | 90 |
 | Accidents, disasters | 80 |
 | Infrastructure | 122 |
 | Defence | 71 |
-| Society, education | 68 |
+| Society, education | 69 |
 | Law, crime | 58 |
 | Culture, film | 58 |
 | Environment | 62 |
 | World, trade | 51 |
-| Sport | 61 |
+| Sport | 63 |
 | Startups, tech | 44 |
 | Science, space | 42 |
 | Health | 29 |
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Ninety-six more small events were moved from exam-preparation sites to original reports. Twenty-six were wrong:
+One hundred and fourteen more small events were moved from exam-preparation sites to original reports. Thirty were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -83,6 +83,12 @@ Ninety-six more small events were moved from exam-preparation sites to original 
 - The season's first Kanda Express left Nashik on 26 August, after a delay. The entry said 24 August.
 - The bullet train bridge at Bhiwandi is the first steel bridge in Maharashtra, not the first on the line.
 - Odisha announced free education on 12 June. Its cabinet approved the scheme on 1 July.
+- The Rüsoma orange festival opened on 30 January, not 31 January.
+- The foundation of the Amaravati Quantum Centre was laid on 7 February, not 12 February.
+- Chhattisgarh launched its five state missions on 13 December, not 14 December.
+- The Kadmat coral colony was in the news before 5 June. The exact day was not found, so the entry now gives only the month.
+
+Puducherry's budget approval (12 July) was checked but its day could not be settled, so it keeps its old source.
 
 These moves leave 14 June without an event.
 
@@ -90,7 +96,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 
 ## How far to trust it
 
-- 196 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 161 entries against original sources, 35 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 178 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 179 entries against original sources, 39 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -98,7 +104,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 ## Still open
 
 1. 4 January, 1 May and 14 June. No event with a source that can be linked was found for them.
-2. The second line for 411 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 406 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

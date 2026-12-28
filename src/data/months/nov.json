@@ -858,8 +858,11 @@
   "major": false,
   "title": "Gadchiroli hosts Tribal Pride Day, and 38 Eklavya schools open",
   "hi": "गढ़चिरोली में जनजातीय गौरव दिवस, 38 एकलव्य स्कूल शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/janjatiya-gaurav-diwas-has-become-a-national-celebration-pm-modi/",
   "added": "2026-12-27",
+  "detail": "The schools are spread across the country. PM Modi opened them by video, among 173 projects in all.",
+  "detailHi": "ये स्कूल देश भर में हैं। प्रधानमंत्री मोदी ने वीडियो के ज़रिए कुल 173 परियोजनाओं के साथ इन्हें शुरू किया।",
+  "detailUrl": "https://newsonair.gov.in/maharashtra-gadchiroli-hosts-national-level-janjatiya-gaurav-diwas-celebrations/",
   "districts": [
    "MH:Gadchiroli"
   ]
@@ -881,6 +884,25 @@
   "detailHi": "छात्रावास ₹55 करोड़ के हैं, जो ₹161 करोड़ की परियोजनाओं का हिस्सा हैं।",
   "districts": [
    "OD:Malkangiri"
+  ]
+ },
+ {
+  "id": "1115-3",
+  "month": 11,
+  "day": 15,
+  "states": [
+   "TR"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A 480-seat Eklavya school for tribal students opens at Chawmanu in Dhalai",
+  "hi": "ढलाई के चौमानु में जनजातीय छात्रों के लिए 480 सीटों का एकलव्य स्कूल शुरू",
+  "url": "https://newsable.asianetnews.com/india/manik-saha-inaugurates-eklavya-school-on-janjatiya-gaurav-diwas-2026-articleshow-lbyp819",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Manik Saha attended the opening.",
+  "detailHi": "उद्घाटन में मुख्यमंत्री माणिक साहा शामिल हुए।",
+  "districts": [
+   "TR:Dhalai"
   ]
  },
  {

@@ -245,6 +245,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0207-3",
+  "month": 2,
+  "day": 7,
+  "states": [
+   "AP"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "The foundation is laid for the Amaravati Quantum Centre",
+  "hi": "अमरावती क्वांटम केंद्र की नींव रखी गई",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2225097",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Chandrababu Naidu and Union minister Jitendra Singh laid it. IBM and TCS also started a quantum cloud service there.",
+  "detailHi": "मुख्यमंत्री चंद्रबाबू नायडू और केंद्रीय मंत्री जितेंद्र सिंह ने नींव रखी। IBM और TCS ने वहां क्वांटम क्लाउड सेवा भी शुरू की।",
+  "detailUrl": "https://www.businesstoday.in/technology/news/story/andhra-pradesh-launches-amaravati-quantum-valley-in-push-to-become-global-quantum-hub-515110-2026-02-07"
+ },
+ {
   "id": "0208-1",
   "month": 2,
   "day": 8,
@@ -466,22 +483,6 @@
   "month": 2,
   "day": 12,
   "states": [
-   "AP"
-  ],
-  "sector": "S",
-  "major": false,
-  "title": "The foundation is laid for the Amaravati Quantum Centre",
-  "hi": "अमरावती क्वांटम केंद्र की नींव रखी गई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28",
-  "detail": "It is part of the National Quantum Mission, which has about ₹6,000 crore for 43 institutions.",
-  "detailHi": "यह राष्ट्रीय क्वांटम मिशन का हिस्सा है, जिसमें 43 संस्थानों के लिए करीब ₹6,000 करोड़ हैं।"
- },
- {
-  "id": "0212-4",
-  "month": 2,
-  "day": 12,
-  "states": [
    "DL"
   ],
   "sector": "G",
@@ -645,10 +646,11 @@
   "major": false,
   "title": "Green tribunal upholds the environmental clearance for the Great Nicobar project",
   "hi": "हरित अधिकरण ने ग्रेट निकोबार परियोजना की पर्यावरण मंज़ूरी बरकरार रखी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "url": "https://www.livelaw.in/environment/national-green-tribunal-upholds-environmental-clearance-great-nicobar-ictt-project-523316",
   "added": "2026-12-28",
-  "detail": "It ordered that coral reefs be protected and moved, and that no sandy beach be lost.",
-  "detailHi": "उसने मूंगा चट्टानों को बचाने और स्थानांतरित करने तथा रेतीले तट न घटने देने का आदेश दिया।",
+  "detail": "It said the safeguards were adequate and must be followed strictly. Critics fear lasting damage to the island's ecology.",
+  "detailHi": "अधिकरण ने कहा कि सुरक्षा उपाय पर्याप्त हैं और उनका सख्ती से पालन हो। आलोचकों को द्वीप की पारिस्थितिकी को स्थायी नुकसान का डर है।",
+  "detailUrl": "https://india.mongabay.com/2026/02/green-tribunal-rules-in-favour-of-great-nicobar-island-project-citing-adequate-safeguards/",
   "districts": [
    "AN:Nicobars"
   ]

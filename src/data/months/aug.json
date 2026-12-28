@@ -318,10 +318,11 @@
   "major": false,
   "title": "Coal India wins its first iron ore block, at Gadadharpur in Keonjhar",
   "hi": "कोल इंडिया को क्योंझर के गदाधरपुर में पहला लौह अयस्क ब्लॉक मिला",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://www.miningweekly.com/article/coal-india-enters-iron-ore-mining-after-odisha-block-win-2026-08-06",
   "added": "2026-12-27",
-  "detail": "The block was still at the preferred bidder stage.",
-  "detailHi": "कंपनी अभी पसंदीदा बोलीदाता के चरण में थी।",
+  "detail": "Odisha named it the preferred bidder. The company puts the block's iron ore at 288 million tonnes.",
+  "detailHi": "ओडिशा ने इसे पसंदीदा बोलीदाता चुना। कंपनी के अनुसार ब्लॉक में 28.8 करोड़ टन लौह अयस्क है।",
+  "detailUrl": "https://www.psuconnect.in/psu-news/coal-india-becomes-preferred-bidder-for-gadadharpur-iron-ore-block-in-odisha/63042",
   "districts": [
    "OD:Kendujhar"
   ]
@@ -406,10 +407,11 @@
   "major": false,
   "title": "Puducherry Police receive the President's Colour",
   "hi": "पुडुचेरी पुलिस को राष्ट्रपति का ध्वज सम्मान",
-  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "url": "https://theprint.in/india/amit-shah-presents-presidents-colour-to-puducherry-police/3009626/",
   "added": "2026-12-27",
-  "detail": "The ceremony was at Gorimedu.",
-  "detailHi": "समारोह गोरीमेडु में हुआ।",
+  "detail": "Amit Shah presented it at Gorimedu. It is the 18th state or union territory force to get it.",
+  "detailHi": "अमित शाह ने इसे गोरीमेडु में दिया। यह सम्मान पाने वाली यह 18वीं राज्य या केंद्र शासित प्रदेश पुलिस है।",
+  "detailUrl": "https://newsonair.gov.in/home-minister-amit-shah-says-3-new-criminal-laws-are-based-on-3-important-pillars-technology-timeline-and-trust/",
   "districts": [
    "PY:Puducherry"
   ]
@@ -937,6 +939,26 @@
   "added": "2026-12-28",
   "detail": "The Lieutenant Governor said it in the new assembly's first session.",
   "detailHi": "उपराज्यपाल ने नई विधानसभा के पहले सत्र में यह बताया।",
+  "districts": [
+   "PY:Puducherry"
+  ]
+ },
+ {
+  "id": "0824-4",
+  "month": 8,
+  "day": 24,
+  "states": [
+   "PY"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Puducherry presents a tax-free budget of ₹14,300 crore",
+  "hi": "पुडुचेरी ने ₹14,300 करोड़ का कर-मुक्त बजट पेश किया",
+  "url": "https://prsindia.org/budgets/states/puducherry-budget-analysis-2026-27",
+  "added": "2026-12-28",
+  "detail": "Chief Minister N. Rangasamy presented it. It is ₹700 crore more than the year before.",
+  "detailHi": "मुख्यमंत्री एन. रंगासामी ने इसे पेश किया। यह पिछले साल से ₹700 करोड़ ज़्यादा है।",
+  "detailUrl": "https://www.impriindia.com/insights/policy-update/puducherry-government-schemes-analysis/",
   "districts": [
    "PY:Puducherry"
   ]
