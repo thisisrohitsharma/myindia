@@ -458,25 +458,6 @@
   "month": 12,
   "day": 10,
   "states": [
-   "AS"
-  ],
-  "sector": "I",
-  "major": false,
-  "title": "Guwahati airport's new terminal wins a world prize for interior design",
-  "hi": "गुवाहाटी हवाई अड्डे के नए टर्मिनल को आंतरिक सज्जा का विश्व पुरस्कार",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
-  "added": "2026-12-27",
-  "detail": "The Prix Versailles award was given at UNESCO in Paris.",
-  "detailHi": "प्री वर्साय पुरस्कार पेरिस में यूनेस्को में दिया गया।",
-  "districts": [
-   "AS:Kamrup Metropolitan"
-  ]
- },
- {
-  "id": "1210-3",
-  "month": 12,
-  "day": 10,
-  "states": [
    "GJ"
   ],
   "sector": "K",
@@ -493,7 +474,7 @@
   ]
  },
  {
-  "id": "1210-4",
+  "id": "1210-3",
   "month": 12,
   "day": 10,
   "states": [
@@ -523,6 +504,26 @@
   "added": "2026-12-27",
   "detail": "The company is based in Noida.",
   "detailHi": "कंपनी नोएडा की है।"
+ },
+ {
+  "id": "1211-2",
+  "month": 12,
+  "day": 11,
+  "states": [
+   "AS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Guwahati airport's new terminal wins a world prize for interior design",
+  "hi": "गुवाहाटी हवाई अड्डे के नए टर्मिनल को आंतरिक सज्जा का विश्व पुरस्कार",
+  "url": "https://www.businesstoday.in/india/story/guwahati-airport-wins-global-design-honour-at-2026-prix-versailles-awards-in-paris-572702-2026-12-11",
+  "added": "2026-12-27",
+  "detail": "The Prix Versailles award was announced at UNESCO in Paris. The design uses bamboo and Assamese craft.",
+  "detailHi": "प्री वर्साय पुरस्कार की घोषणा पेरिस में यूनेस्को में हुई। डिज़ाइन में बांस और असमिया शिल्प का इस्तेमाल है।",
+  "detailUrl": "https://www.sentinelassam.com/north-east-india-news/assam-news/guwahati-airport-terminal-2-wins-2026-prix-versailles-interior-design-award",
+  "districts": [
+   "AS:Kamrup Metropolitan"
+  ]
  },
  {
   "id": "1212-1",
@@ -716,10 +717,11 @@
   "major": false,
   "title": "ISRO tests a two-stage Gaganyaan main parachute at Sheopur",
   "hi": "इसरो ने श्योपुर में गगनयान के दो चरण वाले मुख्य पैराशूट का परीक्षण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.isro.gov.in/new_design_Parachute_for_Gaganyaan_Mission.html",
   "added": "2026-12-27",
-  "detail": "It is the first Indian parachute system tested in this form.",
-  "detailHi": "इस रूप में जांची गई यह पहली भारतीय पैराशूट प्रणाली है।",
+  "detail": "Opening in two steps puts less strain on the parachute. ISRO says it is a first for India.",
+  "detailHi": "दो चरणों में खुलने से पैराशूट पर कम ज़ोर पड़ता है। इसरो के अनुसार भारत में यह पहली बार हुआ।",
+  "detailUrl": "https://www.theweek.in/news/sci-tech/2026/12/16/gaganyaan-two-stage-parachute-test.html",
   "districts": [
    "MP:Sheopur"
   ]
@@ -735,10 +737,11 @@
   "major": false,
   "title": "Unemployment falls to 4.7% in November, from 4.9% in October",
   "hi": "नवंबर में बेरोज़गारी दर 4.7% हुई, अक्टूबर में 4.9% थी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.peoplematters.in/news/recruiting-and-onboarding/indias-unemployment-rate-eases-to-47-pc-in-nov-govt-data-53972",
   "added": "2026-12-28",
-  "detail": "The figure covers people aged 15 and above.",
-  "detailHi": "यह आंकड़ा 15 साल और उससे ऊपर के लोगों का है।"
+  "detail": "It was also 4.7% in November 2025. The rate is 3.9% in villages and 6.3% in cities.",
+  "detailHi": "नवंबर 2025 में भी यह 4.7% थी। गांवों में दर 3.9% और शहरों में 6.3% है।",
+  "detailUrl": "https://www.thepeoplesboard.com/news/indias-unemployment-rate-eases-to-4-7-in-november-2026/"
  },
  {
   "id": "1215-3",
@@ -922,10 +925,11 @@
   "major": false,
   "title": "Net direct tax collection reaches ₹19.07 lakh crore, up 12.16% on the year",
   "hi": "शुद्ध प्रत्यक्ष कर संग्रह ₹19.07 लाख करोड़ पहुंचा, एक साल में 12.16% ज़्यादा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://www.freepressjournal.in/business/indias-direct-tax-collection-hits-1907-lakh-crore-corporate-tax-payments-fuel-1216-growth",
   "added": "2026-12-28",
-  "detail": "The figure is provisional, up to 17 December.",
-  "detailHi": "आंकड़ा 17 दिसंबर तक का और अस्थायी है।"
+  "detail": "This counts from 1 April to 17 December, after ₹3.73 lakh crore of refunds.",
+  "detailHi": "यह 1 अप्रैल से 17 दिसंबर तक का आंकड़ा है, ₹3.73 लाख करोड़ के रिफंड के बाद।",
+  "detailUrl": "https://www.ibef.org/news/india-s-net-direct-tax-collection-rises-12-1-to-rs-19-07-lakh-crore"
  },
  {
   "id": "1218-1",
@@ -938,10 +942,11 @@
   "major": false,
   "title": "Brazil's Gugu's World wins the top prize at the Thiruvananthapuram film festival",
   "hi": "तिरुवनंतपुरम फिल्म महोत्सव में ब्राज़ील की \"गुगूज़ वर्ल्ड\" को शीर्ष पुरस्कार",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://thesouthfirst.com/news/iffk-2026-brazilian-film-gugus-world-wins-suvarna-chakoram/",
   "added": "2026-12-27",
-  "detail": "Allan Deberton directed it.",
-  "detailHi": "इसका निर्देशन एलन डेबर्टन ने किया।",
+  "detail": "Allan Deberton directed it. Best director went to Sailesh Rathnakumar for the Tamil film Selvi.",
+  "detailHi": "इसका निर्देशन एलन डेबर्टन ने किया। सर्वश्रेष्ठ निर्देशक तमिल फिल्म सेल्वी के लिए शैलेश रत्नकुमार रहे।",
+  "detailUrl": "https://www.onmanorama.com/entertainment/entertainment-news/2026/12/18/iffk-suvarna-chakoram-best-film-live.html",
   "districts": [
    "KL:Thiruvananthapuram"
   ]
@@ -1000,6 +1005,25 @@
   "added": "2026-12-28",
   "districts": [
    "CH:Chandigarh"
+  ]
+ },
+ {
+  "id": "1218-5",
+  "month": 12,
+  "day": 18,
+  "states": [
+   "KL"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "ISRO tests the floats that keep the Gaganyaan capsule upright at sea, in Thiruvananthapuram",
+  "hi": "इसरो ने तिरुवनंतपुरम में गगनयान यान को समुद्र में सीधा रखने वाले फ्लोट का परीक्षण किया",
+  "url": "https://swarajyamag.com/tech/isro-successfully-tests-crew-module-uprighting-system-ahead-of-first-test-flight-of-gaganyaan-mission",
+  "added": "2026-12-28",
+  "detail": "The floats filled within the time the design allows.",
+  "detailHi": "फ्लोट तय समय के भीतर भर गए।",
+  "districts": [
+   "KL:Thiruvananthapuram"
   ]
  },
  {

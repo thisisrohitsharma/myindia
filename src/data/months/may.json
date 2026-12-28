@@ -379,10 +379,11 @@
   "major": false,
   "title": "N. Rangaswamy is sworn in as Puducherry chief minister for the fifth time",
   "hi": "एन. रंगास्वामी पांचवीं बार पुडुचेरी के मुख्यमंत्री बने",
-  "url": "https://www.gktoday.in/current-affairs/category/puducherry/",
+  "url": "https://www.newsonair.gov.in/n-rangasamy-sworn-in-as-puducherry-chief-minister-for-record-fifth-term/",
   "added": "2026-12-27",
-  "detail": "It is his fifth time in the post.",
-  "detailHi": "वे पांचवीं बार मुख्यमंत्री बने।",
+  "detail": "His party, the All India NR Congress, governs with the BJP. Two ministers took the oath with him.",
+  "detailHi": "उनकी पार्टी ऑल इंडिया एनआर कांग्रेस भाजपा के साथ सरकार में है। उनके साथ दो मंत्रियों ने शपथ ली।",
+  "detailUrl": "https://scroll.in/latest/1092826/scroll_in",
   "districts": [
    "PY:Puducherry"
   ]
@@ -818,10 +819,11 @@
   "major": false,
   "title": "Supreme Court rules that trauma care is part of the right to life",
   "hi": "सुप्रीम कोर्ट: आपात चिकित्सा जीवन के अधिकार का हिस्सा",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://api.sci.gov.in/supremecourt/2024/49959/49959_2024_3_60_71558_FinalOrder_26-May-2026.pdf",
   "added": "2026-12-27",
-  "detail": "It asked for faster ambulance and emergency care reforms.",
-  "detailHi": "कोर्ट ने एंबुलेंस और आपात सेवा में तेज़ सुधार मांगे।"
+  "detail": "States were told to bring all emergency helplines under 112 within three months.",
+  "detailHi": "राज्यों को तीन महीने में सभी आपात हेल्पलाइन 112 में जोड़ने को कहा गया।",
+  "detailUrl": "https://www.livelaw.in/top-stories/trauma-care-part-of-right-to-life-supreme-court-directs-to-integrate-emergency-helplines-into-112-implement-pm-rahat-good-samaritan-scheme-536001"
  },
  {
   "id": "0526-2",

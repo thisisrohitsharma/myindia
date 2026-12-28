@@ -294,6 +294,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0705-2",
+  "month": 7,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Film Satluj is taken off ZEE5 in India two days after its release",
+  "hi": "फिल्म सतलुज रिलीज़ के दो दिन बाद भारत में ZEE5 से हटाई गई",
+  "url": "https://theprint.in/feature/centre-to-refer-satluj-to-inter-departmental-committee-under-it-rules-after-takedown/2979640/",
+  "added": "2026-12-27",
+  "detail": "Government sources cited security concerns, and an official committee later backed the ban. Critics and journalists protested.",
+  "detailHi": "सरकारी सूत्रों ने सुरक्षा चिंताएं बताईं और बाद में एक सरकारी समिति ने रोक का समर्थन किया। समीक्षकों और पत्रकारों ने विरोध किया।",
+  "detailUrl": "https://www.deccanherald.com/india/government-committee-backs-ban-on-satluj-cites-sovereignty-security-concerns-4070104"
+ },
+ {
   "id": "0706-1",
   "month": 7,
   "day": 6,
@@ -509,22 +526,6 @@
   "districts": [
    "PY:Puducherry"
   ]
- },
- {
-  "id": "0713-1",
-  "month": 7,
-  "day": 13,
-  "states": [
-   "IN"
-  ],
-  "sector": "K",
-  "major": false,
-  "title": "Film Satluj is taken off ZEE5 and a government panel is set up",
-  "hi": "फिल्म सतलुज ZEE5 से हटाई गई, सरकारी समिति बनी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "detail": "The reason given was security concerns.",
-  "detailHi": "वजह सुरक्षा चिंताएं बताई गईं।"
  },
  {
   "id": "0714-1",
@@ -1232,10 +1233,11 @@
   "major": false,
   "title": "Field trials of polymer ₹10 and ₹20 notes are approved",
   "hi": "₹10 और ₹20 के पॉलिमर नोटों के परीक्षण को मंज़ूरी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://businesstoday.in/latest/economy/story/finance-ministry-approves-rbi-proposal-for-rs10-rs20-plastic-notes-pilot-phase-underway-545470-2026-07-27",
   "added": "2026-12-27",
   "detail": "The trial covers one billion notes of each value. Paper notes stay in use.",
-  "detailHi": "परीक्षण में दोनों मूल्य के एक-एक अरब नोट हैं। कागज़ के नोट चलते रहेंगे।"
+  "detailHi": "परीक्षण में दोनों मूल्य के एक-एक अरब नोट हैं। कागज़ के नोट चलते रहेंगे।",
+  "detailUrl": "https://newsonair.gov.in/government-approves-rbi-proposal-for-%E2%82%B910-and-%E2%82%B920-polymer-banknotes/"
  },
  {
   "id": "0728-1",

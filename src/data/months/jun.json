@@ -109,10 +109,11 @@
   "major": false,
   "title": "Cabinet approves widening 191 km of highways in Telangana for ₹7,597 crore",
   "hi": "कैबिनेट ने तेलंगाना में ₹7,597 करोड़ से 191 किमी राजमार्ग चौड़े करने को मंज़ूरी दी",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2268352",
   "added": "2026-12-28",
-  "detail": "NH-63 and NH-563 will have four lanes.",
-  "detailHi": "NH-63 और NH-563 चार लेन के होंगे।"
+  "detail": "The roads link Armoor, Jagtial, Mancherial and Karimnagar. They will have four lanes.",
+  "detailHi": "ये सड़कें आर्मूर, जगतियाल, मंचेरियल और करीमनगर को जोड़ती हैं। ये चार लेन की होंगी।",
+  "detailUrl": "https://ddnews.gov.in/en/cabinet-approves-rs-7597-crore-highway-expansion-project-in-telangana/"
  },
  {
   "id": "0603-3",
@@ -149,6 +150,22 @@
    "BR:Khagaria",
    "BR:Purnia"
   ]
+ },
+ {
+  "id": "0603-5",
+  "month": 6,
+  "day": 3,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Cabinet clears ₹4,416 crore to upgrade 234 km of highway in Madhya Pradesh",
+  "hi": "कैबिनेट ने मध्य प्रदेश में 234 किमी राजमार्ग के लिए ₹4,416 करोड़ मंज़ूर किए",
+  "url": "https://www.narendramodi.in/cabinet-approves-road-widening-projects-in-telangana-worth-rs-7597-16-crore-3rd-june-twenty-twenty-six-",
+  "added": "2026-12-28",
+  "detail": "The work is on National Highway 347B.",
+  "detailHi": "यह काम राष्ट्रीय राजमार्ग 347B पर होगा।"
  },
  {
   "id": "0604-1",
@@ -549,10 +566,11 @@
   "major": false,
   "title": "Supreme Court values a homemaker's work at no less than ₹30,000 a month in accident claims",
   "hi": "सुप्रीम कोर्ट: हादसे के दावों में गृहिणी के काम की कीमत कम से कम ₹30,000 महीना",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.scobserver.in/supreme-court-observer-law-reports-scolr/compensation-for-homemakers-death-shishu-pal-v-surjeet/amp/",
   "added": "2026-12-27",
-  "detail": "Justices Sanjay Karol and N. Kotiswar Singh gave the ruling.",
-  "detailHi": "फैसला न्यायमूर्ति संजय करोल और एन. कोटिश्वर सिंह ने दिया।"
+  "detail": "The sum rises by 10% every three years. The case began with a woman's death in a 2001 road accident.",
+  "detailHi": "यह रकम हर तीन साल में 10% बढ़ेगी। मामला 2001 के सड़क हादसे में एक महिला की मौत से शुरू हुआ था।",
+  "detailUrl": "https://scroll.in/latest/1093503/scroll_in"
  },
  {
   "id": "0611-3",
@@ -760,6 +778,29 @@
   "detailHi": "चार नए काम और दो पूरे हो चुके हैं। सबसे बड़ा ₹952 करोड़ का तुरा बाईपास है।",
   "districts": [
    "ML:East Khasi Hills"
+  ]
+ },
+ {
+  "id": "0615-6",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "AS",
+   "MH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Guwahati and Navi Mumbai airports join a Prix Versailles list of the world's most beautiful",
+  "hi": "गुवाहाटी और नवी मुंबई हवाई अड्डे प्री वर्साय की दुनिया के सबसे सुंदर हवाई अड्डों की सूची में",
+  "url": "https://newsable.asianetnews.com/amp/india/guwahati-airport-on-worlds-most-beautiful-list-cm-sarma-praises-it-articleshow-dod7x4f",
+  "added": "2026-12-28",
+  "detail": "Seven airports made the list.",
+  "detailHi": "सूची में सात हवाई अड्डे थे।",
+  "detailUrl": "https://www.sentinelassam.com/breakingnews/guwahati-airport-named-among-prix-versailles-worlds-most-beautiful-airports-2026",
+  "districts": [
+   "AS:Kamrup Metropolitan",
+   "MH:Mumbai",
+   "MH:Thane"
   ]
  },
  {
@@ -1398,13 +1439,13 @@
   ],
   "sector": "I",
   "major": false,
-  "title": "Cabinet adds ₹30,000 crore to the national infrastructure fund",
-  "hi": "कैबिनेट ने राष्ट्रीय अवसंरचना कोष में ₹30,000 करोड़ और जोड़े",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "Government announces ₹30,000 crore more for the national infrastructure fund",
+  "hi": "सरकार ने राष्ट्रीय अवसंरचना कोष के लिए ₹30,000 करोड़ और देने की घोषणा की",
+  "url": "https://newsonair.gov.in/govt-approves-additional-30-thousand-crore-rupees-for-national-investment-and-infrastructure-fund/",
   "added": "2026-12-27",
-  "detail": "The government's total commitment is now ₹60,000 crore.",
-  "detailHi": "सरकार की कुल प्रतिबद्धता अब ₹60,000 करोड़ है।",
-  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026"
+  "detail": "The Cabinet had cleared it the week before. The government's share of the fund is now ₹60,000 crore.",
+  "detailHi": "कैबिनेट ने इसे एक हफ्ते पहले मंज़ूर किया था। कोष में सरकार की कुल प्रतिबद्धता अब ₹60,000 करोड़ है।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279107"
  },
  {
   "id": "0630-1",

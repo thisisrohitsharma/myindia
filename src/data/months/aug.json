@@ -236,6 +236,22 @@
   "detailHi": "मिशन पांच साल का है।"
  },
  {
+  "id": "0805-3",
+  "month": 8,
+  "day": 5,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "RBI aims to bring in polymer ₹10 and ₹20 notes from April 2027",
+  "hi": "RBI का लक्ष्य अप्रैल 2027 से पॉलिमर के ₹10 और ₹20 के नोट लाना",
+  "url": "https://www.businesstoday.in/amp/india/story/rbi-targets-rollout-of-polymer-rs10-rs20-notes-at-start-of-april-2027-check-details-547350-2026-08-05",
+  "added": "2026-12-28",
+  "detail": "Governor Sanjay Malhotra said so. The notes will be on trial first.",
+  "detailHi": "गवर्नर संजय मल्होत्रा ने यह बताया। पहले इन नोटों का परीक्षण होगा।"
+ },
+ {
   "id": "0806-1",
   "month": 8,
   "day": 6,
