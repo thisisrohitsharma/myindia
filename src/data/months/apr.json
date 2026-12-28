@@ -118,6 +118,27 @@
   "detailHi": "24 टीमों में NFMA सलाम दूसरे स्थान पर रही।"
  },
  {
+  "id": "0405-2",
+  "month": 4,
+  "day": 5,
+  "states": [
+   "HR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Haryana launches projects worth ₹253 crore in Jind and ₹202.77 crore at Meham in Rohtak",
+  "hi": "हरियाणा ने जींद में ₹253 करोड़ और रोहतक के महम में ₹202.77 करोड़ की परियोजनाएं शुरू कीं",
+  "url": "https://theprint.in/india/haryana-cm-unveils-projects-worth-rs-253-cr-in-jind-major-boost-for-irrigation-roads/2897252",
+  "added": "2026-12-28",
+  "detail": "The Jind works cover irrigation, roads, health and water supply.",
+  "detailHi": "जींद के काम सिंचाई, सड़क, स्वास्थ्य और पानी से जुड़े हैं।",
+  "detailUrl": "https://www.lokmattimes.com/politics/haryana-cm-saini-inaugurates-lays-foundation-stones-of-development-projects-worth-rs-20277-crore-in-meham/amp",
+  "districts": [
+   "HR:Jind",
+   "HR:Rohtak"
+  ]
+ },
+ {
   "id": "0406-1",
   "month": 4,
   "day": 6,
@@ -327,6 +348,25 @@
   "added": "2026-12-28",
   "detail": "She represents West Bengal for the Trinamool Congress.",
   "detailHi": "वे तृणमूल कांग्रेस से पश्चिम बंगाल का प्रतिनिधित्व करती हैं।"
+ },
+ {
+  "id": "0409-5",
+  "month": 4,
+  "day": 9,
+  "states": [
+   "AR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "The upgraded Kitpi small hydropower plant opens in Tawang",
+  "hi": "तवांग में किटपी का उन्नत छोटा पनबिजली संयंत्र शुरू",
+  "url": "https://www.indiatodayne.in/amp/arunachal-pradesh/story/arunachal-cm-dedicates-re-rated-kitpi-mini-hydel-project-to-people-of-tawang-1372836-2026-04-09",
+  "added": "2026-12-28",
+  "detail": "It is on the Nametrong river.",
+  "detailHi": "यह नामेट्रोंग नदी पर है।",
+  "districts": [
+   "AR:Tawang"
+  ]
  },
  {
   "id": "0410-1",
@@ -810,6 +850,25 @@
   ]
  },
  {
+  "id": "0421-3",
+  "month": 4,
+  "day": 21,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹153.81 crore start at Fatehpur in Kangra",
+  "hi": "कांगड़ा के फतेहपुर में ₹153.81 करोड़ की परियोजनाएं शुरू",
+  "url": "https://newsable.asianetnews.com/amp/india/hp-cm-sukhu-launches-rs-15381-crore-projects-in-fatehpur-kangra-articleshow-q8tgpx9",
+  "added": "2026-12-28",
+  "detail": "A ₹103.65 crore bridge over the Beas is the largest.",
+  "detailHi": "सबसे बड़ा काम ब्यास पर ₹103.65 करोड़ का पुल है।",
+  "districts": [
+   "HP:Kangra"
+  ]
+ },
+ {
   "id": "0422-1",
   "month": 4,
   "day": 22,
@@ -836,6 +895,25 @@
   "hi": "तमिलनाडु में 85.1% मतदान; विजय की TVK 234 में से 108 सीटों के साथ सबसे आगे",
   "url": "https://www.bbc.com/news/articles/c8xwjx54zggo",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0423-2",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "GA"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A plant that turns leftover waste into gas is due to open at Sonsodo, Margao",
+  "hi": "मडगांव के सोनसोडो में बचे कचरे से गैस बनाने वाला संयंत्र खुलना तय",
+  "url": "https://www.goa.gov.in/wp-content/uploads/2026/04/GOA-STRENGTHENS-SUSTAINABLE.pdf",
+  "added": "2026-12-28",
+  "detail": "It can treat 10 tonnes a day.",
+  "detailHi": "यह रोज़ 10 टन कचरा संभाल सकता है।",
+  "districts": [
+   "GA:South Goa"
+  ]
  },
  {
   "id": "0424-1",

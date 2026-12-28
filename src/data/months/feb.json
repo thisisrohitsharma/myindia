@@ -297,6 +297,25 @@
   ]
  },
  {
+  "id": "0208-3",
+  "month": 2,
+  "day": 8,
+  "states": [
+   "WB",
+   "JH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A road bridge opens at Siuri and an Asansol-Bokaro train is flagged off",
+  "hi": "सिउड़ी में सड़क पुल खुला और आसनसोल-बोकारो ट्रेन को हरी झंडी",
+  "url": "https://www.indiablooms.com/news/new-bridges-trains-to-transform-poll-bound-west-bengals-connectivity-see-details/details",
+  "added": "2026-12-28",
+  "districts": [
+   "WB:Birbhum",
+   "JH:Bokaro"
+  ]
+ },
+ {
   "id": "0209-1",
   "month": 2,
   "day": 9,
@@ -327,6 +346,25 @@
   "added": "2026-12-27",
   "detail": "It told the government to set up a regulator for stem cells.",
   "detailHi": "उसने सरकार से स्टेम सेल नियामक बनाने को कहा।"
+ },
+ {
+  "id": "0209-3",
+  "month": 2,
+  "day": 9,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Arunachal opens 29 projects at Taksing, near the China border",
+  "hi": "अरुणाचल ने चीन सीमा के पास ताकसिंग में 29 परियोजनाएं शुरू कीं",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/ita-eng-exxt1950.pdf",
+  "added": "2026-12-28",
+  "detail": "Foundation stones were laid for 12 more.",
+  "detailHi": "12 और परियोजनाओं का शिलान्यास हुआ।",
+  "districts": [
+   "AR:Upper Subansiri"
+  ]
  },
  {
   "id": "0210-1",
@@ -700,6 +738,25 @@
   ]
  },
  {
+  "id": "0218-3",
+  "month": 2,
+  "day": 18,
+  "states": [
+   "NL"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "A call and office centre run mainly for women opens in Dimapur, the first in the North-East",
+  "hi": "दीमापुर में महिलाओं के लिए पूर्वोत्तर का पहला BPO खुला",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/kohima-text1920.pdf",
+  "added": "2026-12-28",
+  "detail": "It is called the JSW Women-Centric BPO.",
+  "detailHi": "इसका नाम JSW विमेन-सेंट्रिक BPO है।",
+  "districts": [
+   "NL:Dimapur"
+  ]
+ },
+ {
   "id": "0219-1",
   "month": 2,
   "day": 19,
@@ -1020,6 +1077,25 @@
   "added": "2026-12-27",
   "detail": "One helps students starting a degree and the other helps them after it.",
   "detailHi": "एक योजना डिग्री शुरू करने वालों और दूसरी डिग्री के बाद मदद करती है।"
+ },
+ {
+  "id": "0226-8",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "SK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A 400-foot bridge over Taram Chu restores the road to Lachen in North Sikkim",
+  "hi": "तारम छू पर 400 फुट के पुल से उत्तरी सिक्किम में लाचेन का रास्ता बहाल",
+  "url": "https://eastmojo.com/sikkim/2026/02/26/mos-defence-inaugurates-taram-chu-bridge-in-sikkim/",
+  "added": "2026-12-28",
+  "detail": "The last bridge there was lost in the disaster of 1 June 2025.",
+  "detailHi": "वहां का आखिरी पुल 1 जून 2025 की आपदा में टूट गया था।",
+  "districts": [
+   "SK:North Sikkim"
+  ]
  },
  {
   "id": "0227-1",

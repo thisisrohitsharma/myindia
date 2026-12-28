@@ -95,6 +95,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0702-3",
+  "month": 7,
+  "day": 2,
+  "states": [
+   "JH"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Jharkhand's cabinet agrees to run the new rural jobs scheme, VB-G RAM G",
+  "hi": "झारखंड कैबिनेट ने नई ग्रामीण रोज़गार योजना VB-G RAM G लागू करने को मंज़ूरी दी",
+  "url": "https://theprint.in/india/jharkhand-cabinet-approves-implementation-of-vb-g-ram-g-scheme-in-state/2975963/",
+  "added": "2026-12-28",
+  "detail": "In March the state assembly had passed a resolution opposing it.",
+  "detailHi": "मार्च में राज्य विधानसभा ने इसके विरोध में प्रस्ताव पास किया था।",
+  "detailUrl": "https://thejharkhandstory.co.in/?p=49126"
+ },
+ {
   "id": "0703-1",
   "month": 7,
   "day": 3,
@@ -145,6 +162,22 @@
   "hi": "नागालैंड के होकातो सेमा पैरा शॉटपुट F57 में दुनिया के नंबर एक बने",
   "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0703-4",
+  "month": 7,
+  "day": 3,
+  "states": [
+   "NL"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Nagaland opens 16 sports projects",
+  "hi": "नागालैंड ने 16 खेल परियोजनाएं शुरू कीं",
+  "url": "https://newsonair.gov.in/nagaland-cm-neiphiu-rio-virtually-inaugurates-16-sports-infrastructure-projects/",
+  "added": "2026-12-28",
+  "detail": "Four are under Khelo India and 12 are paid for by the state.",
+  "detailHi": "चार खेलो इंडिया की और 12 राज्य के पैसे की हैं।"
  },
  {
   "id": "0704-3",
@@ -225,6 +258,23 @@
   "added": "2026-12-28",
   "detail": "It replaces the 1996 treaty, which India ended in 2017.",
   "detailHi": "यह 1996 की संधि की जगह है, जिसे भारत ने 2017 में खत्म किया था।"
+ },
+ {
+  "id": "0704-6",
+  "month": 7,
+  "day": 4,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Fifty-one projects worth ₹219.29 crore are opened or started in Dehradun",
+  "hi": "देहरादून में ₹219.29 करोड़ की 51 परियोजनाएं",
+  "url": "https://governoruk.gov.in/?p=61469",
+  "added": "2026-12-28",
+  "districts": [
+   "UK:Dehradun"
+  ]
  },
  {
   "id": "0705-1",
@@ -509,6 +559,20 @@
   "detailHi": "जांचे गए 83 पक्षियों में से 44 में यह मिला।"
  },
  {
+  "id": "0714-3",
+  "month": 7,
+  "day": 14,
+  "states": [
+   "TR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Tripura opens projects worth ₹105 crore",
+  "hi": "त्रिपुरा ने ₹105 करोड़ की परियोजनाएं शुरू कीं",
+  "url": "https://news.webindia123.com/news/Articles/India/20260715/4474916.html",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0715-1",
   "month": 7,
   "day": 15,
@@ -572,6 +636,23 @@
   "added": "2026-12-28",
   "districts": [
    "UP:Varanasi"
+  ]
+ },
+ {
+  "id": "0715-5",
+  "month": 7,
+  "day": 15,
+  "states": [
+   "NL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A Japanese language centre opens in Kohima on World Youth Skills Day",
+  "hi": "विश्व युवा कौशल दिवस पर कोहिमा में जापानी भाषा केंद्र खुला",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/07/kohima-3.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "NL:Kohima"
   ]
  },
  {
@@ -838,6 +919,25 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0721-5",
+  "month": 7,
+  "day": 21,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on Haridwar projects worth nearly ₹235 crore ahead of the 2027 Kumbh",
+  "hi": "2027 के कुंभ से पहले हरिद्वार में करीब ₹235 करोड़ के काम शुरू",
+  "url": "https://news.webindia123.com/news/Articles/India/20260721/4477478.html",
+  "added": "2026-12-28",
+  "detail": "They are part of the Haridwar-Rishikesh Ganga corridor.",
+  "detailHi": "ये हरिद्वार-ऋषिकेश गंगा कॉरिडोर का हिस्सा हैं।",
+  "districts": [
+   "UK:Haridwar"
+  ]
+ },
+ {
   "id": "0722-1",
   "month": 7,
   "day": 22,
@@ -951,6 +1051,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0723-5",
+  "month": 7,
+  "day": 23,
+  "states": [
+   "TR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Agartala starts a drug-free city campaign and adds 51 vans to collect waste",
+  "hi": "अगरतला ने नशा मुक्त शहर अभियान शुरू किया और कचरा उठाने को 51 गाड़ियां जोड़ीं",
+  "url": "https://news.webindia123.com/news/articles/India/20260723/4478333.html",
+  "added": "2026-12-28",
+  "districts": [
+   "TR:West Tripura"
+  ]
+ },
+ {
   "id": "0724-1",
   "month": 7,
   "day": 24,
@@ -979,6 +1096,23 @@
   "added": "2026-12-28",
   "detail": "It also cleared a third and fourth rail line between Ballari and Guntakal for ₹1,264 crore.",
   "detailHi": "बल्लारी और गुंतकल के बीच तीसरी और चौथी रेल लाइन भी ₹1,264 करोड़ में मंज़ूर हुई।"
+ },
+ {
+  "id": "0724-3",
+  "month": 7,
+  "day": 24,
+  "states": [
+   "SK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Pema Choling monastery opens at Salghari, Namchi",
+  "hi": "नामची के सालघारी में पेमा छोलिंग मठ का उद्घाटन",
+  "url": "https://sikkim.gov.in/uploads/SikkimHerald/July_28_0_20260805.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "SK:South Sikkim"
+  ]
  },
  {
   "id": "0725-1",
@@ -1015,6 +1149,22 @@
   ]
  },
  {
+  "id": "0725-3",
+  "month": 7,
+  "day": 25,
+  "states": [
+   "BR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Bihar's government marks 100 days with 2,476 projects opened or started",
+  "hi": "बिहार सरकार के 100 दिन पूरे, 2,476 परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://biharbhawan.gov.in/docs/eMagazine/Newsletter_Aug_2026.pdf",
+  "added": "2026-12-28",
+  "detail": "The figure is from the state government.",
+  "detailHi": "यह आंकड़ा राज्य सरकार का है।"
+ },
+ {
   "id": "0726-1",
   "month": 7,
   "day": 26,
@@ -1029,6 +1179,25 @@
   "added": "2026-12-27",
   "detail": "It is the second panel on exam reform in two years. A former ISRO chief and a former Intelligence Bureau director are on it.",
   "detailHi": "यह दो साल में परीक्षा सुधार पर दूसरी समिति है। इसमें इसरो के एक पूर्व प्रमुख और खुफिया ब्यूरो के एक पूर्व निदेशक भी हैं।"
+ },
+ {
+  "id": "0726-2",
+  "month": 7,
+  "day": 26,
+  "states": [
+   "MN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A teacher training institute and a women's market open at Salam, Imphal West",
+  "hi": "इम्फाल पश्चिम के सलाम में शिक्षक प्रशिक्षण संस्थान और महिला बाज़ार खुले",
+  "url": "https://newsonair.gov.in/diet-building-inaugurated-in-imphal-west-one-among-16-sanctioned-by-centre/",
+  "added": "2026-12-28",
+  "detail": "The institute is one of 16 approved for Manipur, one in each district.",
+  "detailHi": "यह मणिपुर के लिए मंज़ूर 16 संस्थानों में एक है, हर ज़िले में एक।",
+  "districts": [
+   "MN:Imphal West"
+  ]
  },
  {
   "id": "0727-1",

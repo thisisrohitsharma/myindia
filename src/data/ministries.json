@@ -1,0 +1,322 @@
+[
+ {
+  "slug": "finance",
+  "en": "Finance",
+  "hi": "वित्त",
+  "crore": 1972509,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(budget|tax|taxes|gst|rbi|repo|banks?|banking|rupee|sebi|insurance|lic|disinvestment|stock market|sensex|nifty|payments|upi|economic stabilisation)\\b",
+  "no": "west bank|vote bank|budget session|state|haryana|himachal|nagaland presents|chhattisgarh|sikkim|kolkata|solar-powered atm",
+  "sec": "EPS"
+ },
+ {
+  "slug": "defence",
+  "en": "Defence",
+  "hi": "रक्षा",
+  "crore": 784678,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(army|navy|naval|air force|iaf|drdo|coast guard|missiles?|frigate|submarine|warship|fighter|tejas|rafale|defence|military|ordnance|exercise|rifle|patrol (?:ship|vessel)|icgs|ins|sindoor|agniveers?|soldiers?)\\b",
+  "no": "defence minister of|cobra",
+  "sec": "D"
+ },
+ {
+  "slug": "roads",
+  "en": "Road Transport and Highways",
+  "hi": "सड़क परिवहन और राजमार्ग",
+  "crore": 309875,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(expressways?|highways?|bridge|flyover|roads?|ropeway|bypass(?:es)?|corridor|road crossings|gadkari|toll|viaduct|raised highways)\\b",
+  "no": "freight corridor|foot over|sued|truck|bus |cocaine|roadside|quantum|ceasefire",
+  "sec": "I"
+ },
+ {
+  "slug": "railways",
+  "en": "Railways",
+  "hi": "रेलवे",
+  "crore": 281377,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(rail|railways?|trains?|vande bharat|amrit bharat|kavach|locomotive|rail lines?)\\b",
+  "no": "metro|train accident insurance|rail corridor of",
+  "sec": null
+ },
+ {
+  "slug": "home",
+  "en": "Home Affairs",
+  "hi": "गृह",
+  "crore": 255234,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(amit shah|home minist(?:er|ry)|maoists?|naxal\\w*|crpf|bsf|nsg|national security guard|cisf|itbp|ndrf|afspa|criminal laws|census|border guards|cyber ?crime)\\b",
+  "no": "tamil nadu home minister",
+  "sec": null
+ },
+ {
+  "slug": "food",
+  "en": "Consumer Affairs and Food",
+  "hi": "उपभोक्ता मामले और खाद्य",
+  "crore": 239521,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(wheat|rice|ration|food grain|foodgrains?|pulses|oilseeds|onions?|sugar|ethanol|edible oil|procurement price|consumer|adulterated)\\b",
+  "no": "festival of rice|alcohol",
+  "sec": "EYWH"
+ },
+ {
+  "slug": "rural",
+  "en": "Rural Development",
+  "hi": "ग्रामीण विकास",
+  "crore": 197023,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(rural|village roads|villages?|panchayats?|vb-g ram g|mgnrega|self-help group|gram sadak)\\b",
+  "no": "kills|killed|dies?|toll|dead|leopard|elephant|suspended",
+  "sec": "EYIP"
+ },
+ {
+  "slug": "chemicals",
+  "en": "Chemicals and Fertilisers",
+  "hi": "रसायन और उर्वरक",
+  "crore": 177061,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(fertili[sz]ers?|urea|chemicals?|petrochemicals?|medicines?|pharma\\w*|drugs?|penicillin|bhavya rasayan|paracetamol)\\b",
+  "no": "drug-free|narcotic|seized|drug use|campus|traffick|mass medicine|anti-drug|drug abuse",
+  "sec": "EHWI"
+ },
+ {
+  "slug": "agriculture",
+  "en": "Agriculture and Farmers",
+  "hi": "कृषि और किसान",
+  "crore": 140529,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(farmers?|crops?|agricultur\\w*|pm-kisan|soil|drought|monsoon|minimum support|msp|tea|spices?|organic|agarwood|kharif|rabi|seeds?|farm|varieties)\\b",
+  "no": "monsoon session|protest farm",
+  "sec": "ENYWI"
+ },
+ {
+  "slug": "education",
+  "en": "Education",
+  "hi": "शिक्षा",
+  "crore": 139289,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(schools?|universit(?:y|ies)|iits?|iim|neet|jee|cuet|cbse|ugc|exams?|students?|colleges?|nta|teachers?|literate|literacy|education|pm-setu)\\b",
+  "no": "bus|drown|fire|skate park|gun |assault",
+  "sec": "YSCP"
+ },
+ {
+  "slug": "health",
+  "en": "Health and Family Welfare",
+  "hi": "स्वास्थ्य और परिवार कल्याण",
+  "crore": 106530,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(hospitals?|health|nipah|vaccin\\w*|disease|ayushman|aiims|doctors?|dengue|measles|tuberculosis|tb|cancer|filariasis|medical|icu|intensive care|laboratory|ecg|cashless treatment)\\b",
+  "no": "pays|leaves|in hospital$|substation|swine|medical museum",
+  "sec": "HYPIC"
+ },
+ {
+  "slug": "communications",
+  "en": "Communications",
+  "hi": "संचार",
+  "crore": 102267,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(telecom|5g|6g|spectrum|post office|postal|india post|sim|satellite internet|starlink|bsnl|jio|airtel|broadband|trai|mobile internet)\\b",
+  "no": "ipo",
+  "sec": "ESWPL"
+ },
+ {
+  "slug": "jal",
+  "en": "Jal Shakti (water)",
+  "hi": "जल शक्ति",
+  "crore": 94808,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(water|ganga|rivers?|jal jeevan|irrigation|dams?|indus waters|namami gange|glacial lake)\\b",
+  "no": "drown\\w*|kills?|boat|dead|waterway|contaminated tap|tank|water polo|floods?|expressway|nitish setu|lighthouses",
+  "sec": "INYPH"
+ },
+ {
+  "slug": "housing",
+  "en": "Housing and Urban Affairs",
+  "hi": "आवास और शहरी कार्य",
+  "crore": 85522,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(metro|smart city|cleanest city|urban|housing|homes|swachh|city beautification|electric buses|pm-e-bus|aizawl is launched|sewage)\\b",
+  "no": "metros|metropolitan|metro in dino|cooperative|urban seats",
+  "sec": "IPYNE"
+ },
+ {
+  "slug": "women-child",
+  "en": "Women and Child Development",
+  "hi": "महिला और बाल विकास",
+  "crore": 28183,
+  "src": "https://www.newsgram.com/amp/story/union-budget-2026/2026/02/01/sector-wise-estimated-union-budget-2026",
+  "re": "\\b(women'?s quota|anganwadi|poshan|child marriage|fast-track courts|women's? (?:scheme|helpline|safety)|crimes? against women|children's|child abuse|nutrition)\\b",
+  "no": "film|science exhibition",
+  "sec": "PYLHS"
+ },
+ {
+  "slug": "ayush",
+  "en": "Ayush",
+  "hi": "आयुष",
+  "crore": 4409,
+  "src": "https://www.indiatvnews.com/amp/business/budget/budget-2026-which-ministry-tops-list-with-highest-allocation-which-ministry-gets-lowest-check-full-list-2026-02-01-1028491",
+  "re": "\\b(ayush|ayurved\\w*|yoga|homoeopath\\w*|homeopath\\w*|unani|sowa rigpa|traditional medicine)\\b",
+  "no": null,
+  "sec": null
+ },
+ {
+  "slug": "external",
+  "en": "External Affairs",
+  "hi": "विदेश",
+  "crore": null,
+  "src": null,
+  "re": "\\b(pm modi (?:begins|visits|arrives|meets|attends)|state visit|official visit|brics|g20|g7|quad|sco|summit|foreign ministers?|jaishankar|ambassador|high commission|bilateral|visa|president .* visit|treaty|two-day visit)\\b",
+  "no": "ai impact|investors? summit|startup|state investors|telangana|bharat summit|henley",
+  "sec": "WPDE"
+ },
+ {
+  "slug": "commerce",
+  "en": "Commerce and Industry",
+  "hi": "वाणिज्य और उद्योग",
+  "crore": null,
+  "src": null,
+  "re": "\\b(trade (?:deal|agreement|pact|deficit)|free trade|exports?|imports?|tariffs?|anti-dumping|foreign direct investment|fdi|dpiit|startups?|industrial (?:parks?|policy)|gi tags?|bhavya|e-commerce|national startup day)\\b",
+  "no": "bhavya rasayan",
+  "sec": null
+ },
+ {
+  "slug": "environment",
+  "en": "Environment, Forest and Climate",
+  "hi": "पर्यावरण, वन और जलवायु",
+  "crore": null,
+  "src": null,
+  "re": "\\b(cheetahs?|tigers?|elephants?|leopards?|wildlife|forests?|ramsar|wetlands?|sanctuary|pollution|air (?:quality|hits)|climate|species|biodiversity|vultures?|dolphins?|green tribunal|emissions|wolf|lions?|bustard)\\b",
+  "no": "forest after|panthera corporation",
+  "sec": "NCLAPYI"
+ },
+ {
+  "slug": "petroleum",
+  "en": "Petroleum and Natural Gas",
+  "hi": "पेट्रोलियम और प्राकृतिक गैस",
+  "crore": null,
+  "src": null,
+  "re": "\\b(petrol|diesel|lpg|lng|oil|natural gas|gas pipeline|gas find|finds gas|refinery|ongc|crude|offshore|jet fuel|hormuz)\\b",
+  "no": "edible|cooking oil|palm oil",
+  "sec": "ENWIS"
+ },
+ {
+  "slug": "power",
+  "en": "Power and Renewable Energy",
+  "hi": "बिजली और नवीकरणीय ऊर्जा",
+  "crore": null,
+  "src": null,
+  "re": "\\b(power (?:plant|storage|capacity|grid|demand|unit|control|substation)|solar|wind (?:power|energy)|renewable|green hydrogen|hydropower|hydroelectric|electricity|non-fossil|battery storage|floating solar|energy conservation)\\b",
+  "no": "solar mission|solar-powered atm|fashion",
+  "sec": "EINSACPY"
+ },
+ {
+  "slug": "electronics-it",
+  "en": "Electronics and IT",
+  "hi": "इलेक्ट्रॉनिक्स और आईटी",
+  "crore": null,
+  "src": null,
+  "re": "\\b(semiconductors?|semicon|chips?|mobile phones|electronics|AI|artificial intelligence|data cent(?:re|er)s?|deepfakes?|cert-in|aadhaar|digital|social media|online gam\\w*|supercomputer)\\b",
+  "no": "digital arrest|digital payments|schools begin",
+  "sec": "ESPYLCI"
+ },
+ {
+  "slug": "labour",
+  "en": "Labour and Employment",
+  "hi": "श्रम और रोज़गार",
+  "crore": null,
+  "src": null,
+  "re": "\\b(epfo|minimum wages?|labour codes?|workers\\' |gig workers?|labour|provident fund|unemployment|employment|construction workers)\\b",
+  "no": "kills|killed|dead|forced labour",
+  "sec": "EPYSL"
+ },
+ {
+  "slug": "aviation",
+  "en": "Civil Aviation",
+  "hi": "नागर विमानन",
+  "crore": null,
+  "src": null,
+  "re": "\\b(airports?|airlines?|indigo|air india|aviation|dgca|udan|flights|air ambulance|jet fuel|gagan)\\b",
+  "no": "wins|flight test",
+  "sec": "IEAWPSC"
+ },
+ {
+  "slug": "ports",
+  "en": "Ports, Shipping and Waterways",
+  "hi": "बंदरगाह, पोत परिवहन और जलमार्ग",
+  "crore": null,
+  "src": null,
+  "re": "\\b(ports?|shipping|shipbuilding|container terminal|sea terminal|waterways?|seafarers?|hydrogen ferry|captain of ports|haldia|kandla)\\b",
+  "no": "frigate|coast guard|passport",
+  "sec": "IEWADN"
+ },
+ {
+  "slug": "science-space",
+  "en": "Science, Space and Earth Sciences",
+  "hi": "विज्ञान, अंतरिक्ष और पृथ्वी विज्ञान",
+  "crore": null,
+  "src": null,
+  "re": "\\b(isro|gaganyaan|chandrayaan|pslv|gslv|satellites?|rocket|space|matsya-6000|deep-sea|fish farming|weather office|imd|cryogenic|quantum|scientists?|monsoon reaches)\\b",
+  "no": "spacex ipo|office space",
+  "sec": "CSEND"
+ },
+ {
+  "slug": "culture-tourism",
+  "en": "Culture and Tourism",
+  "hi": "संस्कृति और पर्यटन",
+  "crore": null,
+  "src": null,
+  "re": "\\b(museum|world heritage|unesco|tourism|temple|archaeolog\\w*|festival|manuscripts?|monastery|heritage|gi tag|asi)\\b",
+  "no": "crush|film festival|stampede|kills|dead|killed|brittas",
+  "sec": "KIEYPN"
+ },
+ {
+  "slug": "information",
+  "en": "Information and Broadcasting",
+  "hi": "सूचना और प्रसारण",
+  "crore": null,
+  "src": null,
+  "re": "\\b(film festival|national film awards|iffi|prasar bharati|doordarshan|cbfc|film certif\\w*|broadcast\\w*|waves|akashvani)\\b",
+  "no": "emergency alert",
+  "sec": "KPS"
+ },
+ {
+  "slug": "sport",
+  "en": "Youth Affairs and Sports",
+  "hi": "युवा मामले और खेल",
+  "crore": null,
+  "src": null,
+  "re": "\\b(khelo india|asian games|para games|commonwealth games|glasgow|sports? (?:projects|governance|bill|policy|federations?|grounds?)|national games|sports bill|anti-doping|olympics?)\\b",
+  "no": null,
+  "sec": "GPYE"
+ },
+ {
+  "slug": "law",
+  "en": "Law and Justice",
+  "hi": "क़ानून और न्याय",
+  "crore": null,
+  "src": null,
+  "re": "\\b(supreme court|high court|judges?|chief justice|election commission|uniform civil code|ordinance|tribunal|judicial|voter rolls|delimitation|bar council|constitution day)\\b",
+  "no": "green tribunal",
+  "sec": "LPYN"
+ },
+ {
+  "slug": "coal-mines",
+  "en": "Coal, Mines and Steel",
+  "hi": "कोयला, खान और इस्पात",
+  "crore": null,
+  "src": null,
+  "re": "\\b(coal|colliery|mines?|mining|minerals?|lithium|rare earths?|steel|iron ore|aluminium|geological survey|gold mine|bauxite)\\b",
+  "no": "illegal weapons|minefield|steel bridge",
+  "sec": "EINAPLS"
+ },
+ {
+  "slug": "north-east",
+  "en": "Development of North Eastern Region",
+  "hi": "पूर्वोत्तर क्षेत्र विकास",
+  "crore": null,
+  "src": null,
+  "re": "\\b(north-east\\w*|northeast\\w*|agarwood|bamboo projects|ginger mission|matabari tourism|frontier nagaland|scindia)\\b",
+  "no": null,
+  "sec": "IEPKYSC"
+ }
+]

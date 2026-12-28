@@ -30,6 +30,24 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0503-2",
+  "month": 5,
+  "day": 3,
+  "states": [
+   "AR",
+   "DL"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "A new Arunachal Niwas opens in New Delhi",
+  "hi": "नई दिल्ली में नया अरुणाचल निवास खुला",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/05/int-eng.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
   "id": "0504-1",
   "month": 5,
   "day": 4,
@@ -145,6 +163,23 @@
   "detailHi": "मंज़ूरी मरम्मत और सुरक्षा सुधार के बाद मिली।",
   "districts": [
    "MH:Palghar"
+  ]
+ },
+ {
+  "id": "0507-3",
+  "month": 5,
+  "day": 7,
+  "states": [
+   "NL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A community waste sorting unit, the first of its kind, starts in Dimapur",
+  "hi": "दीमापुर में अपनी तरह की पहली सामुदायिक कचरा छंटाई इकाई शुरू",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/05/kohima-text-9820.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "NL:Dimapur"
   ]
  },
  {
@@ -563,6 +598,23 @@
   "hi": "ओडिशा कक्षा 12 के नतीजे घोषित",
   "url": "https://blog.indiaresults.com/news/upcoming-results/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0520-2",
+  "month": 5,
+  "day": 20,
+  "states": [
+   "SK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A 650-metre viaduct opens to traffic at Namli, Gangtok district",
+  "hi": "गंगटोक ज़िले के नामली में 650 मीटर का पुल यातायात के लिए खुला",
+  "url": "https://theprint.in/india/650-metre-viaduct-at-namli-in-gangtok-district-opened-for-commercial-operation/2936422/",
+  "added": "2026-12-28",
+  "districts": [
+   "SK:East Sikkim"
+  ]
  },
  {
   "id": "0521-2",
@@ -997,6 +1049,23 @@
   "hi": "गोकुलम केरल की दूसरी टीम ने केरल प्रीमियर लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0531-5",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹138 crore are opened or started in Almora",
+  "hi": "अल्मोड़ा में ₹138 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://www.constructionworld.in/amp/policy-updates-and-economic-news/uttarakhand-cm-inaugurates-rs-138-crore-projects-in-almora/92479",
+  "added": "2026-12-28",
+  "districts": [
+   "UK:Almora"
+  ]
  },
  {
   "id": "0500-1",

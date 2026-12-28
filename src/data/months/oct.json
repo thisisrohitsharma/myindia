@@ -66,6 +66,23 @@
   ]
  },
  {
+  "id": "1003-2",
+  "month": 10,
+  "day": 3,
+  "states": [
+   "TR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A neglected pond at Ujan Abhoynagar in Agartala reopens after a clean-up",
+  "hi": "अगरतला के उजान अभयनगर का उपेक्षित तालाब सफाई के बाद फिर खुला",
+  "url": "https://news.webindia123.com/news/Articles/India/20261003/4506819.html",
+  "added": "2026-12-28",
+  "districts": [
+   "TR:West Tripura"
+  ]
+ },
+ {
   "id": "1004-1",
   "month": 10,
   "day": 4,
@@ -81,6 +98,23 @@
   "detail": "India won 21 gold, 27 silver and 37 bronze, its second-best tally at the event.",
   "detailHi": "भारत ने 21 स्वर्ण, 27 रजत और 37 कांस्य जीते, जो इन खेलों में उसका दूसरा सबसे अच्छा प्रदर्शन है।",
   "detailUrl": "https://en.wikipedia.org/wiki/India_at_the_2026_Asian_Games"
+ },
+ {
+  "id": "1004-2",
+  "month": 10,
+  "day": 4,
+  "states": [
+   "AR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Ramakrishna Mission Hospital in Itanagar gets its own power substation",
+  "hi": "ईटानगर के रामकृष्ण मिशन अस्पताल को अपना बिजली उपकेंद्र मिला",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/10/int-eeng.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "AR:Papum Pare"
+  ]
  },
  {
   "id": "1005-1",
@@ -678,6 +712,23 @@
   "added": "2026-12-27"
  },
  {
+  "id": "1020-2",
+  "month": 10,
+  "day": 20,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Two rail lines open in Chhattisgarh, linking Rowghat and Kurud with Raipur",
+  "hi": "छत्तीसगढ़ में दो रेल लाइनें खुलीं, रावघाट और कुरूद रायपुर से जुड़े",
+  "url": "https://newsonair.gov.in/indian-railways-inaugurates-new-broad-gauge-lines-in-chhattisgarh-flags-off-new-train-services-from-raipur/",
+  "added": "2026-12-28",
+  "districts": [
+   "CG:Raipur"
+  ]
+ },
+ {
   "id": "1021-1",
   "month": 10,
   "day": 21,
@@ -842,6 +893,25 @@
   "detailHi": "इसने 11 सिफारिशें स्वीकार कीं।"
  },
  {
+  "id": "1025-3",
+  "month": 10,
+  "day": 25,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth over ₹284 crore are opened or started in Pithoragarh",
+  "hi": "पिथौरागढ़ में ₹284 करोड़ से ज़्यादा की परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://indianmasterminds.com/news/pushkar-singh-dhami-pithoragarh-development-projects-284-crore-245868/",
+  "added": "2026-12-28",
+  "detail": "Of the 67, 33 were finished and 34 were new.",
+  "detailHi": "67 में से 33 पूरी और 34 नई थीं।",
+  "districts": [
+   "UK:Pithoragarh"
+  ]
+ },
+ {
   "id": "1026-1",
   "month": 10,
   "day": 26,
@@ -873,6 +943,23 @@
   "added": "2026-12-27",
   "districts": [
    "AS:Kamrup Metropolitan"
+  ]
+ },
+ {
+  "id": "1026-3",
+  "month": 10,
+  "day": 26,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹206 crore are opened or started in Kullu",
+  "hi": "कुल्लू में ₹206 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://www.uniindia.com/north-india/himachal-cm-25-projects-rs-206-crore-kullu-rural-development/226335",
+  "added": "2026-12-28",
+  "districts": [
+   "HP:Kullu"
   ]
  },
  {
@@ -940,6 +1027,25 @@
   "added": "2026-12-27",
   "districts": [
    "AP:East Godavari"
+  ]
+ },
+ {
+  "id": "1028-2",
+  "month": 10,
+  "day": 28,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth over ₹232 crore are announced for Surajpur",
+  "hi": "सूरजपुर के लिए ₹232 करोड़ से ज़्यादा की परियोजनाओं की घोषणा",
+  "url": "https://www.uniindia.com/north-india/admin-chatisgrh-cm-projects/228958",
+  "added": "2026-12-28",
+  "detail": "Of these, 63 works were finished and 54 were new.",
+  "detailHi": "इनमें 63 काम पूरे और 54 नए थे।",
+  "districts": [
+   "CG:Surajpur"
   ]
  },
  {

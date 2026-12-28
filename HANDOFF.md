@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 878 events on 358 days, 459 with a second line. 312 events, none of them big, still link to exam-preparation sites.
+- State: 934 events on 359 days, 487 with a second line. 312 events, none of them big, still link to exam-preparation sites.
 
 ## Rules
 
@@ -80,5 +80,6 @@ None. Next: check dates of the smaller events that link to exam-preparation site
 ## Where the newer pages get their data
 
 - `src/data/topics.json`: words that put an event in a topic
+- `src/data/ministries.json`: words and sectors that put an event in a ministry, and the Budget amounts
 - `src/data/proud.ts`: starts of headlines on the Proud India page. Change a headline and the build stops until this matches.
 - District pages are made from `scripts/places.txt`.

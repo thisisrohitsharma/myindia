@@ -178,6 +178,23 @@
   ]
  },
  {
+  "id": "1103-4",
+  "month": 11,
+  "day": 3,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹419.90 crore are opened or started at Bhatiyat in Chamba",
+  "hi": "चंबा के भटियात में ₹419.90 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://theprint.in/india/himachal-cm-sukhu-unveils-developmental-projects-worth-rs-419-90-crore-in-bhatiyat/3089683/",
+  "added": "2026-12-28",
+  "districts": [
+   "HP:Chamba"
+  ]
+ },
+ {
   "id": "1104-1",
   "month": 11,
   "day": 4,
@@ -222,6 +239,27 @@
   "added": "2026-12-28",
   "detail": "Most of it, 60 GWh, is pumped water storage.",
   "detailHi": "इसका बड़ा हिस्सा, 60 GWh, पानी पंप करके भंडारण का है।"
+ },
+ {
+  "id": "1104-4",
+  "month": 11,
+  "day": 4,
+  "states": [
+   "DN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Daily minimum wages rise by ₹12 in Dadra and Nagar Haveli and Daman and Diu",
+  "hi": "दादरा-नगर हवेली और दमन-दीव में रोज़ का न्यूनतम वेतन ₹12 बढ़ा",
+  "url": "https://teamleaseregtech.com/updates/article/61460/dadra-nagar-haveli-and-daman-diu-revision-of-special-allowance-and-min/",
+  "added": "2026-12-28",
+  "detail": "The new daily rates are ₹513.50 for unskilled, ₹524.50 for semi-skilled and ₹534.50 for skilled work, counted from 1 October.",
+  "detailHi": "नई दरें अकुशल के लिए ₹513.50, अर्धकुशल ₹524.50 और कुशल ₹534.50 हैं, 1 अक्टूबर से।",
+  "districts": [
+   "DN:Dadra and Nagar Haveli",
+   "DN:Daman",
+   "DN:Diu"
+  ]
  },
  {
   "id": "1105-1",
@@ -705,6 +743,23 @@
   "added": "2026-12-27",
   "districts": [
    "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "1113-4",
+  "month": 11,
+  "day": 13,
+  "states": [
+   "MN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Half of the 110 km Jiribam-Imphal railway is ready; June 2029 is the new target",
+  "hi": "110 किमी की जिरीबाम-इम्फाल रेल लाइन आधी तैयार; नया लक्ष्य जून 2029",
+  "url": "https://organiser.org/2026/11/13/426108/bharat/manipur-50-per-cent-track-ready-countdown-to-2029-begins-imphal-set-to-join-national-rail-network-via-jiribam-line",
+  "added": "2026-12-28",
+  "districts": [
+   "MN:Jiribam"
   ]
  },
  {
@@ -1200,6 +1255,42 @@
   "hi": "कैबिनेट ने देश में निर्माण मशीनें बनाने के लिए ₹11,000 करोड़ मंज़ूर किए",
   "url": "https://newsonair.gov.in/cabinet-approves-%E2%82%B911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
   "added": "2026-12-28"
+ },
+ {
+  "id": "1126-1",
+  "month": 11,
+  "day": 26,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Constitution Day is marked, 77 years after the Constitution was adopted",
+  "hi": "संविधान अपनाने के 77 साल पर संविधान दिवस मनाया गया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342098",
+  "added": "2026-12-28",
+  "detail": "A quiz and youth discussions ran in 786 districts.",
+  "detailHi": "क्विज़ और 786 ज़िलों में युवा संवाद हुए।"
+ },
+ {
+  "id": "1126-2",
+  "month": 11,
+  "day": 26,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Nitin Gadkari opens or starts 22 highway projects worth over ₹8,700 crore at Kolaghat",
+  "hi": "नितिन गडकरी ने कोलाघाट में ₹8,700 करोड़ से ज़्यादा की 22 राजमार्ग परियोजनाओं का उद्घाटन और शिलान्यास किया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2342122",
+  "added": "2026-12-28",
+  "detail": "Kolaghat is in East Medinipur.",
+  "detailHi": "कोलाघाट पूर्व मेदिनीपुर में है।",
+  "detailUrl": "https://www.drishtiias.com/state-pcs-current-affairs/nitin-gadkari-announces-highway-projects-for-west-bengal",
+  "districts": [
+   "WB:Purba Medinipur"
+  ]
  },
  {
   "id": "1127-1",

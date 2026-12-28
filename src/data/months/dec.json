@@ -98,6 +98,20 @@
   ]
  },
  {
+  "id": "1201-7",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "NL"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Nagaland releases seven rice varieties on its 64th statehood day",
+  "hi": "नागालैंड ने 64वें राज्य दिवस पर धान की सात किस्में जारी कीं",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/kohima-1.pdf",
+  "added": "2026-12-28"
+ },
+ {
   "id": "1202-1",
   "month": 12,
   "day": 2,
@@ -292,6 +306,25 @@
   "added": "2026-12-28",
   "detail": "Finance Minister Harpal Singh Cheema made the announcement.",
   "detailHi": "घोषणा वित्त मंत्री हरपाल सिंह चीमा ने की।"
+ },
+ {
+  "id": "1206-3",
+  "month": 12,
+  "day": 6,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on 12 road and irrigation projects at Munsyari",
+  "hi": "मुनस्यारी में सड़क और सिंचाई की 12 परियोजनाएं शुरू",
+  "url": "https://indianmasterminds.com/news/munsyari-development-projects-pithoragarh-dhami-2026-256223/",
+  "added": "2026-12-28",
+  "detail": "They cost about ₹25.74 crore.",
+  "detailHi": "इनकी लागत करीब ₹25.74 करोड़ है।",
+  "districts": [
+   "UK:Pithoragarh"
+  ]
  },
  {
   "id": "1207-1",
@@ -543,6 +576,23 @@
   ]
  },
  {
+  "id": "1212-5",
+  "month": 12,
+  "day": 12,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹147.38 crore are launched in Upper Subansiri",
+  "hi": "अपर सुबनसिरी में ₹147.38 करोड़ की परियोजनाएं शुरू",
+  "url": "https://theprint.in/india/arunachal-cm-launches-projects-worth-rs-147-38-crore-in-upper-subansiri/3124871/",
+  "added": "2026-12-28",
+  "districts": [
+   "AR:Upper Subansiri"
+  ]
+ },
+ {
   "id": "1213-1",
   "month": 12,
   "day": 13,
@@ -672,6 +722,25 @@
   "added": "2026-12-28",
   "detail": "The figure covers people aged 15 and above.",
   "detailHi": "यह आंकड़ा 15 साल और उससे ऊपर के लोगों का है।"
+ },
+ {
+  "id": "1215-3",
+  "month": 12,
+  "day": 15,
+  "states": [
+   "AN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ₹48.99 crore sea terminal opens at Swaraj Dweep in the Andamans",
+  "hi": "अंडमान के स्वराज द्वीप में ₹48.99 करोड़ का समुद्री टर्मिनल खुला",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2350040",
+  "added": "2026-12-28",
+  "detail": "Work also began on an ₹80 crore terminal at Shaheed Dweep.",
+  "detailHi": "शहीद द्वीप में ₹80 करोड़ के टर्मिनल का काम भी शुरू हुआ।",
+  "districts": [
+   "AN:South Andaman"
+  ]
  },
  {
   "id": "1216-1",
@@ -1040,6 +1109,23 @@
   "added": "2026-12-28",
   "detail": "Chief Minister Pema Khandu opened the train, called the Lohit Express, at Tezu Botanical Park.",
   "detailHi": "मुख्यमंत्री पेमा खांडू ने तेजू बॉटनिकल पार्क में लोहित एक्सप्रेस नाम की ट्रेन शुरू की।",
+  "districts": [
+   "AR:Lohit"
+  ]
+ },
+ {
+  "id": "1221-6",
+  "month": 12,
+  "day": 21,
+  "states": [
+   "AR"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A government engineering college opens at Tezu, Lohit district",
+  "hi": "लोहित ज़िले के तेज़ू में सरकारी इंजीनियरिंग कॉलेज खुला",
+  "url": "https://news.careers360.com/arunachal-pradesh-cm-pema-khandu-launches-govt-engineering-college-upgrades-schools-in-lohit-district-jnvs-btech-courses/amp",
+  "added": "2026-12-28",
   "districts": [
    "AR:Lohit"
   ]

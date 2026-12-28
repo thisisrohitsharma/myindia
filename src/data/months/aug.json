@@ -398,6 +398,23 @@
   ]
  },
  {
+  "id": "0809-3",
+  "month": 8,
+  "day": 9,
+  "states": [
+   "AN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Vice President starts the Har Ghar Tiranga flag campaign at Sri Vijaya Puram",
+  "hi": "उपराष्ट्रपति ने श्री विजयपुरम में हर घर तिरंगा अभियान शुरू किया",
+  "url": "https://vicepresidentofindia.nic.in/vice-president-shri-c-p-radhakrishnan-launches-har-ghar-tiranga-abhiyan-in-andaman-nicobar-islands/",
+  "added": "2026-12-28",
+  "districts": [
+   "AN:South Andaman"
+  ]
+ },
+ {
   "id": "0810-1",
   "month": 8,
   "day": 10,
@@ -562,6 +579,23 @@
   "detailHi": "पुरस्कार इंटर्न को आगे काम तक पहुंचाने के तरीके के लिए था।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0814-2",
+  "month": 8,
+  "day": 14,
+  "states": [
+   "TR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Eighteen projects worth ₹45.18 crore are opened or started in Unakoti",
+  "hi": "उनाकोटी में ₹45.18 करोड़ की 18 परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://news.webindia123.com/news/articles/India/20260814/4486938.html",
+  "added": "2026-12-28",
+  "districts": [
+   "TR:Unokoti"
   ]
  },
  {
@@ -1031,6 +1065,23 @@
   "hi": "प्रधानमंत्री मोदी उज़्बेकिस्तान और फिर बिश्केक में SCO सम्मेलन के लिए रवाना",
   "url": "https://www.mea.gov.in/prime-minister-visits",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0829-2",
+  "month": 8,
+  "day": 29,
+  "states": [
+   "GA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "New public amenities open at Harvalem in Goa",
+  "hi": "गोवा के हरवलें में नई जन सुविधाएं शुरू",
+  "url": "https://dip.goa.gov.in/?p=15800",
+  "added": "2026-12-28",
+  "districts": [
+   "GA:North Goa"
+  ]
  },
  {
   "id": "0830-1",

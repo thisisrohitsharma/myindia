@@ -136,6 +136,22 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0902-5",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "NL"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Nagaland launches an app for construction workers to find work",
+  "hi": "नागालैंड ने निर्माण मज़दूरों के लिए ऐप शुरू किया",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/09/kohima-1.pdf",
+  "added": "2026-12-28",
+  "detail": "It is called Labour Chowk.",
+  "detailHi": "इसका नाम लेबर चौक है।"
+ },
+ {
   "id": "0903-1",
   "month": 9,
   "day": 3,
@@ -564,6 +580,22 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "0912-2",
+  "month": 9,
+  "day": 12,
+  "states": [
+   "HR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Haryana approves five bypasses and ring roads for about ₹9,700 crore",
+  "hi": "हरियाणा ने करीब ₹9,700 करोड़ के पांच बाईपास और रिंग रोड मंज़ूर किए",
+  "url": "https://www.businesstoday.in/india/story/hisar-to-sohna-palwal-haryana-approves-rs9700-crore-for-five-major-bypass-projects-555352-2026-09-14",
+  "added": "2026-12-28",
+  "detail": "They are for Hisar, Kurukshetra, Narnaul, Jind and Sohna-Palwal.",
+  "detailHi": "ये हिसार, कुरुक्षेत्र, नारनौल, जींद और सोहना-पलवल के लिए हैं।"
  },
  {
   "id": "0913-1",
@@ -1263,6 +1295,25 @@
   "detailHi": "इसमें 254 गांव हैं और हरित क्षेत्र करीब 16% से 27% करने का प्रस्ताव है।",
   "districts": [
    "MP:Bhopal"
+  ]
+ },
+ {
+  "id": "0926-4",
+  "month": 9,
+  "day": 26,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹136.25 crore are opened or started in Mandi",
+  "hi": "मंडी में ₹136.25 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://theprint.in/india/hp-cm-launches-21-development-projects-worth-over-rs-136-crore-in-mandi/3054457/",
+  "added": "2026-12-28",
+  "detail": "There were 21 of them, for roads, water supply, health and schools.",
+  "detailHi": "ये 21 परियोजनाएं सड़क, पानी, स्वास्थ्य और स्कूलों की थीं।",
+  "districts": [
+   "HP:Mandi"
   ]
  },
  {

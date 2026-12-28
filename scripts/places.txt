@@ -165,3 +165,33 @@ Pune|MH|Pune
 Netanar|CG|Bastar
 Sukma|CG|Sukma
 Tura|ML|West Garo Hills
+North Bay|AN|South Andaman
+Swaraj Dweep|AN|South Andaman
+Siuri|WB|Birbhum
+Taksing|AR|Upper Subansiri
+Upper Subansiri|AR|Upper Subansiri
+Dimapur|NL|Dimapur
+Kohima|NL|Kohima
+Kangra|HP|Kangra
+Mandi|HP|Mandi
+Kullu|HP|Kullu
+Chamba|HP|Chamba
+Jind|HR|Jind
+Rohtak|HR|Rohtak
+Hisar|HR|Hisar
+Kurukshetra|HR|Kurukshetra
+Margao|GA|South Goa
+Harvalem|GA|North Goa
+Almora|UK|Almora
+Pithoragarh|UK|Pithoragarh
+Munsyari|UK|Pithoragarh
+Haridwar|UK|Haridwar
+Dehradun|UK|Dehradun
+Dhalai|TR|Dhalai
+Unakoti|TR|Unokoti
+Salam|MN|Imphal West
+Surajpur|CG|Surajpur
+Kolaghat|WB|Purba Medinipur
+Kolkata|WB|Kolkata
+Lachen|SK|North Sikkim
+Namchi|SK|South Sikkim

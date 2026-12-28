@@ -10,7 +10,7 @@ const I = { home: "M3 11 12 4l9 7v9h-6v-6H9v6H3z", calendar: "M4 6h16v14H4zM4 10
 const MENU: [string, string, [string, string, string][]][] = [
   ["Explore", "देखें", [["/", "Home", "होम"], ["/calendar/", "Calendar", "कैलेंडर"], ["/moments/", "Big moments", "बड़े पल"], ["/proud/", "Proud India", "गर्व के पल"], ["/search/", "Search with filters", "फ़िल्टर के साथ खोज"]]],
   ["Places", "जगहें", [["/states/", "States", "राज्य"], ["/districts/", "Districts", "ज़िले"]]],
-  ["Subjects", "विषय", [["/sector/", "Sectors", "क्षेत्र"], ["/topics/", "Topics", "विषय"], ["/parliament/", "Parliament", "संसद"], ["/pm-visits/", "PM visits", "प्रधानमंत्री के दौरे"]]],
+  ["Subjects", "विषय", [["/sector/", "Sectors", "क्षेत्र"], ["/ministries/", "Ministries", "मंत्रालय"], ["/topics/", "Topics", "विषय"], ["/parliament/", "Parliament", "संसद"], ["/pm-visits/", "PM visits", "प्रधानमंत्री के दौरे"]]],
   ["Numbers", "आंकड़े", [["/prices/", "Prices", "दाम"], ["/budget/", "Budget and tax", "बजट और टैक्स"], ["/rankings/", "Rankings", "रैंकिंग"], ["/compare/", "2025 and 2026", "2025 और 2026"], ["/festivals/", "Festivals", "त्योहार"], ["/sources/", "Sources", "स्रोत"]]]];
 const Icon = ({ d }: { d: string }) => <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round" strokeLinecap="round" aria-hidden><path d={d} /></svg>;
 function Inner({ children }: { children: React.ReactNode }) {

@@ -758,6 +758,23 @@
   ]
  },
  {
+  "id": "0616-3",
+  "month": 6,
+  "day": 16,
+  "states": [
+   "TR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Fifteen projects open in Dhalai district",
+  "hi": "धलाई ज़िले में 15 परियोजनाएं शुरू",
+  "url": "https://news.webindia123.com/news/Articles/India/20260616/4463419.html",
+  "added": "2026-12-28",
+  "districts": [
+   "TR:Dhalai"
+  ]
+ },
+ {
   "id": "0617-1",
   "month": 6,
   "day": 17,
@@ -845,6 +862,23 @@
   "added": "2026-12-28",
   "detail": "MIT was first in the world for the 15th year running.",
   "detailHi": "MIT लगातार 15वें साल दुनिया में पहले स्थान पर रहा।"
+ },
+ {
+  "id": "0618-5",
+  "month": 6,
+  "day": 18,
+  "states": [
+   "NL"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Dimapur is made the model district for digital health records in Nagaland",
+  "hi": "दीमापुर डिजिटल स्वास्थ्य रिकॉर्ड के लिए नागालैंड का आदर्श ज़िला बना",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/06/kohima-2.pdf",
+  "added": "2026-12-28",
+  "districts": [
+   "NL:Dimapur"
+  ]
  },
  {
   "id": "0619-1",
@@ -1191,6 +1225,25 @@
   "added": "2026-12-28",
   "detail": "Two Air Force C-17 aircraft carried the material.",
   "detailHi": "वायु सेना के दो C-17 विमान सामग्री ले गए।"
+ },
+ {
+  "id": "0626-4",
+  "month": 6,
+  "day": 26,
+  "states": [
+   "GA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ship-shaped terminal building for the Captain of Ports opens in Panaji",
+  "hi": "पणजी में कैप्टन ऑफ पोर्ट्स का जहाज़ जैसा टर्मिनल भवन खुला",
+  "url": "https://www.goa.gov.in/wp-content/uploads/2026/06/NEW-CAPTAIN-OF-PORTS-TERMINAL-1.pdf",
+  "added": "2026-12-28",
+  "detail": "It cost about ₹48.87 crore.",
+  "detailHi": "इस पर करीब ₹48.87 करोड़ खर्च हुए।",
+  "districts": [
+   "GA:North Goa"
+  ]
  },
  {
   "id": "0627-1",

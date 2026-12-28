@@ -1,10 +1,11 @@
 import Fuse from "fuse.js";
 import { byCode, events, human, iso, monthSlug, MONTHS, sectors, states } from ".";
-import { bills } from "./bills"; import { festivals } from "./more"; import { rankings } from "./rankings"; import { topics } from "./topics"; import { districts } from "./districts"; import { trips } from "./trips";
+import { bills } from "./bills"; import { festivals } from "./more"; import { rankings } from "./rankings"; import { pages } from "./ministries"; import { topics } from "./topics"; import { districts } from "./districts"; import { trips } from "./trips";
 export interface Hit { t: string; s: string; k: string; href: string; ev?: number }
 const alias: Record<string, string> = { DL: "dilli new delhi ncr नई दिल्ली", UP: "lucknow noida varanasi prayagraj लखनऊ नोएडा वाराणसी प्रयागराज", MH: "mumbai bombay pune nagpur मुंबई पुणे नागपुर", WB: "kolkata calcutta bangal कोलकाता बंगाल", KA: "bengaluru bangalore बेंगलुरु", TN: "chennai madras चेन्नई", TS: "hyderabad हैदराबाद", GJ: "ahmedabad surat अहमदाबाद सूरत", BR: "patna पटना", RJ: "jaipur जयपुर", KL: "keralam kochi केरलम कोच्चि", MP: "indore bhopal इंदौर भोपाल", JK: "srinagar jammu kashmir श्रीनगर", OD: "orissa bhubaneswar भुवनेश्वर", JH: "ranchi रांची" };
 export const items: Hit[] = [
   ...states.map(s => ({ t: s.name, s: s.cm ? `State page. Chief minister ${s.cm.name}` : "Union territory page", k: `${s.hi} ${alias[s.code] ?? ""}`, href: `/states/${s.slug}/` })),
+  ...pages.map(x => ({ t: x.en, s: `Ministry, ${x.items.length} events`, k: `${x.hi} ministry mantralaya mantralay department vibhag मंत्रालय विभाग`, href: `/ministries/${x.slug}/` })),
   ...topics.map(x => ({ t: x.en, s: `Topic, ${x.items.length} events`, k: x.hi, href: `/topics/${x.slug}/` })),
   ...districts.map(d => ({ t: d.name, s: `District of ${d.state}, ${d.items.length} ${d.items.length === 1 ? "event" : "events"}`, k: "zila zilla district ज़िला", href: `/states/${d.stateSlug}/${d.slug}/` })),
   ...events.map((e, i) => ({ t: e.title, s: `${e.day ? human(iso(e.month, e.day)) : MONTHS[e.month - 1]}, ${e.states.map(c => byCode[c].name).join(", ")}`, k: `${e.hi} ${e.detail ?? ""} ${e.detailHi ?? ""} ${sectors[e.sector].name} ${sectors[e.sector].hi} ${e.states.map(c => byCode[c].hi + " " + (alias[c] ?? "")).join(" ")}`, href: e.day ? `/day/${iso(e.month, e.day)}/` : `/month/${monthSlug(e.month)}/`, ev: i })),

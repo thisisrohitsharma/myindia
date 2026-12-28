@@ -288,6 +288,20 @@
   ]
  },
  {
+  "id": "0111-2",
+  "month": 1,
+  "day": 11,
+  "states": [
+   "JH"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Jharkhand launches a grassroots innovation internship for students",
+  "hi": "झारखंड ने छात्रों के लिए ज़मीनी नवाचार इंटर्नशिप शुरू की",
+  "url": "https://news.careers360.com/education-key-jharkhand-development-says-chief-minister-after-launching-new-grassroots-innovation-internship-internship-scheme/amp",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0112-1",
   "month": 1,
   "day": 12,
@@ -483,6 +497,25 @@
   "added": "2026-12-28",
   "detail": "Build Up Sport were second among eight teams.",
   "detailHi": "आठ टीमों में बिल्ड अप स्पोर्ट दूसरे स्थान पर रही।"
+ },
+ {
+  "id": "0118-2",
+  "month": 1,
+  "day": 18,
+  "states": [
+   "AN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "India's first open-sea fish farming project starts at North Bay in the Andamans",
+  "hi": "अंडमान के नॉर्थ बे में देश की पहली खुले समुद्र में मछली पालन परियोजना शुरू",
+  "url": "https://www.siasat.com/union-minister-launches-open-sea-marine-fish-farming-project-in-andamans-3327872/",
+  "added": "2026-12-28",
+  "detail": "It is a pilot near Sri Vijaya Puram.",
+  "detailHi": "यह श्री विजयपुरम के पास एक पायलट परियोजना है।",
+  "districts": [
+   "AN:South Andaman"
+  ]
  },
  {
   "id": "0119-1",

@@ -36,6 +36,20 @@
   ]
  },
  {
+  "id": "0301-3",
+  "month": 3,
+  "day": 1,
+  "states": [
+   "MN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Manipur opens road and school projects at Moirangpurel",
+  "hi": "मणिपुर ने मोइरांगपुरेल में सड़क और स्कूल परियोजनाएं शुरू कीं",
+  "url": "https://www.newsonair.gov.in/manipur-cm-yumnam-khemchand-inaugurates-infrastructure-and-education-projects-in-moirangpurel",
+  "added": "2026-12-28"
+ },
+ {
   "id": "0302-1",
   "month": 3,
   "day": 2,
@@ -226,6 +240,26 @@
   "detailHi": "इसमें 1931 के बाद पहली बार जातियों की गिनती होगी।"
  },
  {
+  "id": "0306-3",
+  "month": 3,
+  "day": 6,
+  "states": [
+   "LD"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A first-of-its-kind plant that takes both power and drinking water from the sea is being built at Kavaratti",
+  "hi": "कवरत्ती में समुद्र से बिजली और पीने का पानी देने वाला अपनी तरह का पहला संयंत्र बन रहा है",
+  "url": "https://www.newsonair.gov.in/union-minister-dr-jitendra-singh-says-first-of-its-kind-integrated-plant-is-being-established-in-kavaratti-island-of-lakshadweep",
+  "added": "2026-12-28",
+  "detail": "Lakshadweep now depends on diesel generators for electricity.",
+  "detailHi": "लक्षद्वीप अभी बिजली के लिए डीज़ल जनरेटर पर निर्भर है।",
+  "detailUrl": "https://keralakaumudi.com/en/news/news-amp.php?id=1713058",
+  "districts": [
+   "LD:Lakshadweep"
+  ]
+ },
+ {
   "id": "0307-2",
   "month": 3,
   "day": 7,
@@ -273,6 +307,25 @@
   "added": "2026-12-27",
   "detail": "India made 255 for 5 and bowled New Zealand out for 159. Sanju Samson hit 89 and Jasprit Bumrah took 4 for 15.",
   "detailHi": "भारत ने 5 विकेट पर 255 बनाए और न्यूज़ीलैंड को 159 पर समेटा। संजू सैमसन ने 89 रन बनाए और जसप्रीत बुमराह ने 15 रन देकर 4 विकेट लिए।"
+ },
+ {
+  "id": "0308-2",
+  "month": 3,
+  "day": 8,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Seventeen projects worth ₹190 crore are opened or started at Nahan",
+  "hi": "नाहन में ₹190 करोड़ की 17 परियोजनाओं का उद्घाटन और शिलान्यास",
+  "url": "https://www.lokmattimes.com/national/himachal-cm-sukhu-inaugurates-17-projects-worth-rs-190-crore/amp",
+  "added": "2026-12-28",
+  "detail": "They include smart electricity meters and lines for the town.",
+  "detailHi": "इनमें शहर के लिए स्मार्ट ग्रिड का काम शामिल है।",
+  "districts": [
+   "HP:Sirmaur"
+  ]
  },
  {
   "id": "0309-1",
@@ -452,6 +505,23 @@
   "detailHi": "उसका अंक 73.1 रहा।"
  },
  {
+  "id": "0311-7",
+  "month": 3,
+  "day": 11,
+  "states": [
+   "SK",
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Tunnel T-8 of the Sevok-Rangpo railway to Sikkim breaks through",
+  "hi": "सिक्किम जाने वाली सेवोक-रंगपो रेल लाइन की सुरंग T-8 आर-पार",
+  "url": "https://www.sikkimexpress.com/news-details/breakthrough-in-t-8-tunnel-brings-sikkim-closer-to-rail-connectivity",
+  "added": "2026-12-28",
+  "detail": "That finished digging in 13 of the 14 tunnels.",
+  "detailHi": "इससे 14 में से 13 सुरंगों की खुदाई पूरी हुई।"
+ },
+ {
   "id": "0312-1",
   "month": 3,
   "day": 12,
@@ -469,6 +539,20 @@
   "districts": [
    "AP:Visakhapatnam"
   ]
+ },
+ {
+  "id": "0312-2",
+  "month": 3,
+  "day": 12,
+  "states": [
+   "AN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "The Andaman police school at Prothrapur becomes a training institute named after Netaji",
+  "hi": "प्रोथरापुर का अंडमान पुलिस स्कूल नेताजी के नाम पर प्रशिक्षण संस्थान बना",
+  "url": "https://andamansheekha.com/?p=153170",
+  "added": "2026-12-28"
  },
  {
   "id": "0313-3",
@@ -548,6 +632,25 @@
   "hi": "सरकार ने सोनम वांगचुक पर NSA मामला वापस लिया और उन्हें रिहा किया",
   "url": "https://timesofindia.indiatimes.com/india/ladakh-protest-climate-activist-sonam-wangchuk-to-be-released-as-govt-revokes-nsa-detention/articleshow/129569858.cms",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0314-2",
+  "month": 3,
+  "day": 14,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "PM Modi opens or starts projects worth about ₹18,680 crore in Kolkata",
+  "hi": "प्रधानमंत्री मोदी ने कोलकाता में करीब ₹18,680 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
+  "url": "https://www.newsonair.gov.in/pm-modi-inaugurates-and-lays-foundation-stone-for-development-projects-worth-rs-18680-crore-in-kolkata",
+  "added": "2026-12-28",
+  "detail": "They include 231 km of the Kharagpur-Moregram road and work at Kolkata and Haldia docks.",
+  "detailHi": "इनमें 231 किमी की खड़गपुर-मोरग्राम सड़क और कोलकाता व हल्दिया गोदी के काम हैं।",
+  "districts": [
+   "WB:Kolkata"
+  ]
  },
  {
   "id": "0315-1",
@@ -1003,6 +1106,23 @@
   "hi": "सरकार ने माओवादी उग्रवाद खत्म घोषित किया; बचे कमांडरों ने लड़ाई जारी रखने की बात कही",
   "url": "https://www.france24.com/en/live-news/20260330-india-declares-victory-over-maoist-insurgency",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0330-2",
+  "month": 3,
+  "day": 30,
+  "states": [
+   "AN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "A public health laboratory opens at Garacharma hospital, Sri Vijaya Puram",
+  "hi": "श्री विजयपुरम के गाराचर्मा अस्पताल में जन स्वास्थ्य प्रयोगशाला खुली",
+  "url": "https://andamansheekha.com/154081/",
+  "added": "2026-12-28",
+  "districts": [
+   "AN:South Andaman"
+  ]
  },
  {
   "id": "0331-2",

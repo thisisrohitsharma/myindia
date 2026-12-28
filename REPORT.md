@@ -6,42 +6,36 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 832 | 878 |
-| Days with an event | 359 | 358 |
-| Districts named by an event | 192 of 724 | 194 of 724 |
-| Events with a second line of detail | 424 | 459 |
+| Events | 878 | 934 |
+| Days with an event | 358 | 359 |
+| Districts named by an event | 194 of 724 | 212 of 724 |
+| Events with a second line of detail | 459 | 487 |
 
-Days still empty: 4/1, 1/5, 26/11, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
+Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 125 |
-| Politics | 84 |
+| Economy | 128 |
+| Politics | 87 |
 | Accidents, disasters | 80 |
-| Infrastructure | 86 |
+| Infrastructure | 115 |
 | Defence | 66 |
-| Society, education | 62 |
-| Law, crime | 55 |
-| Culture, film | 54 |
-| Environment | 56 |
+| Society, education | 68 |
+| Law, crime | 56 |
+| Culture, film | 56 |
+| Environment | 61 |
 | World, trade | 49 |
-| Sport | 55 |
-| Startups, tech | 41 |
+| Sport | 56 |
+| Startups, tech | 43 |
 | Science, space | 41 |
-| Health | 24 |
+| Health | 28 |
 
 ## What this round added
 
-- 46 events. Among them: India's record 114 medals at the Asian Para Games, which the archive had missed, Cabinet decisions through the year, and events in Puducherry, Chandigarh, Meghalaya, Mizoram and Jharkhand.
-- The Prime Minister's visits to Puducherry (1 March) and Chandigarh (17 July).
-
-## Checks against original sources
-
-Every big event that rested on an exam-preparation site has now been checked. Dates corrected this round:
-
-- The ramjet engine flight test: 3 February, not 5 February.
-- Madurai airport's international status: 10 March, not 12 March.
-- The cheetah births that took India to 62: 20 November, not 26 November. Four cubs were born that day, not nine. No other event is listed for 26 November, so that day is now empty.
+- Ministries: a page each for 29 central ministries, with the Budget amount where a source gives one, two charts and a timeline. One chart compares the Budget of 15 ministries. Events are sorted by words in their headlines, so a few may be missed.
+- 56 events, mostly in states and union territories that had few: Nagaland, Sikkim, Arunachal Pradesh, Andaman and Nicobar Islands, Himachal Pradesh, Tripura, Uttarakhand, Haryana, Manipur, Goa and others. Many are state projects announced by the state's own government.
+- The Prime Minister's visit to Kolkata (14 March).
+- 26 November, empty after the last round's correction, now has two events.
 
 ## How far to trust it
 
@@ -53,8 +47,8 @@ Every big event that rested on an exam-preparation site has now been checked. Da
 ## Still open
 
 1. 4 January and 1 May. No event dated to them was found.
-2. The second line for 419 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
-3. Dadra and Nagar Haveli and Daman and Diu has two events. A search returned mostly older news.
+2. The second line for 447 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.
 6. Pro Kabaddi season 13 has no result yet. At the end of October it had not started, and late December was reported as likely.
