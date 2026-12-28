@@ -171,6 +171,26 @@
   ]
  },
  {
+  "id": "0903-2",
+  "month": 9,
+  "day": 3,
+  "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Bengaluru start-up Pranos Fusion shows Pragya, a small fusion test machine",
+  "hi": "बेंगलुरु की स्टार्टअप प्रानोस फ्यूजन ने छोटी फ्यूजन परीक्षण मशीन प्रज्ञा दिखाई",
+  "url": "https://www.businesstoday.in/technology/story/indias-first-private-nuclear-fusion-push-why-pranos-fusions-pragya-could-reshape-the-race-553354-2026-09-04",
+  "added": "2026-12-28",
+  "detail": "The company calls it India's first privately built tokamak. It does not make power; it is a test bed.",
+  "detailHi": "कंपनी इसे भारत का पहला निजी टोकामक बताती है। यह बिजली नहीं बनाती, केवल परीक्षण के लिए है।",
+  "detailUrl": "https://theprint.in/ground-reports/pranos-pragya-tokamak-nuclear-fusion-reactor/3032248/",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
   "id": "0904-1",
   "month": 9,
   "day": 4,
@@ -694,12 +714,13 @@
   ],
   "sector": "D",
   "major": false,
-  "title": "Air Force drone contest Dronathon runs at Pokhran in Jaisalmer",
-  "hi": "जैसलमेर के पोकरण में वायुसेना की ड्रोनाथन प्रतियोगिता",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "title": "The Air Force opens its first Dronathon, a drone trial event, at Pokhran in Jaisalmer",
+  "hi": "जैसलमेर के पोखरण में वायुसेना का पहला ड्रोनाथन शुरू",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2310246",
   "added": "2026-12-27",
-  "detail": "It was planned for three days and also covered ways to stop drones.",
-  "detailHi": "यह तीन दिन के लिए तय था और इसमें ड्रोन रोकने के तरीके भी थे।",
+  "detail": "More than 20 firms showed drones and anti-drone systems over three days.",
+  "detailHi": "तीन दिन में 20 से ज़्यादा कंपनियों ने ड्रोन और ड्रोन-रोधी प्रणालियां दिखाईं।",
+  "detailUrl": "https://ddnews.gov.in/en/iaf-launches-first-dronathon-2026-at-pokhran-to-test-advanced-unmanned-systems/",
   "districts": [
    "RJ:Jaisalmer"
   ]
@@ -889,10 +910,11 @@
   "major": false,
   "title": "India and Sri Lanka begin naval exercise SLINEX at Visakhapatnam",
   "hi": "विशाखापत्तनम में भारत-श्रीलंका नौसैनिक अभ्यास स्लिनेक्स शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://ddindia.co.in/2026/09/india-sri-lanka-begin-13th-bilateral-maritime-exercise-slinex-26-in-visakhapatnam/",
   "added": "2026-12-27",
-  "detail": "It was the 13th edition and ran to 21 September.",
-  "detailHi": "यह 13वां संस्करण था और 21 सितंबर तक चला।",
+  "detail": "This was the 13th round and ran to 21 September. INS Kavaratti, INS Jyoti and SLNS Sindurala took part.",
+  "detailHi": "यह 13वां संस्करण 21 सितंबर तक चला। इसमें आईएनएस कवरत्ती, आईएनएस ज्योति और एसएलएनएस सिंदुराला शामिल हुए।",
+  "detailUrl": "https://newsable.asianetnews.com/world/slinex-26-concludes-off-visakhapatnam-deepens-india-sl-naval-ties-articleshow-u7b8gne",
   "districts": [
    "AP:Visakhapatnam"
   ]
@@ -924,10 +946,11 @@
   "major": false,
   "title": "ONGC finds gas off Konark in Puri district",
   "hi": "ONGC को पुरी ज़िले के कोणार्क के पास समुद्र में गैस मिली",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.outlookbusiness.com/corporate/ongc-strikes-gas-in-mahanadi-deepwater-well-eyes-faster-monetisation-near-odisha-coast",
   "added": "2026-12-28",
-  "detail": "The well is about 43 km out at sea.",
-  "detailHi": "कुआं तट से करीब 43 किमी दूर समुद्र में है।",
+  "detail": "The well is about 43 km out at sea. How much gas can be sold is still to be worked out.",
+  "detailHi": "कुआं तट से करीब 43 किमी दूर समुद्र में है। कितनी गैस बेची जा सकेगी, यह अभी तय होना है।",
+  "detailUrl": "https://www.orissapost.com/ongc-strikes-gas-in-mahanadi-basin/",
   "districts": [
    "OD:Puri"
   ]
@@ -1245,10 +1268,11 @@
   "major": false,
   "title": "Maruti Suzuki starts a green hydrogen pilot plant at Manesar",
   "hi": "मारुति सुज़ुकी ने मानेसर में ग्रीन हाइड्रोजन का पायलट संयंत्र शुरू किया",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.marutisuzuki.com/corporate/media/press-releases/2026/september/maruti-suzuki-commissions-its-first-green-hydrogen-plant-at-its-manesar-facility-in-haryana",
   "added": "2026-12-28",
-  "detail": "Its capacity is 300 kW.",
-  "detailHi": "इसकी क्षमता 300 kW है।",
+  "detail": "The 300 kW unit runs on solar power left over on holidays. The hydrogen is mixed with natural gas.",
+  "detailHi": "300 किलोवाट की यह इकाई छुट्टियों में बची सौर बिजली से चलती है। हाइड्रोजन को प्राकृतिक गैस में मिलाया जाता है।",
+  "detailUrl": "https://www.outlookbusiness.com/corporate/maruti-suzuki-commissions-its-first-green-hydrogen-plant-at-manesar-facility",
   "districts": [
    "HR:Gurugram"
   ]

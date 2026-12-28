@@ -1,10 +1,10 @@
 # Work sheet
 
-974 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
+978 events on 359 days, as of 28 December 2026. 18 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 974 of 974 |
+| 1 | Event text in Hindi for every entry | Done | 978 of 978 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -35,7 +35,7 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Partly | Every state has a district map. 217 of 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 575 of 974 |
+| 32 | Two-line summaries for each event | Partly | 582 of 978 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -72,13 +72,13 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Kerala | 23 | 6 of 14 |
 | Rajasthan | 24 | 13 of 33 |
 | Andhra Pradesh | 25 | 8 of 13 |
-| Odisha | 26 | 11 of 30 |
 | West Bengal | 26 | 6 of 23 |
+| Odisha | 27 | 11 of 30 |
 | Karnataka | 28 | 8 of 30 |
-| Madhya Pradesh | 29 | 12 of 52 |
+| Madhya Pradesh | 30 | 12 of 52 |
 | Assam | 31 | 10 of 33 |
 | Uttar Pradesh | 32 | 14 of 75 |
 | Tamil Nadu | 34 | 11 of 37 |
-| Gujarat | 38 | 10 of 34 |
+| Gujarat | 39 | 10 of 34 |
 | Maharashtra | 40 | 8 of 35 |
 | Delhi | 63 | 1 of 1 |

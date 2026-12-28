@@ -482,25 +482,6 @@
   "detailHi": "1 जनवरी से 9 नवंबर तक 3,04,701 कारें बिकीं। इनमें 39.67% टाटा की थीं।"
  },
  {
-  "id": "1109-2",
-  "month": 11,
-  "day": 9,
-  "states": [
-   "KA"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "Bengaluru start-up Pranos Fusion shows a small fusion test machine",
-  "hi": "बेंगलुरु की प्रानोस फ्यूज़न ने छोटी फ्यूज़न परीक्षण मशीन दिखाई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-28",
-  "detail": "It is described as India's first privately developed compact tokamak.",
-  "detailHi": "इसे निजी क्षेत्र में बना भारत का पहला छोटा टोकामक बताया गया है।",
-  "districts": [
-   "KA:Bengaluru Urban"
-  ]
- },
- {
   "id": "1110-1",
   "month": 11,
   "day": 10,
@@ -882,10 +863,10 @@
   "major": false,
   "title": "Malkangiri opens 28 tribal hostels",
   "hi": "मलकानगिरी में 28 आदिवासी छात्रावास खुले",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://theprint.in/india/odisha-cm-launches-63-projects-worth-rs-161-crore-in-malkangiri/3099520/",
   "added": "2026-12-27",
-  "detail": "The hostels cost ₹55 crore, part of ₹161 crore of projects.",
-  "detailHi": "छात्रावास ₹55 करोड़ के हैं, जो ₹161 करोड़ की परियोजनाओं का हिस्सा हैं।",
+  "detail": "The hostels cost ₹55 crore. Work on 35 other projects also began that day.",
+  "detailHi": "छात्रावास ₹55 करोड़ के हैं। उसी दिन 35 और परियोजनाओं का शिलान्यास हुआ।",
   "districts": [
    "OD:Malkangiri"
   ]
@@ -1052,8 +1033,11 @@
   "major": false,
   "title": "Amit Shah opens the NIA's anti-terror conference",
   "hi": "अमित शाह ने NIA के आतंकवाद-रोधी सम्मेलन का उद्घाटन किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/hm-amit-shah-inaugurates-6th-anti-terror-conference-in-new-delhi/",
   "added": "2026-12-27",
+  "detail": "It was the sixth such meeting. The two days were about cross-border terrorism.",
+  "detailHi": "यह ऐसी छठी बैठक थी। दो दिन की चर्चा सीमा पार आतंकवाद पर रही।",
+  "detailUrl": "https://www.morungexpress.com/nias-anti-terror-meet-resolves-to-strengthen-coordination-intelligence-sharing",
   "districts": [
    "DL:Delhi"
   ]
@@ -1153,23 +1137,6 @@
   "month": 11,
   "day": 22,
   "states": [
-   "HR"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "Faridabad hosts the World Landslide Forum",
-  "hi": "फरीदाबाद में विश्व भूस्खलन मंच",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
-  "added": "2026-12-27",
-  "districts": [
-   "HR:Faridabad"
-  ]
- },
- {
-  "id": "1122-3",
-  "month": 11,
-  "day": 22,
-  "states": [
    "MH"
   ],
   "sector": "G",
@@ -1186,7 +1153,7 @@
   ]
  },
  {
-  "id": "1122-4",
+  "id": "1122-3",
   "month": 11,
   "day": 22,
   "states": [
@@ -1206,7 +1173,7 @@
   ]
  },
  {
-  "id": "1123-1",
+  "id": "1123-2",
   "month": 11,
   "day": 23,
   "states": [
@@ -1226,7 +1193,27 @@
   ]
  },
  {
-  "id": "1123-2",
+  "id": "1123-1",
+  "month": 11,
+  "day": 23,
+  "states": [
+   "HR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "The World Landslide Forum opens in Faridabad, its first time in India",
+  "hi": "विश्व भूस्खलन मंच फरीदाबाद में शुरू, भारत में पहली बार",
+  "url": "https://dailypioneer.com/india/jitendra-singh-opens-world-landslide-forum-in-faridabad",
+  "added": "2026-12-27",
+  "detail": "It ran to 27 November at Amrita Vishwa Vidyapeetham and ended with a Faridabad Declaration.",
+  "detailHi": "यह 27 नवंबर तक अमृता विश्व विद्यापीठम में चला और फरीदाबाद घोषणापत्र के साथ खत्म हुआ।",
+  "detailUrl": "https://dailypioneer.com/india/world-landslide-forum-wraps-up-in-india-backs-science-role",
+  "districts": [
+   "HR:Faridabad"
+  ]
+ },
+ {
+  "id": "1123-3",
   "month": 11,
   "day": 23,
   "states": [
@@ -1243,7 +1230,7 @@
   "detailUrl": "https://www.drishtiias.com/daily-updates/daily-news-analysis/renaming-west-bengal-as-paschimbanga-history-and-constitutional-procedure"
  },
  {
-  "id": "1123-3",
+  "id": "1123-4",
   "month": 11,
   "day": 23,
   "states": [

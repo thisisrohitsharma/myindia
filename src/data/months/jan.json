@@ -161,6 +161,26 @@
   "detailHi": "तकनीक CSIR की है और पराली जलाने का प्रदूषण भी घटाती है।"
  },
  {
+  "id": "0107-2",
+  "month": 1,
+  "day": 7,
+  "states": [
+   "HR"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "US announces its exit from the International Solar Alliance, based in Gurugram",
+  "hi": "अमेरिका ने गुरुग्राम स्थित अंतरराष्ट्रीय सौर गठबंधन से निकलने की घोषणा की",
+  "url": "https://www.newsonair.gov.in/us-withdraws-from-over-60-global-organizations-including-several-un-bodies-and-international-solar-alliance",
+  "added": "2026-12-27",
+  "detail": "It was one of 66 bodies the US chose to leave. Indian sources said the alliance would carry on its work.",
+  "detailHi": "यह उन 66 संस्थाओं में है जिन्हें अमेरिका ने छोड़ने का फैसला किया। भारतीय सूत्रों ने कहा कि गठबंधन अपना काम जारी रखेगा।",
+  "detailUrl": "https://www.thestatesman.com/world/international-solar-alliance-to-remain-focused-on-its-objectives-despite-us-withdrawal-sources-1503537691.html",
+  "districts": [
+   "HR:Gurugram"
+  ]
+ },
+ {
   "id": "0108-1",
   "month": 1,
   "day": 8,
@@ -971,25 +991,6 @@
   "detailUrl": "https://www.mofa.gov.ae/en/MediaHub/News/2026/1/31/Al-Marar-India",
   "districts": [
    "DL:Delhi"
-  ]
- },
- {
-  "id": "0131-2",
-  "month": 1,
-  "day": 31,
-  "states": [
-   "HR"
-  ],
-  "sector": "W",
-  "major": false,
-  "title": "US announces its exit from the International Solar Alliance, based in Gurugram",
-  "hi": "अमेरिका ने गुरुग्राम स्थित अंतरराष्ट्रीय सौर गठबंधन से निकलने की घोषणा की",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27",
-  "detail": "The US had joined in 2021.",
-  "detailHi": "अमेरिका 2021 में इसमें शामिल हुआ था।",
-  "districts": [
-   "HR:Gurugram"
   ]
  },
  {

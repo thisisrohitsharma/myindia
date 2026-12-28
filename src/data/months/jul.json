@@ -1247,6 +1247,23 @@
   "detailHi": "यह आंकड़ा राज्य सरकार का है।"
  },
  {
+  "id": "0725-4",
+  "month": 7,
+  "day": 25,
+  "states": [
+   "OD"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Drilling starts on a deepwater gas well off Odisha under the Samudra Manthan campaign",
+  "hi": "समुद्र मंथन अभियान के तहत ओडिशा तट के पास गहरे समुद्र में गैस कुएं की खुदाई शुरू",
+  "url": "https://www.newsbytesapp.com/news/business/ongc-strikes-gas-in-deepwater-well-off-odisha-coast/story",
+  "added": "2026-12-28",
+  "detail": "Petroleum minister Hardeep Singh Puri launched it. ONGC found gas there on 18 September.",
+  "detailHi": "पेट्रोलियम मंत्री हरदीप सिंह पुरी ने शुरुआत की। ONGC को यहां 18 सितंबर को गैस मिली।",
+  "detailUrl": "https://themachinemaker.com/news/ongc-strikes-gas-in-mahanadi-deepwater-block/"
+ },
+ {
   "id": "0726-1",
   "month": 7,
   "day": 26,

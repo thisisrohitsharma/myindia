@@ -162,10 +162,11 @@
   "major": false,
   "title": "Supreme Court orders a 10 km mining buffer around protected wetlands",
   "hi": "सुप्रीम कोर्ट: संरक्षित आर्द्रभूमियों के 10 किमी दायरे में खनन पर रोक",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://www.outlookindia.com/national/ramsar-sites-and-mining-what-the-supreme-courts-latest-clarification-means-for-wetlands",
   "added": "2026-12-27",
-  "detail": "It widens a rule made for the Asan wetland in Uttarakhand.",
-  "detailHi": "यह उत्तराखंड की आसन आर्द्रभूमि के नियम को पूरे देश पर लागू करता है।"
+  "detail": "Mining inside the buffer needs prior approval. The rule was first made for the Asan wetland in Uttarakhand.",
+  "detailHi": "इस दायरे में खनन के लिए पहले मंज़ूरी चाहिए। यह नियम पहले उत्तराखंड की आसन आर्द्रभूमि के लिए बना था।",
+  "detailUrl": "https://www.verdictum.in/amp/supreme-court/presence-wetland-conservation-reserves-himachal-10-km-mining-restraint-1619167"
  },
  {
   "id": "0804-3",
@@ -250,6 +251,22 @@
   "added": "2026-12-28",
   "detail": "Governor Sanjay Malhotra said so. The notes will be on trial first.",
   "detailHi": "गवर्नर संजय मल्होत्रा ने यह बताया। पहले इन नोटों का परीक्षण होगा।"
+ },
+ {
+  "id": "0805-4",
+  "month": 8,
+  "day": 5,
+  "states": [
+   "GJ"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Gujarat bans imitation paneer, cheese and butter",
+  "hi": "गुजरात में नकली पनीर, चीज़ और मक्खन पर रोक",
+  "url": "https://www.downtoearth.org.in/amp/story/food/after-chhattisgarh-and-maharashtra-gujarat-bans-analogue-paneer-cheese-and-butter",
+  "added": "2026-12-28",
+  "detail": "It was the third state to do so, after Chhattisgarh and Maharashtra.",
+  "detailHi": "छत्तीसगढ़ और महाराष्ट्र के बाद ऐसा करने वाला यह तीसरा राज्य है।"
  },
  {
   "id": "0806-1",
@@ -539,6 +556,22 @@
   ]
  },
  {
+  "id": "0812-4",
+  "month": 8,
+  "day": 12,
+  "states": [
+   "MP"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Madhya Pradesh bans imitation paneer and other copied dairy products",
+  "hi": "मध्य प्रदेश में नकली पनीर और दूसरे नकली डेयरी उत्पादों पर रोक",
+  "url": "https://freepressjournal.in/bhopal/mp-bans-analogue-paneer-manufacture-sale-and-storage-prohibited-with-immediate-effect",
+  "added": "2026-12-28",
+  "detail": "Making, storing and selling them were all barred at once.",
+  "detailHi": "इन्हें बनाने, रखने और बेचने, तीनों पर तुरंत रोक लगी।"
+ },
+ {
   "id": "0813-1",
   "month": 8,
   "day": 13,
@@ -681,10 +714,11 @@
   "major": false,
   "title": "QpiAI opens a quantum chip facility in Bengaluru",
   "hi": "QpiAI ने बेंगलुरु में क्वांटम चिप केंद्र खोला",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://yourstory.com/2026/08/qpiai-asia-largest-quantum-chip-foundry-targets-10000-qubit-processors",
   "added": "2026-12-28",
-  "detail": "The plant is at Jakkur, in a 70,000 sq ft research centre.",
-  "detailHi": "यह जक्कूर में 70,000 वर्ग फुट के अनुसंधान केंद्र में है।",
+  "detail": "It can make processors with up to 128 qubits. The company has put in $20 to 25 million.",
+  "detailHi": "यहां 128 क्यूबिट तक के प्रोसेसर बन सकते हैं। कंपनी ने 2 से 2.5 करोड़ डॉलर लगाए हैं।",
+  "detailUrl": "https://thequantuminsider.com/2026/08/17/qpiai-opens-quantum-chip-foundry-in-india-targets-10000-qubit-processors/",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -818,12 +852,13 @@
   ],
   "sector": "H",
   "major": false,
-  "title": "Himachal bans the making and sale of imitation paneer",
-  "hi": "हिमाचल ने नकली पनीर बनाने और बेचने पर रोक लगाई",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "title": "Himachal bars imitation paneer from being made or sold as real paneer",
+  "hi": "हिमाचल में नकली पनीर को असली बताकर बनाने और बेचने पर रोक",
+  "url": "https://www.tribuneindia.com/news/himachal/himachal-bans-manufacture-sale-of-fake-paneer-made-with-vegetable-oil-for-one-year/",
   "added": "2026-12-27",
-  "detail": "It covers products that use vegetable oil in place of milk fat.",
-  "detailHi": "इसमें दूध की वसा की जगह वनस्पति तेल वाले उत्पाद आते हैं।"
+  "detail": "The order lasts one year. Non-dairy versions can still be sold if they are clearly labelled.",
+  "detailHi": "आदेश एक साल के लिए है। साफ लेबल के साथ गैर-डेयरी विकल्प बेचे जा सकते हैं।",
+  "detailUrl": "https://dairybusinessmea.com/2026/08/27/india-bans-sale-of-analogue-paneer-as-genuine-dairy/"
  },
  {
   "id": "0821-1",

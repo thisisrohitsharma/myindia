@@ -70,10 +70,11 @@
   "major": false,
   "title": "Torch relay for the Khelo India Youth Games starts in Hyderabad",
   "hi": "हैदराबाद से खेलो इंडिया यूथ गेम्स की मशाल रिले शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
+  "url": "https://telanganatoday.com/khelo-india-torch-relay-begins-ahead-of-youth-games-in-telangana",
   "added": "2026-12-27",
-  "detail": "The relay crossed all 33 districts in eight days.",
-  "detailHi": "मशाल आठ दिन में सभी 33 ज़िलों से गुज़री।",
+  "detail": "Two vehicles were to cover all 33 districts by 8 December.",
+  "detailHi": "दो वाहनों को 8 दिसंबर तक सभी 33 ज़िलों से गुज़रना था।",
+  "detailUrl": "https://www.thehansindia.com/sports/khelo-india-torch-relay-begins-in-telangana-1147590",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -239,8 +240,11 @@
   "major": false,
   "title": "Raipur ships its first organic chamomile, about 910 kg, to Germany",
   "hi": "रायपुर से जैविक कैमोमाइल की पहली खेप, करीब 910 किलो, जर्मनी भेजी गई",
-  "url": "https://www.gktoday.in/current-affairs/category/chhattisgarh/",
+  "url": "https://ddindia.co.in/2026/12/apeda-facilitates-first-ever-export-of-organic-certified-chamomile-dried-flowers-from-chhattisgarh-to-germany/",
   "added": "2026-12-28",
+  "detail": "The dried flowers went to Hamburg. The price is said to be over 70% higher than at home.",
+  "detailHi": "सूखे फूल हैम्बर्ग भेजे गए। कीमत घरेलू बाज़ार से 70% से ज़्यादा बताई गई है।",
+  "detailUrl": "https://swarajyamag.com/business/chhattisgarh-ships-910-kg-of-certified-organic-dried-chamomile-flowers-to-germany-in-first-export-consignment",
   "districts": [
    "CG:Raipur"
   ]
@@ -1304,6 +1308,22 @@
   "districts": [
    "DL:Delhi"
   ]
+ },
+ {
+  "id": "1223-3",
+  "month": 12,
+  "day": 23,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Government data shows 70 of 500 hostels in a tribal welfare scheme are complete",
+  "hi": "सरकारी आंकड़े: आदिवासी कल्याण योजना के 500 में से 70 छात्रावास पूरे",
+  "url": "https://deccanherald.com/india/three-years-on-86-hostels-under-pms-flagship-tribal-welfare-scheme-remain-incomplete-4265432",
+  "added": "2026-12-28",
+  "detail": "The scheme is PM-JANMAN. Andhra Pradesh has 44 of the finished hostels.",
+  "detailHi": "योजना का नाम पीएम-जनमन है। पूरे हुए छात्रावासों में से 44 आंध्र प्रदेश में हैं।"
  },
  {
   "id": "1224-1",

@@ -51,6 +51,23 @@
   "detailUrl": "https://www.indiatodayne.in/mizoram/story/mizoram-govt-launches-support-price-procurement-drive-for-four-key-crops-from-february-1335434-2026-01-23"
  },
  {
+  "id": "0202-3",
+  "month": 2,
+  "day": 2,
+  "states": [
+   "TR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "A village committee in Sepahijala, Tripura, ranks first in the national panchayat index",
+  "hi": "राष्ट्रीय पंचायत सूचकांक में त्रिपुरा के सिपाहीजाला की एक ग्राम समिति पहले स्थान पर",
+  "url": "https://www.indiatodayne.in/tripura/story/tripuras-gram-panchayat-tops-india-in-panchayat-advancement-index-20-two-more-came-as-third-and-fourth-1340348-2026-02-02",
+  "added": "2026-12-28",
+  "detail": "Jugal Kishore Nagar scored 88.44. Nearly 2.5 lakh village councils were compared.",
+  "detailHi": "जुगल किशोर नगर को 88.44 अंक मिले। करीब 2.5 लाख ग्राम पंचायतों की तुलना हुई।",
+  "detailUrl": "https://boroktimes.com/tripura-excels-nationally-in-panchayat-advancement-index-2-0-rankings"
+ },
+ {
   "id": "0203-1",
   "month": 2,
   "day": 3,
@@ -87,23 +104,6 @@
  },
  {
   "id": "0203-3",
-  "month": 2,
-  "day": 3,
-  "states": [
-   "TR"
-  ],
-  "sector": "P",
-  "major": false,
-  "title": "Tripura tops the national index of village council progress",
-  "hi": "पंचायत प्रगति के राष्ट्रीय सूचकांक में त्रिपुरा सबसे ऊपर",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28",
-  "detail": "Jugal Kishore Nagar led the list with a score of 88.44.",
-  "detailHi": "जुगल किशोर नगर 88.44 अंक के साथ सूची में सबसे ऊपर रहा।",
-  "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026"
- },
- {
-  "id": "0203-4",
   "month": 2,
   "day": 3,
   "states": [
@@ -1102,6 +1102,23 @@
  },
  {
   "id": "0226-8",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "MN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Justice Balbir Singh Chauhan is named to lead the inquiry into the 2023 Manipur violence",
+  "hi": "2023 की मणिपुर हिंसा की जांच की अगुवाई न्यायमूर्ति बलबीर सिंह चौहान को",
+  "url": "https://www.newsonair.gov.in/centre-appoints-justice-balbir-singh-chauhan-as-new-chairperson-of-commission-of-inquiry-investigating-violence-in-manipur",
+  "added": "2026-12-27",
+  "detail": "He replaced Justice Ajai Lamba, who resigned, and took charge on 1 March.",
+  "detailHi": "वे इस्तीफा देने वाले न्यायमूर्ति अजय लांबा की जगह आए और 1 मार्च को पद संभाला।",
+  "detailUrl": "https://theprint.in/india/justice-b-s-chauhan-to-lead-panel-probing-manipur-violence/2864852"
+ },
+ {
+  "id": "0226-9",
   "month": 2,
   "day": 26,
   "states": [
