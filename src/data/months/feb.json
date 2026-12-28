@@ -48,26 +48,6 @@
   "added": "2026-12-28"
  },
  {
-  "id": "0202-3",
-  "month": 2,
-  "day": 2,
-  "states": [
-   "BR",
-   "GJ"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "Patna Bird Sanctuary and Chhari-Dhand join the Ramsar list, taking India to 98 sites",
-  "hi": "पटना पक्षी अभयारण्य और छारी-ढंढ रामसर सूची में, भारत के 98 स्थल",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28",
-  "detail": "India had 26 such sites in 2014.",
-  "detailHi": "2014 में भारत के ऐसे 26 स्थल थे।",
-  "districts": [
-   "BR:Patna"
-  ]
- },
- {
   "id": "0203-1",
   "month": 2,
   "day": 3,
@@ -269,22 +249,6 @@
   "month": 2,
   "day": 8,
   "states": [
-   "XX"
-  ],
-  "sector": "W",
-  "major": false,
-  "title": "India and Malaysia agree to link digital payments during PM Modi's visit",
-  "hi": "प्रधानमंत्री मोदी के दौरे में भारत और मलेशिया डिजिटल भुगतान जोड़ने पर सहमत",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "UPI was linked with Malaysia's DuitNow QR codes on 20 February.",
-  "detailHi": "20 फरवरी को UPI मलेशिया के DuitNow QR से जुड़ा।"
- },
- {
-  "id": "0208-2",
-  "month": 2,
-  "day": 8,
-  "states": [
    "DL"
   ],
   "sector": "G",
@@ -300,7 +264,7 @@
   ]
  },
  {
-  "id": "0208-3",
+  "id": "0208-2",
   "month": 2,
   "day": 8,
   "states": [
@@ -485,6 +449,23 @@
   "month": 2,
   "day": 12,
   "states": [
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "India's UPI signs a deal to link with Malaysia's QR payment network",
+  "hi": "भारत के UPI ने मलेशिया के QR भुगतान नेटवर्क से जुड़ने का समझौता किया",
+  "url": "https://paynet.my/about-us/media-centre/press-release/payments-network-malaysia-and-india-npci-international-sign-agreement-to-enable-cross-border-qr-payments.html",
+  "added": "2026-12-27",
+  "detail": "PM Modi had said in Kuala Lumpur on 7 February that UPI would come to Malaysia soon.",
+  "detailHi": "प्रधानमंत्री मोदी ने 7 फरवरी को कुआलालंपुर में कहा था कि UPI जल्द मलेशिया आएगा।",
+  "detailUrl": "https://www.thestar.com.my/news/nation/2026/02/07/india039s-unified-payments-interface-system-to-enter-malaysian-market-says-modi"
+ },
+ {
+  "id": "0212-3",
+  "month": 2,
+  "day": 12,
+  "states": [
    "AP"
   ],
   "sector": "S",
@@ -497,7 +478,7 @@
   "detailHi": "यह राष्ट्रीय क्वांटम मिशन का हिस्सा है, जिसमें 43 संस्थानों के लिए करीब ₹6,000 करोड़ हैं।"
  },
  {
-  "id": "0212-3",
+  "id": "0212-4",
   "month": 2,
   "day": 12,
   "states": [

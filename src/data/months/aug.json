@@ -890,41 +890,23 @@
   "month": 8,
   "day": 24,
   "states": [
-   "MH"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Kanda Express trains start moving onions out of Nashik",
-  "hi": "नासिक से प्याज़ ढोने वाली कांदा एक्सप्रेस ट्रेनें शुरू",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
-  "added": "2026-12-27",
-  "detail": "They run to Delhi, Chennai, Kochi and Guwahati.",
-  "detailHi": "ये दिल्ली, चेन्नई, कोच्चि और गुवाहाटी जाती हैं।",
-  "districts": [
-   "MH:Nashik"
-  ]
- },
- {
-  "id": "0824-2",
-  "month": 8,
-  "day": 24,
-  "states": [
    "HR"
   ],
   "sector": "D",
   "major": false,
   "title": "NSG begins its first commando course for women at Manesar, Gurugram",
   "hi": "NSG ने गुरुग्राम के मानेसर में महिलाओं का पहला कमांडो कोर्स शुरू किया",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://telanganatoday.com/she-who-dares-leads-nsg-launches-first-commando-conversion-course-for-women-personnel",
   "added": "2026-12-27",
-  "detail": "The course lasts 12 weeks and takes women from state police and central forces.",
-  "detailHi": "12 हफ्ते के कोर्स में राज्य पुलिस और केंद्रीय बलों की महिलाएं हैं।",
+  "detail": "The course lasts 12 weeks. The first group included 25 women from the Rajasthan police.",
+  "detailHi": "कोर्स 12 हफ्ते का है। पहले समूह में राजस्थान पुलिस की 25 महिलाएं थीं।",
+  "detailUrl": "https://dailypioneer.com/news/slug-lite/at-manesar-nsg-training-academy-women-step-into-the-world-of-black-cats?year=2026",
   "districts": [
    "HR:Gurugram"
   ]
  },
  {
-  "id": "0824-3",
+  "id": "0824-2",
   "month": 8,
   "day": 24,
   "states": [
@@ -941,7 +923,7 @@
   "detailUrl": "https://www.freepressjournal.in/business/government-lifts-export-restrictions-on-wheat-flour-maida-and-semolina"
  },
  {
-  "id": "0824-4",
+  "id": "0824-3",
   "month": 8,
   "day": 24,
   "states": [
@@ -974,7 +956,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0826-2",
+  "id": "0826-3",
   "month": 8,
   "day": 26,
   "states": [
@@ -1005,6 +987,26 @@
   "hi": "राजनाथ सिंह ने DRDO की मिसाइल तकनीक निजी कंपनियों के लिए खोली",
   "url": "https://m.economictimes.com/news/defence/rajnath-singh-opens-drdo-missile-tech-to-private-sector/articleshow/133523823.cms",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0826-2",
+  "month": 8,
+  "day": 26,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "The season's first Kanda Express leaves Nashik with onions for Delhi",
+  "hi": "इस मौसम की पहली कांदा एक्सप्रेस नासिक से दिल्ली के लिए प्याज़ लेकर चली",
+  "url": "https://www.businesstoday.in/amp/latest/economy/story/govt-starts-buffer-onion-releases-as-festive-demand-nears-551618-2026-08-26",
+  "added": "2026-12-27",
+  "detail": "Protests in Nashik delayed it. It reached Delhi on 28 August with about 453 tonnes.",
+  "detailHi": "नासिक में विरोध से इसमें देरी हुई। यह 28 अगस्त को करीब 453 टन प्याज़ लेकर दिल्ली पहुंची।",
+  "detailUrl": "https://theprint.in/economy/kanda-express-carrying-453-tonnes-of-onion-from-nashik-reaches-delhi-to-help-cool-prices/3027455/",
+  "districts": [
+   "MH:Nashik"
+  ]
  },
  {
   "id": "0827-1",
@@ -1053,10 +1055,11 @@
   "major": false,
   "title": "Hindalco opens a plant in Belagavi",
   "hi": "हिंडाल्को ने बेलगावी में संयंत्र शुरू किया",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "url": "https://hindalco.com/media/press-releases/hindalco-commissions-indias-first-superfine-ppt-ath-plant-strengthening-indias-self-reliance-in-cable-fire-safety",
   "added": "2026-12-28",
-  "detail": "It makes a fine alumina material used for fire safety.",
-  "detailHi": "यहां अग्नि सुरक्षा में काम आने वाला महीन एल्युमिना पदार्थ बनता है।",
+  "detail": "It makes a fine alumina material that helps cables resist fire. It can make 30,000 tonnes a year.",
+  "detailHi": "यहां महीन एल्युमिना पदार्थ बनता है जो केबल को आग से बचाता है। क्षमता साल में 30,000 टन है।",
+  "detailUrl": "https://www.kotakneo.com/news/sectors/hindalco-first-superfine-ppt-ath-plant-belagavi/",
   "districts": [
    "KA:Belagavi"
   ]

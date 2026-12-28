@@ -8,6 +8,6 @@ const pick: Record<string, string[]> = {
   defence: ["Visakhapatnam hosts the International Fleet", "DRDO flies TARA", "Stealth frigate INS Mahendragiri", "The Kusha long-range", "The first fully Indian-made AK-203"],
   culture: ["Manipuri film Boong", "Sarnath joins", "Guwahati airport's new terminal wins"],
   society: ["Kalpetta in Wayanad", "Sikkim is declared fully literate", "Uttarakhand is reported", "PM Modi opens the last sections of the Western freight", "Mahesh Kakde", "Lakshadweep is declared fully literate"],
-  nature: ["Patna Bird Sanctuary", "Glaw Lake becomes", "Chandigarh's Sukhna", "Four cubs born at Kuno on Cheetah Day"] };
+  nature: ["Two bird wetlands, in Etah", "Glaw Lake becomes", "Chandigarh's Sukhna", "Four cubs born at Kuno on Cheetah Day"] };
 export const proudKinds: [string, string, string][] = [["science", "Science and space", "विज्ञान और अंतरिक्ष"], ["sport", "Sport", "खेल"], ["build", "Built and opened", "निर्माण"], ["industry", "Industry", "उद्योग"], ["defence", "Defence", "रक्षा"], ["culture", "Culture", "संस्कृति"], ["society", "People", "समाज"], ["nature", "Nature", "प्रकृति"]];
 export const proud: (ArchiveEvent & { kind: string })[] = Object.entries(pick).flatMap(([kind, l]) => l.map(s => { const e = events.filter(x => x.title.startsWith(s)); if (e.length !== 1) throw new Error(`proud.ts: ${s} matches ${e.length}`); return { ...e[0], kind }; })).sort((a, b) => a.month - b.month || (a.day ?? 32) - (b.day ?? 32));

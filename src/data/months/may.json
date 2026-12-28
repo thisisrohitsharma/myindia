@@ -710,10 +710,11 @@
   "major": false,
   "title": "Oil India reports a new natural gas find in Jaisalmer",
   "hi": "ऑयल इंडिया को जैसलमेर में प्राकृतिक गैस का नया भंडार मिला",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://www.indianchemicalnews.com/gas/oil-india-strikes-fresh-gas-in-rajasthans-dandewala-field-30528",
   "added": "2026-12-27",
-  "detail": "The find is in the Dandewala field.",
-  "detailHi": "यह दांडेवाला क्षेत्र में मिली है।",
+  "detail": "It is in the Dandewala field. The well gave about 25,000 cubic metres a day in tests.",
+  "detailHi": "यह दांडेवाला क्षेत्र में है। जांच में कुएं से रोज़ करीब 25,000 घन मीटर गैस निकली।",
+  "detailUrl": "https://www.psuconnect.in/psu-news/oil-india-discovers-new-gas-potential-in-rajasthan-dandewala-field",
   "districts": [
    "RJ:Jaisalmer"
   ]
@@ -970,8 +971,11 @@
   "major": false,
   "title": "Haryana starts a Tele-ECG service at 600 government health centres",
   "hi": "हरियाणा के 600 सरकारी स्वास्थ्य केंद्रों में टेली-ईसीजी सेवा शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs",
-  "added": "2026-12-27"
+  "url": "https://ommcomnews.com/india-news/haryana-cm-opens-lays-foundation-stone-of-nine-healthcare-projects-worth-rs-100-crore/",
+  "added": "2026-12-27",
+  "detail": "Specialists read the heart tests from a distance. The service costs about ₹3 crore a year.",
+  "detailHi": "विशेषज्ञ दूर से हृदय की जांच रिपोर्ट पढ़ते हैं। सेवा पर साल में करीब ₹3 करोड़ खर्च है।",
+  "detailUrl": "https://www.outlookindia.com/announcements/news-media-wire/winning-the-golden-hour-how-haryana-showcases-a-better-way-to-fight-non-communicable-diseases-dr-sumita-misra"
  },
  {
   "id": "0529-3",

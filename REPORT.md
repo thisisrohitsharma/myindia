@@ -6,10 +6,10 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 964 |
-| Days with an event | 359 | 357 |
-| Districts named by an event | 191 of 724 | 216 of 724 |
-| Events with a second line of detail | 417 | 552 |
+| Events | 823 | 967 |
+| Days with an event | 359 | 358 |
+| Districts named by an event | 191 of 724 | 217 of 724 |
+| Events with a second line of detail | 417 | 556 |
 
 Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
@@ -21,11 +21,11 @@ Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had 
 | Infrastructure | 122 |
 | Defence | 71 |
 | Society, education | 68 |
-| Law, crime | 57 |
+| Law, crime | 58 |
 | Culture, film | 58 |
 | Environment | 62 |
 | World, trade | 51 |
-| Sport | 59 |
+| Sport | 61 |
 | Startups, tech | 44 |
 | Science, space | 42 |
 | Health | 29 |
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 216 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 217 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Seventy-nine more small events were moved from exam-preparation sites to original reports. Twenty-one were wrong:
+Ninety-six more small events were moved from exam-preparation sites to original reports. Twenty-six were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -78,22 +78,27 @@ Seventy-nine more small events were moved from exam-preparation sites to origina
 - The GAGAN landing at Udaipur was the first by a jet. Propeller planes had used the system since 2022.
 - Maharashtra's anti-conversion law was published on 30 July. Reports differ on the day it took effect, so the entry no longer gives one.
 - The AFSPA extension was announced on 25 September, not 26 September.
+- Patna Bird Sanctuary is in Etah, Uttar Pradesh, not in Bihar. The two Ramsar sites were announced on 30 January, not 2 February.
+- The deal to link UPI with Malaysia's payment network was signed on 12 February, not during the Prime Minister's visit on 8 February.
+- The season's first Kanda Express left Nashik on 26 August, after a delay. The entry said 24 August.
+- The bullet train bridge at Bhiwandi is the first steel bridge in Maharashtra, not the first on the line.
+- Odisha announced free education on 12 June. Its cabinet approved the scheme on 1 July.
 
-These moves fill 13 July but leave 14 June and 16 July without an event.
+These moves leave 14 June without an event.
 
 The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it.
 
 ## How far to trust it
 
-- 213 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 144 entries against original sources, 30 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 196 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 161 entries against original sources, 35 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
 
 ## Still open
 
-1. 4 January, 1 May, 14 June and 16 July. No event dated to the first two was found. The last two have not been searched yet.
-2. The second line for 412 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+1. 4 January, 1 May and 14 June. No event with a source that can be linked was found for them.
+2. The second line for 411 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

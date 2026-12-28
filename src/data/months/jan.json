@@ -896,6 +896,28 @@
   "month": 1,
   "day": 30,
   "states": [
+   "UP",
+   "GJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Two bird wetlands, in Etah (Uttar Pradesh) and Kutch (Gujarat), join the Ramsar list, taking India to 98 sites",
+  "hi": "एटा (उत्तर प्रदेश) और कच्छ (गुजरात) के दो पक्षी स्थल रामसर सूची में, भारत के 98 स्थल",
+  "url": "https://www.devdiscourse.com/article/science-environment/3788575-india-adds-two-new-ramsar-wetlands-ahead-of-world-wetlands-day",
+  "added": "2026-12-28",
+  "detail": "They are Patna Bird Sanctuary and Chhari-Dhand. India had 26 such sites in 2014.",
+  "detailHi": "ये पटना पक्षी अभयारण्य और छारी-ढंढ हैं। 2014 में भारत के ऐसे 26 स्थल थे।",
+  "detailUrl": "https://swarajyamag.com/amp/story/states%2Findias-ramsar-network-grows-to-98-with-inclusion-of-ups-patna-bird-sanctuary-and-gujarats-chhari-dhand-wetlands",
+  "districts": [
+   "UP:Etah",
+   "GJ:Kutch"
+  ]
+ },
+ {
+  "id": "0130-4",
+  "month": 1,
+  "day": 30,
+  "states": [
    "AS"
   ],
   "sector": "P",

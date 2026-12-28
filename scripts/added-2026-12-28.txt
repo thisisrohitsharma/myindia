@@ -65,7 +65,7 @@ Centre clears buying over 3 lakh tonnes of pulses and oilseeds from farmers in t
 Arunachal's first toy train starts at Tezu in Lohit district
 State Bank of India pays the government a dividend of ₹8,813 crore
 A ₹1,359 crore upgrade of the Nagaur-Bikaner highway is cleared
-Odisha makes education free from kindergarten to postgraduate level
+Odisha announces free education from kindergarten to postgraduate level
 Gujarat unveils a new industrial policy in Gandhinagar
 Telangana starts a breakfast scheme
 IIT Delhi leads the IITs in the QS 2027 rankings at 118, ahead of Bombay at 134
@@ -81,7 +81,7 @@ A ₹2,448.70 crore Kochi-Thoothukudi gas pipeline is cleared
 India Mobile Congress opens in New Delhi, running to 10 October
 Shubman Gill and Smriti Mandhana are honoured at the BCCI awards
 A hatchery for ornamental sea fish opens at Kavaratti
-Patna Bird Sanctuary and Chhari-Dhand join the Ramsar list, taking India to 98 sites
+Two bird wetlands, in Etah (Uttar Pradesh) and Kutch (Gujarat), join the Ramsar list, taking India to 98 sites
 DRDO flight-tests a solid fuel ducted ramjet from Chandipur
 The foundation is laid for the Amaravati Quantum Centre
 Green tribunal upholds the environmental clearance for the Great Nicobar project
@@ -112,7 +112,7 @@ Karnataka makes Tulu an additional administrative language for Dakshina Kannada 
 Maruti Suzuki starts a green hydrogen pilot plant at Manesar
 India's first LNG-powered train is flagged off from Sabarmati, Ahmedabad
 Jharkhand's Mandar drum gets a GI tag
-The first steel bridge of the Mumbai-Ahmedabad bullet train is launched at Bhiwandi
+Maharashtra's first steel bridge for the bullet train is launched at Bhiwandi
 Work begins on a glacial lake warning system at Vasundhara Tal, Chamoli
 Dushyant Kumar Gautam takes office as governor of Sikkim
 Punjab starts mental health clubs in 40 colleges
@@ -328,3 +328,6 @@ Ladakh is told all seven of its districts will get hill councils
 Delhi launches an AI-based portal to watch dust from building sites
 Goa Police receive the President's Colour
 Telangana bans imitation paneer for a year
+Puducherry publishes the approved design of its police force's President's Colour
+The eighth Khelo India Youth Games open in Hyderabad
+Maharashtra wins the Khelo India Youth Games for the fourth time in a row

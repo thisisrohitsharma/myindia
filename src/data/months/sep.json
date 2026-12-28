@@ -1055,10 +1055,11 @@
   "major": false,
   "title": "A ₹2,448.70 crore Kochi-Thoothukudi gas pipeline is cleared",
   "hi": "₹2,448.70 करोड़ की कोच्चि-तूतुकुड़ी गैस पाइपलाइन मंज़ूर",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.freepressjournal.in/business/ioc-clears-244870-crore-gas-pipeline-42465-km-route-to-link-kochi-and-thoothukudi",
   "added": "2026-12-28",
-  "detail": "Indian Oil will build the 425 km line.",
-  "detailHi": "इंडियन ऑयल 425 किमी की यह लाइन बनाएगी।",
+  "detail": "Indian Oil's board approved it. The line will run about 425 km through Kanyakumari.",
+  "detailHi": "इसे इंडियन ऑयल के बोर्ड ने मंज़ूरी दी। लाइन कन्याकुमारी होते हुए करीब 425 किमी लंबी होगी।",
+  "detailUrl": "https://www.psuconnect.in/psu-news/indianoil-approves-2-449-crore-gas-pipeline-from-kochi-to-thoothukudi/65169",
   "districts": [
    "KL:Ernakulam",
    "TN:Thoothukkudi"
@@ -1280,10 +1281,11 @@
   "major": false,
   "title": "Paradip in Jagatsinghpur is named a mega port",
   "hi": "जगतसिंहपुर का पारादीप मेगा पोर्ट घोषित",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://news.webindia123.com/news/articles/india/20260925/4503549.html",
   "added": "2026-12-27",
-  "detail": "The status comes under the Indian Ports Act of 2025.",
-  "detailHi": "यह दर्जा 2025 के भारतीय बंदरगाह कानून के तहत है।",
+  "detail": "It is the only one on the east coast. Deendayal, Jawaharlal Nehru and Mundra ports got the status too.",
+  "detailHi": "पूर्वी तट पर यह अकेला है। दीनदयाल, जवाहरलाल नेहरू और मुंद्रा बंदरगाहों को भी यह दर्जा मिला।",
+  "detailUrl": "https://swarajyamag.com/infrastructure/india-designates-paradip-deendayal-jnpa-and-mundra-as-mega-ports",
   "districts": [
    "OD:Jagatsinghpur"
   ]
@@ -1478,14 +1480,14 @@
   ],
   "sector": "I",
   "major": false,
-  "title": "The first steel bridge of the Mumbai-Ahmedabad bullet train is launched at Bhiwandi",
-  "hi": "मुंबई-अहमदाबाद बुलेट ट्रेन का पहला स्टील पुल भिवंडी में लगाया गया",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "title": "Maharashtra's first steel bridge for the bullet train is launched at Bhiwandi",
+  "hi": "बुलेट ट्रेन का महाराष्ट्र में पहला स्टील पुल भिवंडी में लगाया गया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2315946",
   "added": "2026-12-28",
-  "detail": "It crosses National Highway 3.",
-  "detailHi": "यह राष्ट्रीय राजमार्ग 3 के ऊपर है।",
+  "detail": "It is 100 metres long. Sixteen of the 28 steel bridges on the Mumbai-Ahmedabad line are now done.",
+  "detailHi": "यह 100 मीटर लंबा है। मुंबई-अहमदाबाद लाइन के 28 में से 16 स्टील पुल पूरे हो चुके हैं।",
+  "detailUrl": "https://www.businesstoday.in/india/story/mumbai-ahmedabad-bullet-train-project-hits-milestone-as-first-steel-bridge-launched-in-maharashtra-558569-2026-09-29",
   "districts": [
-   "MH:Mumbai",
    "MH:Thane"
   ]
  },

@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 964 events on 357 days, 552 with a second line. 213 events, none of them big, still link to exam-preparation sites.
+- State: 967 events on 358 days, 556 with a second line. 196 events, none of them big, still link to exam-preparation sites.
 
 ## Rules
 
@@ -20,7 +20,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 ## One round
 
 1. Take up to 20 events that link to an exam-preparation site, big ones first. Search for a ministry page, broadcaster or newspaper for each.
-2. Check the date, the numbers and the wording. Of 144 checked so far, 30 were wrong, mostly in the date.
+2. Check the date, the numbers and the wording. Of 161 checked so far, 35 were wrong, mostly in the date.
 3. Edit the text files, never `src/data/months/*.json`, which are generated:
    - `scripts/new-events.txt`: `MMDD|STATES|SECTOR|MAJOR|English|URL|Hindi`
    - `scripts/events.txt` and `scripts/extra-events.txt`: the Hindi is in `scripts/hindi.txt`, line by line, so change dates in both
@@ -75,7 +75,7 @@ At most three rounds a day, to spare the plan's usage limits. Tell Rohit once, a
 
 ## Big events still to check
 
-None. Next: check dates of the smaller events that link to exam-preparation sites. Of 99 smaller ones checked on 28 December, 25 were wrong.
+None. Next: check dates of the smaller events that link to exam-preparation sites. Of 116 smaller ones checked on 28 December, 30 were wrong.
 
 ## Where the newer pages get their data
 

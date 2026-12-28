@@ -89,10 +89,10 @@
   "major": false,
   "title": "The 27th Hornbill Festival opens at Kisama near Kohima",
   "hi": "कोहिमा के पास किसामा में 27वां हॉर्नबिल महोत्सव शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "url": "https://news24online.com/india/hornbill-festival-2026-begins-today-in-nagaland-know-its-theme-history-venue-and-why-it-is-called-the-festival-of-festivals/958634/",
   "added": "2026-12-28",
-  "detail": "The venue is about 12 km south of Kohima, and the festival runs to 10 December.",
-  "detailHi": "आयोजन स्थल कोहिमा से करीब 12 किमी दक्षिण में है और महोत्सव 10 दिसंबर तक है।",
+  "detail": "It opens on Nagaland's statehood day and runs to 10 December.",
+  "detailHi": "यह नागालैंड के राज्य दिवस पर शुरू होकर 10 दिसंबर तक चलता है।",
   "districts": [
    "NL:Kohima"
   ]
@@ -524,6 +524,26 @@
   "detailUrl": "https://www.sentinelassam.com/north-east-india-news/assam-news/guwahati-airport-terminal-2-wins-2026-prix-versailles-interior-design-award",
   "districts": [
    "AS:Kamrup Metropolitan"
+  ]
+ },
+ {
+  "id": "1211-3",
+  "month": 12,
+  "day": 11,
+  "states": [
+   "TS"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "The eighth Khelo India Youth Games open in Hyderabad",
+  "hi": "हैदराबाद में आठवें खेलो इंडिया यूथ गेम्स शुरू",
+  "url": "https://newsonair.gov.in/khelo-india-youth-games-2026-begins-with-grand-ceremony-in-hyderabad/",
+  "added": "2026-12-28",
+  "detail": "Events were also held in Khammam, Hanamkonda, Nizamabad and Mahabubnagar.",
+  "detailHi": "मुकाबले खम्मम, हनमकोंडा, निज़ामाबाद और महबूबनगर में भी हुए।",
+  "detailUrl": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
+  "districts": [
+   "TS:Hyderabad"
   ]
  },
  {
@@ -1153,10 +1173,11 @@
   "major": false,
   "title": "Arunachal's first toy train starts at Tezu in Lohit district",
   "hi": "अरुणाचल की पहली टॉय ट्रेन लोहित ज़िले के तेजू में शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "url": "https://www.deccanherald.com/india/arunachal-pradesh/after-darjeeling-toy-train-makes-debut-in-arunachal-pradesh-4264253",
   "added": "2026-12-28",
-  "detail": "Chief Minister Pema Khandu opened the train, called the Lohit Express, at Tezu Botanical Park.",
-  "detailHi": "मुख्यमंत्री पेमा खांडू ने तेजू बॉटनिकल पार्क में लोहित एक्सप्रेस नाम की ट्रेन शुरू की।",
+  "detail": "The Lohit Express runs in Tezu Botanical Park, on track that came from the Darjeeling railway.",
+  "detailHi": "लोहित एक्सप्रेस तेजू बॉटनिकल पार्क में दार्जिलिंग रेलवे से मिली पटरी पर चलती है।",
+  "detailUrl": "https://swarajyamag.com/news-brief/darjeelings-toy-train-heritage-reaches-arunachal-as-khandu-opens-lohit-express",
   "districts": [
    "AR:Lohit"
   ]
@@ -1225,6 +1246,24 @@
   "added": "2026-12-28",
   "detail": "Thirteen of the medals were gold.",
   "detailHi": "इनमें 13 स्वर्ण हैं।"
+ },
+ {
+  "id": "1222-4",
+  "month": 12,
+  "day": 22,
+  "states": [
+   "MH",
+   "TS"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Maharashtra wins the Khelo India Youth Games for the fourth time in a row",
+  "hi": "महाराष्ट्र ने लगातार चौथी बार खेलो इंडिया यूथ गेम्स जीते",
+  "url": "https://newsonair.gov.in/khelo-india-youth-games-conclude-with-maharashtra-clinching-its-fourth-consecutive-championship-title/",
+  "added": "2026-12-28",
+  "detail": "It is the state's sixth title in eight editions.",
+  "detailHi": "आठ आयोजनों में यह राज्य का छठा खिताब है।",
+  "detailUrl": "https://www.drishtiias.com/pdf/1798120576.pdf"
  },
  {
   "id": "1223-1",
