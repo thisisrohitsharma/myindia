@@ -643,7 +643,7 @@
   ]
  },
  {
-  "id": "0521-2",
+  "id": "0521-1",
   "month": 5,
   "day": 21,
   "states": [
@@ -662,26 +662,7 @@
   ]
  },
  {
-  "id": "0521-1",
-  "month": 5,
-  "day": 21,
-  "states": [
-   "KA"
-  ],
-  "sector": "K",
-  "major": false,
-  "title": "A 12th-century Hoysala hero stone turns up in a Mandya village",
-  "hi": "मांड्या के गांव में 12वीं सदी का होयसल वीरगल मिला",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
-  "added": "2026-12-27",
-  "detail": "It was found at Maniyur and dates from the reign of Vishnuvardhana.",
-  "detailHi": "यह मणियूर में मिला और विष्णुवर्धन के शासनकाल का है।",
-  "districts": [
-   "KA:Mandya"
-  ]
- },
- {
-  "id": "0522-1",
+  "id": "0522-2",
   "month": 5,
   "day": 22,
   "states": [
@@ -704,7 +685,27 @@
   ]
  },
  {
-  "id": "0522-2",
+  "id": "0522-1",
+  "month": 5,
+  "day": 22,
+  "states": [
+   "KA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "A 12th-century Hoysala hero stone turns up in a Mandya village",
+  "hi": "मांड्या के गांव में 12वीं सदी का होयसल वीरगल मिला",
+  "url": "https://starofmysore.com/12th-century-hero-stone-discovered/amp/",
+  "added": "2026-12-27",
+  "detail": "It was dug up at Maniyur in Nagamangala taluk. It honours a man who died defending cattle.",
+  "detailHi": "यह नागमंगला तालुक के मणियूर में मिला। यह मवेशियों की रक्षा में मारे गए वीर की याद में है।",
+  "detailUrl": "https://newskarnataka.com/mysuru/rare-12th-century-hoysala-hero-stone-unearthed-in-karnataka/23052026/",
+  "districts": [
+   "KA:Mandya"
+  ]
+ },
+ {
+  "id": "0522-3",
   "month": 5,
   "day": 22,
   "states": [
@@ -724,7 +725,7 @@
   ]
  },
  {
-  "id": "0522-3",
+  "id": "0522-4",
   "month": 5,
   "day": 22,
   "states": [
@@ -851,6 +852,26 @@
   ]
  },
  {
+  "id": "0526-3",
+  "month": 5,
+  "day": 26,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "The Sistan sand boa is recorded in India for the first time, in Sikar",
+  "hi": "सीकर में सिस्तान सैंड बोआ भारत में पहली बार दर्ज",
+  "url": "https://threatenedtaxa.org/index.php/JoTT/article/view/10589",
+  "added": "2026-12-28",
+  "detail": "This harmless snake was known only from Iran and Pakistan.",
+  "detailHi": "यह विषहीन सांप पहले सिर्फ ईरान और पाकिस्तान में दर्ज था।",
+  "detailUrl": "https://www.newsbytesapp.com/news/india/researchers-document-sistan-sand-boa-in-sikar-indias-1st-record/tldr",
+  "districts": [
+   "RJ:Sikar"
+  ]
+ },
+ {
   "id": "0527-1",
   "month": 5,
   "day": 27,
@@ -910,10 +931,11 @@
   "major": false,
   "title": "Khammam opens a 1 MW solar plant run by a women's self-help group",
   "hi": "खम्मम में महिला स्वयं सहायता समूह का 1 मेगावाट सौर संयंत्र शुरू",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://www.constructionworld.in/energy-infrastructure/power-and-renewable-energy/seethakka-and-bhatti-open-shg-solar-plant-in-khammam/92485",
   "added": "2026-12-27",
-  "detail": "The plant is at Venkatapuram village.",
-  "detailHi": "संयंत्र वेंकटपुरम गांव में है।",
+  "detail": "The group at Venkatapuram village is expected to earn about ₹4.5 lakh a month.",
+  "detailHi": "वेंकटापुरम गांव के समूह को महीने में करीब ₹4.5 लाख की कमाई की उम्मीद है।",
+  "detailUrl": "https://deccanchronicle.com/southern-states/telangana/seethakka-bhatti-open-shg-solar-plant-in-khammam-1959543",
   "districts": [
    "TS:Khammam"
   ]

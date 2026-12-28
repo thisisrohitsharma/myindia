@@ -139,10 +139,10 @@
   "major": false,
   "title": "ISRO fires the motor of a new parachute test vehicle at Sriharikota",
   "hi": "इसरो ने श्रीहरिकोटा में नए पैराशूट परीक्षण यान की मोटर का परीक्षण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://www.isro.gov.in/ISRO_EN/ISRO_SOLVE.html",
   "added": "2026-12-27",
-  "detail": "The rocket will test the parachutes of the Gaganyaan crew module.",
-  "detailHi": "यह रॉकेट गगनयान क्रू मॉड्यूल के पैराशूट की जांच करेगा।",
+  "detail": "The rocket, called SOLVE, will lift the Gaganyaan capsule 10 to 17 km to try out its parachutes.",
+  "detailHi": "सॉल्व नाम का यह रॉकेट गगनयान कैप्सूल को 10 से 17 किमी ऊपर ले जाकर पैराशूट परखेगा।",
   "districts": [
    "AP:S.P.S. Nellore"
   ]
@@ -220,12 +220,16 @@
   ],
   "sector": "I",
   "major": false,
-  "title": "The Viksit UDAN airport scheme is launched in Rajasthan",
-  "hi": "राजस्थान में विकसित उड़ान हवाई अड्डा योजना शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "title": "PM Modi launches the Viksit UDAN air travel scheme at Jodhpur",
+  "hi": "प्रधानमंत्री मोदी ने जोधपुर से विकसित उड़ान हवाई यात्रा योजना शुरू की",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2281051",
   "added": "2026-12-28",
-  "detail": "It has ₹28,840 crore over ten years for about 100 airports and 200 helipads.",
-  "detailHi": "दस साल में करीब 100 हवाई अड्डों और 200 हेलीपैड के लिए ₹28,840 करोड़ हैं।"
+  "detail": "It is to turn 100 airstrips with no flights into airports over ten years. Jodhpur's new terminal opened the same day.",
+  "detailHi": "इसके तहत दस साल में 100 बिना उड़ान वाली हवाई पट्टियां हवाई अड्डे बनेंगी। उसी दिन जोधपुर का नया टर्मिनल खुला।",
+  "detailUrl": "https://ddindia.co.in/2026/07/pm-modi-launches-viksit-udan-inaugurates-new-terminal-at-jodhpur-airport/",
+  "districts": [
+   "RJ:Jodhpur"
+  ]
  },
  {
   "id": "0704-5",
@@ -513,6 +517,22 @@
   ]
  },
  {
+  "id": "0711-2",
+  "month": 7,
+  "day": 11,
+  "states": [
+   "IN"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Parrot Bornavirus 4 is confirmed in India for the first time",
+  "hi": "भारत में पहली बार पैरट बोर्नावायरस 4 की पुष्टि",
+  "url": "https://www.thehindu.com/sci-tech/energy-and-environment/deadly-bird-virus-pabv-4-identified-for-first-time-in-india/article71201191.ece",
+  "added": "2026-12-27",
+  "detail": "Scientists had tested 83 captive birds in Assam, Karnataka and West Bengal.",
+  "detailHi": "वैज्ञानिकों ने असम, कर्नाटक और पश्चिम बंगाल में 83 पालतू पक्षियों की जांच की थी।"
+ },
+ {
   "id": "0712-1",
   "month": 7,
   "day": 12,
@@ -620,22 +640,6 @@
  },
  {
   "id": "0714-2",
-  "month": 7,
-  "day": 14,
-  "states": [
-   "IN"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "Parrot Bornavirus 4 is confirmed in India for the first time",
-  "hi": "भारत में पहली बार पैरट बोर्नावायरस 4 की पुष्टि",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "detail": "It was found in 44 of the 83 birds tested.",
-  "detailHi": "जांचे गए 83 पक्षियों में से 44 में यह मिला।"
- },
- {
-  "id": "0714-3",
   "month": 7,
   "day": 14,
   "states": [

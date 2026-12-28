@@ -23,8 +23,8 @@ T-Mobile opens a technology centre in Hyderabad
 An airport costing up to ₹13,000 crore is approved for Great Nicobar
 West Bengal joins the Ayushman Bharat health insurance scheme
 Meta and Reliance announce a 168 MW data centre in Jamnagar
-Fossils about 15 million years old are found at Baripada, Mayurbhanj
-The AVC volleyball cup opens in Ahmedabad; India go on to win bronze
+Shark teeth and other sea fossils are reported from Baripada, Mayurbhanj
+The Asian men's volleyball cup opens in Ahmedabad, its first time in India
 A hydrogen plant opens at Kalpakkam, Chengalpattu
 India's first jet landing guided by GAGAN satellites is flown at Udaipur
 Hokato Sema of Nagaland becomes world number one in para shot put F57
@@ -72,7 +72,7 @@ IIT Delhi leads the IITs in the QS 2027 rankings at 118, ahead of Bombay at 134
 ISRO test-fires the power head of its semi-cryogenic engine at 175 tonnes of thrust at Mahendragiri
 CBI searches more than 80 places in 16 states in Operation Chakra-VI
 Rajsamand gets 347 projects worth ₹491 crore
-An African swine fever vaccine for pigs is announced in Bhopal
+India's first African swine fever vaccine for pigs, made in Bhopal, is announced
 A ₹3,590.73 crore stretch of NH-22 is approved in Bihar
 Hindalco opens a plant in Belagavi
 Vizhinjam port near Thiruvananthapuram sends its first export consignment
@@ -85,7 +85,7 @@ Two bird wetlands, in Etah (Uttar Pradesh) and Kutch (Gujarat), join the Ramsar 
 DRDO flight-tests a solid fuel ducted ramjet from Chandipur
 The foundation is laid for the Amaravati Quantum Centre
 Green tribunal upholds the environmental clearance for the Great Nicobar project
-A desert lizard new to India is found near Gajner in Bikaner
+A new desert lizard, Mesalina bishnoi, is described from Gajner in Bikaner
 Cabinet approves widening 191 km of highways in Telangana for ₹7,597 crore
 A coral colony of about 4,250 square metres is recorded near Kadmat island
 A caracal is caught on camera in Kuno after several decades
@@ -93,7 +93,7 @@ Indore's Malwi potato is among 12 Madhya Pradesh products to get a GI tag
 Haldia becomes India's 41st seaport immigration post
 Gujarat reserves 20% of some uniformed jobs for former Agniveers
 India sends earthquake relief to Venezuela in Operation Amistad
-The Viksit UDAN airport scheme is launched in Rajasthan
+PM Modi launches the Viksit UDAN air travel scheme at Jodhpur
 The Kusha long-range air defence missile makes its first flight test
 Maharashtra's anti-conversion law is published in the state gazette
 More tracks are approved between Danapur and Fatuha, near Patna, for ₹976 crore
@@ -349,3 +349,7 @@ ISRO reports three key ground tests of the Gaganyaan crew module
 Punjab clears seven special courts for corruption cases
 Bodhan AI of IIT Madras, Chennai, releases four open AI models for Indian languages
 A phone app starts selling local toll passes, first at the Mundka-Bakkarwala plaza in Delhi
+India win bronze in Ahmedabad, their first medal at the Asian men's volleyball cup
+CBI searches 89 places in 20 states in its second big round against digital arrest fraud
+Gujarat drops the written police exam for former Agniveers
+The Sistan sand boa is recorded in India for the first time, in Sikar

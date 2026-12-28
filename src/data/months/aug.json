@@ -177,12 +177,13 @@
   ],
   "sector": "C",
   "major": false,
-  "title": "An African swine fever vaccine for pigs is announced in Bhopal",
-  "hi": "भोपाल में सूअरों के लिए अफ्रीकन स्वाइन फीवर के टीके की घोषणा",
-  "url": "https://www.examveda.com/current-affair-of-august-2026/",
+  "title": "India's first African swine fever vaccine for pigs, made in Bhopal, is announced",
+  "hi": "भोपाल में बना सूअरों के लिए अफ्रीकी स्वाइन फीवर का भारत का पहला टीका घोषित",
+  "url": "https://www.global-agriculture.com/animal-health-welfare/icar-develops-indigenous-african-swine-fever-vaccine/",
   "added": "2026-12-28",
-  "detail": "It was developed at an ICAR institute in the city.",
-  "detailHi": "इसे शहर के ICAR संस्थान में बनाया गया।",
+  "detail": "The disease can kill almost every pig that catches it. It reached India in 2020.",
+  "detailHi": "यह बीमारी चपेट में आए लगभग हर सूअर को मार सकती है। भारत में यह 2020 में आई थी।",
+  "detailUrl": "https://www.indianpharmapost.com/biopharma/india-unveils-first-indigenous-african-swine-fever-vaccine-for-pigs-21250",
   "districts": [
    "MP:Bhopal"
   ]
@@ -566,10 +567,11 @@
   "major": false,
   "title": "A rare Himalayan bee is recorded in India for the first time, in Tawang",
   "hi": "तवांग में एक दुर्लभ हिमालयी मधुमक्खी भारत में पहली बार दर्ज",
-  "url": "https://www.gktoday.in/current-affairs/category/arunachal-pradesh/",
+  "url": "https://ddindia.co.in/2026/08/rare-himalayan-bee-recorded-in-arunachals-tawang/",
   "added": "2026-12-28",
-  "detail": "The species is Colletes bhutanicus.",
-  "detailHi": "प्रजाति का नाम कोलेटीज़ भूटानिकस है।",
+  "detail": "Colletes bhutanicus lives alone, not in hives. It was known only from Bhutan and China.",
+  "detailHi": "कोलेटेस भूटानिकस छत्ते में नहीं, अकेले रहती है। पहले यह सिर्फ भूटान और चीन में दर्ज थी।",
+  "detailUrl": "https://www.sentinelassam.com/north-east-india-news/arunachal-news/rare-himalayan-bee-colletes-bhutanicus-recorded-for-first-time-in-arunachals-tawang",
   "districts": [
    "AR:Tawang"
   ]

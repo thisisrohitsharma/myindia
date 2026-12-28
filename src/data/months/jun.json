@@ -38,12 +38,13 @@
   ],
   "sector": "N",
   "major": false,
-  "title": "A desert lizard new to India is found near Gajner in Bikaner",
-  "hi": "बीकानेर के गजनेर के पास भारत के लिए नई रेगिस्तानी छिपकली मिली",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "A new desert lizard, Mesalina bishnoi, is described from Gajner in Bikaner",
+  "hi": "बीकानेर के गजनेर से रेगिस्तानी छिपकली की नई प्रजाति मेसालिना बिश्नोई दर्ज",
+  "url": "https://reptile-database.reptarium.cz/Mesalina/bishnoi",
   "added": "2026-12-28",
-  "detail": "It is named Mesalina bishnoi.",
-  "detailHi": "इसका नाम मेसालिना बिश्नोई है।",
+  "detail": "It is new to science and named after the Bishnoi community. It was found in August 2025.",
+  "detailHi": "यह विज्ञान के लिए नई है और इसका नाम बिश्नोई समुदाय पर है। यह अगस्त 2025 में मिली थी।",
+  "detailUrl": "https://jaipur.visitinrajasthan.com/?p=15681",
   "districts": [
    "RJ:Bikaner"
   ]
@@ -195,10 +196,11 @@
   "major": false,
   "title": "T-Mobile opens a technology centre in Hyderabad",
   "hi": "टी-मोबाइल ने हैदराबाद में टेक्नोलॉजी सेंटर खोला",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://telanganatoday.com/t-mobile-opens-global-technology-centre-in-hyderabad",
   "added": "2026-12-28",
-  "detail": "It covers 2.5 lakh sq ft and is the US company's first such centre outside America.",
-  "detailHi": "यह 2.5 लाख वर्ग फुट का है और अमेरिका के बाहर कंपनी का पहला ऐसा केंद्र है।",
+  "detail": "It is the US phone company's first outside America. It plans nearly 1,000 staff by 2027.",
+  "detailHi": "अमेरिका के बाहर इस फोन कंपनी का यह पहला केंद्र है। 2027 तक करीब 1,000 कर्मचारी रखने की योजना है।",
+  "detailUrl": "https://www.latestly.com/technology/t-mobile-opens-1st-global-tech-centre-in-hyderabad-7459373.html",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -455,10 +457,11 @@
   "major": false,
   "title": "A man in Kozhikode tests positive for Nipah in a first check",
   "hi": "कोझिकोड में एक व्यक्ति शुरुआती जांच में निपाह संक्रमित",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON609",
   "added": "2026-12-27",
-  "detail": "The 40-year-old was on a ventilator at the medical college hospital.",
-  "detailHi": "40 साल के मरीज़ मेडिकल कॉलेज अस्पताल में वेंटिलेटर पर थे।",
+  "detail": "The Pune virus institute confirmed it on 11 June. By 18 June, 104 people who had met him were being watched.",
+  "detailHi": "पुणे के विषाणु संस्थान ने 11 जून को पुष्टि की। 18 जून तक उनके संपर्क में आए 104 लोगों पर नज़र रखी जा रही थी।",
+  "detailUrl": "https://thesouthfirst.com/health/nipah-confirmed-in-kozhikode-man-77-contacts-traced-route-map-not-released-yet/",
   "districts": [
    "KL:Kozhikode"
   ]
@@ -493,10 +496,11 @@
   "major": false,
   "title": "Meta and Reliance announce a 168 MW data centre in Jamnagar",
   "hi": "मेटा और रिलायंस ने जामनगर में 168 मेगावाट के डेटा सेंटर की घोषणा की",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://theprint.in/tech/meta-reliance-team-up-to-build-168-mw-ai-data-centre-in-gujarats-jamnagar/2955961/",
   "added": "2026-12-28",
-  "detail": "Reliance will build it and Meta will rent it.",
-  "detailHi": "रिलायंस इसे बनाएगी और मेटा किराए पर लेगी।",
+  "detail": "Reliance will build and run it within two years, and Meta will rent it. It is Meta's first in India.",
+  "detailHi": "रिलायंस इसे दो साल में बनाकर चलाएगी और मेटा किराए पर लेगी। भारत में यह मेटा का पहला ऐसा केंद्र है।",
+  "detailUrl": "https://about.fb.com/news/2026/06/meta-partners-with-reliance-on-ai-enabled-data-center-in-india/",
   "districts": [
    "GJ:Jamnagar"
   ]
@@ -918,12 +922,13 @@
   ],
   "sector": "C",
   "major": false,
-  "title": "Fossils about 15 million years old are found at Baripada, Mayurbhanj",
-  "hi": "मयूरभंज के बारीपदा में करीब 1.5 करोड़ साल पुराने जीवाश्म मिले",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "Shark teeth and other sea fossils are reported from Baripada, Mayurbhanj",
+  "hi": "मयूरभंज के बारीपदा से शार्क के दांत और दूसरे समुद्री जीवाश्म मिलने की खबर",
+  "url": "https://theprint.in/india/marine-fossils-discovery-suggests-baripada-was-under-sea-millions-of-years-ago-researcher/2963711/",
   "added": "2026-12-28",
-  "detail": "They include shark teeth, fish bones and shells.",
-  "detailHi": "इनमें शार्क के दांत, मछलियों की हड्डियां और सीप हैं।",
+  "detail": "They show that a shallow sea once covered the area. Reports put their age at 8 to 15 million years.",
+  "detailHi": "इनसे पता चलता है कि यहां कभी उथला समुद्र था। खबरों में इनकी उम्र 80 लाख से 1.5 करोड़ साल बताई गई है।",
+  "detailUrl": "https://odishabytes.com/15-million-year-old-marine-fossils-found-in-odishas-baripada/",
   "districts": [
    "OD:Mayurbhanj"
   ]
@@ -1007,12 +1012,13 @@
   ],
   "sector": "G",
   "major": false,
-  "title": "The AVC volleyball cup opens in Ahmedabad; India go on to win bronze",
-  "hi": "अहमदाबाद में एवीसी वॉलीबॉल कप शुरू; भारत ने आगे कांस्य जीता",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "title": "The Asian men's volleyball cup opens in Ahmedabad, its first time in India",
+  "hi": "एशियाई पुरुष वॉलीबॉल कप अहमदाबाद में शुरू, भारत में पहली बार",
+  "url": "https://en.volleyballworld.com/volleyball/competitions/avc-men-cup/news/avc-men-s-cup-to-serve-off-on-saturday-in-india",
   "added": "2026-12-28",
-  "detail": "India beat Bahrain 3-1 for third place. Another source names Gandhinagar as the host city.",
-  "detailHi": "भारत ने बहरीन को 3-1 से हराकर तीसरा स्थान पाया। एक और स्रोत मेज़बान शहर गांधीनगर बताता है।",
+  "detail": "Eleven teams played until 28 June. Indonesia won.",
+  "detailHi": "28 जून तक 11 टीमें खेलीं। इंडोनेशिया जीता।",
+  "detailUrl": "https://en.volleyballworld.com/volleyball/competitions/avc-men-cup/news/indonesia-triumph-in-ahmedabad-for-first-ever-avc-cup-honors",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -1115,10 +1121,11 @@
   "major": false,
   "title": "Gujarat reserves 20% of some uniformed jobs for former Agniveers",
   "hi": "गुजरात ने कुछ वर्दीधारी पदों में पूर्व अग्निवीरों के लिए 20% आरक्षण दिया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://theprint.in/india/gujarat-govt-grants-20-pc-reservation-to-ex-agniveers-in-police-jail-and-forest-jobs/2966859/",
   "added": "2026-12-28",
-  "detail": "It covers armed police, jail and forest guard posts.",
-  "detailHi": "इसमें सशस्त्र पुलिस, जेल और वन रक्षक पद शामिल हैं।"
+  "detail": "It covers police, jail and forest posts. Age limits are eased and the physical test is waived.",
+  "detailHi": "यह पुलिस, जेल और वन विभाग के पदों पर लागू है। उम्र में छूट है और शारीरिक परीक्षा नहीं होगी।",
+  "detailUrl": "https://deshgujarat.com/2026/06/22/gujarat-govt-announces-20-reservation-for-former-agniveers-in-class-3-posts/"
  },
  {
   "id": "0623-1",
@@ -1201,10 +1208,11 @@
   "major": false,
   "title": "BRICS energy ministers meet in Gurugram",
   "hi": "गुरुग्राम में ब्रिक्स ऊर्जा मंत्रियों की बैठक",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://newsonair.gov.in/india-hosts-11th-brics-energy-ministers-meeting-in-gurugram-under-its-brics-chairship-2026/",
   "added": "2026-12-27",
-  "detail": "They agreed guiding principles on smart grids and energy storage.",
-  "detailHi": "उन्होंने स्मार्ट ग्रिड और ऊर्जा भंडारण के सिद्धांतों पर सहमति दी।",
+  "detail": "They agreed on common principles for smart power grids and energy storage.",
+  "detailHi": "उन्होंने स्मार्ट बिजली ग्रिड और ऊर्जा भंडारण के साझा सिद्धांतों पर सहमति दी।",
+  "detailUrl": "https://www.outlookbusiness.com/news/brics-nations-agree-on-strengthening-cooperation-in-energy-security-infra",
   "districts": [
    "HR:Gurugram"
   ]
@@ -1258,10 +1266,11 @@
   "major": false,
   "title": "CBI searches more than 80 places in 16 states in Operation Chakra-VI",
   "hi": "ऑपरेशन चक्र-6 में सीबीआई की 16 राज्यों में 80 से ज़्यादा जगह तलाशी",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.etvbharat.com/en/bharat/operation-chakra-vi-cbi-cracks-down-on-digital-arrest-scam-network-across-16-states-enn26062501806",
   "added": "2026-12-28",
-  "detail": "The target was digital arrest fraud. Sixty teams took part.",
-  "detailHi": "निशाना डिजिटल अरेस्ट ठगी थी। साठ टीमें लगीं।"
+  "detail": "The target was 'digital arrest' fraud, where callers pose as police. Two people were arrested.",
+  "detailHi": "निशाने पर 'डिजिटल अरेस्ट' ठगी थी, जिसमें फोन करने वाले पुलिस बनते हैं। दो लोग गिरफ्तार हुए।",
+  "detailUrl": "https://telanganatoday.com/cbi-raids-over-80-locations-in-16-states-in-digital-arrest-scam-case-arrests-two"
  },
  {
   "id": "0626-1",
@@ -1290,10 +1299,11 @@
   "major": false,
   "title": "A hydrogen plant opens at Kalpakkam, Chengalpattu",
   "hi": "चेंगलपट्टू के कलपक्कम में हाइड्रोजन संयंत्र शुरू",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2278309",
   "added": "2026-12-28",
-  "detail": "It splits water with heat from the Fast Breeder Test Reactor.",
-  "detailHi": "यह फास्ट ब्रीडर टेस्ट रिएक्टर की गर्मी से पानी को तोड़ता है।",
+  "detail": "It makes hydrogen with heat from a nuclear test reactor. The government calls it the first of its kind in the world.",
+  "detailHi": "यह परमाणु परीक्षण रिएक्टर की गर्मी से हाइड्रोजन बनाता है। सरकार इसे दुनिया में अपनी तरह का पहला बताती है।",
+  "detailUrl": "https://theprint.in/science/india-nuclear-hydrogen-production-kalpakkam/2972438/",
   "districts": [
    "TN:Chengalpattu"
   ]
@@ -1309,10 +1319,11 @@
   "major": false,
   "title": "India sends earthquake relief to Venezuela in Operation Amistad",
   "hi": "भारत ने ऑपरेशन अमिस्ताद में वेनेज़ुएला को भूकंप राहत भेजी",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://newsonair.gov.in/india-sends-humanitarian-aid-to-venezuela-under-operation-amistad/",
   "added": "2026-12-28",
-  "detail": "Two Air Force C-17 aircraft carried the material.",
-  "detailHi": "वायु सेना के दो C-17 विमान सामग्री ले गए।"
+  "detail": "Two Air Force planes took supplies, a field hospital and a 41-member rescue team. Amistad is Spanish for friendship.",
+  "detailHi": "वायुसेना के दो विमान सामग्री, फील्ड अस्पताल और 41 लोगों का बचाव दल ले गए। स्पेनिश में अमिस्ताद का मतलब दोस्ती है।",
+  "detailUrl": "https://telanganatoday.com/indias-operation-amistad-relief-reaches-quake-hit-venezuela"
  },
  {
   "id": "0626-4",
@@ -1414,6 +1425,26 @@
   "added": "2026-12-27",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0628-2",
+  "month": 6,
+  "day": 28,
+  "states": [
+   "GJ"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "India win bronze in Ahmedabad, their first medal at the Asian men's volleyball cup",
+  "hi": "अहमदाबाद में भारत को कांस्य, एशियाई पुरुष वॉलीबॉल कप में पहला पदक",
+  "url": "https://thebridge.in/volleyball/india-historic-bronze-avc-mens-volleyball-cup-2026-56817",
+  "added": "2026-12-28",
+  "detail": "They beat Bahrain, the holders, 3-1. India had not lost a group match.",
+  "detailHi": "भारत ने पिछले विजेता बहरीन को 3-1 से हराया। ग्रुप में भारत एक भी मैच नहीं हारा था।",
+  "detailUrl": "https://khelnow.com/volleyball/india-bahrain-report-avc-mens-cup-202606",
+  "districts": [
+   "GJ:Ahmedabad"
   ]
  },
  {

@@ -246,6 +246,23 @@
   ]
  },
  {
+  "id": "0904-4",
+  "month": 9,
+  "day": 4,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "CBI searches 89 places in 20 states in its second big round against digital arrest fraud",
+  "hi": "डिजिटल अरेस्ट ठगी पर दूसरी बड़ी कार्रवाई में CBI की 20 राज्यों में 89 जगह तलाशी",
+  "url": "https://www.freepressjournal.in/india/cbi-cracks-down-on-digital-arrest-crimes-searches-89-locations-across-20-states-under-operation-chakra-vi",
+  "added": "2026-12-28",
+  "detail": "Three people were arrested. The three cases involve losses of over ₹42 crore.",
+  "detailHi": "तीन लोग गिरफ्तार हुए। तीनों मामलों में ₹42 करोड़ से ज़्यादा की ठगी हुई।",
+  "detailUrl": "https://www.nationalheraldindia.com/amp/story/national/cbi-raids-89-locations-across-20-states-in-digital-arrest-crackdown"
+ },
+ {
   "id": "0905-1",
   "month": 9,
   "day": 5,

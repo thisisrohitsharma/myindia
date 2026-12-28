@@ -6,10 +6,10 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 985 |
+| Events | 823 | 989 |
 | Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 218 of 724 |
-| Events with a second line of detail | 417 | 594 |
+| Districts named by an event | 191 of 724 | 219 of 724 |
+| Events with a second line of detail | 417 | 598 |
 
 Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
@@ -20,12 +20,12 @@ Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had 
 | Accidents, disasters | 81 |
 | Infrastructure | 123 |
 | Defence | 71 |
-| Society, education | 70 |
-| Law, crime | 59 |
+| Society, education | 71 |
+| Law, crime | 60 |
 | Culture, film | 60 |
-| Environment | 63 |
+| Environment | 64 |
 | World, trade | 51 |
-| Sport | 63 |
+| Sport | 64 |
 | Startups, tech | 45 |
 | Science, space | 43 |
 | Health | 31 |
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 218 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 219 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-One hundred and sixty-nine more small events were moved from exam-preparation sites to original reports. Fifty-one were wrong:
+One hundred and eighty-seven more small events were moved from exam-preparation sites to original reports. Fifty-four were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -110,6 +110,11 @@ Puducherry's budget approval (12 July) was checked but its day could not be sett
 - The Census 2027 mascots were unveiled on 5 March, not 6 March.
 - Varkala was named to the UN zero-waste list on 27 March, not 3 April.
 - Punjab's smart ration card scheme was launched on 26 November, not 27 November.
+- Parrot Bornavirus 4 in India was in the news by 11 July, not 14 July.
+- The Hoysala hero stone in Mandya was reported on 22 May, not 21 May.
+- The lizard from Gajner, Bikaner, is a species new to science, not only new to India, and was found in August 2025.
+
+Reports differ on the age of the Baripada fossils, from about 8 to 15 million years, so the headline no longer gives an age. Two entries keep their old sources because no original report was found: the private medical museum in Thiruvananthapuram (25 May) and the serow filmed at Dalhousie (4 August).
 
 The award of the 2028 World Athletics Indoor Championships to Bhubaneswar had only a month and now has its day, 19 March.
 
@@ -123,7 +128,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 
 ## How far to trust it
 
-- 123 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 234 entries against original sources, 60 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 105 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 252 entries against original sources, 63 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
