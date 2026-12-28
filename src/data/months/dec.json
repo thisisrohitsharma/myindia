@@ -348,7 +348,7 @@
   ]
  },
  {
-  "id": "1207-1",
+  "id": "1207-2",
   "month": 12,
   "day": 7,
   "states": [
@@ -362,6 +362,42 @@
   "added": "2026-12-27",
   "detail": "It ran for three days at Bharat Future City.",
   "detailHi": "यह भारत फ्यूचर सिटी में तीन दिन चला।"
+ },
+ {
+  "id": "1207-1",
+  "month": 12,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Foreign direct investment for April to September 2026 is put at $42.3 billion, up 20%",
+  "hi": "अप्रैल से सितंबर 2026 का विदेशी निवेश 42.3 अरब डॉलर, 20% ज़्यादा",
+  "url": "https://theprint.in/economy/fdi-equity-inflows-rise-20-pc-to-usd-42-33-bn-in-apr-sep-dpiit-data/3120078/",
+  "added": "2026-12-27",
+  "detail": "It was $35.2 billion in the same months of 2025. Singapore and Mauritius sent the most.",
+  "detailHi": "2025 के इन्हीं महीनों में यह 35.2 अरब डॉलर था। सबसे ज़्यादा पैसा सिंगापुर और मॉरिशस से आया।",
+  "detailUrl": "https://www.deccanchronicle.com/business/indias-fdi-equity-inflows-jump-20-to-4233-billion-in-h1-fy27-2011764"
+ },
+ {
+  "id": "1207-3",
+  "month": 12,
+  "day": 7,
+  "states": [
+   "OD"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A bridge over the Kanjhari River opens in Kendujhar",
+  "hi": "केंदुझर में कंझारी नदी पर पुल खुला",
+  "url": "https://www.orissapost.com/?p=911704",
+  "added": "2026-12-28",
+  "detail": "A ₹58 crore package for the district was announced too.",
+  "detailHi": "ज़िले के लिए ₹58 करोड़ के पैकेज की घोषणा भी हुई।",
+  "districts": [
+   "OD:Kendujhar"
+  ]
  },
  {
   "id": "1208-1",
@@ -435,6 +471,27 @@
   ]
  },
  {
+  "id": "1208-5",
+  "month": 12,
+  "day": 8,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Warangal airport is given an August 2028 target; Adilabad is to get a civil and military airport",
+  "hi": "वारंगल हवाई अड्डे का लक्ष्य अगस्त 2028; आदिलाबाद में नागरिक और सैन्य हवाई अड्डा बनेगा",
+  "url": "https://telanganatoday.com/warangal-airport-operational-by-aug-2028-union-minister",
+  "added": "2026-12-28",
+  "detail": "The Adilabad site needs about 2,000 acres. In July the target for Warangal was June 2028.",
+  "detailHi": "आदिलाबाद के लिए करीब 2,000 एकड़ ज़मीन चाहिए। जुलाई में वारंगल का लक्ष्य जून 2028 था।",
+  "detailUrl": "https://thesouthfirst.com/telangana/after-decades-of-delay-centre-sets-june-2028-completion-target-for-telanganas-mamnoor-airport/",
+  "districts": [
+   "TS:Adilabad",
+   "TS:Warangal Urban"
+  ]
+ },
+ {
   "id": "1209-1",
   "month": 12,
   "day": 9,
@@ -463,6 +520,25 @@
   "hi": "मुख्यमंत्री भगवंत मान ने कहा कि दौरे पर प्रधानमंत्री मोदी ने पंजाब को कुछ नहीं दिया",
   "url": "https://theprint.in/india/modi-gave-nothing-to-punjab-during-his-visit-mann/3122324/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1209-3",
+  "month": 12,
+  "day": 9,
+  "states": [
+   "AP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A ₹176 crore Berger Paints factory opens in Sri Sathya Sai district",
+  "hi": "श्री सत्य साई ज़िले में बर्जर पेंट्स का ₹176 करोड़ का कारखाना खुला",
+  "url": "https://theprint.in/india/andhra-cm-inaugurates-lays-foundation-for-projects-worth-over-rs-3000-cr-in-anantapur-district/3122268/",
+  "added": "2026-12-28",
+  "detail": "Projects worth over ₹3,000 crore were launched in Anantapur the same day.",
+  "detailHi": "उसी दिन अनंतपुर में ₹3,000 करोड़ से ज़्यादा की परियोजनाएं शुरू हुईं।",
+  "districts": [
+   "AP:Anantapur"
+  ]
  },
  {
   "id": "1210-1",

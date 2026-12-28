@@ -568,6 +568,26 @@
   ]
  },
  {
+  "id": "0214-2",
+  "month": 2,
+  "day": 14,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Burhanpur gets 80 projects worth ₹696 crore and the promise of a small airport",
+  "hi": "बुरहानपुर को ₹696 करोड़ की 80 परियोजनाएं और छोटे हवाई अड्डे का वादा मिला",
+  "url": "https://www.lokmattimes.com/national/mp-cm-yadav-performs-bhoomi-pujan-inaugurates-80-development-projects-worth-rs-69637-crores-in-burhanpur/",
+  "added": "2026-12-28",
+  "detail": "A unit to process the district's bananas was also announced.",
+  "detailHi": "ज़िले के केले से उत्पाद बनाने की इकाई की भी घोषणा हुई।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/india/mp-cm-launches-rs-696-cr-projects-announces-airport-for-burhanpur-articleshow-43mygdn",
+  "districts": [
+   "MP:Burhanpur"
+  ]
+ },
+ {
   "id": "0215-1",
   "month": 2,
   "day": 15,
@@ -578,8 +598,11 @@
   "major": false,
   "title": "The Munich Security Conference ends; External Affairs Minister S. Jaishankar took part",
   "hi": "म्यूनिख सुरक्षा सम्मेलन समाप्त; विदेश मंत्री एस. जयशंकर शामिल हुए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-28"
+  "url": "https://www.newsonair.gov.in/eam-jaishankar-holds-conversation-with-chairman-of-munich-security-conference-in-germany",
+  "added": "2026-12-28",
+  "detail": "He met foreign ministers of the G7 countries. He also asked for reform of the UN Security Council.",
+  "detailHi": "वे जी7 देशों के विदेश मंत्रियों से मिले। उन्होंने संयुक्त राष्ट्र सुरक्षा परिषद में सुधार की बात भी रखी।",
+  "detailUrl": "https://theprint.in/world/jaishankar-reiterates-indias-support-for-unsc-reform-during-meeting-with-g7-counterparts-in-germany/2855036"
  },
  {
   "id": "0215-2",

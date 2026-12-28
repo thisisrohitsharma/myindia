@@ -209,6 +209,26 @@
   ]
  },
  {
+  "id": "0804-5",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "TN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Coimbatore gets a ₹9.22 crore building for science, AI and data science",
+  "hi": "कोयंबटूर को विज्ञान, एआई और डेटा साइंस के लिए ₹9.22 करोड़ का भवन मिला",
+  "url": "https://coimbatore.nic.in/?p=53926",
+  "added": "2026-12-28",
+  "detail": "The Chief Minister opened 51 college buildings across Tamil Nadu that day.",
+  "detailHi": "मुख्यमंत्री ने उस दिन तमिलनाडु भर में 51 कॉलेज भवनों का उद्घाटन किया।",
+  "detailUrl": "https://news.careers360.com/tamil-nadu-cm-unveils-rs-27446-crore-higher-education-infrastructure-projects/amp",
+  "districts": [
+   "TN:Coimbatore"
+  ]
+ },
+ {
   "id": "0805-1",
   "month": 8,
   "day": 5,
@@ -401,6 +421,26 @@
   "detailHi": "बातचीत वाणिज्य भवन में हुई। सूची में वंदे भारत ट्रेन परियोजना भी थी।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0807-3",
+  "month": 8,
+  "day": 7,
+  "states": [
+   "JK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Work begins on a sewage plant at Reasi and a water supply project at Udhampur",
+  "hi": "रियासी में सीवेज संयंत्र और उधमपुर में जल आपूर्ति परियोजना का काम शुरू",
+  "url": "https://newsonair.gov.in/jk-two-major-projects-of-drinking-water-supply-and-sewerage-management-launched/",
+  "added": "2026-12-28",
+  "detail": "The two projects cost more than ₹140 crore.",
+  "detailHi": "दोनों परियोजनाओं की लागत ₹140 करोड़ से ज़्यादा है।",
+  "districts": [
+   "JK:Reasi",
+   "JK:Udhampur"
   ]
  },
  {
@@ -880,6 +920,25 @@
   "detailHi": "मुख्यमंत्री भजनलाल शर्मा ने करीब ₹3,500 करोड़ के काम भी शुरू किए या खोले।"
  },
  {
+  "id": "0818-5",
+  "month": 8,
+  "day": 18,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Karnataka sets aside 1,736 acres for a factory hub at Tumakuru",
+  "hi": "कर्नाटक ने तुमकुरु में कारखानों के केंद्र के लिए 1,736 एकड़ ज़मीन तय की",
+  "url": "https://swarajyamag.com/news-brief/karnataka-allocated-1736-acres-for-tumakuru-manufacturing-hub-targeting-88000-jobs-by-2027-minister-confirms",
+  "added": "2026-12-28",
+  "detail": "The state hopes for ₹7,000 crore of investment and 88,000 jobs.",
+  "detailHi": "राज्य को ₹7,000 करोड़ के निवेश और 88,000 नौकरियों की उम्मीद है।",
+  "districts": [
+   "KA:Tumakuru"
+  ]
+ },
+ {
   "id": "0819-1",
   "month": 8,
   "day": 19,
@@ -1303,6 +1362,26 @@
   "added": "2026-12-28",
   "districts": [
    "GA:North Goa"
+  ]
+ },
+ {
+  "id": "0829-3",
+  "month": 8,
+  "day": 29,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Deoria gets 80 development projects worth ₹305 crore",
+  "hi": "देवरिया को ₹305 करोड़ की 80 विकास परियोजनाएं मिलीं",
+  "url": "https://news.webindia123.com/news/Articles/India/20260829/4492015.html",
+  "added": "2026-12-28",
+  "detail": "They are in the Salempur and Bhatpar Rani areas.",
+  "detailHi": "ये सलेमपुर और भाटपार रानी इलाकों में हैं।",
+  "detailUrl": "https://www.angelone.in/news/economy/projects-worth-over-435-crore-launched-in-deoria-gorakhpur-by-uttar-pradesh-chief-minister-yogi-adityanath",
+  "districts": [
+   "UP:Deoria"
   ]
  },
  {

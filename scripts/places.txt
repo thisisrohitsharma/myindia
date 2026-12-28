@@ -204,3 +204,6 @@ Wacha|AR|Anjaw
 Pokhran|RJ|Jaisalmer
 Rourkela|OD|Sundargarh
 Kamareddi|TS|Kamareddy
+Batala|PB|Gurdaspur
+Warangal|TS|Warangal Urban
+Sri Sathya Sai|AP|Anantapur

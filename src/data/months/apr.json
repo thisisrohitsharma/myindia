@@ -257,6 +257,25 @@
   ]
  },
  {
+  "id": "0407-5",
+  "month": 4,
+  "day": 7,
+  "states": [
+   "PB"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Foundation is laid for a medical college and 300-bed hospital in Hoshiarpur",
+  "hi": "होशियारपुर में मेडिकल कॉलेज और 300 बिस्तर के अस्पताल की नींव रखी गई",
+  "url": "https://www.lokmattimes.com/national/committed-to-delivering-healthcare-at-doorsteps-says-punjab-cm/amp",
+  "added": "2026-12-28",
+  "detail": "The college will cost ₹268 crore. Work on a 105 km road through the district was started too.",
+  "detailHi": "कॉलेज पर ₹268 करोड़ लगेंगे। ज़िले से गुज़रने वाली 105 किमी सड़क का काम भी शुरू हुआ।",
+  "districts": [
+   "PB:Hoshiarpur"
+  ]
+ },
+ {
   "id": "0408-1",
   "month": 4,
   "day": 8,
@@ -949,6 +968,46 @@
   "detailHi": "यह रोज़ 10 टन कचरा संभाल सकता है।",
   "districts": [
    "GA:South Goa"
+  ]
+ },
+ {
+  "id": "0423-3",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "UP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Gorakhpur opens an eco park on land cleared of old waste",
+  "hi": "गोरखपुर में पुराने कचरे से खाली हुई ज़मीन पर इको पार्क खुला",
+  "url": "https://www.freepressjournal.in/uttar-pradesh/yogi-adityanath-highlights-gorakhpurs-nine-year-transformation-with-1055-crore-development-projects-and-eco-park-inauguration",
+  "added": "2026-12-28",
+  "detail": "It was one of 497 projects launched that day, worth ₹1,055 crore.",
+  "detailHi": "यह उस दिन शुरू हुई ₹1,055 करोड़ की 497 परियोजनाओं में से एक था।",
+  "detailUrl": "https://theprint.in/india/up-gorakhpur-gets-rs-1055-crore-development-push-as-cm-adityanath-unveils-497-projects/2912227/",
+  "districts": [
+   "UP:Gorakhpur"
+  ]
+ },
+ {
+  "id": "0423-4",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "MP"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A ₹27 crore Sandipani school opens in Sagar district",
+  "hi": "सागर ज़िले में ₹27 करोड़ का सांदीपनि स्कूल खुला",
+  "url": "https://www.lokmattimes.com/national/mp-cm-mohan-yadav-inaugurates-sandipani-school-unveils-development-projects-worth-rs-58-cr-in-sagar/",
+  "added": "2026-12-28",
+  "detail": "The school is at Narayawali.",
+  "detailHi": "यह स्कूल नरयावली में है।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/india/mp-cm-mohan-yadav-unveils-projects-worth-rs-58-cr-in-sagar-district-articleshow-x5purgo",
+  "districts": [
+   "MP:Sagar"
   ]
  },
  {

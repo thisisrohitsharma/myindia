@@ -6,29 +6,29 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1013 |
+| Events | 823 | 1038 |
 | Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 221 of 724 |
-| Events with a second line of detail | 417 | 636 |
+| Districts named by an event | 191 of 724 | 249 of 724 |
+| Events with a second line of detail | 417 | 663 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 141 |
+| Economy | 143 |
 | Politics | 90 |
 | Accidents, disasters | 81 |
-| Infrastructure | 126 |
+| Infrastructure | 142 |
 | Defence | 73 |
-| Society, education | 73 |
+| Society, education | 74 |
 | Law, crime | 60 |
-| Culture, film | 60 |
-| Environment | 68 |
+| Culture, film | 62 |
+| Environment | 70 |
 | World, trade | 52 |
 | Sport | 64 |
-| Startups, tech | 47 |
+| Startups, tech | 48 |
 | Science, space | 44 |
-| Health | 34 |
+| Health | 35 |
 
 ## What the night of 28 December added
 
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 221 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 249 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Two hundred and seventy-six more small events were moved from exam-preparation sites to original reports. Eighty were wrong:
+Two hundred and eighty more small events were moved from exam-preparation sites to original reports. Eighty-one were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -140,6 +140,7 @@ Puducherry's budget approval (12 July) was checked but its day could not be sett
 - The onion price for 22 August could not be confirmed, so the entry now gives the ministry's figure for 24 August.
 - The Global Innovation Index came out on 29 September, not 30 September.
 - The Coast Guard's rescue exercise at sea off Paradip was held on 8 October. It had been opened on 7 October in Bhubaneswar.
+- The 10 January entry on foreign investment used figures that were published on 1 December 2025. It now gives the 2026 figures, published on 7 December.
 
 No original report was found for the choice of Visakhapatnam for a proton accelerator (12 March), so it keeps its old source.
 
@@ -153,13 +154,13 @@ Ladakh's organic declaration had only a month and now has its day, 25 October. L
 
 14 June lost its event in these moves and now has a new one.
 
-The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it. The same is true of Punjab's college mental health clubs (22 October), the digital address test in Bathinda (3 November) and the REACH award (5 November).
+The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it. The same is true of Punjab's college mental health clubs (22 October), the digital address test in Bathinda (3 November), the REACH award (5 November), Punjab's 40 new service centres (4 December) and the youth volunteer training in Chandigarh (26 December).
 
 Two dates still rest on exam-preparation sites even though the facts now have original sources: the Henley passport index (9 October; Business Today reported it on 14 October) and the start of work at Vasundhara Tal (29 September).
 
 ## How far to trust it
 
-- 16 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 341 entries against original sources, 89 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -167,7 +168,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## Still open
 
 1. 4 January and 1 May. No event with a source that can be linked was found for them.
-2. The second line for 377 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 375 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

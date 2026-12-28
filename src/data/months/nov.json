@@ -930,6 +930,26 @@
   ]
  },
  {
+  "id": "1115-4",
+  "month": 11,
+  "day": 15,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ₹1,353 crore irrigation project opens for 126 villages in Dhar and Alirajpur",
+  "hi": "धार और अलीराजपुर के 126 गांवों के लिए ₹1,353 करोड़ की सिंचाई परियोजना शुरू",
+  "url": "https://www.freepressjournal.in/indore/1353-crore-irrigation-project-inaugurated-in-mps-dhar-to-benefit-over-120-villages-video",
+  "added": "2026-12-28",
+  "detail": "It opened on Birsa Munda's birth anniversary.",
+  "detailHi": "यह बिरसा मुंडा की जयंती पर शुरू हुई।",
+  "districts": [
+   "MP:Alirajpur",
+   "MP:Dhar"
+  ]
+ },
+ {
   "id": "1116-1",
   "month": 11,
   "day": 16,
@@ -1152,6 +1172,25 @@
   "detailHi": "पुल पटना और वैशाली को जोड़ता है।",
   "districts": [
    "BR:Vaishali"
+  ]
+ },
+ {
+  "id": "1121-3",
+  "month": 11,
+  "day": 21,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "The second 660 MW unit of the Buxar power plant is opened",
+  "hi": "बक्सर बिजलीघर की 660 मेगावाट की दूसरी इकाई का उद्घाटन",
+  "url": "https://newsonair.gov.in/pm-modi-inaugurates-development-projects-worth-over-%E2%82%B915600-crore-in-bihar/",
+  "added": "2026-12-28",
+  "detail": "The PM opened it along with road and power line projects in Bihar.",
+  "detailHi": "प्रधानमंत्री ने बिहार की सड़क और बिजली लाइन परियोजनाओं के साथ इसका उद्घाटन किया।",
+  "districts": [
+   "BR:Buxar"
   ]
  },
  {
@@ -1504,6 +1543,25 @@
   "added": "2026-12-28",
   "detail": "It uses 131 motorbikes with cameras to spot problems. People can report them on an app.",
   "detailHi": "इसमें कैमरे लगी 131 मोटरसाइकिलें दिक्कतें ढूंढेंगी। लोग ऐप पर शिकायत कर सकते हैं।"
+ },
+ {
+  "id": "1127-4",
+  "month": 11,
+  "day": 27,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A ₹536 crore irrigation project opens for 76 villages in Sehore",
+  "hi": "सीहोर में 76 गांवों के लिए ₹536 करोड़ की सिंचाई परियोजना शुरू",
+  "url": "https://www.thehansindia.com/amp/news/national/cm-mohan-yadav-inaugurates-rs-536-crore-irrigation-project-in-mps-sehore-1146368",
+  "added": "2026-12-28",
+  "detail": "It is called the Seep-Amber Micro Irrigation Project.",
+  "detailHi": "इसका नाम सीप-अंबर सूक्ष्म सिंचाई परियोजना है।",
+  "districts": [
+   "MP:Sehore"
+  ]
  },
  {
   "id": "1128-1",

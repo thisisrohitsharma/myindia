@@ -129,6 +129,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0304-2",
+  "month": 3,
+  "day": 4,
+  "states": [
+   "GJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Gujarat approves the first phase of upgrades at Uparkot Fort in Junagadh",
+  "hi": "गुजरात ने जूनागढ़ के उपरकोट किले के सुधार के पहले चरण को मंज़ूरी दी",
+  "url": "https://www.newsonair.gov.in/gujarat-approves-%E2%82%B928-68-cr-projects-to-boost-spiritual-and-heritage-tourism/",
+  "added": "2026-12-28",
+  "detail": "It adds parking, a tourist centre and two lifts.",
+  "detailHi": "इसमें पार्किंग, पर्यटक केंद्र और दो लिफ्ट बनेंगी।",
+  "districts": [
+   "GJ:Junagadh"
+  ]
+ },
+ {
   "id": "0305-1",
   "month": 3,
   "day": 5,
@@ -334,6 +353,25 @@
   "detailHi": "इस परियोजना के लिए जापान की विकास एजेंसी ने कर्ज़ दिया है।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0308-4",
+  "month": 3,
+  "day": 8,
+  "states": [
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on projects worth ₹1,069 crore at Chittapur in Kalaburagi district",
+  "hi": "कलबुर्गी ज़िले के चित्तापुर में ₹1,069 करोड़ की परियोजनाओं का काम शुरू",
+  "url": "https://www.lokmattimes.com/national/karnataka-dy-cm-inaugurates-development-projects-worth-over-rs-1000-cr-in-kalaburagi",
+  "added": "2026-12-28",
+  "detail": "Deputy Chief Minister D.K. Shivakumar laid the foundation stone.",
+  "detailHi": "उपमुख्यमंत्री डी.के. शिवकुमार ने शिलान्यास किया।",
+  "districts": [
+   "KA:Kalaburagi"
   ]
  },
  {
@@ -971,10 +1009,13 @@
   ],
   "sector": "N",
   "major": false,
-  "title": "World Water Day is marked",
-  "hi": "विश्व जल दिवस मनाया गया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-28"
+  "title": "World Water Day ends a two-week campaign on drinking water in villages",
+  "hi": "विश्व जल दिवस पर गांवों के पेयजल का दो हफ्ते का अभियान पूरा",
+  "url": "https://www.newsonair.gov.in/tap-water-connections-have-reached-over-15-crore-rural-households-union-minister-c-r-paatil",
+  "added": "2026-12-28",
+  "detail": "The campaign, Jal Mahotsav, began on 8 March. This year's UN theme was water and gender.",
+  "detailHi": "जल महोत्सव नाम का यह अभियान 8 मार्च को शुरू हुआ था। इस साल संयुक्त राष्ट्र का विषय जल और लैंगिक समानता था।",
+  "detailUrl": "https://www.goodreturns.in/news/world-water-day-2026-why-it-is-celebrated-theme-and-everything-you-need-to-know-1497469.html"
  },
  {
   "id": "0322-2",
@@ -1275,6 +1316,26 @@
   "added": "2026-12-28",
   "districts": [
    "AN:South Andaman"
+  ]
+ },
+ {
+  "id": "0330-4",
+  "month": 3,
+  "day": 30,
+  "states": [
+   "PB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Road and irrigation works begin at Sanaur in Patiala",
+  "hi": "पटियाला के सनौर में सड़क और सिंचाई के काम शुरू",
+  "url": "https://www.lokmattimes.com/politics/cm-bhagwant-singh-mann-launches-rs-87-crore-development-works-in-patialas-sanaur/amp",
+  "added": "2026-12-28",
+  "detail": "One report puts the cost at ₹87 crore and another at ₹114 crore.",
+  "detailHi": "एक रिपोर्ट में लागत ₹87 करोड़ है और दूसरी में ₹114 करोड़।",
+  "detailUrl": "https://www.devdiscourse.com/article/politics/3856185-punjab-accelerates-infrastructure-and-social-development-amidst-political-turmoil",
+  "districts": [
+   "PB:Patiala"
   ]
  },
  {

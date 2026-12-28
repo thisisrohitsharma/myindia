@@ -302,22 +302,6 @@
   "month": 1,
   "day": 10,
   "states": [
-   "IN"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Foreign direct investment for April to September 2025 is put at $35.2 billion, up 18%",
-  "hi": "अप्रैल-सितंबर 2025 का प्रत्यक्ष विदेशी निवेश 35.2 अरब डॉलर, 18% ज़्यादा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27",
-  "detail": "Singapore was the top source, with $12 billion.",
-  "detailHi": "सबसे ज़्यादा 12 अरब डॉलर सिंगापुर से आए।"
- },
- {
-  "id": "0110-2",
-  "month": 1,
-  "day": 10,
-  "states": [
    "LD"
   ],
   "sector": "E",
@@ -471,10 +455,11 @@
   "major": false,
   "title": "National Startup Day: more than 2 lakh recognised startups and over 120 unicorns",
   "hi": "राष्ट्रीय स्टार्टअप दिवस: 2 लाख से ज़्यादा मान्यता प्राप्त स्टार्टअप, 120 से ज़्यादा यूनिकॉर्न",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "url": "https://www.pmindia.gov.in/?p=16773275",
   "added": "2026-12-27",
-  "detail": "Nearly half of new startups come from smaller cities.",
-  "detailHi": "करीब आधे नए स्टार्टअप छोटे शहरों से हैं।"
+  "detail": "The PM marked ten years of Startup India at Bharat Mandapam. In 2014 there were four unicorns.",
+  "detailHi": "प्रधानमंत्री ने भारत मंडपम में स्टार्टअप इंडिया के दस साल मनाए। 2014 में चार यूनिकॉर्न थे।",
+  "detailUrl": "https://www.newsonair.gov.in/pm-modi-to-attend-event-marking-10-years-of-startup-india/"
  },
  {
   "id": "0117-1",
@@ -1057,6 +1042,26 @@
   "detailHi": "यह कुल करीब ₹1,715 करोड़ की कई परियोजनाओं में से एक है।",
   "districts": [
    "AS:Dibrugarh"
+  ]
+ },
+ {
+  "id": "0130-8",
+  "month": 1,
+  "day": 30,
+  "states": [
+   "OD"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Ganjam gets projects worth ₹492 crore as the Gopalpur Beach Festival opens",
+  "hi": "गोपालपुर बीच फेस्टिवल के साथ गंजाम को ₹492 करोड़ की परियोजनाएं मिलीं",
+  "url": "https://www.devdiscourse.com/article/science-environment/3787935-odisha-cm-launches-rs-492-crore-projects-for-ganjam-district",
+  "added": "2026-12-28",
+  "detail": "The state also said it will celebrate the birth anniversary of poet Upendra Bhanja as a state festival.",
+  "detailHi": "राज्य ने कवि उपेंद्र भंज की जयंती राजकीय पर्व के रूप में मनाने की घोषणा भी की।",
+  "detailUrl": "https://cm.odisha.gov.in/en/node/590",
+  "districts": [
+   "OD:Ganjam"
   ]
  },
  {

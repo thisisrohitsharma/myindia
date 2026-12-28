@@ -129,6 +129,27 @@
   "detailUrl": "https://thejharkhandstory.co.in/?p=49126"
  },
  {
+  "id": "0702-5",
+  "month": 7,
+  "day": 2,
+  "states": [
+   "JK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A 3.5 km tunnel and a viaduct open on the Jammu-Srinagar highway in Ramban",
+  "hi": "रामबन में जम्मू-श्रीनगर राजमार्ग पर 3.5 किमी की सुरंग और एक पुल खुला",
+  "url": "https://kashmirlife.net/briefing-july-5-11-2026-vol-18-issue-15-441621/",
+  "added": "2026-12-28",
+  "detail": "The tunnel runs from Digdole to Panthyal. The viaduct near Ramsu is 810 metres long.",
+  "detailHi": "सुरंग डिगडोल से पंथयाल तक है। रामसू के पास का पुल 810 मीटर लंबा है।",
+  "districts": [
+   "JK:Srinagar",
+   "JK:Ramban",
+   "JK:Jammu"
+  ]
+ },
+ {
   "id": "0703-1",
   "month": 7,
   "day": 3,
@@ -582,6 +603,30 @@
   "detail": "They covered the floats, the cable link between modules and the top cover.",
   "detailHi": "इनमें फ्लोट, मॉड्यूलों के बीच का केबल जोड़ और ऊपरी ढक्कन शामिल थे।",
   "detailUrl": "https://www.oneindia.com/india/gaganyaan-update-isro-completes-three-major-crew-module-tests-before-manned-mission-8144625.html"
+ },
+ {
+  "id": "0712-3",
+  "month": 7,
+  "day": 12,
+  "states": [
+   "MH"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Nine rail projects open in Nagpur, Satara, Nashik, Sangli, Chandrapur and Amravati",
+  "hi": "नागपुर, सतारा, नासिक, सांगली, चंद्रपुर और अमरावती में नौ रेल परियोजनाएं खुलीं",
+  "url": "https://swarajyamag.com/news-brief/fadnavis-and-gadkari-launch-major-infrastructure-drive-with-nine-rail-projects-worth-484-crore",
+  "added": "2026-12-28",
+  "detail": "They cost ₹484 crore. The main event was at a new road bridge over the railway in Nagpur.",
+  "detailHi": "इनकी लागत ₹484 करोड़ है। मुख्य कार्यक्रम नागपुर में रेलवे के ऊपर बने नए सड़क पुल पर हुआ।",
+  "districts": [
+   "MH:Nashik",
+   "MH:Chandrapur",
+   "MH:Satara",
+   "MH:Sangli",
+   "MH:Amravati",
+   "MH:Nagpur"
+  ]
  },
  {
   "id": "0713-1",

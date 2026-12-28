@@ -881,6 +881,25 @@
   ]
  },
  {
+  "id": "0617-2",
+  "month": 6,
+  "day": 17,
+  "states": [
+   "HR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Bhiwani aerodrome gets new aviation facilities worth ₹31 crore",
+  "hi": "भिवानी हवाई पट्टी को ₹31 करोड़ की नई विमानन सुविधाएं मिलीं",
+  "url": "https://www.5dariyanews.com/news/492442-Regional-Air-Connectivity-in-Haryana-Set-for-Major-Boost-CM-Nayab-Singh-Saini",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Nayab Singh Saini opened them.",
+  "detailHi": "मुख्यमंत्री नायब सिंह सैनी ने इनका उद्घाटन किया।",
+  "districts": [
+   "HR:Bhiwani"
+  ]
+ },
+ {
   "id": "0618-1",
   "month": 6,
   "day": 18,
@@ -1026,6 +1045,44 @@
   "detailUrl": "https://en.volleyballworld.com/volleyball/competitions/avc-men-cup/news/indonesia-triumph-in-ahmedabad-for-first-ever-avc-cup-honors",
   "districts": [
    "GJ:Ahmedabad"
+  ]
+ },
+ {
+  "id": "0620-2",
+  "month": 6,
+  "day": 20,
+  "states": [
+   "MH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Redevelopment of the Ambabai temple area in Kolhapur is launched at ₹1,445 crore",
+  "hi": "कोल्हापुर में अंबाबाई मंदिर क्षेत्र के ₹1,445 करोड़ के पुनर्विकास की शुरुआत",
+  "url": "https://newsonair.gov.in/hm-shah-to-visit-kolhapur-and-ichalkaranji-in-maharashtra-today/",
+  "added": "2026-12-28",
+  "detail": "Home Minister Amit Shah launched it. It will add facilities for pilgrims.",
+  "detailHi": "गृह मंत्री अमित शाह ने इसकी शुरुआत की। इससे श्रद्धालुओं के लिए सुविधाएं बढ़ेंगी।",
+  "districts": [
+   "MH:Kolhapur"
+  ]
+ },
+ {
+  "id": "0620-3",
+  "month": 6,
+  "day": 20,
+  "states": [
+   "ML"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A 60 km road project from Jowai to Khanduli opens in West Jaintia Hills",
+  "hi": "पश्चिम जयंतिया हिल्स में जोवाई से खंडुली तक 60 किमी की सड़क परियोजना खुली",
+  "url": "https://newsonair.gov.in/finance-minister-nirmala-sitharaman-inaugurates-road-project-in-meghalaya/",
+  "added": "2026-12-28",
+  "detail": "Finance Minister Nirmala Sitharaman opened it. The New Development Bank paid for it.",
+  "detailHi": "वित्त मंत्री निर्मला सीतारमण ने इसका उद्घाटन किया। पैसा न्यू डेवलपमेंट बैंक ने दिया।",
+  "districts": [
+   "ML:West Jaintia Hills"
   ]
  },
  {
@@ -1453,6 +1510,26 @@
   "detailUrl": "https://khelnow.com/volleyball/india-bahrain-report-avc-mens-cup-202606",
   "districts": [
    "GJ:Ahmedabad"
+  ]
+ },
+ {
+  "id": "0628-3",
+  "month": 6,
+  "day": 28,
+  "states": [
+   "PB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A new flyover opens on Sultanwind Link Road in Amritsar",
+  "hi": "अमृतसर में सुल्तानविंड लिंक रोड पर नया फ्लाईओवर खुला",
+  "url": "https://theprint.in/india/cm-mann-dedicates-new-flyover-to-people-in-amritsar/2972197/",
+  "added": "2026-12-28",
+  "detail": "It should ease traffic for pilgrims. More than two lakh devotees visit the city each day.",
+  "detailHi": "इससे श्रद्धालुओं के लिए जाम कम होना चाहिए। शहर में रोज़ दो लाख से ज़्यादा श्रद्धालु आते हैं।",
+  "detailUrl": "https://news.webindia123.com/news/Articles/India/20260628/4468462.html",
+  "districts": [
+   "PB:Amritsar"
   ]
  },
  {
