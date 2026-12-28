@@ -70,7 +70,7 @@ At most three rounds a day, to spare the plan's usage limits. Tell Rohit once, a
 
 ## Waiting for Rohit
 
-- Does a video play on his phone? https://myindia-seven.vercel.app/day/2026-03-28/, then Details and the play button. If not, make the video box open YouTube instead.
+- Videos: Rohit confirmed on 28 December that the video on /day/2026-03-28/ plays for him.
 - The Prime Minister's photo and credit, as described in README.md.
 
 ## Big events still to check

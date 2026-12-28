@@ -79,6 +79,6 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.
 6. Pro Kabaddi season 13 has no result yet. At the end of October it had not started, and late December was reported as likely.
-7. More videos. There are nine. All exist on YouTube. Playing inside the page still has to be checked from an ordinary device.
+7. More videos. There are nine. All exist on YouTube. Rohit confirmed on 28 December that one plays inside the page.
 8. The Prime Minister's photo, which needs a file from you. See README.md.
 9. 28 to 31 December.
