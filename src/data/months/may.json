@@ -10,10 +10,11 @@
   "major": false,
   "title": "S. Jaishankar begins a nine-day Caribbean tour",
   "hi": "एस. जयशंकर का नौ दिन का कैरेबियाई दौरा शुरू",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://theprint.in/india/jaishankar-begins-9-day-tour-of-jamaica-suriname-trinidad-tobago/2920422/",
   "added": "2026-12-27",
-  "detail": "Eight agreements were signed in Trinidad and Tobago.",
-  "detailHi": "त्रिनिदाद और टोबैगो में आठ समझौते हुए।"
+  "detail": "He went to Jamaica, Suriname, and Trinidad and Tobago. It was his first visit to Jamaica.",
+  "detailHi": "वे जमैका, सूरीनाम और त्रिनिदाद और टोबैगो गए। जमैका की यह उनकी पहली यात्रा थी।",
+  "detailUrl": "https://indiasworld.in/?p=28626"
  },
  {
   "id": "0503-1",
@@ -83,22 +84,6 @@
   "detailUrl": "https://www.barandbench.com/news/law-policy/president-promulgates-ordinance-to-increase-supreme-court-judge-strength-to-38"
  },
  {
-  "id": "0505-2",
-  "month": 5,
-  "day": 5,
-  "states": [
-   "BR"
-  ],
-  "sector": "L",
-  "major": false,
-  "title": "Bihar decides to merge its separate vigilance cadre into the regular police",
-  "hi": "बिहार ने अलग निगरानी कैडर को नियमित पुलिस में मिलाने का फैसला किया",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
-  "added": "2026-12-27",
-  "detail": "It covers inspectors, sub-inspectors and deputy superintendents.",
-  "detailHi": "इसमें इंस्पेक्टर, सब-इंस्पेक्टर और डीएसपी आते हैं।"
- },
- {
   "id": "0506-1",
   "month": 5,
   "day": 6,
@@ -109,10 +94,11 @@
   "major": false,
   "title": "India and Japan sign agreements on quantum science and medical devices",
   "hi": "भारत और जापान ने क्वांटम विज्ञान और चिकित्सा उपकरणों पर समझौते किए",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://newsonair.gov.in/japan-and-india-discuss-collaboration-in-health-medical-device-fields/",
   "added": "2026-12-27",
-  "detail": "One paper is a letter of intent on quantum science.",
-  "detailHi": "इनमें एक क्वांटम विज्ञान पर आशय पत्र है।"
+  "detail": "Japan's science minister Kimi Onoda met minister Jitendra Singh in New Delhi. Japan had signed the quantum letter on 4 May.",
+  "detailHi": "जापान की विज्ञान मंत्री किमी ओनोडा नई दिल्ली में मंत्री जितेंद्र सिंह से मिलीं। क्वांटम वाले पत्र पर जापान ने 4 मई को दस्तखत किए थे।",
+  "detailUrl": "https://www8.cao.go.jp/cstp/stmain/20260504ryoshi_en.html"
  },
  {
   "id": "0506-2",
@@ -195,10 +181,11 @@
   "major": false,
   "title": "Petroleum Ministry revises royalty rates on crude oil and natural gas",
   "hi": "पेट्रोलियम मंत्रालय ने कच्चे तेल और प्राकृतिक गैस की रॉयल्टी दरें बदलीं",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://psuwatch.com/amp/story/newsupdates/india-cuts-oil-gas-royalty-rates-in-landmark-upstream-reform-icra-says-move-will-improve-project-returns",
   "added": "2026-12-27",
-  "detail": "The rates cover fields on land, at sea and in deep water.",
-  "detailHi": "दरें ज़मीन, समुद्र और गहरे पानी के क्षेत्रों पर लागू हैं।"
+  "detail": "The offshore crude rate fell from 9.09% to 8%, and gas from 10% to 8%. A cut for some older onland blocks was later undone.",
+  "detailHi": "समुद्री कच्चे तेल की दर 9.09% से 8% और गैस की 10% से 8% हुई। कुछ पुराने ज़मीनी ब्लॉकों की कटौती बाद में वापस ली गई।",
+  "detailUrl": "https://www.angelone.in/news/economy/government-restores-crude-oil-royalty-rate-on-pre-nelp-onland-blocks-to-16-66"
  },
  {
   "id": "0508-2",
@@ -211,10 +198,11 @@
   "major": false,
   "title": "A national federation of churches is launched in Bengaluru",
   "hi": "बेंगलुरु में चर्चों का राष्ट्रीय महासंघ शुरू",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://fides.org/en/news/77664",
   "added": "2026-12-27",
-  "detail": "Cardinal Anthony Poola, the archbishop of Hyderabad, is its first chairman.",
-  "detailHi": "हैदराबाद के आर्चबिशप कार्डिनल एंथनी पूला इसके पहले अध्यक्ष हैं।",
+  "detail": "Catholic, Protestant and Evangelical churches are in it. Cardinal Anthony Poola is its first chairman.",
+  "detailHi": "इसमें कैथोलिक, प्रोटेस्टेंट और इवेंजेलिकल चर्च शामिल हैं। कार्डिनल एंथनी पूला इसके पहले अध्यक्ष हैं।",
+  "detailUrl": "https://www.rvasia.org/asian-news/indian-churches-launch-national-federation-amid-rising-concerns-over-legal-restrictions",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -275,10 +263,13 @@
   ],
   "sector": "Y",
   "major": false,
-  "title": "CUET-UG window opens, running to 31 May",
-  "hi": "CUET-UG परीक्षा शुरू, 31 मई तक",
-  "url": "https://www.merishiksha.org/news/exam-news-updates-may-neet-jee-cuet-upsc-cbse",
-  "added": "2026-12-27"
+  "title": "The CUET-UG college entrance exam begins, running to 31 May",
+  "hi": "कॉलेज प्रवेश परीक्षा CUET-UG शुरू, 31 मई तक चलेगी",
+  "url": "https://news.careers360.com/cuet-ug-2026-begins-tomorrow-over-15-lakh-students-set-to-appear-things-to-carry-dress-code-timings-guidelines-nta-admit-card",
+  "added": "2026-12-27",
+  "detail": "About 15.7 lakh students signed up. More than 1.24 lakh were due to sit it on the first day.",
+  "detailHi": "करीब 15.7 लाख छात्रों ने पंजीकरण कराया। पहले दिन 1.24 लाख से ज़्यादा की परीक्षा तय थी।",
+  "detailUrl": "https://www.freepressjournal.in/amp/education/cuet-ug-2026-exam-tomorrow-nta-releases-exam-day-guidelines-check-documents-required-for-exam-day"
  },
  {
   "id": "0512-1",
@@ -770,8 +761,11 @@
   "major": false,
   "title": "India and Russia hold talks on land forces cooperation in New Delhi",
   "hi": "नई दिल्ली में थल सेना सहयोग पर भारत-रूस वार्ता",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://newsarenaindia.com/nation/india-russia-hold-high-level-talks-on-military-cooperation/78162",
   "added": "2026-12-27",
+  "detail": "It was the fifth meeting of the two armies' working group. They discussed training and working together in the field.",
+  "detailHi": "यह दोनों सेनाओं के कार्य समूह की पांचवीं बैठक थी। प्रशिक्षण और मैदान में साथ काम करने पर बात हुई।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/world/india-russia-hold-talks-to-deepen-military-partnership-defence-ties-articleshow-i9zeo9s",
   "districts": [
    "DL:Delhi"
   ]
@@ -806,10 +800,11 @@
   "major": false,
   "title": "Railways open a centre for staff data analysis in Hyderabad",
   "hi": "रेलवे ने हैदराबाद में कर्मचारी डेटा विश्लेषण केंद्र खोला",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://www.peoplematters.in/amp/news/strategic-hr/indian-railways-sets-up-chirag-centre-for-ai-driven-hr-management-51381",
   "added": "2026-12-27",
-  "detail": "The centre, called CHIRAG, is at Moula-Ali.",
-  "detailHi": "चिराग नाम का यह केंद्र मौला-अली में है।",
+  "detail": "It is called CHIRAG and stands at Moula-Ali. It should be fully running by May 2028.",
+  "detailHi": "इसका नाम चिराग है और यह मौला-अली में है। इसे मई 2028 तक पूरी तरह चालू होना है।",
+  "detailUrl": "https://www.hrkatha.com/news/indian-railways-sets-chirag-to-predict-workforce-needs/",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -981,10 +976,11 @@
   "major": false,
   "title": "Kerala proposes three days of menstrual leave a month for schoolgirls",
   "hi": "केरल का छात्राओं के लिए महीने में तीन दिन मासिक धर्म अवकाश का प्रस्ताव",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://www.thenewsminute.com/kerala/kerala-udf-govt-promises-period-leave-for-school-students",
   "added": "2026-12-27",
-  "detail": "It came in the Governor's policy address.",
-  "detailHi": "यह राज्यपाल के नीतिगत अभिभाषण में आया।"
+  "detail": "The Governor read it out in the new government's policy address. Weekend classes would cover missed lessons.",
+  "detailHi": "राज्यपाल ने नई सरकार के नीति अभिभाषण में इसे पढ़ा। छूटी पढ़ाई के लिए सप्ताहांत में कक्षाएं होंगी।",
+  "detailUrl": "https://telanganatoday.com/kerala-govt-plans-three-day-menstrual-leave-for-schoolgirls"
  },
  {
   "id": "0529-2",
@@ -1033,10 +1029,11 @@
   "major": false,
   "title": "A new cascade frog is described from Kiphire district",
   "hi": "किफिरे ज़िले से झरने में रहने वाले मेंढक की नई प्रजाति दर्ज",
-  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
+  "url": "https://novataxa.blogspot.com/2026/05/amolops.html",
   "added": "2026-12-28",
-  "detail": "It is named Amolops kamal and was found at Singrep village.",
-  "detailHi": "इसका नाम एमोलॉप्स कमल है और यह सिंगरेप गांव में मिला।",
+  "detail": "Its name, Amolops kamal, honours the late zoologist Kamal Choudhury. It was found in a hill stream at Singrep village.",
+  "detailHi": "इसका नाम अमोलोप्स कमल दिवंगत प्राणी विज्ञानी कमल चौधरी के सम्मान में है। यह सिंगरेप गांव की पहाड़ी धारा में मिला।",
+  "detailUrl": "https://nagalandpost.com/new-frog-species-discovered-in-kiphire/",
   "districts": [
    "NL:Kiphire"
   ]
@@ -1074,10 +1071,11 @@
   "major": false,
   "title": "Odisha begins a month-long revision of its voter rolls",
   "hi": "ओडिशा में मतदाता सूची का महीने भर का पुनरीक्षण शुरू",
-  "url": "https://www.examveda.com/current-affair-of-may-2026/",
+  "url": "https://newsonair.gov.in/special-intensive-revision-of-electoral-rolls-begins-in-odisha-today/",
   "added": "2026-12-27",
-  "detail": "It is part of a third phase covering 16 states and three union territories.",
-  "detailHi": "यह 16 राज्यों और तीन केंद्र शासित प्रदेशों वाले तीसरे चरण का हिस्सा है।"
+  "detail": "More than 45,000 officers go door to door to check about 3.33 crore voters.",
+  "detailHi": "45,000 से ज़्यादा अधिकारी घर-घर जाकर करीब 3.33 करोड़ मतदाताओं की जांच करेंगे।",
+  "detailUrl": "https://odishabytes.com/over-45000-blos-fan-out-as-door-to-door-sir-survey-begins-in-odisha/amp/"
  },
  {
   "id": "0530-2",

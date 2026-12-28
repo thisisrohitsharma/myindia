@@ -203,6 +203,23 @@
   "detailUrl": "https://www.tribuneindia.com/news/india/175-million-package-digital-push-anchor-new-phase-in-india-seychelles-ties/"
  },
  {
+  "id": "0206-1",
+  "month": 2,
+  "day": 6,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "RBI keeps the repo rate at 5.25%",
+  "hi": "RBI ने रेपो रेट 5.25% पर बनाए रखा",
+  "url": "https://www.newsonair.gov.in/rbi-to-announce-its-bi-monthly-monetary-policy-review-today",
+  "added": "2026-12-28",
+  "detail": "The vote was unanimous. The bank had cut the rate by 1.25 points in all since February 2025.",
+  "detailHi": "फैसला सर्वसम्मति से हुआ। फरवरी 2025 से बैंक दर में कुल 1.25 अंक की कटौती कर चुका था।",
+  "detailUrl": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62169"
+ },
+ {
   "id": "0207-1",
   "month": 2,
   "day": 7,

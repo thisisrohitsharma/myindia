@@ -42,22 +42,6 @@
   "states": [
    "IN"
   ],
-  "sector": "E",
-  "major": false,
-  "title": "Deadline for the PM-KUSUM farm solar scheme moves to March 2027",
-  "hi": "किसानों की सौर योजना पीएम-कुसुम की समय सीमा मार्च 2027 तक बढ़ी",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27",
-  "detail": "The scheme began in 2019.",
-  "detailHi": "योजना 2019 में शुरू हुई थी।"
- },
- {
-  "id": "0403-2",
-  "month": 4,
-  "day": 3,
-  "states": [
-   "IN"
-  ],
   "sector": "D",
   "major": false,
   "title": "Navy commissions the stealth frigate INS Taragiri",
@@ -894,6 +878,25 @@
   ]
  },
  {
+  "id": "0421-4",
+  "month": 4,
+  "day": 21,
+  "states": [
+   "OD"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "President Droupadi Murmu opens a planetarium and science centre in Rourkela",
+  "hi": "राष्ट्रपति द्रौपदी मुर्मू ने राउरकेला में तारामंडल और विज्ञान केंद्र का उद्घाटन किया",
+  "url": "https://www.presidentofindia.gov.in/press_releases/president-india-inaugurates-planetarium-and-science-centre-nirmal-munda-parivesh",
+  "added": "2026-12-28",
+  "detail": "She opened a tribal museum in the city as well.",
+  "detailHi": "उन्होंने शहर में एक जनजातीय संग्रहालय भी खोला।",
+  "districts": [
+   "OD:Sundargarh"
+  ]
+ },
+ {
   "id": "0422-1",
   "month": 4,
   "day": 22,
@@ -966,6 +969,38 @@
   "detailUrl": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx/BS_PressReleaseDisplay.aspx?prid=62621"
  },
  {
+  "id": "0425-1",
+  "month": 4,
+  "day": 25,
+  "states": [
+   "AR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Arunachal Pradesh says 19 of its districts are free of malaria",
+  "hi": "अरुणाचल प्रदेश ने कहा, उसके 19 ज़िले मलेरिया मुक्त",
+  "url": "https://www.indiatodayne.in/arunachal-pradesh/story/arunachal-edges-closer-to-malaria-elimination-with-19-districts-now-free-of-disease-1381395-2026-04-25",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Pema Khandu said so on World Malaria Day. The aim is to end the disease by 2030.",
+  "detailHi": "मुख्यमंत्री पेमा खांडू ने विश्व मलेरिया दिवस पर यह बताया। लक्ष्य 2030 तक बीमारी खत्म करना है।"
+ },
+ {
+  "id": "0425-2",
+  "month": 4,
+  "day": 25,
+  "states": [
+   "GJ"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Gujarat says malaria cases have fallen about 92% in ten years",
+  "hi": "गुजरात ने कहा, दस साल में मलेरिया के मामले करीब 92% घटे",
+  "url": "https://www.lokmattimes.com/health/gujarat-sees-92-pc-fall-in-malaria-cases-over-decade-records-low-positivity-rate-1/amp/",
+  "added": "2026-12-28",
+  "detail": "The state health department credits steady testing and prevention.",
+  "detailHi": "राज्य स्वास्थ्य विभाग इसका श्रेय लगातार जांच और रोकथाम को देता है।"
+ },
+ {
   "id": "0426-1",
   "month": 4,
   "day": 26,
@@ -977,10 +1012,11 @@
   "major": false,
   "title": "A five-year biodiversity project starts in Sathyamangalam and the Garo Hills",
   "hi": "सत्यमंगलम और गारो हिल्स में पांच साल की जैव विविधता परियोजना शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://newsonair.gov.in/moefcc-and-nba-launch-5-year-project-to-strengthen-biodiversity-governance-in-tamil-nadu-and-meghalaya/",
   "added": "2026-12-27",
-  "detail": "It has a $4.88 million grant.",
-  "detailHi": "इसे 48.8 लाख डॉलर का अनुदान मिला है।",
+  "detail": "A $4.88 million grant from the Global Environment Facility pays for it. Village councils will write nature into their plans.",
+  "detailHi": "इसका खर्च ग्लोबल एनवायरनमेंट फैसिलिटी के 48.8 लाख डॉलर के अनुदान से आएगा। ग्राम परिषदें अपनी योजनाओं में प्रकृति को जगह देंगी।",
+  "detailUrl": "https://www.theweek.in/news/india/2026/04/27/centres-new-biodiversity-push-in-tamil-nadu-meghalaya-focuses-on-grassroots.html",
   "districts": [
    "TN:Erode",
    "ML:West Garo Hills"
@@ -1051,7 +1087,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0429-2",
+  "id": "0429-3",
   "month": 4,
   "day": 29,
   "states": [
@@ -1068,6 +1104,23 @@
   "districts": [
    "UP:Hardoi"
   ]
+ },
+ {
+  "id": "0429-2",
+  "month": 4,
+  "day": 29,
+  "states": [
+   "BR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Bihar decides to merge its separate vigilance cadre into the regular police",
+  "hi": "बिहार ने अलग निगरानी कैडर को नियमित पुलिस में मिलाने का फैसला किया",
+  "url": "https://patnapress.com/?p=71831",
+  "added": "2026-12-27",
+  "detail": "The cabinet cleared it with 63 other proposals. The order reported on 10 May covers deputy superintendents, inspectors and sub-inspectors.",
+  "detailHi": "मंत्रिमंडल ने इसे 63 और प्रस्तावों के साथ मंज़ूर किया। 10 मई को आई खबर के अनुसार आदेश में डीएसपी, इंस्पेक्टर और सब-इंस्पेक्टर शामिल हैं।",
+  "detailUrl": "https://patnapress.com/bihar-abolishes-vigilance-investigation-cadre-police-reform/"
  },
  {
   "id": "0430-1",
@@ -1097,10 +1150,11 @@
   "major": false,
   "title": "India placed 157th of 180 in the World Press Freedom Index, down from 151st",
   "hi": "विश्व प्रेस स्वतंत्रता सूचकांक में भारत 180 में 157वें स्थान पर, पहले 151वां था",
-  "url": "https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/",
+  "url": "https://scroll.in/latest/1092488/india-ranks-157-out-of-180-countries-in-2026-world-press-freedom-index",
   "added": "2026-12-27",
-  "detail": "Norway is first.",
-  "detailHi": "नॉर्वे पहले स्थान पर है।"
+  "detail": "Reporters Without Borders publishes the list. The Indian government has long called its method questionable.",
+  "detailHi": "यह सूची रिपोर्टर्स विदाउट बॉर्डर्स जारी करता है। भारत सरकार लंबे समय से इसके तरीके पर सवाल उठाती रही है।",
+  "detailUrl": "https://www.newslaundry.com/2026/06/19/2026/04/30/palestine-freer-for-journalists-than-india-its-the-press-freedom-index-again"
  },
  {
   "id": "0430-3",

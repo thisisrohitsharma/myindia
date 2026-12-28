@@ -1184,6 +1184,23 @@
   "month": 3,
   "day": 28,
   "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Deadline for the PM-KUSUM farm solar scheme moves to March 2027",
+  "hi": "किसानों की सौर योजना पीएम-कुसुम की समय सीमा मार्च 2027 तक बढ़ी",
+  "url": "https://energetica-india.net/news/mnre-extends-pm-kusum-project-completion-deadline-to-march-31-2027",
+  "added": "2026-12-27",
+  "detail": "The old deadline was 31 March 2026. Slow bank loans were one reason for the extra year.",
+  "detailHi": "पुरानी समय सीमा 31 मार्च 2026 थी। एक साल और देने की एक वजह बैंक कर्ज़ में देरी थी।",
+  "detailUrl": "https://solarquarter.com/2026/05/19/telangana-regulator-extends-pm-kusum-solar-project-deadlines-until-march-2027/amp/"
+ },
+ {
+  "id": "0328-3",
+  "month": 3,
+  "day": 28,
+  "states": [
    "GJ"
   ],
   "sector": "N",

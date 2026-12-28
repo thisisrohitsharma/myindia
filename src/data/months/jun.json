@@ -405,10 +405,11 @@
   "major": false,
   "title": "State Bank of India pays the government a dividend of ₹8,813 crore",
   "hi": "भारतीय स्टेट बैंक ने सरकार को ₹8,813 करोड़ का लाभांश दिया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://ddnews.gov.in/en/sbi-hands-over-rs-8813-cr-dividend-cheque-to-govt-for-fy26/",
   "added": "2026-12-28",
-  "detail": "The government owns about 55% of the bank.",
-  "detailHi": "बैंक में सरकार की करीब 55% हिस्सेदारी है।"
+  "detail": "That is about 9% more than a year earlier. The government owns about 55% of the bank.",
+  "detailHi": "यह पिछले साल से करीब 9% ज़्यादा है। बैंक में सरकार की हिस्सेदारी करीब 55% है।",
+  "detailUrl": "https://www.indiablooms.com/finance/sbis-record-profit-bonanza-govt-receives-rs8813-crore-dividend/details"
  },
  {
   "id": "0609-1",
@@ -477,10 +478,11 @@
   "major": false,
   "title": "NLC India in Neyveli signs a research pact on critical minerals",
   "hi": "नेवेली की NLC इंडिया ने अहम खनिजों पर शोध समझौता किया",
-  "url": "https://www.examveda.com/current-affair-of-june-2026/",
+  "url": "https://www.mining-technology.com/news/nlcil-csir-cecri-mou-critical-mineral-extraction/",
   "added": "2026-12-27",
-  "detail": "The partner is the government's electrochemical research institute, CECRI.",
-  "detailHi": "साझेदार सरकारी विद्युत रसायन अनुसंधान संस्थान CECRI है।",
+  "detail": "The partner is a government lab, CSIR-CECRI. They will look for rare earths in waste from the Neyveli mines.",
+  "detailHi": "साझेदार सरकारी प्रयोगशाला CSIR-CECRI है। वे नेवेली खदानों के कचरे में दुर्लभ खनिज खोजेंगे।",
+  "detailUrl": "https://indianmasterminds.com/news/nlc-india-csir-cecri-critical-minerals-rare-earth-extraction-mou-209766/",
   "districts": [
    "TN:Cuddalore"
   ]
