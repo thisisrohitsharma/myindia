@@ -528,10 +528,11 @@
   "major": false,
   "title": "Odisha tops NITI Aayog's fiscal health index of 18 major states",
   "hi": "नीति आयोग के वित्तीय स्वास्थ्य सूचकांक में 18 बड़े राज्यों में ओडिशा सबसे आगे",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2238302",
   "added": "2026-12-28",
-  "detail": "It scored 73.1.",
-  "detailHi": "उसका अंक 73.1 रहा।"
+  "detail": "It scored 73.1. The index looks at state finances for 2023-24.",
+  "detailHi": "उसे 73.1 अंक मिले। सूचकांक 2023-24 के राज्यों के वित्त पर आधारित है।",
+  "detailUrl": "https://www.magzter.com/es/stories/newspaper/Financial-Express-Pune/ODISHA-RETAINS-TOP-POSITION-IN-NITIS-FISCAL-HEALTH-INDEX"
  },
  {
   "id": "0311-7",
@@ -630,6 +631,23 @@
    "AS:Kokrajhar",
    "AS:Kamrup Metropolitan"
   ]
+ },
+ {
+  "id": "0313-4",
+  "month": 3,
+  "day": 13,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Two chicks take the captive great Indian bustard flock in Rajasthan to 70",
+  "hi": "राजस्थान में दो चूज़ों के साथ संरक्षण केंद्रों में गोडावण की संख्या 70 हुई",
+  "url": "https://www.newsonair.gov.in/project-great-indian-bustard-captive-breeding-programme-enters-4th-year-with-two-new-chicks",
+  "added": "2026-12-28",
+  "detail": "They hatched at Sam in Jaisalmer. One came from artificial insemination.",
+  "detailHi": "ये जैसलमेर के सम में अंडों से निकले। इनमें से एक कृत्रिम गर्भाधान से हुआ।",
+  "detailUrl": "https://thebetterindia.com/wildlife/great-indian-bustard-breeding-centre-rajasthan-conservation-wildlife-india-11259607"
  },
  {
   "id": "0314-1",
@@ -738,20 +756,6 @@
    "LA:Leh",
    "LA:Kargil"
   ]
- },
- {
-  "id": "0316-3",
-  "month": 3,
-  "day": 16,
-  "states": [
-   "RJ"
-  ],
-  "sector": "N",
-  "major": false,
-  "title": "Two chicks take the captive great Indian bustard flock in Rajasthan to 70",
-  "hi": "राजस्थान में दो चूज़ों के साथ संरक्षण केंद्रों में गोडावण की संख्या 70 हुई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/march-2026",
-  "added": "2026-12-28"
  },
  {
   "id": "0317-1",
@@ -1174,6 +1178,22 @@
   "districts": [
    "UP:Gautam Buddha Nagar"
   ]
+ },
+ {
+  "id": "0328-2",
+  "month": 3,
+  "day": 28,
+  "states": [
+   "GJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Gujarat gets its first great Indian bustard chick in about ten years",
+  "hi": "गुजरात में करीब दस साल बाद गोडावण का पहला चूज़ा",
+  "url": "https://india.mongabay.com/short-article/2026/04/after-decade-long-wait-great-indian-bustard-hatches-in-gujarat/",
+  "added": "2026-12-28",
+  "detail": "The news came on 28 March.",
+  "detailHi": "यह खबर 28 मार्च को आई।"
  },
  {
   "id": "0329-1",

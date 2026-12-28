@@ -17,6 +17,23 @@
   "detailUrl": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026"
  },
  {
+  "id": "0101-2",
+  "month": 1,
+  "day": 1,
+  "states": [
+   "TR"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Tripura's power control centre gets a cyber security certificate, a first for the North-East",
+  "hi": "त्रिपुरा के बिजली नियंत्रण केंद्र को साइबर सुरक्षा प्रमाणपत्र, पूर्वोत्तर में पहली बार",
+  "url": "https://www.indiatodayne.in/tripura/story/tripura-becomes-northeasts-first-state-to-strengthen-power-grid-cyber-security-1325247-2026-01-01",
+  "added": "2026-12-28",
+  "detail": "The centre runs the state's power grid. The certificate follows a world standard for keeping data safe.",
+  "detailHi": "यह केंद्र राज्य का बिजली ग्रिड चलाता है। प्रमाणपत्र डेटा सुरक्षा के विश्व मानक के अनुसार है।",
+  "detailUrl": "https://indigenousherald.com/News/tripura-sldc-receives-the-isoiec-270012022-certificate-24423.html"
+ },
+ {
   "id": "0102-1",
   "month": 1,
   "day": 2,
@@ -52,14 +69,17 @@
   "month": 1,
   "day": 2,
   "states": [
-   "TR"
+   "IN"
   ],
-  "sector": "S",
+  "sector": "E",
   "major": false,
-  "title": "Tripura's power control centre gets a cyber security certificate, a first for the North-East",
-  "hi": "त्रिपुरा के बिजली नियंत्रण केंद्र को साइबर सुरक्षा प्रमाणपत्र, पूर्वोत्तर में पहली बार",
-  "url": "https://www.gktoday.in/current-affairs/category/tripura/",
-  "added": "2026-12-28"
+  "title": "India puts a provisional anti-dumping duty of $60 to $130 a tonne on low-ash metallurgical coke",
+  "hi": "भारत ने कम राख वाले मेटलर्जिकल कोक पर 60 से 130 डॉलर प्रति टन अस्थायी एंटी-डंपिंग शुल्क लगाया",
+  "url": "https://www.steelorbis.com/steel-news/latest-news/india-imposes-provisional-ad-duty-on-met-coke-imports-from-six-countries-1427354.htm",
+  "added": "2026-12-27",
+  "detail": "The order, dated 31 December, covers six countries for six months. Steel makers use this coke.",
+  "detailHi": "31 दिसंबर का यह आदेश छह देशों पर छह महीने के लिए है। यह कोक स्टील बनाने में लगता है।",
+  "detailUrl": "https://teamleaseregtech.com/updates/article/51353/mof-provisional-anti-dumping-duty-on-low-ash-metallurgical-coke"
  },
  {
   "id": "0103-1",
@@ -151,20 +171,6 @@
   ]
  },
  {
-  "id": "0106-2",
-  "month": 1,
-  "day": 6,
-  "states": [
-   "IN"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "India puts a provisional anti-dumping duty of $60 to $130 a tonne on low-ash metallurgical coke",
-  "hi": "भारत ने कम राख वाले मेटलर्जिकल कोक पर 60 से 130 डॉलर प्रति टन अस्थायी एंटी-डंपिंग शुल्क लगाया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27"
- },
- {
   "id": "0107-1",
   "month": 1,
   "day": 7,
@@ -175,10 +181,11 @@
   "major": false,
   "title": "Nitin Gadkari says India is the first country to make bio-bitumen commercially",
   "hi": "नितिन गडकरी ने कहा कि भारत व्यावसायिक रूप से बायो-बिटुमेन बनाने वाला पहला देश है",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
+  "url": "https://www.newsonair.gov.in/india-becomes-first-country-to-commercially-produce-bio-bitumen-in-road-construction",
   "added": "2026-12-27",
-  "detail": "The method comes from CSIR and also cuts pollution from stubble burning.",
-  "detailHi": "तकनीक CSIR की है और पराली जलाने का प्रदूषण भी घटाती है।"
+  "detail": "It is made from farm waste and used to build roads. India imports about half the bitumen it needs.",
+  "detailHi": "यह खेती के कचरे से बनता है और सड़क बनाने में लगता है। भारत अपनी ज़रूरत का करीब आधा बिटुमेन आयात करता है।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2212118"
  },
  {
   "id": "0107-2",
@@ -215,6 +222,26 @@
   "added": "2026-12-27",
   "districts": [
    "GA:North Goa"
+  ]
+ },
+ {
+  "id": "0108-2",
+  "month": 1,
+  "day": 8,
+  "states": [
+   "AS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Textiles Ministry signs research and data agreements with 15 states in Guwahati",
+  "hi": "कपड़ा मंत्रालय ने गुवाहाटी में 15 राज्यों के साथ शोध और डेटा समझौते किए",
+  "url": "https://knnindia.co.in/news/newsdetails/sectors/textiles-ministry-signs-mous-with-15-states-to-strengthen-data-driven-policymaking",
+  "added": "2026-12-27",
+  "detail": "The aim is better data for policy. Each state gets ₹12 lakh a year.",
+  "detailHi": "मकसद नीति के लिए बेहतर आंकड़े जुटाना है। हर राज्य को साल में ₹12 लाख मिलेंगे।",
+  "detailUrl": "https://www.dailyexcelsior.com/?p=2136222",
+  "districts": [
+   "AS:Kamrup Metropolitan"
   ]
  },
  {
@@ -310,25 +337,6 @@
   "month": 1,
   "day": 11,
   "states": [
-   "DL"
-  ],
-  "sector": "Y",
-  "major": false,
-  "title": "Vice President launches the Drug-Free Campus Campaign at Delhi University",
-  "hi": "उपराष्ट्रपति ने दिल्ली विश्वविद्यालय में नशा मुक्त परिसर अभियान शुरू किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27",
-  "detail": "It includes student clubs, an online pledge and an app.",
-  "detailHi": "इसमें छात्र क्लब, ऑनलाइन शपथ और एक ऐप है।",
-  "districts": [
-   "DL:Delhi"
-  ]
- },
- {
-  "id": "0111-2",
-  "month": 1,
-  "day": 11,
-  "states": [
    "JH"
   ],
   "sector": "Y",
@@ -362,6 +370,26 @@
   "month": 1,
   "day": 13,
   "states": [
+   "DL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Vice President launches the Drug-Free Campus Campaign at Delhi University",
+  "hi": "उपराष्ट्रपति ने दिल्ली विश्वविद्यालय में नशा मुक्त परिसर अभियान शुरू किया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2214161",
+  "added": "2026-12-27",
+  "detail": "It has an app and an online pledge. By June more than 53,000 students had taken the pledge.",
+  "detailHi": "इसमें एक ऐप और ऑनलाइन शपथ है। जून तक 53,000 से ज़्यादा छात्र शपथ ले चुके थे।",
+  "detailUrl": "https://vicepresidentofindia.nic.in/?p=10032",
+  "districts": [
+   "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0113-2",
+  "month": 1,
+  "day": 13,
+  "states": [
    "TR"
   ],
   "sector": "E",
@@ -374,7 +402,7 @@
   "detailHi": "बैंक के पास ऐसी तीन वैन हैं। इस सेवा को स्कोच रजत पुरस्कार मिला।"
  },
  {
-  "id": "0113-2",
+  "id": "0113-3",
   "month": 1,
   "day": 13,
   "states": [
@@ -394,25 +422,6 @@
  },
  {
   "id": "0114-1",
-  "month": 1,
-  "day": 14,
-  "states": [
-   "AS"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Textiles Ministry signs research and data agreements with 15 states in Guwahati",
-  "hi": "कपड़ा मंत्रालय ने गुवाहाटी में 15 राज्यों के साथ शोध और डेटा समझौते किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/january-2026",
-  "added": "2026-12-27",
-  "detail": "Each state gets ₹12 lakh a year and each district ₹1 lakh.",
-  "detailHi": "हर राज्य को साल में ₹12 लाख और हर ज़िले को ₹1 लाख मिलेंगे।",
-  "districts": [
-   "AS:Kamrup Metropolitan"
-  ]
- },
- {
-  "id": "0114-2",
   "month": 1,
   "day": 14,
   "states": [
@@ -755,6 +764,26 @@
   "detailHi": "बाकी तीन पद्म विभूषण नाम के. टी. थॉमस, एन. राजम और पी. नारायणन हैं।"
  },
  {
+  "id": "0125-2",
+  "month": 1,
+  "day": 25,
+  "states": [
+   "AS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Two bamboo projects worth ₹82.5 crore are launched in Guwahati",
+  "hi": "गुवाहाटी में ₹82.5 करोड़ की दो बांस परियोजनाएं शुरू",
+  "url": "https://www.newsonair.gov.in/doner-minister-jyotiraditya-m-scindia-launches-two-bamboo-projects-for-north-eastern-region-worth-82-5-crore-in-guwahati",
+  "added": "2026-12-28",
+  "detail": "Minister Jyotiraditya Scindia launched them in Guwahati. They are meant to help more than 4,500 artisans.",
+  "detailHi": "मंत्री ज्योतिरादित्य सिंधिया ने इन्हें गुवाहाटी में शुरू किया। इनसे 4,500 से ज़्यादा कारीगरों को मदद मिलनी है।",
+  "detailUrl": "https://theprint.in/india/scindia-launches-2-bamboo-projects-for-ne-in-guwahati/2836265",
+  "districts": [
+   "AS:Kamrup Metropolitan"
+  ]
+ },
+ {
   "id": "0126-1",
   "month": 1,
   "day": 26,
@@ -818,25 +847,6 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0127-2",
-  "month": 1,
-  "day": 27,
-  "states": [
-   "AS"
-  ],
-  "sector": "E",
-  "major": false,
-  "title": "Two bamboo projects worth ₹82.5 crore are launched in Guwahati",
-  "hi": "गुवाहाटी में ₹82.5 करोड़ की दो बांस परियोजनाएं शुरू",
-  "url": "https://www.gktoday.in/current-affairs/category/nagaland/",
-  "added": "2026-12-28",
-  "detail": "Union minister Jyotiraditya Scindia launched them.",
-  "detailHi": "इन्हें केंद्रीय मंत्री ज्योतिरादित्य सिंधिया ने शुरू किया।",
-  "districts": [
-   "AS:Kamrup Metropolitan"
-  ]
- },
- {
   "id": "0128-1",
   "month": 1,
   "day": 28,
@@ -882,6 +892,43 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0129-3",
+  "month": 1,
+  "day": 29,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Thoothukudi port and SIPCOT form a company for a shipbuilding cluster on about 2,000 acres",
+  "hi": "तूतीकोरिन बंदरगाह और SIPCOT ने करीब 2,000 एकड़ के जहाज़ निर्माण केंद्र के लिए कंपनी बनाई",
+  "url": "https://www.outlookbusiness.com/news/voc-port-forms-joint-venture-with-tamil-nadu-govt-to-set-up-shipbuilding-cluster-at-tuticorin",
+  "added": "2026-12-27",
+  "detail": "The port and the state agency own half each. The government lists about 2,050 acres for the cluster.",
+  "detailHi": "बंदरगाह और राज्य एजेंसी की आधी-आधी हिस्सेदारी है। सरकार ने क्लस्टर के लिए करीब 2,050 एकड़ ज़मीन बताई है।",
+  "detailUrl": "https://dgma.gov.in/naval-architecture/greenfield-clusters/greenfield-shipbuilding-clusters-tamil-nadu-thoothukudi",
+  "districts": [
+   "TN:Thoothukkudi"
+  ]
+ },
+ {
+  "id": "0129-4",
+  "month": 1,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "India sets a one-year minimum import price for Penicillin G, 6-APA and amoxicillin",
+  "hi": "पेनिसिलिन G, 6-APA और एमोक्सिसिलिन पर एक साल के लिए न्यूनतम आयात मूल्य तय",
+  "url": "https://www.outlookbusiness.com/news/govt-imposes-import-curbs-on-three-pharma-ingredients-for-one-year",
+  "added": "2026-12-27",
+  "detail": "These are raw materials for common antibiotics. The floor for penicillin G is ₹2,216 a kg.",
+  "detailHi": "ये आम एंटीबायोटिक का कच्चा माल हैं। पेनिसिलिन जी की न्यूनतम कीमत ₹2,216 किलो है।",
+  "detailUrl": "https://egazette.gov.in/WriteReadData/2026/269759.pdf"
+ },
+ {
   "id": "0130-1",
   "month": 1,
   "day": 30,
@@ -919,6 +966,43 @@
   "month": 1,
   "day": 30,
   "states": [
+   "KA"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Bengaluru scientists build a device that both captures and stores solar energy",
+  "hi": "बेंगलुरु के वैज्ञानिकों ने सौर ऊर्जा पकड़ने और जमा करने वाला एक ही उपकरण बनाया",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2220804",
+  "added": "2026-12-27",
+  "detail": "It does the work of a solar panel and a storage unit in one. The Centre for Nano and Soft Matter Sciences made it.",
+  "detailHi": "यह सोलर पैनल और भंडारण इकाई, दोनों का काम एक साथ करता है। इसे सेंटर फॉर नैनो एंड सॉफ्ट मैटर साइंसेज ने बनाया।",
+  "detailUrl": "https://dst.gov.in/indian-scientists-developed-self-charging-energy-storage-device-powered-sunlight",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
+  "id": "0130-4",
+  "month": 1,
+  "day": 30,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Supreme Court bars stem cell therapy for autism outside approved trials",
+  "hi": "सुप्रीम कोर्ट ने मंज़ूर परीक्षणों के बाहर ऑटिज़्म के लिए स्टेम सेल थेरेपी पर रोक लगाई",
+  "url": "https://www.livelaw.in/top-stories/stem-cell-therapy-cant-be-used-as-treatment-for-autism-can-be-used-only-for-clinical-trial-supreme-court-521255",
+  "added": "2026-12-27",
+  "detail": "It can be used only in clinical trials. The court called any other use malpractice.",
+  "detailHi": "इसका इस्तेमाल सिर्फ क्लिनिकल ट्रायल में हो सकता है। बाकी इस्तेमाल को अदालत ने कदाचार कहा।",
+  "detailUrl": "https://theprint.in/india/stem-cell-therapies-for-autism-spectrum-disorder-cant-be-offered-as-clinical-service-sc/2841178"
+ },
+ {
+  "id": "0130-5",
+  "month": 1,
+  "day": 30,
+  "states": [
    "NL"
   ],
   "sector": "K",
@@ -935,7 +1019,7 @@
   ]
  },
  {
-  "id": "0130-4",
+  "id": "0130-6",
   "month": 1,
   "day": 30,
   "states": [
@@ -957,7 +1041,7 @@
   ]
  },
  {
-  "id": "0130-5",
+  "id": "0130-7",
   "month": 1,
   "day": 30,
   "states": [

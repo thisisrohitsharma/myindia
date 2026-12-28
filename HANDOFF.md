@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 989 events on 359 days, 598 with a second line. 105 events, none of them big, still link to exam-preparation sites.
+- State: 991 events on 357 days, 604 with a second line. 86 events, none of them big, still link to exam-preparation sites.
 
 ## Rules
 
@@ -20,7 +20,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 ## One round
 
 1. Take up to 20 events that link to an exam-preparation site, big ones first. Search for a ministry page, broadcaster or newspaper for each.
-2. Check the date, the numbers and the wording. Of 252 checked so far, 63 were wrong, mostly in the date.
+2. Check the date, the numbers and the wording. Of 271 checked so far, 79 were wrong, mostly in the date.
 3. Edit the text files, never `src/data/months/*.json`, which are generated:
    - `scripts/new-events.txt`: `MMDD|STATES|SECTOR|MAJOR|English|URL|Hindi`
    - `scripts/events.txt` and `scripts/extra-events.txt`: the Hindi is in `scripts/hindi.txt`, line by line, so change dates in both
@@ -49,7 +49,7 @@ The big events listed at the end, then the other events that link to exam-prepar
 2. For each day, look for what is missing: politics, economy, courts, science, defence, sport, films, health, environment, accidents, and news from states with few entries (REPORT.md and WORKPLAN.md list them).
 3. Add an event only with a source that gives its date. Search the archive first so that nothing is added twice.
 4. Give every new event a second line, and a district in `scripts/places.txt` when the source names one.
-5. 4 January and 1 May are empty and hard to fill. 28 to 31 December can be filled only once those days are over.
+5. 4 January and 1 May are empty and hard to fill. 6 February and 25 April are empty too and not yet searched. 28 to 31 December can be filled only once those days are over.
 6. Then: Sensex closes after 19 October, more videos (9 now, 24 wanted), events for Daman and Diu.
 
 ### C. Improve the interface
@@ -75,7 +75,7 @@ At most three rounds a day, to spare the plan's usage limits. Tell Rohit once, a
 
 ## Big events still to check
 
-None. Next: check dates of the smaller events that link to exam-preparation sites. Of 207 smaller ones checked on 28 December, 58 were wrong.
+None. Next: check dates of the smaller events that link to exam-preparation sites. Of 226 smaller ones checked on 28 December, 74 were wrong.
 
 ## Where the newer pages get their data
 

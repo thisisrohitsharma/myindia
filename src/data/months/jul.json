@@ -1372,6 +1372,23 @@
   "detailUrl": "https://newsonair.gov.in/government-approves-rbi-proposal-for-%E2%82%B910-and-%E2%82%B920-polymer-banknotes/"
  },
  {
+  "id": "0727-3",
+  "month": 7,
+  "day": 27,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "India sets a five-year anti-dumping duty on low-ash metallurgical coke",
+  "hi": "कम राख वाले धातुकर्म कोक पर भारत ने पांच साल का एंटी-डंपिंग शुल्क लगाया",
+  "url": "https://www.spglobal.com/energy/en/news-research/latest-news/metals/072726-india-lowers-antidumping-duty-on-met-coke-imports-measure-valid-for-five-years",
+  "added": "2026-12-28",
+  "detail": "The rates run from about $43 to $129 a tonne, a little below January's.",
+  "detailHi": "दरें करीब $43 से $129 प्रति टन हैं, जो जनवरी से थोड़ी कम हैं।",
+  "detailUrl": "https://taxguru.in/custom-duty/government-imposes-definitive-anti-dumping-duty-ash-metallurgical-coke-imports.html"
+ },
+ {
   "id": "0728-1",
   "month": 7,
   "day": 28,

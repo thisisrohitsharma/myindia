@@ -6,16 +6,16 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 989 |
+| Events | 823 | 991 |
 | Days with an event | 359 | 359 |
 | Districts named by an event | 191 of 724 | 219 of 724 |
-| Events with a second line of detail | 417 | 598 |
+| Events with a second line of detail | 417 | 604 |
 
-Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
+Days still empty: 4/1, 6/2, 25/4, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 135 |
+| Economy | 136 |
 | Politics | 90 |
 | Accidents, disasters | 81 |
 | Infrastructure | 123 |
@@ -23,7 +23,7 @@ Days still empty: 4/1, 1/5, 13/7, 28/12, 29/12, 30/12, 31/12. The last four had 
 | Society, education | 71 |
 | Law, crime | 60 |
 | Culture, film | 60 |
-| Environment | 64 |
+| Environment | 65 |
 | World, trade | 51 |
 | Sport | 64 |
 | Startups, tech | 45 |
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-One hundred and eighty-seven more small events were moved from exam-preparation sites to original reports. Fifty-four were wrong:
+Two hundred and six more small events were moved from exam-preparation sites to original reports. Seventy were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -113,6 +113,24 @@ Puducherry's budget approval (12 July) was checked but its day could not be sett
 - Parrot Bornavirus 4 in India was in the news by 11 July, not 14 July.
 - The Hoysala hero stone in Mandya was reported on 22 May, not 21 May.
 - The lizard from Gajner, Bikaner, is a species new to science, not only new to India, and was found in August 2025.
+- Tripura's power control centre got its security certificate by 1 January, not 2 January.
+- The provisional duty on metallurgical coke became public on 1 and 2 January, not 6 January.
+- The Textiles Ministry signed with 15 states on 8 January, not 14 January.
+- The Vice President launched the drug-free campus campaign on 13 January, not 11 January.
+- The two bamboo projects were launched on 25 January, not 27 January.
+- The Thoothukudi shipbuilding company was formed on 29 January, not 3 February.
+- The minimum import price for penicillin G was set on 29 January, not 3 February.
+- The Supreme Court ruled on stem cell therapy for autism on 30 January, not 9 February.
+- The Bengaluru solar storage device was announced on 30 January, not 6 February.
+- The lung cancer guidelines came out on 3 February, not 9 February.
+- Sarvam AI released its models on 5 February, not 11 February.
+- The filariasis medicine round began on 10 February, not 14 February.
+- The two bustard chicks were announced on 13 March, not 16 March.
+- The AICTE VAANI round was dated 22 April, but applications had opened on 18 April. It now stands at 17 April, a date the original report does not confirm.
+- The India-Japan AI dialogue was held on 21 and 22 April, not 25 April.
+- NITI Aayog's paper on digital public infrastructure is a finished roadmap, not a draft.
+
+These moves leave 6 February and 25 April without an event. No original report was found for the choice of Visakhapatnam for a proton accelerator (12 March), so it keeps its old source.
 
 Reports differ on the age of the Baripada fossils, from about 8 to 15 million years, so the headline no longer gives an age. Two entries keep their old sources because no original report was found: the private medical museum in Thiruvananthapuram (25 May) and the serow filmed at Dalhousie (4 August).
 
@@ -128,15 +146,15 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 
 ## How far to trust it
 
-- 105 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 252 entries against original sources, 63 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 86 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 271 entries against original sources, 79 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
 
 ## Still open
 
-1. 4 January and 1 May. No event with a source that can be linked was found for them.
-2. The second line for 391 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+1. 4 January, 6 February, 25 April and 1 May. No event with a source that can be linked has been found for them yet.
+2. The second line for 387 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

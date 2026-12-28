@@ -72,38 +72,20 @@
   "month": 2,
   "day": 3,
   "states": [
-   "TN"
-  ],
-  "sector": "I",
-  "major": false,
-  "title": "Thoothukudi port and SIPCOT form a company for a shipbuilding cluster on about 2,000 acres",
-  "hi": "तूतीकोरिन बंदरगाह और SIPCOT ने करीब 2,000 एकड़ के जहाज़ निर्माण केंद्र के लिए कंपनी बनाई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "The two own half each.",
-  "detailHi": "दोनों की आधी-आधी हिस्सेदारी है।",
-  "districts": [
-   "TN:Thoothukkudi"
-  ]
- },
- {
-  "id": "0203-2",
-  "month": 2,
-  "day": 3,
-  "states": [
    "IN"
   ],
   "sector": "H",
   "major": false,
-  "title": "India sets a one-year minimum import price for Penicillin G, 6-APA and amoxicillin",
-  "hi": "पेनिसिलिन G, 6-APA और एमोक्सिसिलिन पर एक साल के लिए न्यूनतम आयात मूल्य तय",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "title": "Health Ministry releases India's first lung cancer treatment guidelines",
+  "hi": "स्वास्थ्य मंत्रालय ने फेफड़ों के कैंसर के इलाज के भारत के पहले दिशानिर्देश जारी किए",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2222810",
   "added": "2026-12-27",
-  "detail": "The aim is to curb cheap Chinese imports.",
-  "detailHi": "मकसद सस्ते चीनी आयात को रोकना है।"
+  "detail": "There are 15 recommendations. They came out on the eve of World Cancer Day.",
+  "detailHi": "इनमें 15 सिफारिशें हैं। ये विश्व कैंसर दिवस से एक दिन पहले आईं।",
+  "detailUrl": "https://dhr.gov.in/node/1864"
  },
  {
-  "id": "0203-3",
+  "id": "0203-2",
   "month": 2,
   "day": 3,
   "states": [
@@ -188,6 +170,26 @@
   "month": 2,
   "day": 5,
   "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Sarvam AI of Bengaluru releases its Vision and Bulbul V3 models",
+  "hi": "बेंगलुरु की सर्वम AI ने विज़न और बुलबुल V3 मॉडल जारी किए",
+  "url": "https://www.sarvam.ai/blogs/bulbul-v3",
+  "added": "2026-12-27",
+  "detail": "Vision reads documents in 22 Indian languages. Bulbul V3 speaks 11, in more than 35 voices.",
+  "detailHi": "विज़न 22 भारतीय भाषाओं के दस्तावेज़ पढ़ता है। बुलबुल V3 35 से ज़्यादा आवाज़ों में 11 भाषाएं बोलता है।",
+  "detailUrl": "https://sarvam.ai/blogs",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
+  "id": "0205-4",
+  "month": 2,
+  "day": 5,
+  "states": [
    "IN"
   ],
   "sector": "W",
@@ -199,25 +201,6 @@
   "detail": "It was his first visit since taking office. He met PM Modi in New Delhi on 9 February.",
   "detailHi": "पद संभालने के बाद यह उनका पहला दौरा था। 9 फरवरी को नई दिल्ली में वे प्रधानमंत्री मोदी से मिले।",
   "detailUrl": "https://www.tribuneindia.com/news/india/175-million-package-digital-push-anchor-new-phase-in-india-seychelles-ties/"
- },
- {
-  "id": "0206-1",
-  "month": 2,
-  "day": 6,
-  "states": [
-   "KA"
-  ],
-  "sector": "C",
-  "major": false,
-  "title": "Bengaluru scientists build a device that both captures and stores solar energy",
-  "hi": "बेंगलुरु के वैज्ञानिकों ने सौर ऊर्जा पकड़ने और जमा करने वाला एक ही उपकरण बनाया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "It uses tiny wires of nickel-cobalt oxide.",
-  "detailHi": "इसमें निकल-कोबाल्ट ऑक्साइड के महीन तार हैं।",
-  "districts": [
-   "KA:Bengaluru Urban"
-  ]
  },
  {
   "id": "0207-1",
@@ -307,38 +290,6 @@
   "month": 2,
   "day": 9,
   "states": [
-   "IN"
-  ],
-  "sector": "H",
-  "major": false,
-  "title": "Health Ministry releases India's first lung cancer treatment guidelines",
-  "hi": "स्वास्थ्य मंत्रालय ने फेफड़ों के कैंसर के इलाज के भारत के पहले दिशानिर्देश जारी किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "They contain 15 recommendations.",
-  "detailHi": "इनमें 15 सिफारिशें हैं।"
- },
- {
-  "id": "0209-2",
-  "month": 2,
-  "day": 9,
-  "states": [
-   "IN"
-  ],
-  "sector": "L",
-  "major": false,
-  "title": "Supreme Court bars stem cell therapy for autism outside approved trials",
-  "hi": "सुप्रीम कोर्ट ने मंज़ूर परीक्षणों के बाहर ऑटिज़्म के लिए स्टेम सेल थेरेपी पर रोक लगाई",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "It told the government to set up a regulator for stem cells.",
-  "detailHi": "उसने सरकार से स्टेम सेल नियामक बनाने को कहा।"
- },
- {
-  "id": "0209-3",
-  "month": 2,
-  "day": 9,
-  "states": [
    "DL"
   ],
   "sector": "W",
@@ -355,7 +306,7 @@
   ]
  },
  {
-  "id": "0209-4",
+  "id": "0209-2",
   "month": 2,
   "day": 9,
   "states": [
@@ -377,7 +328,7 @@
   ]
  },
  {
-  "id": "0209-5",
+  "id": "0209-3",
   "month": 2,
   "day": 9,
   "states": [
@@ -396,7 +347,7 @@
   ]
  },
  {
-  "id": "0209-6",
+  "id": "0209-4",
   "month": 2,
   "day": 9,
   "states": [
@@ -430,26 +381,24 @@
   ]
  },
  {
-  "id": "0211-1",
+  "id": "0210-2",
   "month": 2,
-  "day": 11,
+  "day": 10,
   "states": [
-   "KA"
+   "IN"
   ],
-  "sector": "S",
+  "sector": "H",
   "major": false,
-  "title": "Sarvam AI of Bengaluru releases its Vision and Bulbul V3 models",
-  "hi": "बेंगलुरु की सर्वम AI ने विज़न और बुलबुल V3 मॉडल जारी किए",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
+  "title": "Twelve states begin mass medicine rounds against filariasis",
+  "hi": "बारह राज्यों में फाइलेरिया के खिलाफ सामूहिक दवा अभियान शुरू",
+  "url": "https://www.devdiscourse.com/article/health/3799862-jp-nadda-launches-nationwide-mda-drive-to-eliminate-filariasis-by-2027",
   "added": "2026-12-27",
-  "detail": "Sarvam Vision is a model with 3 billion parameters.",
-  "detailHi": "सर्वम विज़न 3 अरब पैरामीटर वाला मॉडल है।",
-  "districts": [
-   "KA:Bengaluru Urban"
-  ]
+  "detail": "The round covers 124 districts. India wants to end the disease, also called elephantiasis, by 2027.",
+  "detailHi": "यह दौर 124 ज़िलों में है। भारत 2027 तक इस बीमारी, यानी हाथीपांव, को खत्म करना चाहता है।",
+  "detailUrl": "https://dailypioneer.com/news/govt-committed-to-eradicating-elephantiasis-by-next-year-nadda"
  },
  {
-  "id": "0211-2",
+  "id": "0211-1",
   "month": 2,
   "day": 11,
   "states": [
@@ -581,22 +530,6 @@
  },
  {
   "id": "0214-1",
-  "month": 2,
-  "day": 14,
-  "states": [
-   "IN"
-  ],
-  "sector": "H",
-  "major": false,
-  "title": "Twelve states begin mass medicine rounds against filariasis",
-  "hi": "बारह राज्यों में फाइलेरिया के खिलाफ सामूहिक दवा अभियान शुरू",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/february-2026",
-  "added": "2026-12-27",
-  "detail": "The goal is to end the disease by 2027.",
-  "detailHi": "लक्ष्य 2027 तक बीमारी खत्म करना है।"
- },
- {
-  "id": "0214-2",
   "month": 2,
   "day": 14,
   "states": [

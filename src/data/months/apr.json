@@ -660,7 +660,7 @@
   "detailHi": "पक्ष में 298 और विपक्ष में 230 मत पड़े, जो संविधान संशोधन के लिए ज़रूरी दो-तिहाई से कम थे।"
  },
  {
-  "id": "0417-2",
+  "id": "0417-3",
   "month": 4,
   "day": 17,
   "states": [
@@ -674,6 +674,23 @@
   "added": "2026-12-28",
   "detail": "It won 24 of the 28 seats and the BJP four.",
   "detailHi": "उसे 28 में से 24 और भाजपा को चार सीटें मिलीं।"
+ },
+ {
+  "id": "0417-2",
+  "month": 4,
+  "day": 17,
+  "states": [
+   "IN"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "AICTE launches the third round of VAANI for Indian languages in technical education",
+  "hi": "AICTE ने तकनीकी शिक्षा में भारतीय भाषाओं के लिए वाणी का तीसरा दौर शुरू किया",
+  "url": "https://educationworld.in/aicte-launches-third-edition-of-vaani-scheme-to-promote-indian-languages-in-technical-education/",
+  "added": "2026-12-27",
+  "detail": "It pays for college events held in Indian languages. In July, 200 institutes were chosen.",
+  "detailHi": "यह भारतीय भाषाओं में होने वाले कॉलेज कार्यक्रमों का खर्च उठाती है। जुलाई में 200 संस्थान चुने गए।",
+  "detailUrl": "https://news.careers360.com/aicte-vaani-2026-27-200-colleges-jamia-millia-jadavpur-university-tech-ai-data-science-21-regional-languages-hindi-tamil-telugu/amp"
  },
  {
   "id": "0418-1",
@@ -881,14 +898,22 @@
   "month": 4,
   "day": 22,
   "states": [
-   "IN"
+   "MH",
+   "KA"
   ],
-  "sector": "Y",
+  "sector": "S",
   "major": false,
-  "title": "AICTE launches the third round of VAANI for Indian languages in technical education",
-  "hi": "AICTE ने तकनीकी शिक्षा में भारतीय भाषाओं के लिए वाणी का तीसरा दौर शुरू किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27"
+  "title": "India and Japan finish their first strategic dialogue on AI, held in Mumbai and Bengaluru",
+  "hi": "AI पर भारत और जापान की पहली रणनीतिक वार्ता मुंबई और बेंगलुरु में पूरी",
+  "url": "https://www.mofa.go.jp/press/release/pressite_000001_02290.html",
+  "added": "2026-12-27",
+  "detail": "It opened in Mumbai on 21 April and went on in Bengaluru the next day.",
+  "detailHi": "यह 21 अप्रैल को मुंबई में शुरू हुई और अगले दिन बेंगलुरु में चली।",
+  "detailUrl": "https://www.newsonair.gov.in/india-japan-hold-first-artificial-intelligence-strategic-dialogue-in-mumbai/",
+  "districts": [
+   "MH:Mumbai",
+   "KA:Bengaluru Urban"
+  ]
  },
  {
   "id": "0423-1",
@@ -941,25 +966,6 @@
   "detailUrl": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx/BS_PressReleaseDisplay.aspx?prid=62621"
  },
  {
-  "id": "0425-1",
-  "month": 4,
-  "day": 25,
-  "states": [
-   "MH"
-  ],
-  "sector": "S",
-  "major": false,
-  "title": "Mumbai hosts the first India-Japan strategic dialogue on AI",
-  "hi": "मुंबई में AI पर पहला भारत-जापान रणनीतिक संवाद",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
-  "added": "2026-12-27",
-  "detail": "The talks covered easier movement of AI professionals and researchers.",
-  "detailHi": "बातचीत में AI पेशेवरों और शोधकर्ताओं की आसान आवाजाही शामिल थी।",
-  "districts": [
-   "MH:Mumbai"
-  ]
- },
- {
   "id": "0426-1",
   "month": 4,
   "day": 26,
@@ -991,10 +997,11 @@
   "major": false,
   "title": "US sanctions waiver for India's Chabahar port terminal in Iran runs out",
   "hi": "ईरान के चाबहार बंदरगाह के भारतीय टर्मिनल की अमेरिकी छूट खत्म",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "url": "https://theprint.in/india/issue-is-under-discussion-with-both-iran-us-mea-on-chabahar-port/2915850/",
   "added": "2026-12-27",
-  "detail": "India mainly runs the port's Shahid Beheshti terminal.",
-  "detailHi": "भारत मुख्य रूप से बंदरगाह का शहीद बेहेश्ती टर्मिनल चलाता है।"
+  "detail": "India said it was talking to both Iran and the US about the port.",
+  "detailHi": "भारत ने कहा कि वह बंदरगाह पर ईरान और अमेरिका, दोनों से बात कर रहा है।",
+  "detailUrl": "https://www.deccanherald.com/india/discussing-chabahar-port-issue-actively-with-iran-and-america-says-india-as-sanctions-waiver-expires-newsalert-3982956"
  },
  {
   "id": "0427-1",
@@ -1005,12 +1012,13 @@
   ],
   "sector": "S",
   "major": false,
-  "title": "NITI Aayog releases a draft plan for digital public infrastructure up to 2047",
-  "hi": "नीति आयोग ने 2047 तक के डिजिटल सार्वजनिक ढांचे की योजना का मसौदा जारी किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/april-2026",
+  "title": "NITI Aayog releases a roadmap for digital public infrastructure up to 2047",
+  "hi": "नीति आयोग ने 2047 तक के डिजिटल सार्वजनिक ढांचे का रोडमैप जारी किया",
+  "url": "https://www.newsonair.gov.in/niti-aayog-releases-report-dpi-2047-strategic-roadmap-to-enable-non-linear-inclusive-socioeconomic-growth/",
   "added": "2026-12-27",
-  "detail": "It has two stages, to 2035 and to 2047.",
-  "detailHi": "इसके दो चरण हैं, 2035 तक और 2047 तक।"
+  "detail": "It has two phases, the first up to 2035 and the second up to 2047.",
+  "detailHi": "इसके दो चरण हैं, पहला 2035 तक और दूसरा 2047 तक।",
+  "detailUrl": "https://www.niti.gov.in/node/2272"
  },
  {
   "id": "0428-1",
