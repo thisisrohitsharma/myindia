@@ -371,10 +371,11 @@
   "major": false,
   "title": "Delhi moves to stage three pollution curbs with the AQI near 380",
   "hi": "AQI 380 के पास पहुंचने पर दिल्ली में प्रदूषण के तीसरे चरण की पाबंदियां",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://newsonair.gov.in/caqm-in-ncr-and-adjoining-areas-invoked-stage-3-of-grap-with-immediate-effect/",
   "added": "2026-12-27",
-  "detail": "This stage usually applies when the index is between 401 and 450.",
-  "detailHi": "यह चरण आम तौर पर सूचकांक 401 से 450 होने पर लागू होता है।",
+  "detail": "Most building work stopped and older petrol and diesel cars faced limits. The step came two days before Diwali.",
+  "detailHi": "ज़्यादातर निर्माण रुका और पुरानी पेट्रोल-डीज़ल गाड़ियों पर रोक लगी। यह कदम दिवाली से दो दिन पहले उठा।",
+  "detailUrl": "https://www.newkerala.com/news/a/grap-iii-imposed-delhi-ncr-amid-rising-pollution-levels-379.htm",
   "districts": [
    "DL:Delhi"
   ]
@@ -406,10 +407,11 @@
   "major": false,
   "title": "Punjab counts 2,787 farm fires between 15 September and 5 November",
   "hi": "पंजाब में 15 सितंबर से 5 नवंबर के बीच पराली जलाने की 2,787 घटनाएं",
-  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "url": "https://openthemagazine.com/india/quick-take-punjabs-stubble-burning-tally-hits-2787-seven-things-to-know",
   "added": "2026-12-28",
-  "detail": "The count stood at 2,347 a day earlier.",
-  "detailHi": "एक दिन पहले तक संख्या 2,347 थी।"
+  "detail": "The last day alone added 440. Tarn Taran district had the most, 586.",
+  "detailHi": "आखिरी एक दिन में ही 440 जुड़े। सबसे ज़्यादा 586 तरनतारन ज़िले में थे।",
+  "detailUrl": "https://www.newkerala.com/news/a/punjab-records-2787-stubble-burning-cases-imposes-rs-4610-257.htm"
  },
  {
   "id": "1106-5",
@@ -426,6 +428,25 @@
   "added": "2026-12-28",
   "districts": [
    "SK:East Sikkim"
+  ]
+ },
+ {
+  "id": "1106-6",
+  "month": 11,
+  "day": 6,
+  "states": [
+   "TN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "India and Myanmar finish their first joint disaster relief exercise in Chennai",
+  "hi": "भारत और म्यांमार ने चेन्नई में पहला संयुक्त आपदा राहत अभ्यास पूरा किया",
+  "url": "https://idrw.org/?p=429668",
+  "added": "2026-12-28",
+  "detail": "The two-day drill was called Rahat Mitra. All three services took part.",
+  "detailHi": "दो दिन के इस अभ्यास का नाम राहत मित्र था। तीनों सेनाओं ने हिस्सा लिया।",
+  "districts": [
+   "TN:Chennai"
   ]
  },
  {
@@ -464,6 +485,22 @@
   "detail": "He is 22 and the first grandmaster from Madhya Pradesh. He won an event in the Philippines.",
   "detailHi": "वे 22 साल के हैं और मध्य प्रदेश के पहले ग्रैंडमास्टर हैं। उन्होंने फिलीपींस में प्रतियोगिता जीती।",
   "detailUrl": "https://www.deccanchronicle.com/amp/nation/mps-anuj-shrivatri-becomes-indias-100th-grandmaster-2002802"
+ },
+ {
+  "id": "1108-2",
+  "month": 11,
+  "day": 8,
+  "states": [
+   "PB"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Punjab records 1,152 farm fires on Diwali, the most in a day this season",
+  "hi": "पंजाब में दिवाली पर 1,152 खेतों में आग, इस मौसम में एक दिन में सबसे ज़्यादा",
+  "url": "https://openthemagazine.com/india/punjab-records-1152-farm-fires-on-diwali-its-biggest-daily-spike-this-season",
+  "added": "2026-12-28",
+  "detail": "That took the season's total to 4,459.",
+  "detailHi": "इससे मौसम का कुल आंकड़ा 4,459 हो गया।"
  },
  {
   "id": "1109-1",
@@ -701,10 +738,11 @@
   "major": false,
   "title": "Bengaluru's Astrome gets ₹64 crore for an AI-aided satellite project",
   "hi": "बेंगलुरु की एस्ट्रोम को AI आधारित उपग्रह परियोजना के लिए ₹64 करोड़",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://analyticsindiamag.com/ai-news/space-tech-startup-astrome-bags-64-cr-rdi-fund-for-ai-satellite-network",
   "added": "2026-12-27",
-  "detail": "The money comes from the government's research and innovation fund.",
-  "detailHi": "पैसा सरकार के अनुसंधान और नवाचार कोष से है।",
+  "detail": "The small satellites will pick up radio signals for national security. The project costs ₹128 crore in all.",
+  "detailHi": "ये छोटे उपग्रह राष्ट्रीय सुरक्षा के लिए रेडियो सिग्नल पकड़ेंगे। परियोजना की कुल लागत ₹128 करोड़ है।",
+  "detailUrl": "https://swarajyamag.com/tech/centre-approves-rs-6405-crore-support-for-bengaluru-firm-to-develop-ai-enabled-space-based-intelligence-satellite-network",
   "districts": [
    "KA:Bengaluru Urban"
   ]
@@ -1017,8 +1055,11 @@
   "major": false,
   "title": "Disaster relief exercise Sahayata Setu ends at Jamnagar air base",
   "hi": "जामनगर वायुसेना अड्डे पर आपदा राहत अभ्यास सहायता सेतु समाप्त",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/november-2026",
+  "url": "https://deshgujarat.com/2026/11/19/iaf-leads-multinational-disaster-response-exercise-sahayata-setu-in-jamnagar/",
   "added": "2026-12-27",
+  "detail": "The Air Force led it for three days, with 24 friendly countries. The drill was built around a severe cyclone.",
+  "detailHi": "वायुसेना ने इसे तीन दिन चलाया, जिसमें 24 मित्र देश थे। अभ्यास एक भीषण चक्रवात की कल्पना पर था।",
+  "detailUrl": "https://www.newkerala.com/news/a/indian-air-force-conducts-multinational-exercise-sahayata-setu-190.htm",
   "districts": [
    "GJ:Jamnagar"
   ]
@@ -1459,10 +1500,10 @@
   "major": false,
   "title": "Punjab begins a clean-up drive in 166 towns and cities",
   "hi": "पंजाब ने 166 शहरी निकायों में सफाई अभियान शुरू किया",
-  "url": "https://www.gktoday.in/current-affairs/category/punjab/",
+  "url": "https://egov.eletsonline.com/2026/11/mission-clean-punjab-ai-bikes/",
   "added": "2026-12-28",
-  "detail": "The drive covers eight civic issues in every ward.",
-  "detailHi": "अभियान में हर वार्ड के आठ नागरिक मुद्दे शामिल हैं।"
+  "detail": "It uses 131 motorbikes with cameras to spot problems. People can report them on an app.",
+  "detailHi": "इसमें कैमरे लगी 131 मोटरसाइकिलें दिक्कतें ढूंढेंगी। लोग ऐप पर शिकायत कर सकते हैं।"
  },
  {
   "id": "1128-1",

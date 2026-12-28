@@ -197,25 +197,6 @@
   "month": 10,
   "day": 7,
   "states": [
-   "OD"
-  ],
-  "sector": "D",
-  "major": false,
-  "title": "Coast Guard runs its national sea rescue exercise at Paradip, Jagatsinghpur",
-  "hi": "तटरक्षक बल का राष्ट्रीय समुद्री बचाव अभ्यास जगतसिंहपुर के पारादीप में",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
-  "added": "2026-12-27",
-  "detail": "It was the 12th such exercise.",
-  "detailHi": "यह ऐसा 12वां अभ्यास था।",
-  "districts": [
-   "OD:Jagatsinghpur"
-  ]
- },
- {
-  "id": "1007-2",
-  "month": 10,
-  "day": 7,
-  "states": [
    "DL"
   ],
   "sector": "W",
@@ -231,7 +212,7 @@
   ]
  },
  {
-  "id": "1007-3",
+  "id": "1007-2",
   "month": 10,
   "day": 7,
   "states": [
@@ -251,7 +232,7 @@
   ]
  },
  {
-  "id": "1007-4",
+  "id": "1007-3",
   "month": 10,
   "day": 7,
   "states": [
@@ -286,6 +267,26 @@
   "month": 10,
   "day": 8,
   "states": [
+   "OD"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Coast Guard runs its national sea rescue exercise at Paradip, Jagatsinghpur",
+  "hi": "तटरक्षक बल का राष्ट्रीय समुद्री बचाव अभ्यास जगतसिंहपुर के पारादीप में",
+  "url": "https://newsonair.gov.in/sarex-26-maritime-search-and-rescue-exercise-concludes-successfully-off-paradip-coast/",
+  "added": "2026-12-27",
+  "detail": "It was the 12th such exercise. Observers came from 30 countries.",
+  "detailHi": "यह ऐसा 12वां अभ्यास था। 30 देशों से पर्यवेक्षक आए।",
+  "detailUrl": "https://indiashippingnews.com/?p=98198",
+  "districts": [
+   "OD:Jagatsinghpur"
+  ]
+ },
+ {
+  "id": "1008-3",
+  "month": 10,
+  "day": 8,
+  "states": [
    "DL"
   ],
   "sector": "S",
@@ -312,8 +313,11 @@
   "major": false,
   "title": "India is 84th on the Henley passport index, with 55 visa-free destinations",
   "hi": "हेनली पासपोर्ट सूचकांक में भारत 84वें स्थान पर, 55 जगह वीज़ा-मुक्त यात्रा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
-  "added": "2026-12-28"
+  "url": "https://www.businesstoday.in/nri/story/henley-passport-index-2026-indian-passport-climbs-to-84th-rank-visa-free-countries-falls-to-55-561651-2026-10-14",
+  "added": "2026-12-28",
+  "detail": "A year earlier it was 85th, with 57 destinations. Algeria and Mauritania share the rank.",
+  "detailHi": "एक साल पहले यह 57 जगहों के साथ 85वें स्थान पर था। अल्जीरिया और मॉरिटानिया भी इसी स्थान पर हैं।",
+  "detailUrl": "https://www.newsbytesapp.com/news/india/indian-passport-climbs-to-84th-on-henley-passport-index/tldr"
  },
  {
   "id": "1010-1",
@@ -521,6 +525,22 @@
   ]
  },
  {
+  "id": "1013-2",
+  "month": 10,
+  "day": 13,
+  "states": [
+   "UK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Uttarakhand sets up its first glacial lake warning system at Vasundhara Tal",
+  "hi": "उत्तराखंड ने वसुंधरा ताल पर अपनी पहली हिमनद झील चेतावनी प्रणाली लगाई",
+  "url": "https://theprint.in/india/uttarakhand-successfully-installs-first-early-warning-system-to-monitor-glacial-lake-water-levels/3070877/",
+  "added": "2026-12-28",
+  "detail": "The lake is in Chamoli district. The system measures its water level.",
+  "detailHi": "झील चमोली ज़िले में है। यह प्रणाली पानी का स्तर मापती है।"
+ },
+ {
   "id": "1014-1",
   "month": 10,
   "day": 14,
@@ -548,10 +568,11 @@
   "major": false,
   "title": "DRDO tests quantum-secure communication at Chandipur, Balasore",
   "hi": "DRDO ने बालासोर के चांदीपुर में क्वांटम सुरक्षित संचार का परीक्षण किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://swarajyamag.com/defence/india-advances-quantum-secure-defence-communications-as-drdo-successfully-tests-qkd-platform-in-live-network",
   "added": "2026-12-27",
-  "detail": "The aim is to protect data from weapon trials.",
-  "detailHi": "मकसद हथियार परीक्षणों के डेटा को सुरक्षित रखना है।",
+  "detail": "It will guard data from weapon trials. The system can tell if someone is listening in.",
+  "detailHi": "यह हथियारों के परीक्षण का डेटा सुरक्षित रखेगा। कोई चोरी से सुने तो प्रणाली को पता चल जाता है।",
+  "detailUrl": "https://www.indiasentinels.com/defence-industry/drdo/drdo-tests-quantum-security-on-live-chandipur-network-to-protect-weapons-trial-data-7647",
   "districts": [
    "OD:Balasore"
   ]
@@ -629,10 +650,11 @@
   "major": false,
   "title": "Mizoram moves benefit payments and budgets online from Aizawl",
   "hi": "मिज़ोरम ने आइज़ोल से लाभ भुगतान और बजट ऑनलाइन किए",
-  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "url": "https://newsonair.gov.in/mizoram-cm-lalduhoma-launches-4-digital-financial-management-initiatives-to-enhance-transparency-accountability/",
   "added": "2026-12-28",
-  "detail": "Chief Minister Lalduhoma launched four systems, including e-Budget and full direct benefit transfer.",
-  "detailHi": "मुख्यमंत्री लालदुहोमा ने चार प्रणालियां शुरू कीं, जिनमें ई-बजट और पूरा प्रत्यक्ष लाभ अंतरण शामिल है।",
+  "detail": "Chief Minister Lalduhoma launched four systems. One is e-Budget, and another pays benefits straight to people.",
+  "detailHi": "मुख्यमंत्री लालदुहोमा ने चार प्रणालियां शुरू कीं। एक ई-बजट है और एक से लाभ की रकम सीधे लोगों को मिलेगी।",
+  "detailUrl": "https://www.newkerala.com/news/a/mizoram-cm-launches-four-digital-financial-management-initiatives-420.htm",
   "districts": [
    "MZ:Aizawl"
   ]
@@ -984,8 +1006,11 @@
   "major": false,
   "title": "Sonipat hosts a hackathon on AI for food processing",
   "hi": "सोनीपत में खाद्य प्रसंस्करण के लिए AI हैकथॉन",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://indianmasterminds.com/news/niftem-k-ai-food-tech-hackathon-hack-the-fork-245544/",
   "added": "2026-12-27",
+  "detail": "More than 90 people from 10 states took part. One topic was new sources of protein.",
+  "detailHi": "10 राज्यों के 90 से ज़्यादा लोगों ने हिस्सा लिया। एक विषय प्रोटीन के नए स्रोत था।",
+  "detailUrl": "https://www.fintechbiznews.com/fintech-technology/ai-food-tech-hackathon-hack-the-fork-held",
   "districts": [
    "HR:Sonipat"
   ]
@@ -1141,8 +1166,11 @@
   "major": false,
   "title": "RBI governor asks states in Mumbai to borrow with care",
   "hi": "RBI गवर्नर ने मुंबई में राज्यों से संभलकर कर्ज़ लेने को कहा",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/october-2026",
+  "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=63873",
   "added": "2026-12-27",
+  "detail": "He met finance secretaries from 27 states. He also asked them to try the digital rupee for welfare payments.",
+  "detailHi": "वे 27 राज्यों के वित्त सचिवों से मिले। उन्होंने कल्याण भुगतान में डिजिटल रुपया आज़माने को भी कहा।",
+  "detailUrl": "https://www.outlookmoney.com/banking/rbi-governor-asks-states-uts-to-exercise-caution-in-borrowing-decisions",
   "districts": [
    "MH:Mumbai"
   ]
@@ -1271,10 +1299,11 @@
   "major": false,
   "title": "Asian Development Bank releases the first $21.6 million for Mizoram's health scheme",
   "hi": "एशियाई विकास बैंक ने मिज़ोरम की स्वास्थ्य योजना के लिए पहले 2.16 करोड़ डॉलर जारी किए",
-  "url": "https://www.gktoday.in/current-affairs/category/mizoram/",
+  "url": "https://nenow.in/?p=547498",
   "added": "2026-12-28",
-  "detail": "The full loan is $108 million.",
-  "detailHi": "पूरा कर्ज़ 10.8 करोड़ डॉलर का है।"
+  "detail": "It is part of a $108 million loan signed in January. The state received ₹205.49 crore.",
+  "detailHi": "यह जनवरी में हुए 10.8 करोड़ डॉलर के कर्ज़ का हिस्सा है। राज्य को ₹205.49 करोड़ मिले।",
+  "detailUrl": "https://www.theweek.in/wire-updates/national/2026/11/07/adb-releases-first-tranche-of-usd-108-million-loan-for-mizoram-healthcare-scheme.html"
  },
  {
   "id": "1030-1",

@@ -6,27 +6,27 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1008 |
+| Events | 823 | 1013 |
 | Days with an event | 359 | 359 |
 | Districts named by an event | 191 of 724 | 221 of 724 |
-| Events with a second line of detail | 417 | 627 |
+| Events with a second line of detail | 417 | 636 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 140 |
+| Economy | 141 |
 | Politics | 90 |
 | Accidents, disasters | 81 |
 | Infrastructure | 126 |
-| Defence | 72 |
+| Defence | 73 |
 | Society, education | 73 |
 | Law, crime | 60 |
 | Culture, film | 60 |
-| Environment | 66 |
+| Environment | 68 |
 | World, trade | 52 |
 | Sport | 64 |
-| Startups, tech | 46 |
+| Startups, tech | 47 |
 | Science, space | 44 |
 | Health | 34 |
 
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Two hundred and fifty-nine more small events were moved from exam-preparation sites to original reports. Seventy-eight were wrong:
+Two hundred and seventy-six more small events were moved from exam-preparation sites to original reports. Eighty were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -138,8 +138,10 @@ Puducherry's budget approval (12 July) was checked but its day could not be sett
 - The soil carbon payments were reported on 17 September, not 16 September.
 - The President opened the Sri Aurobindo virtual museum on 18 December. No original report was found for the earlier date of 4 September.
 - The onion price for 22 August could not be confirmed, so the entry now gives the ministry's figure for 24 August.
+- The Global Innovation Index came out on 29 September, not 30 September.
+- The Coast Guard's rescue exercise at sea off Paradip was held on 8 October. It had been opened on 7 October in Bhubaneswar.
 
-No original report was found for the choice of Visakhapatnam for a proton accelerator (12 March), so it keeps its old source. The Global Innovation Index (30 September) also keeps its old source because sources differ on the release date.
+No original report was found for the choice of Visakhapatnam for a proton accelerator (12 March), so it keeps its old source.
 
 Reports differ on the age of the Baripada fossils, from about 8 to 15 million years, so the headline no longer gives an age. Two entries keep their old sources because no original report was found: the private medical museum in Thiruvananthapuram (25 May) and the serow filmed at Dalhousie (4 August).
 
@@ -151,11 +153,13 @@ Ladakh's organic declaration had only a month and now has its day, 25 October. L
 
 14 June lost its event in these moves and now has a new one.
 
-The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it.
+The Bilaspur flyover approval (17 December) was searched for too, but only an exam-preparation site carried it. The same is true of Punjab's college mental health clubs (22 October), the digital address test in Bathinda (3 November) and the REACH award (5 November).
+
+Two dates still rest on exam-preparation sites even though the facts now have original sources: the Henley passport index (9 October; Business Today reported it on 14 October) and the start of work at Vasundhara Tal (29 September).
 
 ## How far to trust it
 
-- 33 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 324 entries against original sources, 87 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 16 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 341 entries against original sources, 89 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.
@@ -163,7 +167,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 ## Still open
 
 1. 4 January and 1 May. No event with a source that can be linked was found for them.
-2. The second line for 381 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 377 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

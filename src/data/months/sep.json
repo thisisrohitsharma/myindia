@@ -1079,10 +1079,11 @@
   "major": false,
   "title": "PM Modi opens the green tribunal's climate conference",
   "hi": "प्रधानमंत्री मोदी ने हरित अधिकरण के जलवायु सम्मेलन का उद्घाटन किया",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://www.livelaw.in/top-stories/national-green-tribunal-international-conference-environment-climate-dynamics-narendra-modi-550873",
   "added": "2026-12-27",
-  "detail": "It ran for two days at Vigyan Bhawan.",
-  "detailHi": "यह विज्ञान भवन में दो दिन चला।",
+  "detail": "Judges from 17 countries took part. A mobile app for the tribunal was launched too.",
+  "detailHi": "17 देशों के जज शामिल हुए। न्यायाधिकरण का मोबाइल ऐप भी शुरू हुआ।",
+  "detailUrl": "https://ddnews.gov.in/en/pm-modi-inaugurates-ngt-conference-on-environment-climate-challenges-in-new-delhi/",
   "districts": [
    "DL:Delhi"
   ]
@@ -1118,10 +1119,11 @@
   "major": false,
   "title": "Delhi's old Town Hall in Chandni Chowk is set to become a heritage centre",
   "hi": "चांदनी चौक का पुराना टाउन हॉल विरासत केंद्र बनेगा",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://theprint.in/india/chandni-chowks-historic-town-hall-to-get-new-life-as-global-heritage-centre/3048096/",
   "added": "2026-12-27",
-  "detail": "The complex covers about 12,180 square metres.",
-  "detailHi": "परिसर करीब 12,180 वर्ग मीटर का है।",
+  "detail": "It was built in the 1860s. It was once the city corporation's head office, and will now have a museum.",
+  "detailHi": "यह 1860 के दशक में बना था। यह कभी नगर निगम का मुख्यालय था और अब यहां संग्रहालय बनेगा।",
+  "detailUrl": "https://newsable.asianetnews.com/india/delhi-s-town-hall-to-be-redeveloped-into-a-global-heritage-centre-articleshow-vvtld68",
   "districts": [
    "DL:Delhi"
   ]
@@ -1371,6 +1373,25 @@
   "detailHi": "यह काज़ियों वाली व्यवस्था की जगह है।"
  },
  {
+  "id": "0924-5",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "Bengaluru space firm GalaxEye gets about ₹64 crore for an all-weather imaging satellite",
+  "hi": "बेंगलुरु की अंतरिक्ष कंपनी गैलेक्सआई को हर मौसम में तस्वीर लेने वाले उपग्रह के लिए करीब ₹64 करोड़",
+  "url": "https://www.uniindia.com/national/admin-sci-tech-weather/191775",
+  "added": "2026-12-28",
+  "detail": "The money comes from the government's research and innovation fund.",
+  "detailHi": "यह रकम सरकार के शोध और नवाचार कोष से है।",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
   "id": "0925-2",
   "month": 9,
   "day": 25,
@@ -1615,7 +1636,7 @@
   ]
  },
  {
-  "id": "0929-1",
+  "id": "0929-2",
   "month": 9,
   "day": 29,
   "states": [
@@ -1629,7 +1650,24 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0929-2",
+  "id": "0929-1",
+  "month": 9,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "S",
+  "major": false,
+  "title": "India keeps 38th place in the Global Innovation Index",
+  "hi": "वैश्विक नवाचार सूचकांक में भारत 38वें स्थान पर कायम",
+  "url": "https://www.wipo.int/en/web/global-innovation-index/w/news/2026/highlights-from-the-launch-of-the-global-innovation-index-2026",
+  "added": "2026-12-27",
+  "detail": "The list covers 139 economies. India is first among lower-middle-income ones.",
+  "detailHi": "सूची में 139 अर्थव्यवस्थाएं हैं। निम्न-मध्यम आय वाली अर्थव्यवस्थाओं में भारत पहले स्थान पर है।",
+  "detailUrl": "https://www.wipo.int/edocs/gii-ranking/2026/in.pdf"
+ },
+ {
+  "id": "0929-3",
   "month": 9,
   "day": 29,
   "states": [
@@ -1646,7 +1684,7 @@
   "detailUrl": "https://thebetterindia.com/conservation/nature/jharkhand-mandar-drum-gi-tag-gumla-artisans-red-clay-craft-12671877/amp"
  },
  {
-  "id": "0929-3",
+  "id": "0929-4",
   "month": 9,
   "day": 29,
   "states": [
@@ -1656,10 +1694,11 @@
   "major": false,
   "title": "Work begins on a glacial lake warning system at Vasundhara Tal, Chamoli",
   "hi": "चमोली के वसुंधरा ताल में हिमनद झील चेतावनी प्रणाली का काम शुरू",
-  "url": "https://www.examveda.com/current-affair-of-september-2026/",
+  "url": "https://indianmasterminds.com/news/uttarakhand-glacial-lake-warning-system-237816/",
   "added": "2026-12-28",
-  "detail": "A team of 22 from the Wadia Institute leads it.",
-  "detailHi": "वाडिया संस्थान के 22 वैज्ञानिकों की टीम इसे कर रही है।",
+  "detail": "It is Uttarakhand's first. Sensors will watch the water level in the lake.",
+  "detailHi": "यह उत्तराखंड की पहली ऐसी प्रणाली है। सेंसर झील में पानी का स्तर देखेंगे।",
+  "detailUrl": "https://www.newsbytesapp.com/news/india/uttarakhand-rolls-out-glacial-lake-early-warning-at-vasundhara-tal/tldr",
   "districts": [
    "UK:Chamoli"
   ]
@@ -1696,7 +1735,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0930-5",
+  "id": "0930-4",
   "month": 9,
   "day": 30,
   "states": [
@@ -1729,23 +1768,7 @@
   ]
  },
  {
-  "id": "0930-4",
-  "month": 9,
-  "day": 30,
-  "states": [
-   "IN"
-  ],
-  "sector": "S",
-  "major": false,
-  "title": "India keeps 38th place in the Global Innovation Index",
-  "hi": "वैश्विक नवाचार सूचकांक में भारत 38वें स्थान पर कायम",
-  "url": "https://www.bookofexams.in/notes/indices-and-reports-2026-india-rank/",
-  "added": "2026-12-27",
-  "detail": "Switzerland is first of 139 countries.",
-  "detailHi": "139 देशों में स्विट्ज़रलैंड पहले स्थान पर है।"
- },
- {
-  "id": "0930-6",
+  "id": "0930-5",
   "month": 9,
   "day": 30,
   "states": [
@@ -1764,7 +1787,7 @@
   ]
  },
  {
-  "id": "0930-7",
+  "id": "0930-6",
   "month": 9,
   "day": 30,
   "states": [
@@ -1778,6 +1801,24 @@
   "added": "2026-12-28",
   "detail": "It aims for 1 lakh tonnes a year and ₹16,000 crore of investment.",
   "detailHi": "लक्ष्य साल में 1 लाख टन और ₹16,000 करोड़ का निवेश है।"
+ },
+ {
+  "id": "0930-7",
+  "month": 9,
+  "day": 30,
+  "states": [
+   "UP",
+   "KA",
+   "TS"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Centre clears ₹5,548 crore to buy pulses and oilseeds in three states",
+  "hi": "केंद्र ने तीन राज्यों में दलहन और तिलहन की ₹5,548 करोड़ की खरीद मंज़ूर की",
+  "url": "https://newsonair.gov.in/centre-approves-%e2%82%b95547-99-crore-procurement-at-msp-for-pulses-oilseeds-in-three-states/",
+  "added": "2026-12-28",
+  "detail": "Uttar Pradesh gets the largest share, ₹3,993 crore.",
+  "detailHi": "सबसे बड़ा हिस्सा, ₹3,993 करोड़, उत्तर प्रदेश का है।"
  },
  {
   "id": "0900-1",
