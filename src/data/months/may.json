@@ -1082,6 +1082,26 @@
   "month": 5,
   "day": 30,
   "states": [
+   "AP"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Visakhapatnam gets the first industry-led training plan approved under PM-SETU",
+  "hi": "विशाखापत्तनम को पीएम-सेतु में उद्योग के नेतृत्व वाली पहली प्रशिक्षण योजना की मंज़ूरी",
+  "url": "https://newsonair.gov.in/nsc-approves-first-strategic-investment-plan-for-visakhapatnam-iti-cluster-under-pm-setu/",
+  "added": "2026-12-27",
+  "detail": "Steel maker ArcelorMittal Nippon Steel will help run the government training institutes.",
+  "detailHi": "स्टील कंपनी आर्सेलरमित्तल निप्पॉन स्टील सरकारी प्रशिक्षण संस्थान चलाने में मदद करेगी।",
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2266939",
+  "districts": [
+   "AP:Visakhapatnam"
+  ]
+ },
+ {
+  "id": "0530-3",
+  "month": 5,
+  "day": 30,
+  "states": [
    "PB"
   ],
   "sector": "L",

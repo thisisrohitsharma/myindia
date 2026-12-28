@@ -485,6 +485,25 @@
   ]
  },
  {
+  "id": "1012-5",
+  "month": 10,
+  "day": 12,
+  "states": [
+   "AP"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A ₹200 crore pact is signed to upgrade four training institutes in Visakhapatnam",
+  "hi": "विशाखापत्तनम के चार प्रशिक्षण संस्थानों को सुधारने के लिए ₹200 करोड़ का समझौता",
+  "url": "https://www.deccanchronicle.com/amp/southern-states/andhra-pradesh/ap-govt-centre-arcelormittal-sign-pact-to-upgrade-4-itis-in-vizag-cluster-1995131",
+  "added": "2026-12-28",
+  "detail": "The Centre, the state and ArcelorMittal Nippon Steel signed it. A new company will run the work.",
+  "detailHi": "केंद्र, राज्य और आर्सेलरमित्तल निप्पॉन स्टील ने इस पर दस्तखत किए। काम एक नई कंपनी संभालेगी।",
+  "districts": [
+   "AP:Visakhapatnam"
+  ]
+ },
+ {
   "id": "1013-1",
   "month": 10,
   "day": 13,

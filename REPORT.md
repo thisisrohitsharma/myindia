@@ -6,21 +6,21 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 998 |
+| Events | 823 | 1002 |
 | Days with an event | 359 | 359 |
 | Districts named by an event | 191 of 724 | 220 of 724 |
-| Events with a second line of detail | 417 | 613 |
+| Events with a second line of detail | 417 | 617 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 137 |
+| Economy | 138 |
 | Politics | 90 |
 | Accidents, disasters | 81 |
-| Infrastructure | 123 |
+| Infrastructure | 124 |
 | Defence | 72 |
-| Society, education | 71 |
+| Society, education | 73 |
 | Law, crime | 60 |
 | Culture, film | 60 |
 | Environment | 65 |
@@ -55,7 +55,7 @@ Forty-five events were checked against original sources. These changed:
 
 ## Corrected the next morning
 
-Two hundred and twenty-two more small events were moved from exam-preparation sites to original reports. Seventy-two were wrong:
+Two hundred and forty-two more small events were moved from exam-preparation sites to original reports. Seventy-four were wrong:
 
 - The first Silchar-Sairang passenger train ran on 9 February, not 20 February.
 - Adani Defence and Embraer exchanged their E175 agreement on 21 February, not 24 February.
@@ -131,6 +131,8 @@ Puducherry's budget approval (12 July) was checked but its day could not be sett
 - NITI Aayog's paper on digital public infrastructure is a finished roadmap, not a draft.
 - The PM-KUSUM deadline was moved by an order of 28 March, not 3 April.
 - The Bihar cabinet cleared the vigilance cadre merger on 29 April, not 5 May.
+- The toy export figures were published on 7 July, not 10 July.
+- The first PM-SETU training plan, for Visakhapatnam, was approved on 30 May, not 17 July.
 
 No original report was found for the choice of Visakhapatnam for a proton accelerator (12 March), so it keeps its old source.
 
@@ -148,7 +150,7 @@ The Bilaspur flyover approval (17 December) was searched for too, but only an ex
 
 ## How far to trust it
 
-- 70 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 287 entries against original sources, 81 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
+- 50 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 307 entries against original sources, 83 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
 - The Hindi was written for this project and has not been checked by an editor.

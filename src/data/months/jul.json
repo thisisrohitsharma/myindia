@@ -413,6 +413,23 @@
   "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2330127"
  },
  {
+  "id": "0707-4",
+  "month": 7,
+  "day": 7,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Toy exports for 2025-26 are put at $384.7 million, from $152.7 million in 2017-18",
+  "hi": "2025-26 में खिलौना निर्यात 38.47 करोड़ डॉलर; 2017-18 में 15.27 करोड़ डॉलर था",
+  "url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2026/jul/doc202677914901.pdf",
+  "added": "2026-12-27",
+  "detail": "India sold $152 million more in toys than it bought. The United States is the biggest buyer.",
+  "detailHi": "भारत ने जितने खिलौने खरीदे, उससे 15.2 करोड़ डॉलर के ज़्यादा बेचे। सबसे बड़ा खरीदार अमेरिका है।",
+  "detailUrl": "https://ddnews.gov.in/en/from-ancient-craftsmanship-to-global-competitiveness-indias-toy-industry-charts-a-new-growth-story/"
+ },
+ {
   "id": "0708-1",
   "month": 7,
   "day": 8,
@@ -485,16 +502,16 @@
   "month": 7,
   "day": 10,
   "states": [
-   "IN"
+   "BR"
   ],
-  "sector": "E",
+  "sector": "Y",
   "major": false,
-  "title": "Toy exports for 2025-26 are put at $384.7 million, from $152.7 million in 2017-18",
-  "hi": "2025-26 में खिलौना निर्यात 38.47 करोड़ डॉलर; 2017-18 में 15.27 करोड़ डॉलर था",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "detail": "The United States is the largest buyer.",
-  "detailHi": "सबसे बड़ा खरीदार अमेरिका है।"
+  "title": "Bihar says it will sack over 3,000 teachers with fake degrees",
+  "hi": "बिहार ने कहा, फर्जी डिग्री वाले 3,000 से ज़्यादा शिक्षक हटेंगे",
+  "url": "https://www.indiatvnews.com/topic/bihar-government",
+  "added": "2026-12-28",
+  "detail": "The State Vigilance Bureau looked into their papers.",
+  "detailHi": "राज्य सतर्कता ब्यूरो ने उनके कागज़ात की जांच की।"
  },
  {
   "id": "0711-1",
@@ -777,25 +794,6 @@
  },
  {
   "id": "0717-2",
-  "month": 7,
-  "day": 17,
-  "states": [
-   "AP"
-  ],
-  "sector": "Y",
-  "major": false,
-  "title": "Andhra Pradesh starts PM-SETU skills hubs at Visakhapatnam, the first state to do so",
-  "hi": "आंध्र प्रदेश ने विशाखापत्तनम में पीएम-सेतु कौशल केंद्र शुरू किए, ऐसा करने वाला पहला राज्य",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
-  "added": "2026-12-27",
-  "detail": "The scheme aims to upgrade 1,000 training institutes and train 20 lakh young people in five years.",
-  "detailHi": "लक्ष्य पांच साल में 1,000 आईटीआई सुधारना और 20 लाख युवाओं को प्रशिक्षण देना है।",
-  "districts": [
-   "AP:Visakhapatnam"
-  ]
- },
- {
-  "id": "0717-3",
   "month": 7,
   "day": 17,
   "states": [
@@ -1349,10 +1347,11 @@
   "major": false,
   "title": "NSE starts natural gas futures priced at the Gujarat hub",
   "hi": "NSE ने गुजरात हब की कीमत पर प्राकृतिक गैस वायदा शुरू किया",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://nsearchives.nseindia.com/content/circulars/COM75115.pdf",
   "added": "2026-12-27",
-  "detail": "It is India's first exchange-traded energy contract based on a home price.",
-  "detailHi": "यह घरेलू कीमत पर आधारित भारत का पहला एक्सचेंज-ट्रेडेड ऊर्जा सौदा है।"
+  "detail": "It is the first such contract tied to an Indian gas price, set at Dahej. No gas changes hands; it is settled in cash.",
+  "detailHi": "यह भारतीय गैस कीमत से जुड़ा ऐसा पहला अनुबंध है, जो दहेज में तय होती है। इसमें गैस नहीं दी जाती, नकद हिसाब होता है।",
+  "detailUrl": "https://www.outlookbusiness.com/markets/nse-to-launch-indias-first-domestic-natural-gas-futures-contract-on-july-27"
  },
  {
   "id": "0727-2",
@@ -1399,10 +1398,11 @@
   "major": false,
   "title": "Factory output grows 7.3% in June, a 23-month high",
   "hi": "जून में औद्योगिक उत्पादन 7.3% बढ़ा, 23 महीने का उच्चतम",
-  "url": "https://www.handwrittennotes.store/current-affairs/state-pcs/july-2026",
+  "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2290419",
   "added": "2026-12-27",
-  "detail": "Manufacturing grew 7.8%. The total had grown 5.0% in May.",
-  "detailHi": "विनिर्माण 7.8% बढ़ा। मई में कुल बढ़ोतरी 5.0% थी।"
+  "detail": "Manufacturing rose 7.8%, and electricity and gas 10.6%.",
+  "detailHi": "विनिर्माण 7.8% और बिजली व गैस 10.6% बढ़ी।",
+  "detailUrl": "https://newsonair.gov.in/iip-in-june-expands-by-7-3-on-annual-basis/"
  },
  {
   "id": "0729-1",
