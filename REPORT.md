@@ -6,29 +6,29 @@ As of 28 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1038 |
+| Events | 823 | 1085 |
 | Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 249 of 724 |
-| Events with a second line of detail | 417 | 663 |
+| Districts named by an event | 191 of 724 | 313 of 724 |
+| Events with a second line of detail | 417 | 710 |
 
 Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 143 |
-| Politics | 90 |
+| Economy | 145 |
+| Politics | 91 |
 | Accidents, disasters | 81 |
-| Infrastructure | 142 |
-| Defence | 73 |
-| Society, education | 74 |
-| Law, crime | 60 |
-| Culture, film | 62 |
-| Environment | 70 |
+| Infrastructure | 176 |
+| Defence | 74 |
+| Society, education | 75 |
+| Law, crime | 61 |
+| Culture, film | 63 |
+| Environment | 73 |
 | World, trade | 52 |
 | Sport | 64 |
 | Startups, tech | 48 |
 | Science, space | 44 |
-| Health | 35 |
+| Health | 38 |
 
 ## What the night of 28 December added
 
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 249 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 313 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night

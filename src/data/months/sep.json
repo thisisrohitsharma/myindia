@@ -139,6 +139,26 @@
   "detailHi": "इसका नाम लेबर चौक है।"
  },
  {
+  "id": "0902-6",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "TN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Salem and Tirunelveli are to get plants that turn waste into power",
+  "hi": "सेलम और तिरुनेलवेली में कचरे से बिजली बनाने के संयंत्र लगेंगे",
+  "url": "https://swarajyamag.com/news-brief/cm-vijay-announced-desalination-plant-and-4800-crore-water-projects-for-tamil-nadu-cities",
+  "added": "2026-12-28",
+  "detail": "They will make 10 and 9 megawatts and cost ₹547 crore together.",
+  "detailHi": "ये 10 और 9 मेगावाट बिजली बनाएंगे और दोनों पर ₹547 करोड़ लगेंगे।",
+  "districts": [
+   "TN:Salem",
+   "TN:Tirunelveli"
+  ]
+ },
+ {
   "id": "0903-1",
   "month": 9,
   "day": 3,
@@ -1652,6 +1672,29 @@
   "detailUrl": "https://www.businesstoday.in/india/story/mumbai-ahmedabad-bullet-train-project-hits-milestone-as-first-steel-bridge-launched-in-maharashtra-558569-2026-09-29",
   "districts": [
    "MH:Thane"
+  ]
+ },
+ {
+  "id": "0928-4",
+  "month": 9,
+  "day": 28,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Bharatpur, Dholpur, Karauli and Sawai Madhopur get 249 projects worth ₹993 crore",
+  "hi": "भरतपुर, धौलपुर, करौली और सवाई माधोपुर को ₹993 करोड़ की 249 परियोजनाएं मिलीं",
+  "url": "https://news.webindia123.com/news/Articles/India/20260928/4504485.html",
+  "added": "2026-12-28",
+  "detail": "Bharatpur's share is 130 projects worth ₹382 crore. Twenty of the new works are in health.",
+  "detailHi": "भरतपुर के हिस्से ₹382 करोड़ की 130 परियोजनाएं हैं। नए कामों में 20 स्वास्थ्य के हैं।",
+  "detailUrl": "https://news.webindia123.com/news/Articles/India/20260928/4504562.html",
+  "districts": [
+   "RJ:Bharatpur",
+   "RJ:Karauli",
+   "RJ:Dholpur",
+   "RJ:Sawai Madhopur"
   ]
  },
  {

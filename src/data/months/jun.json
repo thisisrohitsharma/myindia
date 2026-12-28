@@ -900,6 +900,25 @@
   ]
  },
  {
+  "id": "0617-3",
+  "month": 6,
+  "day": 17,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "New sports, school and office buildings open at Bhalukpong and Thrizino in West Kameng",
+  "hi": "पश्चिम कामेंग के भालुकपोंग और थ्रिज़िनो में खेल, स्कूल और दफ्तर के नए भवन खुले",
+  "url": "https://www.indiatodayne.in/arunachal-pradesh/video/cm-khandu-inaugurates-sports-education-and-administrative-infrastructure-projects-in-west-kameng-1409921-2026-06-17",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Pema Khandu opened them.",
+  "detailHi": "मुख्यमंत्री पेमा खांडू ने इनका उद्घाटन किया।",
+  "districts": [
+   "AR:West Kameng"
+  ]
+ },
+ {
   "id": "0618-1",
   "month": 6,
   "day": 18,
@@ -1190,6 +1209,26 @@
   "detailUrl": "https://deshgujarat.com/2026/06/22/gujarat-govt-announces-20-reservation-for-former-agniveers-in-class-3-posts/"
  },
  {
+  "id": "0622-4",
+  "month": 6,
+  "day": 22,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Uttar Pradesh lines up 81 projects for Firozabad and 85 for Aligarh",
+  "hi": "उत्तर प्रदेश ने फिरोज़ाबाद के लिए 81 और अलीगढ़ के लिए 85 परियोजनाएं तय कीं",
+  "url": "https://theprint.in/india/firozabad-aligarh-to-witness-new-chapter-of-development-up-cm/2966310/",
+  "added": "2026-12-28",
+  "detail": "They are worth ₹658 crore in Firozabad and ₹462 crore in Aligarh.",
+  "detailHi": "फिरोज़ाबाद में ये ₹658 करोड़ और अलीगढ़ में ₹462 करोड़ की हैं।",
+  "districts": [
+   "UP:Aligarh",
+   "UP:Firozabad"
+  ]
+ },
+ {
   "id": "0623-1",
   "month": 6,
   "day": 23,
@@ -1335,6 +1374,25 @@
   "detail": "The target was 'digital arrest' fraud, where callers pose as police. Two people were arrested.",
   "detailHi": "निशाने पर 'डिजिटल अरेस्ट' ठगी थी, जिसमें फोन करने वाले पुलिस बनते हैं। दो लोग गिरफ्तार हुए।",
   "detailUrl": "https://telanganatoday.com/cbi-raids-over-80-locations-in-16-states-in-digital-arrest-scam-case-arrests-two"
+ },
+ {
+  "id": "0625-5",
+  "month": 6,
+  "day": 25,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Solan gets 12 projects worth ₹90 crore",
+  "hi": "सोलन को ₹90 करोड़ की 12 परियोजनाएं मिलीं",
+  "url": "https://news.webindia123.com/news/Articles/India/20260625/4467331.html",
+  "added": "2026-12-28",
+  "detail": "They were launched at Neri Kalan.",
+  "detailHi": "इनकी शुरुआत नेरी कलां में हुई।",
+  "districts": [
+   "HP:Solan"
+  ]
  },
  {
   "id": "0626-1",
@@ -1533,6 +1591,25 @@
   ]
  },
  {
+  "id": "0628-4",
+  "month": 6,
+  "day": 28,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Telangana starts work on 441 roads from Kanagal in Nalgonda",
+  "hi": "तेलंगाना ने नलगोंडा के कनगल से 441 सड़कों का काम शुरू किया",
+  "url": "https://www.deccanchronicle.com/amp/southern-states/telangana/road-works-worth-rs-78000cr-under-progress-in-tg-no-scam-in-ham-road-contracts-komatireddy-1966919",
+  "added": "2026-12-28",
+  "detail": "The first phase of a ₹83 crore drinking water scheme for Nalgonda city began too.",
+  "detailHi": "नलगोंडा शहर की ₹83 करोड़ की पेयजल योजना का पहला चरण भी शुरू हुआ।",
+  "districts": [
+   "TS:Nalgonda"
+  ]
+ },
+ {
   "id": "0629-1",
   "month": 6,
   "day": 29,
@@ -1640,6 +1717,25 @@
   "added": "2026-12-27",
   "districts": [
    "WB:Purba Medinipur"
+  ]
+ },
+ {
+  "id": "0630-6",
+  "month": 6,
+  "day": 30,
+  "states": [
+   "UP"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Bareilly division gets a 15 August deadline to start work on public proposals",
+  "hi": "बरेली मंडल को जनता के प्रस्तावों पर काम शुरू करने के लिए 15 अगस्त की समय सीमा मिली",
+  "url": "https://www.freepressjournal.in/uttar-pradesh/uttar-pradesh-cm-yogi-adityanath-orders-action-on-2200-proposals-sets-august-15-deadline-for-ground-level-launch-of-infrastructure-projects",
+  "added": "2026-12-28",
+  "detail": "Elected members had sent nearly 2,200 proposals.",
+  "detailHi": "जनप्रतिनिधियों ने करीब 2,200 प्रस्ताव भेजे थे।",
+  "districts": [
+   "UP:Bareilly"
   ]
  },
  {

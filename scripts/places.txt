@@ -207,3 +207,7 @@ Kamareddi|TS|Kamareddy
 Batala|PB|Gurdaspur
 Warangal|TS|Warangal Urban
 Sri Sathya Sai|AP|Anantapur
+Kanpur|UP|Kanpur Nagar
+Kodangal|TS|Vikarabad
+Bagra|AR|West Siang
+Satpuli|UK|Pauri Garhwal

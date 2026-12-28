@@ -309,6 +309,25 @@
   "detailHi": "यह पिछले साल से करीब ₹4,317 करोड़ ज़्यादा है।"
  },
  {
+  "id": "0408-3",
+  "month": 4,
+  "day": 8,
+  "states": [
+   "UP"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Bharat Electronics gets 75 hectares in Chitrakoot to build radars",
+  "hi": "भारत इलेक्ट्रॉनिक्स को चित्रकूट में रडार बनाने के लिए 75 हेक्टेयर ज़मीन मिली",
+  "url": "https://english.punjabkesari.com/india/chitrakoot-defence-node-gains-momentum-bel-to-set-up-state-of-art-manufacturing-unit/",
+  "added": "2026-12-28",
+  "detail": "The plant will also make air defence systems. It will cost about ₹562.5 crore.",
+  "detailHi": "संयंत्र में वायु रक्षा प्रणालियां भी बनेंगी। इसकी लागत करीब ₹562.5 करोड़ होगी।",
+  "districts": [
+   "UP:Chitrakoot"
+  ]
+ },
+ {
   "id": "0409-1",
   "month": 4,
   "day": 9,
@@ -611,6 +630,25 @@
   "added": "2026-12-27",
   "districts": [
    "UP:Gautam Buddha Nagar"
+  ]
+ },
+ {
+  "id": "0414-6",
+  "month": 4,
+  "day": 14,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Riga village in Siang gets projects worth ₹196 crore",
+  "hi": "सियांग के रीगा गांव को ₹196 करोड़ की परियोजनाएं मिलीं",
+  "url": "https://www.indiatodayne.in/arunachal-pradesh/story/pema-khandu-launches-rs-19644-crore-development-push-in-arunachals-siang-district-1375652-2026-04-14",
+  "added": "2026-12-28",
+  "detail": "Some were opened and others were started.",
+  "detailHi": "कुछ का उद्घाटन हुआ और कुछ शुरू हुईं।",
+  "districts": [
+   "AR:Siang"
   ]
  },
  {
@@ -1099,6 +1137,25 @@
   "detailUrl": "https://www.deccanherald.com/india/discussing-chabahar-port-issue-actively-with-iran-and-america-says-india-as-sanctions-waiver-expires-newsalert-3982956"
  },
  {
+  "id": "0426-3",
+  "month": 4,
+  "day": 26,
+  "states": [
+   "HP"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A student hostel opens at the horticulture college in Neri, Hamirpur",
+  "hi": "हमीरपुर के नेरी में बागवानी कॉलेज में छात्रावास खुला",
+  "url": "https://news.webindia123.com/news/Articles/India/20260426/4443821.html",
+  "added": "2026-12-28",
+  "detail": "It has room for 107 students and cost ₹3.63 crore.",
+  "detailHi": "इसमें 107 छात्र रह सकते हैं और लागत ₹3.63 करोड़ रही।",
+  "districts": [
+   "HP:Hamirpur"
+  ]
+ },
+ {
   "id": "0427-1",
   "month": 4,
   "day": 27,
@@ -1114,6 +1171,25 @@
   "detail": "It has two phases, the first up to 2035 and the second up to 2047.",
   "detailHi": "इसके दो चरण हैं, पहला 2035 तक और दूसरा 2047 तक।",
   "detailUrl": "https://www.niti.gov.in/node/2272"
+ },
+ {
+  "id": "0427-2",
+  "month": 4,
+  "day": 27,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "The Kasumpti area of Shimla gets 15 projects worth ₹51 crore",
+  "hi": "शिमला के कसुम्पटी इलाके को ₹51 करोड़ की 15 परियोजनाएं मिलीं",
+  "url": "https://news.webindia123.com/news/Articles/India/20260428/4444342.html",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Sukhvinder Singh Sukhu launched them.",
+  "detailHi": "मुख्यमंत्री सुखविंदर सिंह सुक्खू ने इनकी शुरुआत की।",
+  "districts": [
+   "HP:Shimla"
+  ]
  },
  {
   "id": "0428-1",

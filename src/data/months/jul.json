@@ -61,6 +61,26 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0701-5",
+  "month": 7,
+  "day": 1,
+  "states": [
+   "HR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Haryana adds 70 life support ambulances at a function in Naraingarh, Ambala",
+  "hi": "हरियाणा ने अंबाला के नारायणगढ़ में 70 लाइफ सपोर्ट एंबुलेंस जोड़ीं",
+  "url": "https://www.newkerala.com/news/a/haryana-cm-dedicates-325-amrit-sarovars-70-ambulances-512.htm",
+  "added": "2026-12-28",
+  "detail": "The state also dedicated 325 Amrit Sarovar ponds and launched ₹337 crore of projects.",
+  "detailHi": "राज्य ने 325 अमृत सरोवर भी समर्पित किए और ₹337 करोड़ की परियोजनाएं शुरू कीं।",
+  "detailUrl": "https://thenewsmill.com/2026/07/haryana-cm-inaugurates-rs-337-crore-development-projects-in-naraingarh/",
+  "districts": [
+   "HR:Ambala"
+  ]
+ },
+ {
   "id": "0702-2",
   "month": 7,
   "day": 2,
@@ -183,6 +203,26 @@
   "added": "2026-12-28",
   "detail": "Four are under Khelo India and 12 are paid for by the state.",
   "detailHi": "चार खेलो इंडिया की और 12 राज्य के पैसे की हैं।"
+ },
+ {
+  "id": "0703-3",
+  "month": 7,
+  "day": 3,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Safety checks finish on the last stretch of Kanpur Metro's first line",
+  "hi": "कानपुर मेट्रो की पहली लाइन के आखिरी हिस्से की सुरक्षा जांच पूरी",
+  "url": "https://www.constructionworld.in/amp/transport-infrastructure/metro-rail-and-railways-infrastructure/kanpur-metro-corridor-one-nears-full-launch-after-final-cmrs-inspection/93854",
+  "added": "2026-12-28",
+  "detail": "The stretch runs from Kanpur Central to Naubasta. The inspection took three days.",
+  "detailHi": "यह हिस्सा कानपुर सेंट्रल से नौबस्ता तक है। जांच तीन दिन चली।",
+  "detailUrl": "https://swarajyamag.com/news-brief/kanpur-metro-corridor-1-nears-full-completion-as-cmrs-begins-final-safety-inspection-of-kanpur-centralnaubasta-section",
+  "districts": [
+   "UP:Kanpur Nagar"
+  ]
  },
  {
   "id": "0704-3",
@@ -519,6 +559,25 @@
   "detailHi": "इससे पहले मिज़ोरम, गोवा, त्रिपुरा, हिमाचल प्रदेश और सिक्किम को यह दर्जा मिला।"
  },
  {
+  "id": "0709-3",
+  "month": 7,
+  "day": 9,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Banda gets 229 projects worth ₹710 crore",
+  "hi": "बांदा को ₹710 करोड़ की 229 परियोजनाएं मिलीं",
+  "url": "https://www.freepressjournal.in/uttar-pradesh/cm-yogi-adityanath-highlights-bundelkhand-transformation-launches-229-projects-worth-710-crore",
+  "added": "2026-12-28",
+  "detail": "They cover the Banda and Baberu areas.",
+  "detailHi": "ये बांदा और बबेरू इलाकों के लिए हैं।",
+  "districts": [
+   "UP:Banda"
+  ]
+ },
+ {
   "id": "0710-1",
   "month": 7,
   "day": 10,
@@ -679,6 +738,25 @@
   "detailHi": "मुख्यमंत्री रेखा गुप्ता ने इसे शुरू किया। निर्माता इस पर अपनी साइट का आकलन भी कर सकते हैं।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0713-4",
+  "month": 7,
+  "day": 13,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Foundation is laid for the second phase of a sports shoe factory in Karur",
+  "hi": "करूर में स्पोर्ट्स जूते के कारखाने के दूसरे चरण की नींव रखी गई",
+  "url": "https://www.businesstoday.in/bt-tv/whats-hot/video/tamil-nadu-cm-vijay-launches-rs850-crore-adidas-footwear-expansion-in-karur-542484-2026-07-13",
+  "added": "2026-12-28",
+  "detail": "Evervan Kothari makes Adidas shoes there. The expansion is put at ₹850 crore.",
+  "detailHi": "एवरवान कोठारी यहां एडिडास के जूते बनाती है। विस्तार ₹850 करोड़ का बताया गया है।",
+  "districts": [
+   "TN:Karur"
   ]
  },
  {
@@ -1039,6 +1117,25 @@
   ]
  },
  {
+  "id": "0720-7",
+  "month": 7,
+  "day": 20,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Barabanki gets 82 projects worth ₹542 crore",
+  "hi": "बाराबंकी को ₹542 करोड़ की 82 परियोजनाएं मिलीं",
+  "url": "https://www.freepressjournal.in/uttar-pradesh/cm-yogi-adityanath-inaugurates-542-crore-projects-highlights-heritage-development-in-up",
+  "added": "2026-12-28",
+  "detail": "They are for the Ramnagar and Dariyabad areas.",
+  "detailHi": "ये रामनगर और दरियाबाद इलाकों के लिए हैं।",
+  "districts": [
+   "UP:Barabanki"
+  ]
+ },
+ {
   "id": "0721-3",
   "month": 7,
   "day": 21,
@@ -1100,6 +1197,25 @@
   "detailHi": "ये हरिद्वार-ऋषिकेश गंगा कॉरिडोर का हिस्सा हैं।",
   "districts": [
    "UK:Haridwar"
+  ]
+ },
+ {
+  "id": "0721-5",
+  "month": 7,
+  "day": 21,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Bahraich gets 70 projects worth ₹352 crore",
+  "hi": "बहराइच को ₹352 करोड़ की 70 परियोजनाएं मिलीं",
+  "url": "https://www.freepressjournal.in/uttar-pradesh/cm-yogi-adityanath-announces-352-crore-development-projects-in-bahraich-highlights-districts-growth-under-up-govt",
+  "added": "2026-12-28",
+  "detail": "Some were opened and others had their foundation laid.",
+  "detailHi": "कुछ का उद्घाटन हुआ और कुछ की नींव रखी गई।",
+  "districts": [
+   "UP:Bahraich"
   ]
  },
  {

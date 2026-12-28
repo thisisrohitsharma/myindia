@@ -229,6 +229,25 @@
   ]
  },
  {
+  "id": "0804-6",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Four completed projects worth ₹90.91 crore open in the Nilgiris",
+  "hi": "नीलगिरि में ₹90.91 करोड़ की चार पूरी परियोजनाएं खुलीं",
+  "url": "https://nilgiris.nic.in/p-r-no382-the-honorable-chief-minister-of-tamil-nadu-inaugurated-four-completed-project-works-in-the-nilgiris-district-worth-%E2%82%B990-91-crore/",
+  "added": "2026-12-28",
+  "detail": "Chief Minister C. Joseph Vijay opened them by video link.",
+  "detailHi": "मुख्यमंत्री सी. जोसेफ विजय ने वीडियो लिंक से इनका उद्घाटन किया।",
+  "districts": [
+   "TN:Nilgiris"
+  ]
+ },
+ {
   "id": "0805-1",
   "month": 8,
   "day": 5,
@@ -759,6 +778,26 @@
   ]
  },
  {
+  "id": "0814-3",
+  "month": 8,
+  "day": 14,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Vikram Solar opens a 6 GW solar panel factory at Gangaikondan in Tirunelveli",
+  "hi": "विक्रम सोलर ने तिरुनेलवेली के गंगैकोंडान में 6 गीगावाट का सोलर पैनल कारखाना खोला",
+  "url": "https://www.energetica-india.net/news/tamil-nadu-cm-inaugurates-vikram-solars-6-gw-module-manufacturing-plant-in-tirunelveli-",
+  "added": "2026-12-28",
+  "detail": "It creates more than 800 skilled jobs.",
+  "detailHi": "इससे 800 से ज़्यादा कुशल नौकरियां बनेंगी।",
+  "detailUrl": "https://solarquarter.com/2026/08/14/tamil-nadu-cm-c-joseph-vijay-inaugurates-vikram-solars-6-gw-solar-pv-module-plant-in-tirunelveli/",
+  "districts": [
+   "TN:Tirunelveli"
+  ]
+ },
+ {
   "id": "0815-1",
   "month": 8,
   "day": 15,
@@ -848,6 +887,25 @@
   "detailUrl": "https://thelogicalindian.com/karnataka-bans-analogue-paneer-123905/"
  },
  {
+  "id": "0817-4",
+  "month": 8,
+  "day": 17,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A piped water project for over eight lakh people opens in Purulia",
+  "hi": "पुरुलिया में आठ लाख से ज़्यादा लोगों के लिए पाइप से पानी की परियोजना शुरू",
+  "url": "https://www.freepressjournal.in/india/west-bengals-industrial-push-cm-suvendu-adhikari-launches-5296-crore-projects-in-purulia",
+  "added": "2026-12-28",
+  "detail": "It cost ₹1,296 crore and was backed by Japan's aid agency.",
+  "detailHi": "इस पर ₹1,296 करोड़ लगे और जापान की सहायता एजेंसी ने मदद की।",
+  "districts": [
+   "WB:Purulia"
+  ]
+ },
+ {
   "id": "0818-1",
   "month": 8,
   "day": 18,
@@ -912,12 +970,17 @@
   ],
   "sector": "I",
   "major": false,
-  "title": "Rajasthan flags off 71 electric buses for seven cities",
-  "hi": "राजस्थान ने सात शहरों के लिए 71 इलेक्ट्रिक बसें रवाना कीं",
+  "title": "Rajasthan flags off 71 electric buses for seven cities, among them Alwar and Bhilwara",
+  "hi": "राजस्थान ने सात शहरों के लिए 71 इलेक्ट्रिक बसें रवाना कीं, इनमें अलवर और भीलवाड़ा भी",
   "url": "https://theprint.in/india/rajasthan-cm-launches-rs-3500-crore-worth-development-projects/3018792/",
   "added": "2026-12-28",
-  "detail": "Chief Minister Bhajan Lal Sharma also opened or began projects worth about ₹3,500 crore.",
-  "detailHi": "मुख्यमंत्री भजनलाल शर्मा ने करीब ₹3,500 करोड़ के काम भी शुरू किए या खोले।"
+  "detail": "The others are Jaipur, Ajmer, Jodhpur, Kota and Udaipur.",
+  "detailHi": "बाकी शहर जयपुर, अजमेर, जोधपुर, कोटा और उदयपुर हैं।",
+  "detailUrl": "https://www.newkerala.com/news/a/rajasthan-cm-launches-rs-3500-cr-development-projects-257.htm",
+  "districts": [
+   "RJ:Alwar",
+   "RJ:Bhilwara"
+  ]
  },
  {
   "id": "0818-5",
@@ -1543,6 +1606,25 @@
   "added": "2026-12-27",
   "districts": [
    "HP:Kinnaur"
+  ]
+ },
+ {
+  "id": "0800-3",
+  "month": 8,
+  "day": null,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Uttar Pradesh approves the Jhansi Link Expressway at ₹7,968 crore",
+  "hi": "उत्तर प्रदेश ने ₹7,968 करोड़ के झांसी लिंक एक्सप्रेसवे को मंज़ूरी दी",
+  "url": "https://egov.eletsonline.com/2026/08/jhansi-link-expressway-to-be-built-at-7968-crore/",
+  "added": "2026-12-28",
+  "detail": "It will serve the industrial area and the defence corridor around the city.",
+  "detailHi": "यह शहर के आसपास के औद्योगिक क्षेत्र और रक्षा गलियारे को जोड़ेगा।",
+  "districts": [
+   "UP:Jhansi"
   ]
  }
 ]

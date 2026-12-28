@@ -171,6 +171,25 @@
   ]
  },
  {
+  "id": "0507-4",
+  "month": 5,
+  "day": 7,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Saharanpur gets 325 projects worth ₹2,131 crore",
+  "hi": "सहारनपुर को ₹2,131 करोड़ की 325 परियोजनाएं मिलीं",
+  "url": "https://www.freepressjournal.in/uttar-pradesh/up-cm-yogi-adityanath-highlights-transformation-of-saharanpur-from-riot-history-to-development-hub",
+  "added": "2026-12-28",
+  "detail": "Some were opened and others had their foundation laid.",
+  "detailHi": "कुछ का उद्घाटन हुआ और कुछ की नींव रखी गई।",
+  "districts": [
+   "UP:Saharanpur"
+  ]
+ },
+ {
   "id": "0508-1",
   "month": 5,
   "day": 8,
@@ -255,6 +274,25 @@
   ]
  },
  {
+  "id": "0510-3",
+  "month": 5,
+  "day": 10,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Foundation is laid for a four-lane highway from Gudebellur to Mahabubnagar",
+  "hi": "गुडेबेल्लूर से महबूबनगर तक चार लेन के राजमार्ग की नींव रखी गई",
+  "url": "https://organiser.org/2026/05/10/352780/bharat/pm-modi-inaugurates-rs9400-crore-infrastructure-and-industrial-projects-in-telangana/amp/",
+  "added": "2026-12-28",
+  "detail": "It is part of a corridor from Hyderabad to Panaji.",
+  "detailHi": "यह हैदराबाद से पणजी तक के गलियारे का हिस्सा है।",
+  "districts": [
+   "TS:Mahabubnagar"
+  ]
+ },
+ {
   "id": "0511-1",
   "month": 5,
   "day": 11,
@@ -270,6 +308,25 @@
   "detail": "About 15.7 lakh students signed up. More than 1.24 lakh were due to sit it on the first day.",
   "detailHi": "करीब 15.7 लाख छात्रों ने पंजीकरण कराया। पहले दिन 1.24 लाख से ज़्यादा की परीक्षा तय थी।",
   "detailUrl": "https://www.freepressjournal.in/amp/education/cuet-ug-2026-exam-tomorrow-nta-releases-exam-day-guidelines-check-documents-required-for-exam-day"
+ },
+ {
+  "id": "0511-2",
+  "month": 5,
+  "day": 11,
+  "states": [
+   "JK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Ganderbal gets health and road projects worth ₹42 crore",
+  "hi": "गांदरबल को ₹42 करोड़ की स्वास्थ्य और सड़क परियोजनाएं मिलीं",
+  "url": "https://thekashmirimages.com/?p=360636",
+  "added": "2026-12-28",
+  "detail": "Some were opened and others had their foundation laid.",
+  "detailHi": "कुछ का उद्घाटन हुआ और कुछ की नींव रखी गई।",
+  "districts": [
+   "JK:Ganderbal"
+  ]
  },
  {
   "id": "0512-1",
@@ -1213,6 +1270,25 @@
   "detailUrl": "https://newsonair.gov.in/veteran-playback-singer-suman-kalyanpur-laid-to-rest-with-full-state-honour/",
   "districts": [
    "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0531-7",
+  "month": 5,
+  "day": 31,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Durg gets an IT park as 251 projects worth ₹739 crore are launched",
+  "hi": "दुर्ग को आईटी पार्क मिला, ₹739 करोड़ की 251 परियोजनाएं शुरू",
+  "url": "https://chhattisgarhtopnews.com/?p=9590",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Vishnu Deo Sai opened the park.",
+  "detailHi": "मुख्यमंत्री विष्णु देव साय ने पार्क का उद्घाटन किया।",
+  "districts": [
+   "CG:Durg"
   ]
  },
  {

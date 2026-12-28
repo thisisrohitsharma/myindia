@@ -531,6 +531,25 @@
   ]
  },
  {
+  "id": "0118-3",
+  "month": 1,
+  "day": 18,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The third Arunachal Pineapple Festival ends at Bagra",
+  "hi": "बगरा में तीसरा अरुणाचल अनानास महोत्सव संपन्न",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/01/ita-eng-1950-6.pdf",
+  "added": "2026-12-28",
+  "detail": "Bagra is in West Siang district.",
+  "detailHi": "बगरा पश्चिम सियांग ज़िले में है।",
+  "districts": [
+   "AR:West Siang"
+  ]
+ },
+ {
   "id": "0119-1",
   "month": 1,
   "day": 19,
@@ -849,6 +868,27 @@
   ]
  },
  {
+  "id": "0128-2",
+  "month": 1,
+  "day": 28,
+  "states": [
+   "CG"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Eight cyber police stations open in Chhattisgarh, among them Jashpur, Raigarh and Rajnandgaon",
+  "hi": "छत्तीसगढ़ में आठ साइबर थाने खुले, इनमें जशपुर, रायगढ़ और राजनांदगांव शामिल",
+  "url": "https://www.thehitavada.com/Encyc/2026/1/29/cm-inaugurates-police-deptt-devpt-works-worth-rs-255-cr.html",
+  "added": "2026-12-28",
+  "detail": "Five districts already had one.",
+  "detailHi": "पांच ज़िलों में ऐसे थाने पहले से थे।",
+  "districts": [
+   "CG:Rajnandgaon",
+   "CG:Raigarh",
+   "CG:Jashpur"
+  ]
+ },
+ {
   "id": "0129-1",
   "month": 1,
   "day": 29,
@@ -1097,5 +1137,24 @@
   "hi": "पेमेंट कंपनी जसपे 1.2 अरब डॉलर के मूल्यांकन पर साल की पहली यूनिकॉर्न बनी",
   "url": "https://yourstory.com/2026/01/juspay-valued-at-12b-after-securing-50m-from-westbridge",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0100-2",
+  "month": 1,
+  "day": null,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Tatapani in Balrampur gets 71 projects worth ₹667 crore on Makar Sankranti",
+  "hi": "मकर संक्रांति पर बलरामपुर के तातापानी को ₹667 करोड़ की 71 परियोजनाएं मिलीं",
+  "url": "https://egov.eletsonline.com/2026/01/cm-vishnu-deo-sai-inaugurates-71-development-projects-worth-667-crore-in-tatapani/",
+  "added": "2026-12-28",
+  "detail": "Some were opened and others had their foundation laid.",
+  "detailHi": "कुछ का उद्घाटन हुआ और कुछ की नींव रखी गई।",
+  "districts": [
+   "CG:Balrampur"
+  ]
  }
 ]

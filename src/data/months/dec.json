@@ -113,6 +113,27 @@
   "added": "2026-12-28"
  },
  {
+  "id": "1201-8",
+  "month": 12,
+  "day": 1,
+  "states": [
+   "NL"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Nagaland plans short landing strips at Mokokchung, Mon, Tuensang and Ciethu",
+  "hi": "नागालैंड मोकोकचुंग, मोन, तुएनसांग और सिएथु में छोटी हवाई पट्टियां बनाएगा",
+  "url": "https://newsable.asianetnews.com/india/nagaland-cm-rio-calls-for-unity-and-peace-on-64th-statehood-day-articleshow-vrzlky8",
+  "added": "2026-12-28",
+  "detail": "The aim is easier air travel inside the state.",
+  "detailHi": "मकसद राज्य के भीतर हवाई सफर आसान करना है।",
+  "districts": [
+   "NL:Mon",
+   "NL:Mokokchung",
+   "NL:Tuensang"
+  ]
+ },
+ {
   "id": "1202-1",
   "month": 12,
   "day": 2,
@@ -127,6 +148,25 @@
   "added": "2026-12-27",
   "districts": [
    "JH:Gumla"
+  ]
+ },
+ {
+  "id": "1202-2",
+  "month": 12,
+  "day": 2,
+  "states": [
+   "JK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Rajouri gets 29 projects worth ₹137 crore",
+  "hi": "राजौरी को ₹137 करोड़ की 29 परियोजनाएं मिलीं",
+  "url": "https://www.newkerala.com/news/a/jk-cm-omar-abdullah-reviews-development-scenario-rajouri-798.htm",
+  "added": "2026-12-28",
+  "detail": "Nineteen were opened and work began on ten.",
+  "detailHi": "उन्नीस का उद्घाटन हुआ और दस पर काम शुरू हुआ।",
+  "districts": [
+   "JK:Rajouri"
   ]
  },
  {
@@ -492,6 +532,25 @@
   ]
  },
  {
+  "id": "1208-6",
+  "month": 12,
+  "day": 8,
+  "states": [
+   "JK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Baramulla sees 23 projects open and 10 begin",
+  "hi": "बारामूला में 23 परियोजनाएं खुलीं और 10 शुरू हुईं",
+  "url": "https://www.newkerala.com/news/a/omar-abdullah-launches-development-works-reviews-projects-baramulla-589.htm",
+  "added": "2026-12-28",
+  "detail": "Chief Minister Omar Abdullah also asked why school enrolment is falling.",
+  "detailHi": "मुख्यमंत्री उमर अब्दुल्ला ने स्कूलों में घटते दाखिले पर भी ध्यान देने को कहा।",
+  "districts": [
+   "JK:Baramulla"
+  ]
+ },
+ {
   "id": "1209-1",
   "month": 12,
   "day": 9,
@@ -644,6 +703,25 @@
   "detailUrl": "https://newsonair.gov.in/8th-khelo-india-youth-games-to-begin-in-hyderabad-today/",
   "districts": [
    "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "1211-4",
+  "month": 12,
+  "day": 11,
+  "states": [
+   "JH"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A biodiversity park and an eco park open in Giridih",
+  "hi": "गिरिडीह में जैव विविधता पार्क और इको पार्क खुले",
+  "url": "https://indianmasterminds.com/news/hemant-soren-giridih-development-projects-1219-crore-258117/",
+  "added": "2026-12-28",
+  "detail": "They are at Kumharlalo and Dumri. Projects worth ₹1,219 crore were launched too.",
+  "detailHi": "ये कुम्हरलालो और डुमरी में हैं। ₹1,219 करोड़ की परियोजनाएं भी शुरू हुईं।",
+  "districts": [
+   "JH:Giridih"
   ]
  },
  {
@@ -1057,6 +1135,25 @@
   "detail": "This counts from 1 April to 17 December, after ₹3.73 lakh crore of refunds.",
   "detailHi": "यह 1 अप्रैल से 17 दिसंबर तक का आंकड़ा है, ₹3.73 लाख करोड़ के रिफंड के बाद।",
   "detailUrl": "https://www.ibef.org/news/india-s-net-direct-tax-collection-rises-12-1-to-rs-19-07-lakh-crore"
+ },
+ {
+  "id": "1217-5",
+  "month": 12,
+  "day": 17,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Anand gets 78 projects worth ₹212 crore",
+  "hi": "आणंद को ₹212 करोड़ की 78 परियोजनाएं मिलीं",
+  "url": "https://www.thehansindia.com/news/national/gujarat-cm-launches-78-development-works-worth-rs-21281-crore-in-anand-1152627",
+  "added": "2026-12-28",
+  "detail": "Roads take ₹140 crore of it. A new bridge is planned too.",
+  "detailHi": "इसमें ₹140 करोड़ सड़कों के लिए हैं। एक नया पुल भी बनेगा।",
+  "districts": [
+   "GJ:Anand"
+  ]
  },
  {
   "id": "1218-1",
@@ -1492,6 +1589,25 @@
   "hi": "चौतरफा गिरावट में सेंसेक्स 786 और निफ्टी 246 अंक टूटा",
   "url": "https://www.niftytrader.in/markets/why-nifty-down-3-25-in-2026/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1224-4",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A new lake opens at Satpuli in Uttarakhand",
+  "hi": "उत्तराखंड के सतपुली में नई झील शुरू",
+  "url": "https://news.webindia123.com/news/Articles/India/20261224/4537261.html",
+  "added": "2026-12-28",
+  "detail": "It cost ₹97 crore and is meant for tourism and irrigation. Satpuli is in Pauri Garhwal district.",
+  "detailHi": "इस पर ₹97 करोड़ लगे और यह पर्यटन व सिंचाई के लिए है। सतपुली पौड़ी गढ़वाल ज़िले में है।",
+  "districts": [
+   "UK:Pauri Garhwal"
+  ]
  },
  {
   "id": "1225-1",

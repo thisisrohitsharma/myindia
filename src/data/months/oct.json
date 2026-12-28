@@ -19,6 +19,27 @@
   "detailUrl": "https://theprint.in/india/centre-extends-afspa-in-disturbed-areas-of-manipur-nagaland-arunachal-for-another-6-months/3053501/"
  },
  {
+  "id": "1001-2",
+  "month": 10,
+  "day": 1,
+  "states": [
+   "RJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Sikar, Churu and Jhunjhunu get 83 projects worth ₹1,277 crore",
+  "hi": "सीकर, चूरू और झुंझुनूं को ₹1,277 करोड़ की 83 परियोजनाएं मिलीं",
+  "url": "https://news.webindia123.com/news/articles/India/20261001/4505889.html",
+  "added": "2026-12-28",
+  "detail": "They were launched at Fatehpur.",
+  "detailHi": "इनकी शुरुआत फतेहपुर में हुई।",
+  "districts": [
+   "RJ:Churu",
+   "RJ:Jhunjhunu",
+   "RJ:Sikar"
+  ]
+ },
+ {
   "id": "1002-1",
   "month": 10,
   "day": 2,
@@ -140,6 +161,26 @@
   "detailHi": "उनका पिता बोत्सवाना से आया था।",
   "districts": [
    "MP:Sheopur"
+  ]
+ },
+ {
+  "id": "1005-3",
+  "month": 10,
+  "day": 5,
+  "states": [
+   "AS"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Bongaigaon Medical College opens in Assam",
+  "hi": "असम में बोंगाईगांव मेडिकल कॉलेज खुला",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-cm-inaugurates-bongaigaon-medical-college-and-rs-711-crore-development-projects",
+  "added": "2026-12-28",
+  "detail": "It can take 100 MBBS students.",
+  "detailHi": "इसमें एमबीबीएस की 100 सीटें हैं।",
+  "detailUrl": "https://medicaldialogues.in/news/health/hospital-diagnostics/cm-himanta-biswa-inaugurates-bongaigaon-medical-college-and-hospital-180714",
+  "districts": [
+   "AS:Bongaigaon"
   ]
  },
  {

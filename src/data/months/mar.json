@@ -269,6 +269,26 @@
   ]
  },
  {
+  "id": "0306-3",
+  "month": 3,
+  "day": 6,
+  "states": [
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Karnataka's budget plans a flying school at Vijayapura and aircraft assembly at Shivamogga",
+  "hi": "कर्नाटक के बजट में विजयपुरा में उड़ान स्कूल और शिवमोग्गा में विमान असेंबली की योजना",
+  "url": "https://www.latestly.com/agency-news/india-news-karnataka-budget-cm-siddaramaiah-announces-rohith-vemula-act-hajj-bhavans-in-hubballi-and-kalaburagi-7343783.html",
+  "added": "2026-12-28",
+  "detail": "Both would be at the cities' airports.",
+  "detailHi": "दोनों इन शहरों के हवाई अड्डों पर होंगे।",
+  "districts": [
+   "KA:Shivamogga",
+   "KA:Vijayapura"
+  ]
+ },
+ {
   "id": "0307-2",
   "month": 3,
   "day": 7,
@@ -590,6 +610,25 @@
   "detailHi": "इससे 14 में से 13 सुरंगों की खुदाई पूरी हुई।"
  },
  {
+  "id": "0311-8",
+  "month": 3,
+  "day": 11,
+  "states": [
+   "KL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Foundation is laid for a 50 MW floating solar plant at West Kallada in Kollam",
+  "hi": "कोल्लम के वेस्ट कल्लडा में 50 मेगावाट के तैरते सौर संयंत्र की नींव रखी गई",
+  "url": "https://newsable.asianetnews.com/india/pm-modi-unveils-rs-10800-crore-projects-in-keralas-ernakulum-articleshow-kzgn3tt",
+  "added": "2026-12-28",
+  "detail": "The PM laid the stone from Ernakulam.",
+  "detailHi": "प्रधानमंत्री ने एर्नाकुलम से इसकी नींव रखी।",
+  "districts": [
+   "KL:Kollam"
+  ]
+ },
+ {
   "id": "0312-1",
   "month": 3,
   "day": 12,
@@ -721,6 +760,29 @@
   ]
  },
  {
+  "id": "0314-3",
+  "month": 3,
+  "day": 14,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A road corridor through Paschim Medinipur, Bankura, Hooghly, Purba Bardhaman and Murshidabad gets a start",
+  "hi": "पश्चिम मेदिनीपुर, बांकुड़ा, हुगली, पूर्व बर्धमान और मुर्शिदाबाद से गुज़रने वाले सड़क गलियारे की शुरुआत",
+  "url": "https://www.newsonair.gov.in/pm-modi-inaugurates-and-lays-foundation-stone-for-development-projects-worth-rs-18680-crore-in-kolkata/",
+  "added": "2026-12-28",
+  "detail": "It is part of the route from Kharagpur to Siliguri, and crosses Birbhum too.",
+  "detailHi": "यह खड़गपुर से सिलीगुड़ी मार्ग का हिस्सा है और बीरभूम से भी गुज़रेगा।",
+  "districts": [
+   "WB:Paschim Medinipur",
+   "WB:Murshidabad",
+   "WB:Purba Bardhaman",
+   "WB:Bankura",
+   "WB:Hooghly"
+  ]
+ },
+ {
   "id": "0315-1",
   "month": 3,
   "day": 15,
@@ -755,6 +817,48 @@
   "detailUrl": "https://www.bcci.tv/articles/2026/news/55556330/bcci-to-honour-roger-binny-rahul-dravid-and-mithali-raj-with-lifetime-achievement-awards-at-naman-awards-2026",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0315-3",
+  "month": 3,
+  "day": 15,
+  "states": [
+   "AS"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Cancer centres open in Golaghat and Tinsukia, and a hospital is started in Barpeta",
+  "hi": "गोलाघाट और तिनसुकिया में कैंसर केंद्र खुले, बरपेटा में अस्पताल की नींव रखी गई",
+  "url": "https://www.freepressjournal.in/education/union-home-minister-amit-shah-inaugurates-pragjyotishpur-medical-college-multiple-health-projects-in-assam",
+  "added": "2026-12-28",
+  "detail": "Home Minister Amit Shah also opened a new medical college in Guwahati.",
+  "detailHi": "गृह मंत्री अमित शाह ने गुवाहाटी में एक नए मेडिकल कॉलेज का भी उद्घाटन किया।",
+  "detailUrl": "https://dailypioneer.com/news/amit-shah-boosts-assam-healthcare-with-rs-2092-crore-projects",
+  "districts": [
+   "AS:Tinsukia",
+   "AS:Golaghat",
+   "AS:Barpeta"
+  ]
+ },
+ {
+  "id": "0315-4",
+  "month": 3,
+  "day": 15,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Panchmahal and Dahod get projects worth about ₹1,100 crore",
+  "hi": "पंचमहाल और दाहोद को करीब ₹1,100 करोड़ की परियोजनाएं मिलीं",
+  "url": "https://www.lokmattimes.com/national/gujarat-cm-launches-rs-1100-crore-worth-projects-across-two-tribal-districts/amp",
+  "added": "2026-12-28",
+  "detail": "Panchmahal's share is ₹732 crore and Dahod's is ₹367 crore.",
+  "detailHi": "पंचमहाल का हिस्सा ₹732 करोड़ और दाहोद का ₹367 करोड़ है।",
+  "districts": [
+   "GJ:Panchmahal",
+   "GJ:Dahod"
   ]
  },
  {
@@ -969,6 +1073,25 @@
   ]
  },
  {
+  "id": "0319-4",
+  "month": 3,
+  "day": 19,
+  "states": [
+   "GJ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Porbandar gets 46 projects worth ₹413 crore",
+  "hi": "पोरबंदर को ₹413 करोड़ की 46 परियोजनाएं मिलीं",
+  "url": "https://www.newkerala.com/news/a/gujarat-cm-bhupendra-patel-inaugurates-lays-foundation-rs-428.htm",
+  "added": "2026-12-28",
+  "detail": "A regional science centre is among the plans.",
+  "detailHi": "योजनाओं में एक क्षेत्रीय विज्ञान केंद्र भी है।",
+  "districts": [
+   "GJ:Porbandar"
+  ]
+ },
+ {
   "id": "0320-1",
   "month": 3,
   "day": 20,
@@ -1035,6 +1158,26 @@
   "detailUrl": "https://www.freepressjournal.in/sports/indian-squash-stars-abhay-anahat-singh-clinch-mens-womens-titles-at-jsw-indian-open-2026",
   "districts": [
    "MH:Mumbai"
+  ]
+ },
+ {
+  "id": "0322-3",
+  "month": 3,
+  "day": 22,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Siddipet gets projects worth ₹775 crore, including schools and an AYUSH hospital",
+  "hi": "सिद्दीपेट को ₹775 करोड़ की परियोजनाएं मिलीं, इनमें स्कूल और आयुष अस्पताल शामिल",
+  "url": "https://www.bizzbuzz.news/State/Telangana/cm-launches-slew-of-devpt-works-worth-rs-77572-cr-in-siddipet-1387728",
+  "added": "2026-12-28",
+  "detail": "A palm oil factory is part of the plan too.",
+  "detailHi": "योजना में पाम तेल का कारखाना भी है।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/india/telangana-cm-to-lay-foundation-for-775-crore-projects-in-siddipet-articleshow-v9gz54c",
+  "districts": [
+   "TS:Siddipet"
   ]
  },
  {

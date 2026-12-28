@@ -519,6 +519,25 @@
   "detailHi": "1 जनवरी से 9 नवंबर तक 3,04,701 कारें बिकीं। इनमें 39.67% टाटा की थीं।"
  },
  {
+  "id": "1109-2",
+  "month": 11,
+  "day": 9,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on 13 projects worth ₹9,053 crore at Kodangal",
+  "hi": "कोडंगल में ₹9,053 करोड़ की 13 परियोजनाओं का काम शुरू",
+  "url": "https://telanganatoday.com/revanth-launches-development-works-worth-rs-9053-crore",
+  "added": "2026-12-28",
+  "detail": "They include a radial road, a lift irrigation scheme and an agricultural college.",
+  "detailHi": "इनमें एक रेडियल सड़क, लिफ्ट सिंचाई योजना और कृषि कॉलेज शामिल हैं।",
+  "districts": [
+   "TS:Vikarabad"
+  ]
+ },
+ {
   "id": "1110-1",
   "month": 11,
   "day": 10,
@@ -832,6 +851,28 @@
   "added": "2026-12-28",
   "districts": [
    "MN:Jiribam"
+  ]
+ },
+ {
+  "id": "1113-5",
+  "month": 11,
+  "day": 13,
+  "states": [
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on power lines to carry clean energy from Davanagere, Chitradurga and Ballari",
+  "hi": "दावणगेरे, चित्रदुर्ग और बल्लारी से स्वच्छ बिजली ले जाने वाली लाइनों का काम शुरू",
+  "url": "https://www.newkerala.com/news/a/pm-modi-launches-development-projects-worth-rs-15600-289.htm",
+  "added": "2026-12-28",
+  "detail": "The main scheme costs more than ₹3,450 crore. A second one will cost over ₹1,100 crore.",
+  "detailHi": "मुख्य योजना ₹3,450 करोड़ से ज़्यादा की है। दूसरी ₹1,100 करोड़ से ज़्यादा की होगी।",
+  "detailUrl": "https://powerpeakdigest.com/?p=71694",
+  "districts": [
+   "KA:Ballari",
+   "KA:Chitradurga",
+   "KA:Davanagere"
   ]
  },
  {

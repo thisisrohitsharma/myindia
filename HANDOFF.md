@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 28 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 1038 events on 359 days, 663 with a second line. 12 events, none of them big, still link to exam-preparation sites.
+- State: 1085 events on 359 days, 710 with a second line. 12 events, none of them big, still link to exam-preparation sites.
 
 ## Rules
 

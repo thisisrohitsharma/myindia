@@ -130,6 +130,25 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0204-3",
+  "month": 2,
+  "day": 4,
+  "states": [
+   "HP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A bridge and better roads open in the Amb area of Una",
+  "hi": "ऊना के अंब इलाके में एक पुल और बेहतर सड़कें शुरू",
+  "url": "https://newsable.asianetnews.com/amp/india/hp-cm-sukhu-launches-rs-1626-crore-development-projects-in-una-articleshow-h6dg833",
+  "added": "2026-12-28",
+  "detail": "They cost ₹16.26 crore and help more than 11,000 people.",
+  "detailHi": "इन पर ₹16.26 करोड़ लगे और 11,000 से ज़्यादा लोगों को फायदा होगा।",
+  "districts": [
+   "HP:Una"
+  ]
+ },
+ {
   "id": "0205-1",
   "month": 2,
   "day": 5,
@@ -506,6 +525,27 @@
   "detailHi": "इस स्पर्धा के तीनों पदक भारत को मिले।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0212-5",
+  "month": 2,
+  "day": 12,
+  "states": [
+   "AS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A bridge over the Lohit opens on Majuli, and work resumes on the Majuli-Jorhat bridge",
+  "hi": "माजुली में लोहित पर पुल खुला, माजुली-जोरहाट पुल का काम फिर शुरू",
+  "url": "https://www.lokmattimes.com/national/assam-cm-sarma-inaugurates-majuli-jorhat-bridge-key-projects-worth-rs-2218-crore/amp",
+  "added": "2026-12-28",
+  "detail": "Work on the bigger bridge had stopped in September 2024. The new target is December 2027.",
+  "detailHi": "बड़े पुल का काम सितंबर 2024 में रुका था। नया लक्ष्य दिसंबर 2027 है।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/india/assam-cm-inaugurates-majulijorhat-bridge-projects-worth-rs-2218-cr-articleshow-cqqsp6o",
+  "districts": [
+   "AS:Jorhat",
+   "AS:Majuli"
   ]
  },
  {
