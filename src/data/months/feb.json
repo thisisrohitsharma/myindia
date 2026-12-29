@@ -165,6 +165,7 @@
   "detailHi": "दिखो माओ से और किपगेन कांगपोकपी से विधायक हैं।",
   "detailUrl": "https://en.wikipedia.org/wiki/Manipur_Legislative_Assembly",
   "districts": [
+   "MN:Kangpokpi",
    "MN:Senapati"
   ]
  },
@@ -339,6 +340,26 @@
   "districts": [
    "WB:Birbhum",
    "JH:Bokaro"
+  ]
+ },
+ {
+  "id": "0209-5",
+  "month": 2,
+  "day": 9,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Tata Motors opens a ₹9,000 crore Jaguar Land Rover plant in Ranipet",
+  "hi": "टाटा मोटर्स ने रानीपेट में ₹9,000 करोड़ का जगुआर लैंड रोवर कारखाना खोला",
+  "url": "https://cars.tatamotors.com/article/press-release/tmpv-new-manufacturing-facility-in-tamil-nadu-begins-operations-with-the-local-manufacture-of-jlr-range-rover-evoque-as-the-first-vehicle.html",
+  "added": "2026-12-29",
+  "detail": "The first car off the line was a Range Rover Evoque. The plan is for 2.5 to 3 lakh vehicles a year.",
+  "detailHi": "पहली गाड़ी रेंज रोवर इवोक थी। योजना साल में 2.5 से 3 लाख गाड़ियां बनाने की है।",
+  "detailUrl": "https://www.freepressjournal.in/india/first-range-rover-evoque-rolls-out-from-tata-motors-new-jlr-plant-in-tamil-nadu",
+  "districts": [
+   "TN:Ranipet"
   ]
  },
  {
@@ -606,6 +627,27 @@
   "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2228172"
  },
  {
+  "id": "0213-3",
+  "month": 2,
+  "day": 13,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "An open-air museum opens at the ancient site of Keeladi in Sivaganga",
+  "hi": "शिवगंगा के प्राचीन स्थल कीलडी में खुला संग्रहालय शुरू",
+  "url": "https://www.devdiscourse.com/article/entertainment/3805426-unveiling-keeladi-a-glimpse-into-ancient-urban-civilization",
+  "added": "2026-12-29",
+  "detail": "Visitors can see old brick walls and clay pipes. Work also began on a sea-trade museum in Ramanathapuram.",
+  "detailHi": "यहां पुरानी ईंट की दीवारें और मिट्टी के पाइप देखे जा सकते हैं। रामनाथपुरम में समुद्री व्यापार संग्रहालय का काम भी शुरू हुआ।",
+  "detailUrl": "https://theprint.in/india/tn-cm-inaugurates-keeladi-open-air-museum-in-sivaganga-district/2855097",
+  "districts": [
+   "TN:Ramanathapuram",
+   "TN:Sivaganga"
+  ]
+ },
+ {
   "id": "0214-1",
   "month": 2,
   "day": 14,
@@ -714,6 +756,28 @@
   "detailUrl": "https://india.mongabay.com/2026/02/green-tribunal-rules-in-favour-of-great-nicobar-island-project-citing-adequate-safeguards/",
   "districts": [
    "AN:Nicobars"
+  ]
+ },
+ {
+  "id": "0216-3",
+  "month": 2,
+  "day": 16,
+  "states": [
+   "TS"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "BJP takes the mayor's post in Karimnagar, Congress in Nizamabad and the CPI in Kothagudem",
+  "hi": "करीमनगर में भाजपा, निज़ामाबाद में कांग्रेस और कोठागुडेम में सीपीआई का महापौर बना",
+  "url": "https://newsmeter.in/regional/telangana/telangana-civic-polls-congress-secures-5-corporations-bjp-wins-karimnagar-congressaimim-claim-nizamabad-763140",
+  "added": "2026-12-29",
+  "detail": "It is the BJP's first mayor in Karimnagar. In Nizamabad the Congress won 34 votes to 31, with AIMIM's support.",
+  "detailHi": "करीमनगर में यह भाजपा का पहला महापौर है। निज़ामाबाद में कांग्रेस को एआईएमआईएम के समर्थन से 34 और भाजपा को 31 वोट मिले।",
+  "detailUrl": "https://www.thenewsminute.com/telangana/telangana-civic-polls-bjp-wins-karimnagar-mayor-seat-for-the-first-time",
+  "districts": [
+   "TS:Karimnagar",
+   "TS:Bhadradri Kothagudem",
+   "TS:Nizamabad"
   ]
  },
  {
@@ -1021,6 +1085,23 @@
   "detailUrl": "https://www.indiatvnews.com/chhattisgarh/chhattisgarh-govt-presents-rs-1-72-lakh-crore-budget-announces-rani-durgavati-scheme-for-girls-2026-02-24-1031511"
  },
  {
+  "id": "0224-2",
+  "month": 2,
+  "day": 24,
+  "states": [
+   "MP"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Bhil community's week-long Bhagoria festival begins in Madhya Pradesh before Holi",
+  "hi": "होली से पहले मध्य प्रदेश में भील समुदाय का हफ्ते भर का भगोरिया पर्व शुरू",
+  "url": "https://newsable.asianetnews.com/amp/india/mps-joyous-bhagoria-tribal-festival-marks-springs-arrival-ahead-of-holi-articleshow-anv4lzm",
+  "added": "2026-12-29",
+  "detail": "It has markets, music and dancing. By custom, young people may choose partners there.",
+  "detailHi": "इसमें बाज़ार, संगीत और नाच होते हैं। परंपरा से युवा यहां जीवनसाथी चुन सकते हैं।",
+  "detailUrl": "https://www.lokmattimes.com/national/madhya-pradesh-tribals-week-long-bhagoria-festival-to-begin-tomorrow/amp"
+ },
+ {
   "id": "0225-1",
   "month": 2,
   "day": 25,
@@ -1218,6 +1299,27 @@
   ]
  },
  {
+  "id": "0226-11",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Villages in Upper Siang sign papers for an early study of the Siang dam project",
+  "hi": "अपर सियांग के गांवों ने सियांग बांध परियोजना के शुरुआती अध्ययन के लिए कागज़ों पर दस्तखत किए",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/02/ita-en-ex-t-1950.pdf",
+  "added": "2026-12-29",
+  "detail": "In March, 57 of the 70 families in Pugging village signed too.",
+  "detailHi": "मार्च में पुगिंग गांव के 70 में से 57 परिवारों ने भी दस्तखत किए।",
+  "detailUrl": "https://www.indiatodayne.in/arunachal",
+  "districts": [
+   "AR:Upper Siang",
+   "AR:Siang"
+  ]
+ },
+ {
   "id": "0227-1",
   "month": 2,
   "day": 27,
@@ -1351,6 +1453,9 @@
   "added": "2026-12-27",
   "detail": "The company is based in Mumbai. The figure is an enterprise value.",
   "detailHi": "कंपनी मुंबई की है। यह आंकड़ा एंटरप्राइज़ वैल्यू है।",
-  "detailUrl": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/"
+  "detailUrl": "https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/",
+  "districts": [
+   "MH:Mumbai"
+  ]
  }
 ]

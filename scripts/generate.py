@@ -95,8 +95,11 @@ for e in ev:
     ds=[]
     for c in e['states']:
         if c not in dist:continue
-        f=[d for d in dist[c] if re.search(r'\b'+re.escape(d)+r'\b',e['title']) and not (d in('Thane','Goa') and False)]
-        f+=[d for n,cc,d in AL if cc==c and d and re.search(r'(?<!\w)'+re.escape(n)+r'(?!\w)' if n[-1].isalnum() and n!='GSLV-F1' else re.escape(n),e['title'])]
+        x=(e['title']+' | '+e.get('detail','')).replace('Singh Puri','');f=[]
+        # longest names first, blanked once found, so East Siang does not also count as Siang
+        for n,d in sorted([(d,d) for d in dist[c]]+[(n,d) for n,cc,d in AL if cc==c and d],key=lambda z:-len(z[0])):
+            x,k=re.subn(r'(?<!\w)'+re.escape(n)+(r'(?!\w)' if n[-1].isalnum() and n!='GSLV-F1' else ''),' ',x)
+            if k:f.append(d)
         if not f and len(dist[c])==1:f=list(dist[c])
         ds+=[f'{c}:{d}' for d in dict.fromkeys(f)]
     if ds:e['districts']=ds;hit+=1

@@ -17,6 +17,26 @@
   "detailUrl": "https://indiasworld.in/?p=28626"
  },
  {
+  "id": "0502-2",
+  "month": 5,
+  "day": 2,
+  "states": [
+   "KA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Ten temples and ten old stepwells are shown to the public at Lakkundi in Gadag",
+  "hi": "गदग के लक्कुंडी में दस मंदिर और दस पुरानी बावड़ियां लोगों के लिए खोली गईं",
+  "url": "https://karnatakatourism.org/en/news/lakkundi-heritage-revival",
+  "added": "2026-12-29",
+  "detail": "The village has more than 70 known monuments. The state wants it on the UNESCO list.",
+  "detailHi": "गांव में 70 से ज़्यादा ज्ञात स्मारक हैं। राज्य इसे यूनेस्को सूची में चाहता है।",
+  "detailUrl": "https://www.siasat.com/karnataka-preparing-unesco-proposal-for-lakkundi-heritage-site-hk-patil-3472371/amp/",
+  "districts": [
+   "KA:Gadag"
+  ]
+ },
+ {
   "id": "0503-1",
   "month": 5,
   "day": 3,
@@ -289,7 +309,8 @@
   "detail": "It is part of a corridor from Hyderabad to Panaji.",
   "detailHi": "यह हैदराबाद से पणजी तक के गलियारे का हिस्सा है।",
   "districts": [
-   "TS:Mahabubnagar"
+   "TS:Mahabubnagar",
+   "TS:Hyderabad"
   ]
  },
  {
@@ -883,9 +904,10 @@
   "detailHi": "बांदा में कुछ दिन पहले पारा 48.2 डिग्री तक पहुंचा था।",
   "detailUrl": "https://newsonair.gov.in/uttar-pradesh-reels-under-severe-heatwave-as-banda-records-48-2-degrees-celsius-imd-issues-red-alert-for-next-two-days/",
   "districts": [
+   "UP:Pratapgarh",
    "UP:Kaushambi",
    "UP:Bhadohi",
-   "UP:Pratapgarh"
+   "UP:Banda"
   ]
  },
  {
@@ -1193,9 +1215,9 @@
   "detailHi": "अंतरराष्ट्रीय यात्री और जहाज़ के कर्मचारी वहां इमिग्रेशन करा सकते हैं।",
   "detailUrl": "https://newsable.asianetnews.com/india/mha-designates-west-bengals-haldia-port-as-immigration-checkpoint-articleshow-0kfvlf5",
   "districts": [
+   "GJ:Kutch",
    "GJ:Bharuch",
-   "GJ:Jamnagar",
-   "GJ:Kutch"
+   "GJ:Jamnagar"
   ]
  },
  {
@@ -1249,7 +1271,13 @@
   "url": "https://english.hindusthansamachar.in//Encyc/2026/5/30/Punjab-Cabinet-Approves-Seven-.php",
   "added": "2026-12-28",
   "detail": "They will be in SAS Nagar, Jalandhar, Ludhiana, Amritsar and Patiala.",
-  "detailHi": "ये एसएएस नगर, जालंधर, लुधियाना, अमृतसर और पटियाला में होंगी।"
+  "detailHi": "ये एसएएस नगर, जालंधर, लुधियाना, अमृतसर और पटियाला में होंगी।",
+  "districts": [
+   "PB:Jalandhar",
+   "PB:Amritsar",
+   "PB:Ludhiana",
+   "PB:Patiala"
+  ]
  },
  {
   "id": "0531-1",

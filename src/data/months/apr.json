@@ -80,7 +80,10 @@
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-27",
   "detail": "NFMA Salam came second among 24 teams.",
-  "detailHi": "24 टीमों में NFMA सलाम दूसरे स्थान पर रही।"
+  "detailHi": "24 टीमों में NFMA सलाम दूसरे स्थान पर रही।",
+  "districts": [
+   "MN:Imphal West"
+  ]
  },
  {
   "id": "0405-2",
@@ -99,8 +102,8 @@
   "detailHi": "जींद के काम सिंचाई, सड़क, स्वास्थ्य और पानी से जुड़े हैं।",
   "detailUrl": "https://www.lokmattimes.com/politics/haryana-cm-saini-inaugurates-lays-foundation-stones-of-development-projects-worth-rs-20277-crore-in-meham/amp",
   "districts": [
-   "HR:Jind",
-   "HR:Rohtak"
+   "HR:Rohtak",
+   "HR:Jind"
   ]
  },
  {
@@ -253,7 +256,8 @@
   "detailHi": "इनसे मेट्रो पहली बार ठाणे ज़िले में पहुंची। मुंबई का नेटवर्क 100 किमी पार कर गया।",
   "detailUrl": "https://theprint.in/india/connectivity-bonanza-for-mumbai-satellite-towns-1st-metro-link-to-thane-pod-taxi-project-in-motion/2898635",
   "districts": [
-   "MH:Mumbai"
+   "MH:Mumbai",
+   "MH:Thane"
   ]
  },
  {
@@ -489,6 +493,26 @@
   "detailHi": "चार शावक थे। एक महीने बाद चारों मृत मिले।",
   "districts": [
    "MP:Sheopur"
+  ]
+ },
+ {
+  "id": "0411-4",
+  "month": 4,
+  "day": 11,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Tutsa community of Tirap and Changlang celebrates the Pongtu Kuh festival",
+  "hi": "तिरप और चांगलांग के तुत्सा समुदाय ने पोंगतु कुह पर्व मनाया",
+  "url": "https://www.newsonair.gov.in/wp-content/uploads/2026/04/eng-intaa.pdf",
+  "added": "2026-12-29",
+  "detail": "It was held at Tutnu village, the community's ancestral home.",
+  "detailHi": "यह तुत्नु गांव में हुआ, जो समुदाय का पैतृक स्थान है।",
+  "districts": [
+   "AR:Changlang",
+   "AR:Tirap"
   ]
  },
  {
@@ -996,6 +1020,25 @@
   ]
  },
  {
+  "id": "0422-2",
+  "month": 4,
+  "day": 22,
+  "states": [
+   "CG"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Sachin Tendulkar backs the Maidan Cup for young players in Dantewada",
+  "hi": "सचिन तेंदुलकर ने दंतेवाड़ा में युवा खिलाड़ियों के मैदान कप को समर्थन दिया",
+  "url": "https://thefederal.com/category/states/east/chhattisgarh",
+  "added": "2026-12-29",
+  "detail": "The district was once a Maoist centre. The aim is to make it a nursery for sport.",
+  "detailHi": "यह ज़िला कभी माओवादियों का गढ़ था। मकसद इसे खेलों की नर्सरी बनाना है।",
+  "districts": [
+   "CG:Dakshin Bastar Dantewada"
+  ]
+ },
+ {
   "id": "0423-1",
   "month": 4,
   "day": 23,
@@ -1191,10 +1234,12 @@
   "detail": "Warm nights were forecast in Bulandshahr, Hapur and other western districts. Rain was expected from 28 April.",
   "detailHi": "बुलंदशहर, हापुड़ और पश्चिम के दूसरे ज़िलों में गर्म रातों का अनुमान था। 28 अप्रैल से बारिश की उम्मीद थी।",
   "districts": [
-   "UP:Mau",
+   "UP:Bulandshahr",
+   "UP:Ghaziabad",
    "UP:Fatehpur",
    "UP:Jaunpur",
-   "UP:Ghaziabad"
+   "UP:Hapur",
+   "UP:Mau"
   ]
  },
  {
@@ -1279,7 +1324,9 @@
   "detail": "It links Meerut and Prayagraj through 12 districts.",
   "detailHi": "यह 12 ज़िलों से होकर मेरठ और प्रयागराज को जोड़ता है।",
   "districts": [
-   "UP:Hardoi"
+   "UP:Prayagraj",
+   "UP:Hardoi",
+   "UP:Meerut"
   ]
  },
  {
@@ -1347,7 +1394,10 @@
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-27",
   "detail": "Jaipur City came second.",
-  "detailHi": "जयपुर सिटी दूसरे स्थान पर रही।"
+  "detailHi": "जयपुर सिटी दूसरे स्थान पर रही।",
+  "districts": [
+   "RJ:Jaipur"
+  ]
  },
  {
   "id": "0430-4",

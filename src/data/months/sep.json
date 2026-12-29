@@ -71,9 +71,30 @@
   "detailHi": "मंदाकिनी नदी में भी बाढ़ थी।",
   "detailUrl": "https://dailypioneer.com/news/slug-lite/up-rain-two-killed-sitapur-ghazipur-floods-20k?year=2026",
   "districts": [
+   "UP:Ghazipur",
    "UP:Sitapur",
-   "UP:Ballia",
-   "UP:Ghazipur"
+   "UP:Ballia"
+  ]
+ },
+ {
+  "id": "0901-5",
+  "month": 9,
+  "day": 1,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Chief Minister Vijay opens the Mettur dam in Salem to water the Cauvery delta",
+  "hi": "मुख्यमंत्री विजय ने कावेरी डेल्टा की सिंचाई के लिए सेलम का मेट्टूर बांध खोला",
+  "url": "https://theprint.in/india/tn-cm-vijay-releases-water-from-mettur-dam-for-irrigation/3030978/",
+  "added": "2026-12-29",
+  "detail": "Its water reaches about 12 districts, above all Thanjavur. The usual opening date is 12 June.",
+  "detailHi": "इसका पानी करीब 12 ज़िलों तक पहुंचता है, सबसे ज़्यादा तंजावुर। आमतौर पर बांध 12 जून को खुलता है।",
+  "detailUrl": "https://dailypioneer.com/news/vijay-opens-mettur-dam-history-cauvery-water-release",
+  "districts": [
+   "TN:Thanjavur",
+   "TN:Salem"
   ]
  },
  {
@@ -176,8 +197,8 @@
   "detail": "They will make 10 and 9 megawatts and cost ₹547 crore together.",
   "detailHi": "ये 10 और 9 मेगावाट बिजली बनाएंगे और दोनों पर ₹547 करोड़ लगेंगे।",
   "districts": [
-   "TN:Salem",
-   "TN:Tirunelveli"
+   "TN:Tirunelveli",
+   "TN:Salem"
   ]
  },
  {
@@ -196,11 +217,11 @@
   "detail": "By then 1,528 people had been moved. Three people died in the rain that day.",
   "detailHi": "तब तक 1,528 लोग सुरक्षित जगह पहुंचाए गए थे। उस दिन बारिश से तीन लोगों की मौत हुई।",
   "districts": [
-   "UP:Hapur",
-   "UP:Kasganj",
-   "UP:Azamgarh",
    "UP:Chandauli",
-   "UP:Moradabad"
+   "UP:Moradabad",
+   "UP:Azamgarh",
+   "UP:Kasganj",
+   "UP:Hapur"
   ]
  },
  {
@@ -316,9 +337,10 @@
   "detailHi": "गंगा, गंडक, सोन और कोसी सभी नदियां उफान पर थीं। पटना के निचले इलाके भी पानी में थे।",
   "detailUrl": "https://www.india.com/news/india/bihar-flood-alert-danger-5-bihar-districts-rivers-breach-danger-mark-cm-samrat-choudhary-surveys-ganga-gandak-kosi-burhi-gandak-bagmati-punpun-patna-vaishali-muzaffarpur-bhagalpur-bhojpur-khagari-8516724/amp/",
   "districts": [
-   "BR:Bhojpur",
    "BR:Bhagalpur",
-   "BR:Madhepura"
+   "BR:Madhepura",
+   "BR:Bhojpur",
+   "BR:Patna"
   ]
  },
  {
@@ -338,11 +360,11 @@
   "detailHi": "राज्य ने 26 प्रभावित ज़िले गिने।",
   "detailUrl": "https://www.deccanchronicle.com/amp/nation/in-other-news/over-17500-evacuated-26-districts-hit-in-uttar-pradesh-floods-1984854",
   "districts": [
-   "UP:Amroha",
    "UP:Pilibhit",
+   "UP:Amroha",
+   "UP:Rampur",
    "UP:Gonda",
-   "UP:Basti",
-   "UP:Rampur"
+   "UP:Basti"
   ]
  },
  {
@@ -428,7 +450,11 @@
   "added": "2026-12-28",
   "detail": "They met at Wacha in Anjaw, and at Damai on the Chinese side the next day. The talks followed tension near Taksing.",
   "detailHi": "बैठक अंजॉ के वाचा में और अगले दिन चीन की ओर दमाई में हुई। इससे पहले तक्सिंग के पास तनाव था।",
-  "detailUrl": "https://www.tribuneindia.com/news/defence/india-and-china-hold-2-corps-commander-level-talks-amid-tension-in-arunachal-pradeshs-taksing/"
+  "detailUrl": "https://www.tribuneindia.com/news/defence/india-and-china-hold-2-corps-commander-level-talks-amid-tension-in-arunachal-pradeshs-taksing/",
+  "districts": [
+   "AR:Upper Subansiri",
+   "AR:Anjaw"
+  ]
  },
  {
   "id": "0906-3",
@@ -446,8 +472,10 @@
   "detail": "It was also above the mark in Ghazipur and Ballia. Floods affected 24 districts.",
   "detailHi": "गाज़ीपुर और बलिया में भी नदी निशान से ऊपर थी। बाढ़ से 24 ज़िले प्रभावित थे।",
   "districts": [
+   "UP:Farrukhabad",
+   "UP:Ghazipur",
    "UP:Budaun",
-   "UP:Farrukhabad"
+   "UP:Ballia"
   ]
  },
  {
@@ -521,7 +549,10 @@
   "url": "https://meghalaya.gov.in/sites/default/files/press_release/Press_Release_DIPR_170.pdf",
   "added": "2026-12-28",
   "detail": "One is an ₹850.58 crore water supply for New Shillong and 32 nearby villages.",
-  "detailHi": "इनमें न्यू शिलांग और पास की 32 बस्तियों के लिए ₹850.58 करोड़ की जल योजना है।"
+  "detailHi": "इनमें न्यू शिलांग और पास की 32 बस्तियों के लिए ₹850.58 करोड़ की जल योजना है।",
+  "districts": [
+   "ML:East Khasi Hills"
+  ]
  },
  {
   "id": "0907-5",
@@ -627,7 +658,11 @@
   "added": "2026-12-27",
   "detail": "It would be Article 371(K). The meeting with Leh and Kargil groups ended without a major breakthrough.",
   "detailHi": "यह अनुच्छेद 371(K) होगा। लेह और करगिल के संगठनों के साथ बैठक बिना किसी बड़ी सहमति के खत्म हुई।",
-  "detailUrl": "https://www.greaterkashmir.com/ladakh/sub-committee-meeting-on-ladakh-issues-held-in-new-delhi-12513246"
+  "detailUrl": "https://www.greaterkashmir.com/ladakh/sub-committee-meeting-on-ladakh-issues-held-in-new-delhi-12513246",
+  "districts": [
+   "LA:Kargil",
+   "LA:Leh"
+  ]
  },
  {
   "id": "0909-2",
@@ -729,7 +764,8 @@
   "detailHi": "यह टिहरी के ढालवाला से शुरू होने वाली 10.8 किमी लंबी निकास सुरंग है।",
   "detailUrl": "https://theprint.in/india/first-tunnel-breakthrough-achieved-on-rishikesh-karnaprayag-rail-line-at-dhalwala/3040762/",
   "districts": [
-   "UK:Rudraprayag"
+   "UK:Rudraprayag",
+   "UK:Tehri Garhwal"
   ]
  },
  {
@@ -782,8 +818,8 @@
   "detail": "Of 21,350 people moved, 2,972 were staying in relief camps.",
   "detailHi": "निकाले गए 21,350 लोगों में से 2,972 राहत शिविरों में थे।",
   "districts": [
-   "UP:Shahjahanpur",
    "UP:Sant Kabir Nagar",
+   "UP:Shahjahanpur",
    "UP:Unnao"
   ]
  },
@@ -821,7 +857,13 @@
   "url": "https://www.businesstoday.in/india/story/hisar-to-sohna-palwal-haryana-approves-rs9700-crore-for-five-major-bypass-projects-555352-2026-09-14",
   "added": "2026-12-28",
   "detail": "They are for Hisar, Kurukshetra, Narnaul, Jind and Sohna-Palwal.",
-  "detailHi": "ये हिसार, कुरुक्षेत्र, नारनौल, जींद और सोहना-पलवल के लिए हैं।"
+  "detailHi": "ये हिसार, कुरुक्षेत्र, नारनौल, जींद और सोहना-पलवल के लिए हैं।",
+  "districts": [
+   "HR:Kurukshetra",
+   "HR:Palwal",
+   "HR:Hisar",
+   "HR:Jind"
+  ]
  },
  {
   "id": "0912-3",
@@ -875,7 +917,10 @@
   "added": "2026-12-28",
   "detail": "It followed the death of a patient at a centre in Agartala. Twelve people were arrested in that case.",
   "detailHi": "यह कदम अगरतला के एक केंद्र में मरीज की मौत के बाद उठा। उस मामले में 12 लोग गिरफ्तार हुए।",
-  "detailUrl": "https://newsable.asianetnews.com/india/tripura-cracks-down-on-19-illegal-mental-health-rehab-centres-articleshow-7taswf5"
+  "detailUrl": "https://newsable.asianetnews.com/india/tripura-cracks-down-on-19-illegal-mental-health-rehab-centres-articleshow-7taswf5",
+  "districts": [
+   "TR:West Tripura"
+  ]
  },
  {
   "id": "0913-3",
@@ -1065,7 +1110,10 @@
   "detailHi": "बारह साल पहले भारत में ऐसे 14 रडार थे। बालासोर, पुरी और भुवनेश्वर में और लगाने की योजना है।",
   "detailUrl": "https://www.tripurastarnews.com/?p=125002",
   "districts": [
-   "OD:Sambalpur"
+   "OD:Khordha",
+   "OD:Sambalpur",
+   "OD:Balasore",
+   "OD:Puri"
   ]
  },
  {
@@ -1201,8 +1249,8 @@
   "detailHi": "राज्य ने इसके लिए सालाना ₹82 लाख रखे हैं। इसी बैठक में दक्षिण कन्नड़ का नाम मंगलुरु ज़िला करने की प्रक्रिया शुरू हुई।",
   "detailUrl": "https://www.thenewsminute.com/amp/story/karnataka/celebrations-as-karnataka-cabinet-approves-tulu-as-an-additional-official-language",
   "districts": [
-   "KA:Udupi",
-   "KA:Dakshina Kannada"
+   "KA:Dakshina Kannada",
+   "KA:Udupi"
   ]
  },
  {
@@ -1336,6 +1384,7 @@
   "detailUrl": "https://www.psuconnect.in/psu-news/indianoil-approves-2-449-crore-gas-pipeline-from-kochi-to-thoothukudi/65169",
   "districts": [
    "KL:Ernakulam",
+   "TN:Kanyakumari",
    "TN:Thoothukkudi"
   ]
  },
@@ -1420,6 +1469,29 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0922-5",
+  "month": 9,
+  "day": 22,
+  "states": [
+   "TS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Eleven Telangana districts get a red rain alert, among them Komaram Bheem, Peddapalli, Mahabubabad and Jayashankar Bhupalapally",
+  "hi": "तेलंगाना के 11 ज़िलों में बारिश का रेड अलर्ट, इनमें कोमरम भीम, पेद्दापल्ली, महबूबाबाद और जयशंकर भूपालपल्ली शामिल",
+  "url": "https://telanganatoday.com/imd-warns-of-extremely-heavy-rain-in-telangana-districts",
+  "added": "2026-12-29",
+  "detail": "Hyderabad was under a lower warning until 26 September.",
+  "detailHi": "हैदराबाद में 26 सितंबर तक इससे नीचे की चेतावनी थी।",
+  "districts": [
+   "TS:Jayashankar Bhupalapally",
+   "TS:Komaram Bheem",
+   "TS:Mahabubabad",
+   "TS:Peddapalli",
+   "TS:Hyderabad"
+  ]
+ },
+ {
   "id": "0923-1",
   "month": 9,
   "day": 23,
@@ -1489,9 +1561,9 @@
   "detailHi": "उन्होंने सरकारी मदद का भरोसा दिया। किसानों के पास पानी और चारे की कमी थी।",
   "detailUrl": "https://telanganatoday.com/maha-drought-cm-fadnavis-meets-farmers-in-latur-assures-unlimited-relief-funds",
   "districts": [
-   "MH:Latur",
+   "MH:Osmanabad",
    "MH:Solapur",
-   "MH:Osmanabad"
+   "MH:Latur"
   ]
  },
  {
@@ -1644,10 +1716,14 @@
   "detailHi": "सोलापुर में सामान्य से 57% और बीड में 49% कम बारिश हुई। आदेश में नांदेड़, परभणी, वर्धा और यवतमाल के हिस्से भी हैं।",
   "detailUrl": "https://www.downtoearth.org.in/amp/story/natural-disasters/maharashtra-declares-drought-in-265-talukas-as-crop-losses-mount-after-weak-monsoon",
   "districts": [
+   "MH:Yavatmal",
+   "MH:Parbhani",
+   "MH:Solapur",
+   "MH:Wardha",
+   "MH:Nanded",
    "MH:Akola",
    "MH:Jalna",
-   "MH:Beed",
-   "MH:Solapur"
+   "MH:Beed"
   ]
  },
  {
@@ -1779,8 +1855,8 @@
   "detail": "Another 17 were hurt. Rain was above normal in 63 districts.",
   "detailHi": "17 लोग घायल हुए। 63 ज़िलों में सामान्य से ज़्यादा बारिश हुई।",
   "districts": [
-   "UP:Sultanpur",
    "UP:Rae Bareli",
+   "UP:Sultanpur",
    "UP:Kaushambi"
   ]
  },
@@ -1836,7 +1912,10 @@
   "added": "2026-12-28",
   "detail": "A 135 km pipeline carries ore as slurry from Bacheli to Nagarnar in Bastar.",
   "detailHi": "135 किमी लंबी पाइपलाइन अयस्क को घोल के रूप में बचेली से बस्तर के नगरनार ले जाती है।",
-  "detailUrl": "https://telanganatoday.com/nmdc-commissions-rs-5427-crore-iron-ore-project-in-chhattisgarh"
+  "detailUrl": "https://telanganatoday.com/nmdc-commissions-rs-5427-crore-iron-ore-project-in-chhattisgarh",
+  "districts": [
+   "CG:Bastar"
+  ]
  },
  {
   "id": "0928-1",
@@ -1893,7 +1972,8 @@
   "detailHi": "यह 100 मीटर लंबा है। मुंबई-अहमदाबाद लाइन के 28 में से 16 स्टील पुल पूरे हो चुके हैं।",
   "detailUrl": "https://www.businesstoday.in/india/story/mumbai-ahmedabad-bullet-train-project-hits-milestone-as-first-steel-bridge-launched-in-maharashtra-558569-2026-09-29",
   "districts": [
-   "MH:Thane"
+   "MH:Thane",
+   "MH:Mumbai"
   ]
  },
  {
@@ -1913,10 +1993,10 @@
   "detailHi": "भरतपुर के हिस्से ₹382 करोड़ की 130 परियोजनाएं हैं। नए कामों में 20 स्वास्थ्य के हैं।",
   "detailUrl": "https://news.webindia123.com/news/Articles/India/20260928/4504562.html",
   "districts": [
+   "RJ:Sawai Madhopur",
    "RJ:Bharatpur",
    "RJ:Karauli",
-   "RJ:Dholpur",
-   "RJ:Sawai Madhopur"
+   "RJ:Dholpur"
   ]
  },
  {
@@ -1935,9 +2015,9 @@
   "detail": "About 1,020 houses were damaged.",
   "detailHi": "करीब 1,020 मकानों को नुकसान हुआ।",
   "districts": [
+   "UP:Balrampur",
    "UP:Bahraich",
-   "UP:Sitapur",
-   "UP:Balrampur"
+   "UP:Sitapur"
   ]
  },
  {
@@ -1986,7 +2066,10 @@
   "added": "2026-12-28",
   "detail": "The drum is made of red clay. Artisans from Gumla district applied for the tag in 2021.",
   "detailHi": "यह ढोल लाल मिट्टी का बनता है। गुमला ज़िले के कारीगरों ने 2021 में आवेदन किया था।",
-  "detailUrl": "https://thebetterindia.com/conservation/nature/jharkhand-mandar-drum-gi-tag-gumla-artisans-red-clay-craft-12671877/amp"
+  "detailUrl": "https://thebetterindia.com/conservation/nature/jharkhand-mandar-drum-gi-tag-gumla-artisans-red-clay-craft-12671877/amp",
+  "districts": [
+   "JH:Gumla"
+  ]
  },
  {
   "id": "0929-4",

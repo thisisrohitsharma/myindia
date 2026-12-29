@@ -455,10 +455,12 @@
   "detail": "Mumbai and Thane schools were shut that day too.",
   "detailHi": "उस दिन मुंबई और ठाणे के स्कूल भी बंद रहे।",
   "districts": [
-   "MH:Ratnagiri",
    "MH:Sindhudurg",
+   "MH:Ratnagiri",
    "MH:Palghar",
-   "MH:Raigad"
+   "MH:Mumbai",
+   "MH:Raigad",
+   "MH:Thane"
   ]
  },
  {
@@ -721,11 +723,11 @@
   "detail": "They cost ₹484 crore. The main event was at a new road bridge over the railway in Nagpur.",
   "detailHi": "इनकी लागत ₹484 करोड़ है। मुख्य कार्यक्रम नागपुर में रेलवे के ऊपर बने नए सड़क पुल पर हुआ।",
   "districts": [
-   "MH:Nashik",
    "MH:Chandrapur",
+   "MH:Amravati",
+   "MH:Nashik",
    "MH:Satara",
    "MH:Sangli",
-   "MH:Amravati",
    "MH:Nagpur"
   ]
  },
@@ -973,8 +975,8 @@
   "detailHi": "ट्रेन में 10 डिब्बे हैं और इस 89 किमी लाइन पर यह 75 किमी प्रति घंटा तक चलती है।",
   "detailUrl": "https://yourstory.com/2026/07/india-first-hydrogen-train-jind-sonipat-explained",
   "districts": [
-   "HR:Jind",
-   "HR:Sonipat"
+   "HR:Sonipat",
+   "HR:Jind"
   ]
  },
  {
@@ -1560,6 +1562,26 @@
   ]
  },
  {
+  "id": "0726-3",
+  "month": 7,
+  "day": 26,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A railway station opens at Komuravelly in Siddipet for temple visitors",
+  "hi": "सिद्दीपेट के कोमुरवेल्ली में मंदिर आने वालों के लिए रेलवे स्टेशन खुला",
+  "url": "https://telanganatoday.com/rail-connectivity-to-komuravelly-will-boost-spirtual-tourism-kishan-reddy",
+  "added": "2026-12-29",
+  "detail": "It cost about ₹6 crore and serves the Mallanna temple.",
+  "detailHi": "इस पर करीब ₹6 करोड़ खर्च हुए। यह मल्लन्ना मंदिर के लिए है।",
+  "detailUrl": "https://telanganatoday.com/kishan-reddy-to-open-komuravelli-punyakshetram-rly-station-on-july-26",
+  "districts": [
+   "TS:Siddipet"
+  ]
+ },
+ {
   "id": "0727-1",
   "month": 7,
   "day": 27,
@@ -1574,7 +1596,10 @@
   "added": "2026-12-27",
   "detail": "It is the first such contract tied to an Indian gas price, set at Dahej. No gas changes hands; it is settled in cash.",
   "detailHi": "यह भारतीय गैस कीमत से जुड़ा ऐसा पहला अनुबंध है, जो दहेज में तय होती है। इसमें गैस नहीं दी जाती, नकद हिसाब होता है।",
-  "detailUrl": "https://www.outlookbusiness.com/markets/nse-to-launch-indias-first-domestic-natural-gas-futures-contract-on-july-27"
+  "detailUrl": "https://www.outlookbusiness.com/markets/nse-to-launch-indias-first-domestic-natural-gas-futures-contract-on-july-27",
+  "districts": [
+   "GJ:Bharuch"
+  ]
  },
  {
   "id": "0727-2",
@@ -1626,11 +1651,11 @@
   "detail": "A second wave of water came before the first had gone.",
   "detailHi": "पहली बाढ़ उतरने से पहले ही पानी की दूसरी लहर आ गई।",
   "districts": [
-   "OD:Bhadrak",
    "OD:Dhenkanal",
+   "OD:Bhadrak",
    "OD:Nuapada",
-   "OD:Boudh",
-   "OD:Deogarh"
+   "OD:Deogarh",
+   "OD:Boudh"
   ]
  },
  {
@@ -1666,8 +1691,9 @@
   "detail": "There were 428 tankers in all. Nanded had taken over 207 wells.",
   "detailHi": "कुल 428 टैंकर थे। नांदेड़ में 207 कुएं प्रशासन ने लिए थे।",
   "districts": [
-   "MH:Jalna",
-   "MH:Aurangabad"
+   "MH:Aurangabad",
+   "MH:Nanded",
+   "MH:Jalna"
   ]
  },
  {
@@ -1754,6 +1780,28 @@
   "detail": "Reports differ on when it took effect. Two say the state later set the date as 28 August. Church leaders fear misuse.",
   "detailHi": "यह कब लागू हुआ, इस पर रिपोर्टें अलग हैं। दो के अनुसार राज्य ने बाद में 28 अगस्त की तारीख तय की। चर्च के नेताओं को दुरुपयोग की आशंका है।",
   "detailUrl": "https://www.siasat.com/maharashtra-anti-conversion-law-to-come-into-force-on-aug-28-3526850/amp/"
+ },
+ {
+  "id": "0730-4",
+  "month": 7,
+  "day": 30,
+  "states": [
+   "TS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Red alert for extremely heavy rain covers Nirmal, Jagtial, Mancherial and two more Telangana districts",
+  "hi": "तेलंगाना के निर्मल, जगतियाल, मंचेरियल और दो और ज़िलों में बेहद भारी बारिश का रेड अलर्ट",
+  "url": "https://telanganatoday.com/imd-issues-red-alert-for-extremely-heavy-rainfall-in-telangana-on-friday",
+  "added": "2026-12-29",
+  "detail": "More than 20 cm of rain was possible the next day. Adilabad was on the list too.",
+  "detailHi": "अगले दिन 20 सेंटीमीटर से ज़्यादा बारिश हो सकती थी। आदिलाबाद भी सूची में था।",
+  "districts": [
+   "TS:Mancherial",
+   "TS:Adilabad",
+   "TS:Jagtial",
+   "TS:Nirmal"
+  ]
  },
  {
   "id": "0731-1",

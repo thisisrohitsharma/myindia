@@ -213,7 +213,10 @@
   "added": "2026-12-28",
   "detail": "The four sites are Bogibeel, Pandu, Silghat and Biswanath Ghat. Together they cost about ₹84 crore.",
   "detailHi": "चार जगहें बोगीबील, पांडु, सिलघाट और विश्वनाथ घाट हैं। कुल लागत करीब ₹84 करोड़ है।",
-  "detailUrl": "https://theprint.in/india/sonowal-lays-foundation-for-indias-first-river-lighthouses-in-assam/2870523"
+  "detailUrl": "https://theprint.in/india/sonowal-lays-foundation-for-indias-first-river-lighthouses-in-assam/2870523",
+  "districts": [
+   "AS:Biswanath"
+  ]
  },
  {
   "id": "0305-5",
@@ -625,6 +628,7 @@
   "detail": "The PM laid the stone from Ernakulam.",
   "detailHi": "प्रधानमंत्री ने एर्नाकुलम से इसकी नींव रखी।",
   "districts": [
+   "KL:Ernakulam",
    "KL:Kollam"
   ]
  },
@@ -724,7 +728,10 @@
   "added": "2026-12-28",
   "detail": "They hatched at Sam in Jaisalmer. One came from artificial insemination.",
   "detailHi": "ये जैसलमेर के सम में अंडों से निकले। इनमें से एक कृत्रिम गर्भाधान से हुआ।",
-  "detailUrl": "https://thebetterindia.com/wildlife/great-indian-bustard-breeding-centre-rajasthan-conservation-wildlife-india-11259607"
+  "detailUrl": "https://thebetterindia.com/wildlife/great-indian-bustard-breeding-centre-rajasthan-conservation-wildlife-india-11259607",
+  "districts": [
+   "RJ:Jaisalmer"
+  ]
  },
  {
   "id": "0314-1",
@@ -756,7 +763,8 @@
   "detail": "They include 231 km of the Kharagpur-Moregram road and work at Kolkata and Haldia docks.",
   "detailHi": "इनमें 231 किमी की खड़गपुर-मोरग्राम सड़क और कोलकाता व हल्दिया गोदी के काम हैं।",
   "districts": [
-   "WB:Kolkata"
+   "WB:Kolkata",
+   "WB:Purba Medinipur"
   ]
  },
  {
@@ -776,8 +784,9 @@
   "detailHi": "यह खड़गपुर से सिलीगुड़ी मार्ग का हिस्सा है और बीरभूम से भी गुज़रेगा।",
   "districts": [
    "WB:Paschim Medinipur",
-   "WB:Murshidabad",
    "WB:Purba Bardhaman",
+   "WB:Murshidabad",
+   "WB:Birbhum",
    "WB:Bankura",
    "WB:Hooghly"
   ]
@@ -838,6 +847,7 @@
   "districts": [
    "AS:Tinsukia",
    "AS:Golaghat",
+   "AS:Kamrup Metropolitan",
    "AS:Barpeta"
   ]
  },
@@ -895,8 +905,8 @@
   "detailHi": "रैलियां कार्यकर्ता सोनम वांगचुक की रिहाई के दो दिन बाद हुईं। वे शांतिपूर्ण रहीं।",
   "detailUrl": "https://thewire.in/rights/thousands-protest-in-leh-kargil-demanding-sixth-schedule-status-and-statehood-for-ladakh",
   "districts": [
-   "LA:Leh",
-   "LA:Kargil"
+   "LA:Kargil",
+   "LA:Leh"
   ]
  },
  {
@@ -1281,6 +1291,26 @@
   "detailHi": "यह दस साल की है और इसमें 100 हवाई अड्डे व 200 हेलीपैड की योजना है।"
  },
  {
+  "id": "0325-3",
+  "month": 3,
+  "day": 25,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "A two-day folk music festival opens at Pasighat in East Siang",
+  "hi": "ईस्ट सियांग के पासीघाट में दो दिन का लोक संगीत उत्सव शुरू",
+  "url": "https://eastsiang.nic.in/?p=25321",
+  "added": "2026-12-29",
+  "detail": "It was the third Bharat Lok Sangeet, held at the Siang festival ground.",
+  "detailHi": "यह तीसरा भारत लोक संगीत था, जो सियांग उत्सव मैदान में हुआ।",
+  "districts": [
+   "AR:East Siang",
+   "AR:Siang"
+  ]
+ },
+ {
   "id": "0326-1",
   "month": 3,
   "day": 26,
@@ -1595,5 +1625,25 @@
   "hi": "मार्च की शुरुआत में हिमाचल में भीषण लू; CSE के अध्ययन के पांच साल में सबसे जल्दी",
   "url": "https://www.dynamitenews.com/national/india-extreme-weather-2026-climate-change-92-percent-days-heatwaves-floods",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0300-5",
+  "month": 3,
+  "day": null,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Digs are cleared at eight Tamil Nadu sites, including Keeladi, Nagapattinam and Adichanur in Villupuram",
+  "hi": "तमिलनाडु में आठ जगह खुदाई को मंज़ूरी, इनमें कीलडी, नागपट्टिनम और विल्लुपुरम का आदिचनूर शामिल",
+  "url": "https://www.thenewsminute.com/tamil-nadu/keeladi-excavation-to-resume-as-asi-clears-8-sites-in-tamil-nadu",
+  "added": "2026-12-29",
+  "detail": "The Archaeological Survey of India gave permission after a delay of months.",
+  "detailHi": "भारतीय पुरातत्व सर्वेक्षण ने कई महीने की देरी के बाद अनुमति दी।",
+  "districts": [
+   "TN:Nagapattinam",
+   "TN:Viluppuram"
+  ]
  }
 ]

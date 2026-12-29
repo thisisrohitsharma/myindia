@@ -141,6 +141,45 @@
   ]
  },
  {
+  "id": "0103-4",
+  "month": 1,
+  "day": 3,
+  "states": [
+   "OD"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The 11-day Dhanu Yatra, a whole-town play about Krishna, ends in Bargarh",
+  "hi": "बरगढ़ में कृष्ण पर आधारित 11 दिन की धनु यात्रा संपन्न, पूरा शहर बनता है मंच",
+  "url": "https://www.localsamosa.com/people-culture/dhanu-yatra-10974961",
+  "added": "2026-12-29",
+  "detail": "It is called the world's largest open-air theatre.",
+  "detailHi": "इसे दुनिया का सबसे बड़ा खुला रंगमंच कहा जाता है।",
+  "detailUrl": "https://www.newsonair.gov.in/worlds-largest-open-air-theatre-dhanu-yatra-begins-in-odishas-bargarh",
+  "districts": [
+   "OD:Bargarh"
+  ]
+ },
+ {
+  "id": "0104-1",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "UP"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "PM Modi opens the senior national volleyball championship in Varanasi",
+  "hi": "पीएम मोदी ने वाराणसी में सीनियर राष्ट्रीय वॉलीबॉल चैंपियनशिप का उद्घाटन किया",
+  "url": "https://sathee.iitk.ac.in/sathee-ssc/student-corner/current-affairs/current-affair-notes/6-january-2026/current-affair-6-january-2026-2/",
+  "added": "2026-12-29",
+  "detail": "He opened it by video link. It is the 72nd edition.",
+  "detailHi": "उन्होंने वीडियो लिंक से उद्घाटन किया। यह 72वां संस्करण है।",
+  "districts": [
+   "UP:Varanasi"
+  ]
+ },
+ {
   "id": "0105-1",
   "month": 1,
   "day": 5,
@@ -169,7 +208,10 @@
   "added": "2026-12-27",
   "detail": "Goa Shipyard built it. It is the largest ship in the Coast Guard's fleet.",
   "detailHi": "इसे गोवा शिपयार्ड ने बनाया। यह तटरक्षक बल का सबसे बड़ा जहाज़ है।",
-  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2211397"
+  "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2211397",
+  "districts": [
+   "GA:South Goa"
+  ]
  },
  {
   "id": "0105-3",
@@ -339,6 +381,25 @@
   ]
  },
  {
+  "id": "0109-4",
+  "month": 1,
+  "day": 9,
+  "states": [
+   "PB"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Punjab cabinet clears a medical college at Lehragaga in Sangrur",
+  "hi": "पंजाब कैबिनेट ने संगरूर के लहरागागा में मेडिकल कॉलेज को मंज़ूरी दी",
+  "url": "https://inshorts.com/en/amp_news/punjab-cabinet-gives-nod-to-medical-college-at-lehragaga--1767973102095",
+  "added": "2026-12-29",
+  "detail": "It was one of several decisions taken that day.",
+  "detailHi": "यह उस दिन के कई फैसलों में से एक था।",
+  "districts": [
+   "PB:Sangrur"
+  ]
+ },
+ {
   "id": "0110-1",
   "month": 1,
   "day": 10,
@@ -486,6 +547,26 @@
   ]
  },
  {
+  "id": "0114-2",
+  "month": 1,
+  "day": 14,
+  "states": [
+   "PB"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Maghi fair is held at Sri Muktsar Sahib, with 6,000 police on duty",
+  "hi": "श्री मुक्तसर साहिब में माघी मेला, 6,000 पुलिसकर्मी तैनात",
+  "url": "https://news.webindia123.com/news/Articles/India/20260113/4404065.html",
+  "added": "2026-12-29",
+  "detail": "It honours the 40 Sikhs who died fighting for Guru Gobind Singh. Political parties hold rallies there too.",
+  "detailHi": "यह गुरु गोबिंद सिंह के लिए लड़ते हुए शहीद हुए 40 सिखों की याद में होता है। राजनीतिक दल भी यहां सम्मेलन करते हैं।",
+  "detailUrl": "https://www.ptcnews.tv/politics/punjab-2027-polls-sukhbir-badal-maghi-mela-announcements-politics-4420005",
+  "districts": [
+   "PB:Sri Muktsar Sahib"
+  ]
+ },
+ {
   "id": "0115-1",
   "month": 1,
   "day": 15,
@@ -561,6 +642,26 @@
   "detailUrl": "https://www.millenniumpost.in/bengal/gangasagar-mela-2026-sets-new-record-with-about-13-cr-pilgrims-644256",
   "districts": [
    "WB:South 24 Parganas"
+  ]
+ },
+ {
+  "id": "0116-4",
+  "month": 1,
+  "day": 16,
+  "states": [
+   "KA"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "A dig begins at Lakkundi in Gadag after 470 grams of old gold turn up under a house",
+  "hi": "गदग के लक्कुंडी में एक घर के नीचे 470 ग्राम पुराना सोना मिलने के बाद खुदाई शुरू",
+  "url": "https://telanganatoday.com/treasure-hunt-begins-after-gold-ornaments-unearthed-in-karnatakas-lakkundi-village",
+  "added": "2026-12-29",
+  "detail": "By May the dig had found 32 temples, 36 wells and over 3,000 objects.",
+  "detailHi": "मई तक खुदाई में 32 मंदिर, 36 कुएं और 3,000 से ज़्यादा वस्तुएं मिल चुकी थीं।",
+  "detailUrl": "https://newsable.asianetnews.com/amp/gallery/karnataka-news/lakkundi-excavation-search-underway-100-temples-100-wells-over-3000-artefacts-unearthed-gkdu0yp",
+  "districts": [
+   "KA:Gadag"
   ]
  },
  {
@@ -871,6 +972,28 @@
   "districts": [
    "JK:Anantnag",
    "JK:Kishtwar"
+  ]
+ },
+ {
+  "id": "0124-4",
+  "month": 1,
+  "day": 24,
+  "states": [
+   "CG"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Forty villages in Bijapur, Dantewada, Narayanpur and Sukma are to mark Republic Day for the first time",
+  "hi": "बीजापुर, दंतेवाड़ा, नारायणपुर और सुकमा के 40 गांव पहली बार गणतंत्र दिवस मनाएंगे",
+  "url": "https://organiser.org/2026/01/24/336618/bharat/chhattisgarh-in-a-first-40-villages-of-bastar-to-hold-republic-day-celebrations/",
+  "added": "2026-12-29",
+  "detail": "The area was long affected by the Maoist insurgency. The same report also gives the number as 53.",
+  "detailHi": "यह इलाका लंबे समय से माओवाद से प्रभावित रहा। इसी रिपोर्ट में एक जगह संख्या 53 भी है।",
+  "districts": [
+   "CG:Narayanpur",
+   "CG:Dakshin Bastar Dantewada",
+   "CG:Bijapur",
+   "CG:Sukma"
   ]
  },
  {

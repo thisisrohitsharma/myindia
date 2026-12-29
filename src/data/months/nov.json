@@ -411,7 +411,10 @@
   "added": "2026-12-28",
   "detail": "The last day alone added 440. Tarn Taran district had the most, 586.",
   "detailHi": "आखिरी एक दिन में ही 440 जुड़े। सबसे ज़्यादा 586 तरनतारन ज़िले में थे।",
-  "detailUrl": "https://www.newkerala.com/news/a/punjab-records-2787-stubble-burning-cases-imposes-rs-4610-257.htm"
+  "detailUrl": "https://www.newkerala.com/news/a/punjab-records-2787-stubble-burning-cases-imposes-rs-4610-257.htm",
+  "districts": [
+   "PB:Tarn Taran"
+  ]
  },
  {
   "id": "1106-5",
@@ -596,7 +599,6 @@
   "detailHi": "इंदौर इस बार दूसरे शहरों के मार्गदर्शक के रूप में अलग श्रेणी में था।",
   "detailUrl": "https://www.drishtiias.com/state-pcs-current-affairs/navi-mumbai-tops-swachh-survekshan-2025-26",
   "districts": [
-   "MH:Mumbai",
    "MH:Thane",
    "GJ:Surat"
   ]
@@ -870,9 +872,9 @@
   "detailHi": "मुख्य योजना ₹3,450 करोड़ से ज़्यादा की है। दूसरी ₹1,100 करोड़ से ज़्यादा की होगी।",
   "detailUrl": "https://powerpeakdigest.com/?p=71694",
   "districts": [
-   "KA:Ballari",
    "KA:Chitradurga",
-   "KA:Davanagere"
+   "KA:Davanagere",
+   "KA:Ballari"
   ]
  },
  {
@@ -910,6 +912,35 @@
   "detailUrl": "https://www.thedefensenews.com/amp/IG-Defence-Successfully-Test-Fires-JWALA-MK-1-Counter-Drone-Missile-at-Pokhran/",
   "districts": [
    "AP:S.P.S. Nellore"
+  ]
+ },
+ {
+  "id": "1114-3",
+  "month": 11,
+  "day": 14,
+  "states": [
+   "MP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Madhya Pradesh marks out 21 new industrial areas, from Neemuch and Barwani to Katni and Niwari",
+  "hi": "मध्य प्रदेश ने 21 नए औद्योगिक क्षेत्र तय किए, नीमच और बड़वानी से कटनी और निवाड़ी तक",
+  "url": "https://www.thehawk.in/news/states-and-uts/madhya-pradesh/mp-govt-notifies-21-new-industrial-areas-across-18-districts",
+  "added": "2026-12-29",
+  "detail": "They cover 412 hectares. Dewas, Raisen, Shivpuri, Khargone, Mandsaur and Betul get one each.",
+  "detailHi": "इनका क्षेत्रफल 412 हेक्टेयर है। देवास, रायसेन, शिवपुरी, खरगोन, मंदसौर और बैतूल को एक-एक मिला है।",
+  "detailUrl": "https://indianmasterminds.com/news/madhya-pradesh-21-new-industrial-areas-250207/",
+  "districts": [
+   "MP:Khargone",
+   "MP:Shivpuri",
+   "MP:Mandsaur",
+   "MP:Barwani",
+   "MP:Neemuch",
+   "MP:Raisen",
+   "MP:Niwari",
+   "MP:Betul",
+   "MP:Katni",
+   "MP:Dewas"
   ]
  },
  {
@@ -1212,7 +1243,8 @@
   "detail": "The bridge links Patna and Vaishali.",
   "detailHi": "पुल पटना और वैशाली को जोड़ता है।",
   "districts": [
-   "BR:Vaishali"
+   "BR:Vaishali",
+   "BR:Patna"
   ]
  },
  {
@@ -1423,6 +1455,26 @@
   "added": "2026-12-28",
   "detail": "Its score was 81.46, against a national average of 77.40.",
   "detailHi": "उसका अंक 81.46 रहा, राष्ट्रीय औसत 77.40 है।"
+ },
+ {
+  "id": "1124-4",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "TN"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Karthigai Deepam flame is lit on the hill at Tiruvannamalai before lakhs of people",
+  "hi": "तिरुवन्नामलाई की पहाड़ी पर लाखों लोगों के सामने कार्तिगई दीपम जलाया गया",
+  "url": "https://theprint.in/india/karthigai-deepam-lit-in-thiruvannamalai-usual-spot-at-tirupparankundram/3107795/",
+  "added": "2026-12-29",
+  "detail": "The hill is 2,668 feet high. About 4,500 litres of ghee were carried up for the flame.",
+  "detailHi": "पहाड़ी 2,668 फुट ऊंची है। दीप के लिए करीब 4,500 लीटर घी ऊपर ले जाया गया।",
+  "detailUrl": "https://www.thehansindia.com/tamilnadu/maha-deepam-to-be-lit-atop-tiruvannamalai-hill-at-6-pm-1145340",
+  "districts": [
+   "TN:Tiruvannamalai"
+  ]
  },
  {
   "id": "1125-1",

@@ -49,9 +49,10 @@
   "detailHi": "इडुक्की और कोट्टायम में भूस्खलन से घर दबे। पथनमथिट्टा में रान्नी के कुछ हिस्से कट गए।",
   "detailUrl": "https://keralakaumudi.com/en/kerala/general/heavy-rain-claims-nine-lives-in-kerala-1786720",
   "districts": [
+   "KL:Pathanamthitta",
    "KL:Malappuram",
-   "KL:Idukki",
    "KL:Kottayam",
+   "KL:Idukki",
    "KL:Kannur"
   ]
  },
@@ -127,7 +128,10 @@
   "added": "2026-12-28",
   "detail": "The lake is in Kamlang Tiger Reserve in Lohit district.",
   "detailHi": "झील लोहित ज़िले के कमलांग टाइगर रिज़र्व में है।",
-  "detailUrl": "https://south-asia.wetlands.org/101-and-counting-glaw-lake-brings-arunachal-pradesh-its-first-ramsar-site/"
+  "detailUrl": "https://south-asia.wetlands.org/101-and-counting-glaw-lake-brings-arunachal-pradesh-its-first-ramsar-site/",
+  "districts": [
+   "AR:Lohit"
+  ]
  },
  {
   "id": "0803-1",
@@ -272,8 +276,9 @@
   "detail": "Ghaziabad's schools and colleges were to stay shut until 12 August. Meerut also closed its schools.",
   "detailHi": "गाज़ियाबाद के स्कूल-कॉलेज 12 अगस्त तक बंद रहने थे। मेरठ ने भी स्कूल बंद किए।",
   "districts": [
+   "UP:Muzaffarnagar",
    "UP:Ghaziabad",
-   "UP:Muzaffarnagar"
+   "UP:Meerut"
   ]
  },
  {
@@ -360,9 +365,9 @@
   "detailUrl": "https://asianews.network/indias-assam-flood-toll-reaches-95-after-six-more-deaths-160000-people-affected-across-14-districts/",
   "districts": [
    "AS:Sivasagar",
-   "AS:Nagaon",
    "AS:Charaideo",
-   "AS:Biswanath"
+   "AS:Biswanath",
+   "AS:Nagaon"
   ]
  },
  {
@@ -510,8 +515,8 @@
   "detail": "The two projects cost more than ₹140 crore.",
   "detailHi": "दोनों परियोजनाओं की लागत ₹140 करोड़ से ज़्यादा है।",
   "districts": [
-   "JK:Reasi",
-   "JK:Udhampur"
+   "JK:Udhampur",
+   "JK:Reasi"
   ]
  },
  {
@@ -552,6 +557,25 @@
   ]
  },
  {
+  "id": "0808-3",
+  "month": 8,
+  "day": 8,
+  "states": [
+   "BR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Bihar's chief minister reviews work on the Sita temple at Punaura Dham in Sitamarhi",
+  "hi": "बिहार के मुख्यमंत्री ने सीतामढ़ी के पुनौरा धाम में सीता मंदिर के काम की समीक्षा की",
+  "url": "https://patnapress.com/punauradham-temple-sitamarhi-samrat-chaudhary-completion-2028/",
+  "added": "2026-12-29",
+  "detail": "Many Hindus believe Sita was born there. The state hopes it will bring visitors and jobs.",
+  "detailHi": "कई हिंदू मानते हैं कि सीता का जन्म यहीं हुआ था। राज्य को इससे पर्यटक और रोज़गार आने की उम्मीद है।",
+  "districts": [
+   "BR:Sitamarhi"
+  ]
+ },
+ {
   "id": "0809-1",
   "month": 8,
   "day": 9,
@@ -568,8 +592,8 @@
   "detailHi": "भद्रवाह का यह किला 1733 में बना और बाद में जेल के रूप में इस्तेमाल हुआ।",
   "detailUrl": "https://dailypioneer.com/news/jk-approves-rs-10-crore-for-rattan-garh-fort-restoration-in-doda",
   "districts": [
-   "JK:Doda",
-   "JK:Jammu"
+   "JK:Jammu",
+   "JK:Doda"
   ]
  },
  {
@@ -662,7 +686,8 @@
   "detailHi": "जान गंवाने वाले दूसरे ज़िलों में उदालगुड़ी भी था। साल का आंकड़ा बाद में 108 हुआ।",
   "detailUrl": "https://www.sentinelassam.com/topheadlines/assam-floods-claim-108-lives-in-2026-affect-over-1246-lakh-people-across-27-districts",
   "districts": [
-   "AS:Karimganj"
+   "AS:Karimganj",
+   "AS:Udalguri"
   ]
  },
  {
@@ -786,6 +811,25 @@
   "added": "2026-12-28",
   "detail": "Making, storing and selling them were all barred at once.",
   "detailHi": "इन्हें बनाने, रखने और बेचने, तीनों पर तुरंत रोक लगी।"
+ },
+ {
+  "id": "0812-5",
+  "month": 8,
+  "day": 12,
+  "states": [
+   "MP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A 16.96-carat diamond worth over ₹50 lakh is reported from a small mine in Panna",
+  "hi": "पन्ना की एक छोटी खदान से ₹50 लाख से ज़्यादा का 16.96 कैरेट हीरा मिलने की खबर",
+  "url": "https://english.dainikjagranmpcg.com/states/madhya-pradesh/1696-carat-diamond-worth-%E2%82%B950-lakh-found-in-panna-mine-after/article-25768",
+  "added": "2026-12-29",
+  "detail": "By then 14 diamonds had been handed in at Panna's diamond office in 2026.",
+  "detailHi": "तब तक 2026 में पन्ना के हीरा कार्यालय में 14 हीरे जमा हो चुके थे।",
+  "districts": [
+   "MP:Panna"
+  ]
  },
  {
   "id": "0813-1",
@@ -925,8 +969,8 @@
   "districts": [
    "OD:Sundargarh",
    "OD:Jharsuguda",
-   "OD:Bargarh",
-   "OD:Sambalpur"
+   "OD:Sambalpur",
+   "OD:Bargarh"
   ]
  },
  {
@@ -1052,7 +1096,8 @@
   "detail": "The Gwalior-Kailaras train now runs on to Birpur.",
   "detailHi": "ग्वालियर-कैलारस ट्रेन अब बीरपुर तक जाती है।",
   "districts": [
-   "MP:Morena"
+   "MP:Morena",
+   "MP:Gwalior"
   ]
  },
  {
@@ -1092,8 +1137,13 @@
   "detailHi": "बाकी शहर जयपुर, अजमेर, जोधपुर, कोटा और उदयपुर हैं।",
   "detailUrl": "https://www.newkerala.com/news/a/rajasthan-cm-launches-rs-3500-cr-development-projects-257.htm",
   "districts": [
+   "RJ:Bhilwara",
+   "RJ:Jodhpur",
+   "RJ:Udaipur",
+   "RJ:Jaipur",
    "RJ:Alwar",
-   "RJ:Bhilwara"
+   "RJ:Ajmer",
+   "RJ:Kota"
   ]
  },
  {
@@ -1147,7 +1197,11 @@
   "added": "2026-12-28",
   "detail": "It covers 82.6 km from Muzaffarpur through Sitamarhi to Sonbarsa.",
   "detailHi": "यह मुज़फ्फरपुर से सीतामढ़ी होकर सोनबरसा तक 82.6 किमी है।",
-  "detailUrl": "https://www.examveda.com/current-affair-of-august-2026/"
+  "detailUrl": "https://www.examveda.com/current-affair-of-august-2026/",
+  "districts": [
+   "BR:Muzaffarpur",
+   "BR:Sitamarhi"
+  ]
  },
  {
   "id": "0820-2",
@@ -1180,7 +1234,10 @@
   "added": "2026-12-27",
   "detail": "The Centre said so on the day of a meeting with fish farmers in Raipur. By then 382 tonnes had gone to the United States.",
   "detailHi": "केंद्र ने रायपुर में मछली पालकों के साथ बैठक के दिन यह बताया। तब तक 382 टन अमेरिका जा चुकी थी।",
-  "detailUrl": "https://www.drishtiias.com/statepcs/22-08-2026/chhatisgarh"
+  "detailUrl": "https://www.drishtiias.com/statepcs/22-08-2026/chhatisgarh",
+  "districts": [
+   "CG:Raipur"
+  ]
  },
  {
   "id": "0820-3",
@@ -1229,9 +1286,9 @@
   "detail": "About 4.87 lakh people were moved to 880 shelters. More than 1,700 villages were affected.",
   "detailHi": "करीब 4.87 लाख लोग 880 राहत शिविरों में पहुंचाए गए। 1,700 से ज़्यादा गांव प्रभावित हुए।",
   "districts": [
+   "OD:Kendrapara",
    "OD:Bhadrak",
-   "OD:Jajpur",
-   "OD:Kendrapara"
+   "OD:Jajpur"
   ]
  },
  {
@@ -1413,9 +1470,9 @@
   "detail": "All schools in Nabarangpur were shut that day.",
   "detailHi": "उस दिन नबरंगपुर के सभी स्कूल बंद रहे।",
   "districts": [
+   "OD:Nabarangapur",
    "OD:Kalahandi",
-   "OD:Angul",
-   "OD:Nabarangapur"
+   "OD:Angul"
   ]
  },
  {
@@ -1449,6 +1506,7 @@
   "detailHi": "सबसे ज़्यादा 3.9 लाख इंफाल वेस्ट में थे। ये आंकड़े एक स्थानीय साइट ने राज्य चुनाव कार्यालय के हवाले से दिए।",
   "districts": [
    "MN:Churachandpur",
+   "MN:Imphal West",
    "MN:Imphal East",
    "MN:Thoubal",
    "MN:Ukhrul"

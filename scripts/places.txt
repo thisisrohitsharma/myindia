@@ -223,3 +223,7 @@ Chhatrapati Sambhajinagar|MH|Aurangabad
 Dharashiv|MH|Osmanabad
 Nabarangpur|OD|Nabarangapur
 Shopian|JK|Shopiyan
+Kothagudem|TS|Bhadradri Kothagudem
+Jakranpally|TS|Nizamabad
+Villupuram|TN|Viluppuram
+Dantewada|CG|Dakshin Bastar Dantewada

@@ -34,8 +34,8 @@
   "detail": "They were launched at Fatehpur.",
   "detailHi": "इनकी शुरुआत फतेहपुर में हुई।",
   "districts": [
-   "RJ:Churu",
    "RJ:Jhunjhunu",
+   "RJ:Churu",
    "RJ:Sikar"
   ]
  },
@@ -56,9 +56,9 @@
   "detailHi": "कई लोगों ने सड़कों और तटबंधों पर शरण ली।",
   "detailUrl": "https://telanganatoday.com/flood-crisis-deepens-in-bihar-as-embankments-breached-by-gandak-river-across-multiple-districts",
   "districts": [
+   "BR:Muzaffarpur",
    "BR:Gopalganj",
-   "BR:Saran",
-   "BR:Muzaffarpur"
+   "BR:Saran"
   ]
  },
  {
@@ -226,6 +226,25 @@
   ]
  },
  {
+  "id": "1005-4",
+  "month": 10,
+  "day": 5,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Khandwa gets 18 projects worth ₹142.88 crore at an event in Harsud",
+  "hi": "खंडवा को हरसूद के कार्यक्रम में ₹142.88 करोड़ की 18 परियोजनाएं मिलीं",
+  "url": "https://www.freepressjournal.in/indore/mps-khandwa-gets-14288-crore-development-push-as-cm-mohan-yadav-unveils-18-projects",
+  "added": "2026-12-29",
+  "detail": "It was held on the birth anniversary of Rani Durgavati.",
+  "detailHi": "यह रानी दुर्गावती की जयंती पर हुआ।",
+  "districts": [
+   "MP:Khandwa"
+  ]
+ },
+ {
   "id": "1006-1",
   "month": 10,
   "day": 6,
@@ -348,9 +367,11 @@
   "detailHi": "व्योम और नीरा कूनो से लाए गए। कूनो और मंदसौर के गांधी सागर के बाद यह राज्य में चीतों का तीसरा घर है।",
   "detailUrl": "https://theprint.in/india/mp-cheetahs-get-3rd-habitat-as-cm-yadav-releases-2-cheetahs-in-veerangana-durgavati-tiger-reserve/3064638/",
   "districts": [
+   "MP:Narsinghpur",
+   "MP:Mandsaur",
    "MP:Sagar",
    "MP:Damoh",
-   "MP:Narsinghpur"
+   "MP:Sheopur"
   ]
  },
  {
@@ -662,7 +683,29 @@
   "url": "https://theprint.in/india/uttarakhand-successfully-installs-first-early-warning-system-to-monitor-glacial-lake-water-levels/3070877/",
   "added": "2026-12-28",
   "detail": "The lake is in Chamoli district. The system measures its water level.",
-  "detailHi": "झील चमोली ज़िले में है। यह प्रणाली पानी का स्तर मापती है।"
+  "detailHi": "झील चमोली ज़िले में है। यह प्रणाली पानी का स्तर मापती है।",
+  "districts": [
+   "UK:Chamoli"
+  ]
+ },
+ {
+  "id": "1013-3",
+  "month": 10,
+  "day": 13,
+  "states": [
+   "PB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Anti-drug activist Parvinder Singh Jhota is shot dead in Mansa while live on Facebook",
+  "hi": "मानसा में नशा विरोधी कार्यकर्ता परविंदर सिंह झोटा की फेसबुक लाइव के दौरान गोली मारकर हत्या",
+  "url": "https://www.indiatvnews.com/topic/--punjab",
+  "added": "2026-12-29",
+  "detail": "He was filming at a medical shop where he said heroin was being sold.",
+  "detailHi": "वे एक मेडिकल दुकान पर वीडियो बना रहे थे, जहां उनके मुताबिक हेरोइन बिक रही थी।",
+  "districts": [
+   "PB:Mansa"
+  ]
  },
  {
   "id": "1014-1",
@@ -679,7 +722,11 @@
   "added": "2026-12-27",
   "detail": "Only Leh and Kargil had them before. The rule took effect on 19 October.",
   "detailHi": "पहले ये सिर्फ लेह और कारगिल में थीं। नियम 19 अक्टूबर से लागू हुआ।",
-  "detailUrl": "https://dailypioneer.com/india/ladakh-lg-notifies-new-hill-council-rules"
+  "detailUrl": "https://dailypioneer.com/india/ladakh-lg-notifies-new-hill-council-rules",
+  "districts": [
+   "LA:Kargil",
+   "LA:Leh"
+  ]
  },
  {
   "id": "1014-2",
@@ -718,6 +765,7 @@
   "detailHi": "उनका निधन कोझिकोड के अस्पताल में हुआ। उन्हें 2023 में पद्मश्री मिला था।",
   "detailUrl": "https://www.onmanorama.com/news/kerala/2026/10/14/wayanad-s-seedman-cheruvayal-raman-passes-away.html",
   "districts": [
+   "KL:Kozhikode",
    "KL:Wayanad"
   ]
  },
@@ -1098,9 +1146,9 @@
   "detailHi": "नई लाइनें रीवा-चुरहट (65 किमी) और सतना-देवेंद्रनगर (53 किमी) हैं।",
   "detailUrl": "https://swarajyamag.com/infrastructure/madhya-pradesh-gets-118-km-of-new-rail-connectivity-as-vaishnaw-yadav-inaugurate-two-sections",
   "districts": [
-   "MP:Rewa",
    "MP:Satna",
-   "MP:Sidhi"
+   "MP:Sidhi",
+   "MP:Rewa"
   ]
  },
  {
@@ -1353,8 +1401,8 @@
   "detailHi": "इसने रात 1:20 बजे काकीनाडा के पास तट पार करना शुरू किया। 161 जगहों पर बहुत भारी बारिश दर्ज हुई।",
   "detailUrl": "https://newsonair.gov.in/cyclone-arnab-extremely-heavy-rainfall-recorded-across-161-locations-in-andhra-pradesh/",
   "districts": [
-   "AP:East Godavari",
-   "AP:Krishna"
+   "AP:Krishna",
+   "AP:East Godavari"
   ]
  },
  {
