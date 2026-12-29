@@ -172,6 +172,27 @@
   "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2211397"
  },
  {
+  "id": "0105-3",
+  "month": 1,
+  "day": 5,
+  "states": [
+   "GJ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Morbi, where most of Gujarat's tiles are made, is to get its own zone at a business meet in Rajkot",
+  "hi": "गुजरात की ज़्यादातर टाइलें बनाने वाले मोरबी को राजकोट के व्यापार सम्मेलन में अलग ज़ोन मिलेगा",
+  "url": "https://www.lokmattimes.com/national/morbi-emerges-as-global-ceramic-hub-contributing-90-pc-of-indias-exports/amp/",
+  "added": "2026-12-29",
+  "detail": "Morbi has about 1,200 ceramic units. The meet was set for 11 and 12 January.",
+  "detailHi": "मोरबी में करीब 1,200 सिरेमिक इकाइयां हैं। सम्मेलन 11 और 12 जनवरी को तय था।",
+  "detailUrl": "https://deshgujarat.com/tag/morbi",
+  "districts": [
+   "GJ:Rajkot",
+   "GJ:Morbi"
+  ]
+ },
+ {
   "id": "0106-1",
   "month": 1,
   "day": 6,
@@ -833,6 +854,26 @@
   "detailUrl": "https://theprint.in/india/tripuras-agarwood-based-economy-will-be-rs-2000-crore-in-coming-years-says-scindia/2835681"
  },
  {
+  "id": "0124-3",
+  "month": 1,
+  "day": 24,
+  "states": [
+   "JK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Snow closes the road from Anantnag to Kishtwar over Sinthan Top",
+  "hi": "बर्फ से अनंतनाग से किश्तवाड़ जाने वाली सिंथन टॉप की सड़क बंद",
+  "url": "https://m.greaterkashmir.com/article/snowfall-ends-sunshine-returns-to-kashmir/472190",
+  "added": "2026-12-29",
+  "detail": "The road to Warwan over Margan Top was shut too.",
+  "detailHi": "मरगन टॉप होकर वारवन जाने वाली सड़क भी बंद रही।",
+  "districts": [
+   "JK:Anantnag",
+   "JK:Kishtwar"
+  ]
+ },
+ {
   "id": "0125-1",
   "month": 1,
   "day": 25,
@@ -967,6 +1008,26 @@
    "CG:Rajnandgaon",
    "CG:Raigarh",
    "CG:Jashpur"
+  ]
+ },
+ {
+  "id": "0128-3",
+  "month": 1,
+  "day": 28,
+  "states": [
+   "TS"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Sammakka-Saralamma tribal fair opens at Medaram in Mulugu",
+  "hi": "मुलुगु के मेदारम में सम्मक्का-सारलम्मा आदिवासी मेला शुरू",
+  "url": "https://www.thehansindia.com/amp/telangana/medaram-jatara-begins-with-fervour-and-gusto-1043387",
+  "added": "2026-12-29",
+  "detail": "The Koya people's fair is held every two years. The state spent ₹251 crore on the site.",
+  "detailHi": "कोया समुदाय का यह मेला हर दो साल में लगता है। राज्य ने यहां ₹251 करोड़ खर्च किए।",
+  "detailUrl": "https://www.lokmattimes.com/national/medaram-jatara-stage-set-for-asias-largest-tribal-fair-in-telangana/amp",
+  "districts": [
+   "TS:Mulugu"
   ]
  },
  {

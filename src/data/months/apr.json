@@ -1176,6 +1176,28 @@
   ]
  },
  {
+  "id": "0426-4",
+  "month": 4,
+  "day": 26,
+  "states": [
+   "UP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Severe heatwave grips Uttar Pradesh, from Ghaziabad in the west to Jaunpur, Mau and Fatehpur",
+  "hi": "उत्तर प्रदेश में भीषण लू, पश्चिम में गाज़ियाबाद से लेकर जौनपुर, मऊ और फतेहपुर तक",
+  "url": "https://theprint.in/india/severe-heatwave-grips-up-rainfall-likely-from-april-28/2914897/",
+  "added": "2026-12-29",
+  "detail": "Warm nights were forecast in Bulandshahr, Hapur and other western districts. Rain was expected from 28 April.",
+  "detailHi": "बुलंदशहर, हापुड़ और पश्चिम के दूसरे ज़िलों में गर्म रातों का अनुमान था। 28 अप्रैल से बारिश की उम्मीद थी।",
+  "districts": [
+   "UP:Mau",
+   "UP:Fatehpur",
+   "UP:Jaunpur",
+   "UP:Ghaziabad"
+  ]
+ },
+ {
   "id": "0427-1",
   "month": 4,
   "day": 27,

@@ -332,6 +332,28 @@
   "detailUrl": "https://theprint.in/india/ladakh-launches-indias-first-high-altitude-snow-leopard-wildlife-safari/3064832/"
  },
  {
+  "id": "1007-4",
+  "month": 10,
+  "day": 7,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Two cheetahs are freed in Veerangana Durgavati reserve, which spans Sagar, Damoh and Narsinghpur",
+  "hi": "सागर, दमोह और नरसिंहपुर में फैले वीरांगना दुर्गावती रिज़र्व में दो चीते छोड़े गए",
+  "url": "https://www.freepressjournal.in/bhopal/cheetahs-get-3rd-habitat-as-cm-mohan-yadav-releases-2-cheetahs-in-veerangana-durgavati-tiger-reserve",
+  "added": "2026-12-29",
+  "detail": "Vyom and Neera came from Kuno. It is the state's third cheetah home, after Kuno and Gandhi Sagar in Mandsaur.",
+  "detailHi": "व्योम और नीरा कूनो से लाए गए। कूनो और मंदसौर के गांधी सागर के बाद यह राज्य में चीतों का तीसरा घर है।",
+  "detailUrl": "https://theprint.in/india/mp-cheetahs-get-3rd-habitat-as-cm-yadav-releases-2-cheetahs-in-veerangana-durgavati-tiger-reserve/3064638/",
+  "districts": [
+   "MP:Sagar",
+   "MP:Damoh",
+   "MP:Narsinghpur"
+  ]
+ },
+ {
   "id": "1008-1",
   "month": 10,
   "day": 8,

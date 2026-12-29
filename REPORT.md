@@ -1,34 +1,34 @@
 # Report: India 2026
 
-As of 28 December 2026.
+As of 29 December 2026.
 
 ## Numbers
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1109 |
-| Days with an event | 359 | 359 |
-| Districts named by an event | 191 of 724 | 355 of 724 |
-| Events with a second line of detail | 417 | 736 |
+| Events | 823 | 1147 |
+| Days with an event | 359 | 360 |
+| Districts named by an event | 191 of 724 | 435 of 724 |
+| Events with a second line of detail | 417 | 774 |
 
-Days still empty: 4/1, 1/5, 28/12, 29/12, 30/12, 31/12. The last four had not ended when this was written.
+Days still empty: 4/1, 1/5, 29/12, 30/12, 31/12. The last three had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 148 |
-| Politics | 91 |
-| Accidents, disasters | 86 |
+| Economy | 154 |
+| Politics | 96 |
+| Accidents, disasters | 99 |
 | Infrastructure | 177 |
 | Defence | 74 |
-| Society, education | 75 |
+| Society, education | 78 |
 | Law, crime | 61 |
-| Culture, film | 72 |
-| Environment | 77 |
+| Culture, film | 74 |
+| Environment | 85 |
 | World, trade | 52 |
 | Sport | 65 |
 | Startups, tech | 48 |
 | Science, space | 44 |
-| Health | 39 |
+| Health | 40 |
 
 ## What the night of 28 December added
 
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 355 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 435 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -161,6 +161,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## How far to trust it
 
 - Two entries link to a list of headlines instead of one report: the Balaghat visit (1 October) and the Dubare elephant camp death (18 May). The start of the Khajuraho festival (20 February) and the Ziro festival (24 September) rest on schedules published before the events.
+- The Manipur voter roll figures (25 August) come from one local site that credits the state's election office. The two deputy chief ministers of Manipur (4 February) rest on Wikipedia.
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.

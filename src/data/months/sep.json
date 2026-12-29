@@ -55,6 +55,28 @@
   "detailHi": "इसमें दो साल तक की जेल हो सकती है।"
  },
  {
+  "id": "0901-4",
+  "month": 9,
+  "day": 1,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Floods affect about 20,000 people in Ballia; two die in Sitapur and two girls go missing in Ghazipur",
+  "hi": "बलिया में बाढ़ से करीब 20,000 लोग प्रभावित; सीतापुर में दो की मौत, गाज़ीपुर में दो बच्चियां लापता",
+  "url": "https://www.deccanchronicle.com/nation/floods-disrupt-life-across-uttar-pradesh-two-dead-and-two-missing-1984193",
+  "added": "2026-12-29",
+  "detail": "The Mandakini river was in flood too.",
+  "detailHi": "मंदाकिनी नदी में भी बाढ़ थी।",
+  "detailUrl": "https://dailypioneer.com/news/slug-lite/up-rain-two-killed-sitapur-ghazipur-floods-20k?year=2026",
+  "districts": [
+   "UP:Sitapur",
+   "UP:Ballia",
+   "UP:Ghazipur"
+  ]
+ },
+ {
   "id": "0902-1",
   "month": 9,
   "day": 2,
@@ -156,6 +178,29 @@
   "districts": [
    "TN:Salem",
    "TN:Tirunelveli"
+  ]
+ },
+ {
+  "id": "0902-7",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Floods reach 22 Uttar Pradesh districts, among them Azamgarh, Chandauli, Hapur, Kasganj and Moradabad",
+  "hi": "उत्तर प्रदेश के 22 ज़िलों में बाढ़, इनमें आज़मगढ़, चंदौली, हापुड़, कासगंज और मुरादाबाद शामिल",
+  "url": "https://theprint.in/india/22-up-districts-flood-hit-1528-evacuated-as-rain-related-incidents-kill-three/3032163/",
+  "added": "2026-12-29",
+  "detail": "By then 1,528 people had been moved. Three people died in the rain that day.",
+  "detailHi": "तब तक 1,528 लोग सुरक्षित जगह पहुंचाए गए थे। उस दिन बारिश से तीन लोगों की मौत हुई।",
+  "districts": [
+   "UP:Hapur",
+   "UP:Kasganj",
+   "UP:Azamgarh",
+   "UP:Chandauli",
+   "UP:Moradabad"
   ]
  },
  {
@@ -277,6 +322,30 @@
   ]
  },
  {
+  "id": "0904-5",
+  "month": 9,
+  "day": 4,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "More than 17,500 people leave flooded homes in Uttar Pradesh; Amroha, Basti, Gonda, Pilibhit and Rampur are now hit",
+  "hi": "उत्तर प्रदेश में 17,500 से ज़्यादा लोग बाढ़ से निकाले गए; अमरोहा, बस्ती, गोंडा, पीलीभीत और रामपुर भी चपेट में",
+  "url": "https://theprint.in/india/up-floods-over-17500-evacuated-26-districts-hit/3033424/",
+  "added": "2026-12-29",
+  "detail": "The state counted 26 affected districts.",
+  "detailHi": "राज्य ने 26 प्रभावित ज़िले गिने।",
+  "detailUrl": "https://www.deccanchronicle.com/amp/nation/in-other-news/over-17500-evacuated-26-districts-hit-in-uttar-pradesh-floods-1984854",
+  "districts": [
+   "UP:Amroha",
+   "UP:Pilibhit",
+   "UP:Gonda",
+   "UP:Basti",
+   "UP:Rampur"
+  ]
+ },
+ {
   "id": "0905-1",
   "month": 9,
   "day": 5,
@@ -360,6 +429,26 @@
   "detail": "They met at Wacha in Anjaw, and at Damai on the Chinese side the next day. The talks followed tension near Taksing.",
   "detailHi": "बैठक अंजॉ के वाचा में और अगले दिन चीन की ओर दमाई में हुई। इससे पहले तक्सिंग के पास तनाव था।",
   "detailUrl": "https://www.tribuneindia.com/news/defence/india-and-china-hold-2-corps-commander-level-talks-amid-tension-in-arunachal-pradeshs-taksing/"
+ },
+ {
+  "id": "0906-3",
+  "month": 9,
+  "day": 6,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "The Ganga passes the danger mark in Budaun and comes close to it in Farrukhabad",
+  "hi": "गंगा बदायूं में खतरे के निशान के पार, फर्रुखाबाद में उसके करीब",
+  "url": "https://newsonair.gov.in/floods-affect-24-districts-in-uttar-pradesh-amid-heavy-rainfall/",
+  "added": "2026-12-29",
+  "detail": "It was also above the mark in Ghazipur and Ballia. Floods affected 24 districts.",
+  "detailHi": "गाज़ीपुर और बलिया में भी नदी निशान से ऊपर थी। बाढ़ से 24 ज़िले प्रभावित थे।",
+  "districts": [
+   "UP:Budaun",
+   "UP:Farrukhabad"
+  ]
  },
  {
   "id": "0907-2",
@@ -676,6 +765,27 @@
   "hi": "गुजरात का किराया कानून पारित: जमा राशि तीन महीने के किराए तक",
   "url": "https://nfprc.org/images/pdf/states-in-motion-1st-september-to-15th-september-2026.pdf",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0911-4",
+  "month": 9,
+  "day": 11,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Uttar Pradesh flood evacuations pass 21,000; Sant Kabir Nagar, Shahjahanpur and Unnao are on the list",
+  "hi": "उत्तर प्रदेश में बाढ़ से 21,000 से ज़्यादा लोग निकाले गए; संत कबीर नगर, शाहजहांपुर और उन्नाव भी सूची में",
+  "url": "https://dailypioneer.com/news/slug-lite/uttar-pradesh-floods-over-21000-evacuated-rain-continues?year=2026",
+  "added": "2026-12-29",
+  "detail": "Of 21,350 people moved, 2,972 were staying in relief camps.",
+  "detailHi": "निकाले गए 21,350 लोगों में से 2,972 राहत शिविरों में थे।",
+  "districts": [
+   "UP:Shahjahanpur",
+   "UP:Sant Kabir Nagar",
+   "UP:Unnao"
+  ]
  },
  {
   "id": "0912-1",
@@ -1363,6 +1473,28 @@
   ]
  },
  {
+  "id": "0923-4",
+  "month": 9,
+  "day": 23,
+  "states": [
+   "MH"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chief Minister Fadnavis tours drought-hit farms in Latur, Solapur and Dharashiv",
+  "hi": "मुख्यमंत्री फडणवीस ने लातूर, सोलापुर और धाराशिव के सूखाग्रस्त खेतों का दौरा किया",
+  "url": "https://theprint.in/india/governance/wiping-farmers-tears-is-govts-duty-fadnavis-visits-maharashtras-drought-hit-zone-promises-relief/3051766/",
+  "added": "2026-12-29",
+  "detail": "He promised state help. Farmers were short of water and fodder.",
+  "detailHi": "उन्होंने सरकारी मदद का भरोसा दिया। किसानों के पास पानी और चारे की कमी थी।",
+  "detailUrl": "https://telanganatoday.com/maha-drought-cm-fadnavis-meets-farmers-in-latur-assures-unlimited-relief-funds",
+  "districts": [
+   "MH:Latur",
+   "MH:Solapur",
+   "MH:Osmanabad"
+  ]
+ },
+ {
   "id": "0924-1",
   "month": 9,
   "day": 24,
@@ -1496,6 +1628,29 @@
   ]
  },
  {
+  "id": "0925-4",
+  "month": 9,
+  "day": 25,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Maharashtra declares drought in 265 talukas; Solapur, Beed, Jalna and Akola are among the driest",
+  "hi": "महाराष्ट्र के 265 तालुका सूखाग्रस्त घोषित; सोलापुर, बीड, जालना और अकोला सबसे सूखे ज़िलों में",
+  "url": "https://www.downtoearth.org.in/natural-disasters/maharashtra-declares-drought-in-265-talukas-as-crop-losses-mount-after-weak-monsoon",
+  "added": "2026-12-27",
+  "detail": "Solapur had 57% less rain than normal and Beed 49% less. The order also covers parts of Nanded, Parbhani, Wardha and Yavatmal.",
+  "detailHi": "सोलापुर में सामान्य से 57% और बीड में 49% कम बारिश हुई। आदेश में नांदेड़, परभणी, वर्धा और यवतमाल के हिस्से भी हैं।",
+  "detailUrl": "https://www.downtoearth.org.in/amp/story/natural-disasters/maharashtra-declares-drought-in-265-talukas-as-crop-losses-mount-after-weak-monsoon",
+  "districts": [
+   "MH:Akola",
+   "MH:Jalna",
+   "MH:Beed",
+   "MH:Solapur"
+  ]
+ },
+ {
   "id": "0925-1",
   "month": 9,
   "day": 25,
@@ -1533,7 +1688,7 @@
   ]
  },
  {
-  "id": "0925-4",
+  "id": "0925-5",
   "month": 9,
   "day": 25,
   "states": [
@@ -1556,22 +1711,6 @@
   "month": 9,
   "day": 26,
   "states": [
-   "MH"
-  ],
-  "sector": "E",
-  "major": true,
-  "title": "Maharashtra declares drought in 265 of 358 talukas",
-  "hi": "महाराष्ट्र ने 358 में से 265 तालुका सूखाग्रस्त घोषित किए",
-  "url": "https://www.business-standard.com/india-news/maharashtra-declares-drought-in-265-talukas-announces-relief-measures-126092600678_1.html",
-  "added": "2026-12-27",
-  "detail": "They lie in 32 districts and cover 74% of the state.",
-  "detailHi": "ये 32 ज़िलों में हैं और राज्य का 74% हिस्सा घेरते हैं।"
- },
- {
-  "id": "0926-2",
-  "month": 9,
-  "day": 26,
-  "states": [
    "RJ"
   ],
   "sector": "D",
@@ -1587,7 +1726,7 @@
   ]
  },
  {
-  "id": "0926-3",
+  "id": "0926-2",
   "month": 9,
   "day": 26,
   "states": [
@@ -1606,7 +1745,7 @@
   ]
  },
  {
-  "id": "0926-4",
+  "id": "0926-3",
   "month": 9,
   "day": 26,
   "states": [
@@ -1622,6 +1761,27 @@
   "detailHi": "ये 21 परियोजनाएं सड़क, पानी, स्वास्थ्य और स्कूलों की थीं।",
   "districts": [
    "HP:Mandi"
+  ]
+ },
+ {
+  "id": "0926-4",
+  "month": 9,
+  "day": 26,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Rain kills ten people in a day in Uttar Pradesh; Kaushambi, Rae Bareli and Sultanpur face flash flood risk",
+  "hi": "उत्तर प्रदेश में बारिश से एक दिन में दस की मौत; कौशांबी, रायबरेली और सुल्तानपुर में अचानक बाढ़ का खतरा",
+  "url": "https://theprint.in/india/10-killed-17-injured-in-rain-related-incidents-in-up-63-districts-record-excess-rain/3054539/",
+  "added": "2026-12-29",
+  "detail": "Another 17 were hurt. Rain was above normal in 63 districts.",
+  "detailHi": "17 लोग घायल हुए। 63 ज़िलों में सामान्य से ज़्यादा बारिश हुई।",
+  "districts": [
+   "UP:Sultanpur",
+   "UP:Rae Bareli",
+   "UP:Kaushambi"
   ]
  },
  {
@@ -1757,6 +1917,27 @@
    "RJ:Karauli",
    "RJ:Dholpur",
    "RJ:Sawai Madhopur"
+  ]
+ },
+ {
+  "id": "0928-5",
+  "month": 9,
+  "day": 28,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Rain deaths in Uttar Pradesh reach 56, most of them in Sitapur, with others in Balrampur and Bahraich",
+  "hi": "उत्तर प्रदेश में बारिश से मौतें 56 हुईं, सबसे ज़्यादा सीतापुर में, बलरामपुर और बहराइच में भी",
+  "url": "https://newsonair.gov.in/heavy-rain-continues-in-uttar-pradesh-56-killed-in-rain-related-incidents/",
+  "added": "2026-12-29",
+  "detail": "About 1,020 houses were damaged.",
+  "detailHi": "करीब 1,020 मकानों को नुकसान हुआ।",
+  "districts": [
+   "UP:Bahraich",
+   "UP:Sitapur",
+   "UP:Balrampur"
   ]
  },
  {

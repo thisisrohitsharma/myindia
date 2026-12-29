@@ -679,6 +679,26 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0519-2",
+  "month": 5,
+  "day": 19,
+  "states": [
+   "GJ"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Working tile factories in Morbi rise from 83 to over 670 as gas supply returns",
+  "hi": "गैस की आपूर्ति लौटने पर मोरबी में चालू टाइल कारखाने 83 से बढ़कर 670 से ज़्यादा हुए",
+  "url": "https://deshgujarat.com/2026/05/19/morbi-ceramic-industry-sees-revival-as-670-units-resume-operations-gujarat-govt/",
+  "added": "2026-12-29",
+  "detail": "The West Asia war had cut gas supplies, and over 400 units shut in March.",
+  "detailHi": "पश्चिम एशिया के युद्ध से गैस की आपूर्ति घटी थी और मार्च में 400 से ज़्यादा इकाइयां बंद हुई थीं।",
+  "detailUrl": "https://deshgujarat.com/tag/morbi/page/3",
+  "districts": [
+   "GJ:Morbi"
+  ]
+ },
+ {
   "id": "0520-1",
   "month": 5,
   "day": 20,
@@ -845,6 +865,28 @@
   "added": "2026-12-27",
   "detail": "The Quad foreign ministers met in New Delhi on 26 May, during the visit.",
   "detailHi": "इसी दौरे में 26 मई को नई दिल्ली में क्वाड विदेश मंत्रियों की बैठक हुई।"
+ },
+ {
+  "id": "0523-2",
+  "month": 5,
+  "day": 23,
+  "states": [
+   "UP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Red alert for severe heat covers 10 Uttar Pradesh districts, among them Bhadohi, Kaushambi and Pratapgarh",
+  "hi": "उत्तर प्रदेश के 10 ज़िलों में भीषण गर्मी का रेड अलर्ट, इनमें भदोही, कौशांबी और प्रतापगढ़ शामिल",
+  "url": "https://news24online.com/photos/india/severe-loo-sweltering-nights-electricity-crisis-uttar-pradesh-to-face-blistering-heatwave-for-next-5-days-imd-issues-yellow-alert-in-844859",
+  "added": "2026-12-29",
+  "detail": "Banda had reached 48.2°C a few days before.",
+  "detailHi": "बांदा में कुछ दिन पहले पारा 48.2 डिग्री तक पहुंचा था।",
+  "detailUrl": "https://newsonair.gov.in/uttar-pradesh-reels-under-severe-heatwave-as-banda-records-48-2-degrees-celsius-imd-issues-red-alert-for-next-two-days/",
+  "districts": [
+   "UP:Kaushambi",
+   "UP:Bhadohi",
+   "UP:Pratapgarh"
+  ]
  },
  {
   "id": "0524-1",

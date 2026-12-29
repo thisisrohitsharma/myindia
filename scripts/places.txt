@@ -218,3 +218,8 @@ Somnath|GJ|Gir Somnath
 Gangotri|UK|Uttarkashi
 Gangasagar|WB|South 24 Parganas
 Khajuraho|MP|Chhatarpur
+Jamshedpur|JH|East Singhbhum
+Chhatrapati Sambhajinagar|MH|Aurangabad
+Dharashiv|MH|Osmanabad
+Nabarangpur|OD|Nabarangapur
+Shopian|JK|Shopiyan

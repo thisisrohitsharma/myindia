@@ -257,6 +257,26 @@
   ]
  },
  {
+  "id": "0804-7",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "UP"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Ghaziabad and Muzaffarnagar close schools for the Kanwar Yatra",
+  "hi": "कांवड़ यात्रा के लिए गाज़ियाबाद और मुज़फ्फरनगर में स्कूल बंद",
+  "url": "https://www.freepressjournal.in/amp/education/uttar-pradesh-ghaziabad-schools-colleges-madrasas-to-remain-closed-from-august-4-to-12-amid-kanwar-yatra",
+  "added": "2026-12-29",
+  "detail": "Ghaziabad's schools and colleges were to stay shut until 12 August. Meerut also closed its schools.",
+  "detailHi": "गाज़ियाबाद के स्कूल-कॉलेज 12 अगस्त तक बंद रहने थे। मेरठ ने भी स्कूल बंद किए।",
+  "districts": [
+   "UP:Ghaziabad",
+   "UP:Muzaffarnagar"
+  ]
+ },
+ {
   "id": "0805-1",
   "month": 8,
   "day": 5,
@@ -321,6 +341,29 @@
   "added": "2026-12-28",
   "detail": "It was the third state to do so, after Chhattisgarh and Maharashtra.",
   "detailHi": "छत्तीसगढ़ और महाराष्ट्र के बाद ऐसा करने वाला यह तीसरा राज्य है।"
+ },
+ {
+  "id": "0805-5",
+  "month": 8,
+  "day": 5,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Six more deaths take Assam's flood toll to 95; Biswanath, Charaideo, Nagaon and Sivasagar are still affected",
+  "hi": "छह और मौतों से असम में बाढ़ का आंकड़ा 95; बिश्वनाथ, चराईदेव, नगांव और शिवसागर अब भी प्रभावित",
+  "url": "https://www.deccanherald.com/amp/story/india/assam/assam-floods-death-toll-rises-to-95-as-six-more-die-number-of-affected-increases-to-16-lakh-4100723",
+  "added": "2026-12-29",
+  "detail": "More than 1.6 lakh people were affected in 14 districts.",
+  "detailHi": "14 ज़िलों में 1.6 लाख से ज़्यादा लोग प्रभावित थे।",
+  "detailUrl": "https://asianews.network/indias-assam-flood-toll-reaches-95-after-six-more-deaths-160000-people-affected-across-14-districts/",
+  "districts": [
+   "AS:Sivasagar",
+   "AS:Nagaon",
+   "AS:Charaideo",
+   "AS:Biswanath"
+  ]
  },
  {
   "id": "0806-1",
@@ -603,6 +646,26 @@
   "detailUrl": "https://www.chinimandi.com/tamil-nadu-farmers-welcome-higher-sugarcane-incentives-but-seek-poll-promise-fulfilment/"
  },
  {
+  "id": "0810-2",
+  "month": 8,
+  "day": 10,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Assam's flood toll is reported at 100, nine of them in Karimganj",
+  "hi": "असम में बाढ़ से मौतों का आंकड़ा 100, इनमें नौ करीमगंज में",
+  "url": "https://www.india.com/news/india/assam-floods-death-toll-reaches-100-nearly-1-4-lakh-affected-imd-warns-of-heavy-to-very-heavy-rainfall-on-these-dates-cachar-sivasagar-karimganj-golaghat-worst-hit-8497544/amp/",
+  "added": "2026-12-29",
+  "detail": "Udalguri was among the other districts with deaths. The year's toll later reached 108.",
+  "detailHi": "जान गंवाने वाले दूसरे ज़िलों में उदालगुड़ी भी था। साल का आंकड़ा बाद में 108 हुआ।",
+  "detailUrl": "https://www.sentinelassam.com/topheadlines/assam-floods-claim-108-lives-in-2026-affect-over-1246-lakh-people-across-27-districts",
+  "districts": [
+   "AS:Karimganj"
+  ]
+ },
+ {
   "id": "0811-1",
   "month": 8,
   "day": 11,
@@ -842,6 +905,28 @@
   "video": "5fOWrGtaT0M",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0815-2",
+  "month": 8,
+  "day": 15,
+  "states": [
+   "OD"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Orange rain warning for Jharsuguda, Bargarh, Sundargarh and Sambalpur as north Odisha's rivers rise",
+  "hi": "झारसुगुड़ा, बरगढ़, सुंदरगढ़ और संबलपुर में बारिश का ऑरेंज अलर्ट, उत्तर ओडिशा की नदियां उफान पर",
+  "url": "https://newsonair.gov.in/flood-situation-intensifies-in-north-odisha-as-major-rivers-rise-amid-heavy-rainfall/",
+  "added": "2026-12-29",
+  "detail": "A lower, yellow warning covered 26 more districts.",
+  "detailHi": "26 और ज़िलों में येलो अलर्ट था।",
+  "districts": [
+   "OD:Sundargarh",
+   "OD:Jharsuguda",
+   "OD:Bargarh",
+   "OD:Sambalpur"
   ]
  },
  {
@@ -1129,6 +1214,27 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0821-2",
+  "month": 8,
+  "day": 21,
+  "states": [
+   "OD"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Odisha floods affect over 13 lakh people, with Bhadrak, Jajpur and Kendrapara among seven districts hit",
+  "hi": "ओडिशा की बाढ़ से 13 लाख से ज़्यादा लोग प्रभावित, सात ज़िलों में भद्रक, जाजपुर और केंद्रपाड़ा शामिल",
+  "url": "https://newsonair.gov.in/odisha-floods-affect-over-13-lakh-people-across-seven-districts/",
+  "added": "2026-12-29",
+  "detail": "About 4.87 lakh people were moved to 880 shelters. More than 1,700 villages were affected.",
+  "detailHi": "करीब 4.87 लाख लोग 880 राहत शिविरों में पहुंचाए गए। 1,700 से ज़्यादा गांव प्रभावित हुए।",
+  "districts": [
+   "OD:Bhadrak",
+   "OD:Jajpur",
+   "OD:Kendrapara"
+  ]
+ },
+ {
   "id": "0822-1",
   "month": 8,
   "day": 22,
@@ -1292,6 +1398,27 @@
   ]
  },
  {
+  "id": "0824-6",
+  "month": 8,
+  "day": 24,
+  "states": [
+   "OD"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Red rain warning covers Angul, Kalahandi and Nabarangpur in Odisha",
+  "hi": "ओडिशा के अंगुल, कालाहांडी और नबरंगपुर में बारिश का रेड अलर्ट",
+  "url": "https://newsonair.gov.in/imd-issues-red-warning-for-five-odisha-districts-as-very-heavy-rain-forecast/",
+  "added": "2026-12-29",
+  "detail": "All schools in Nabarangpur were shut that day.",
+  "detailHi": "उस दिन नबरंगपुर के सभी स्कूल बंद रहे।",
+  "districts": [
+   "OD:Kalahandi",
+   "OD:Angul",
+   "OD:Nabarangapur"
+  ]
+ },
+ {
   "id": "0825-1",
   "month": 8,
   "day": 25,
@@ -1304,6 +1431,28 @@
   "hi": "करीब ₹22,007 करोड़ के दावों के सामने NCLT ने सुभाष चंद्रा की ₹6.5 करोड़ की भुगतान योजना मंज़ूर की",
   "url": "https://www.livemint.com/companies/news/nclt-approves-subhash-chandra-s-6-5-cr-repayment-plan-against-22-007-cr-claims-ibc-sc-creditors-zee-11787670605730.html",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0825-2",
+  "month": 8,
+  "day": 25,
+  "states": [
+   "MN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Manipur's voter roll review lists 20.93 lakh people, from Imphal East and Thoubal to Churachandpur and Ukhrul",
+  "hi": "मणिपुर की मतदाता सूची समीक्षा में 20.93 लाख लोग, इंफाल ईस्ट और थौबल से चुराचांदपुर और उखरुल तक",
+  "url": "https://www.khalvontawi.in/2026/08/manipur-sir-2093-lakh-electors-listed.html",
+  "added": "2026-12-29",
+  "detail": "Imphal West had the most, with 3.9 lakh. A local site published these figures and credits the state's election office.",
+  "detailHi": "सबसे ज़्यादा 3.9 लाख इंफाल वेस्ट में थे। ये आंकड़े एक स्थानीय साइट ने राज्य चुनाव कार्यालय के हवाले से दिए।",
+  "districts": [
+   "MN:Churachandpur",
+   "MN:Imphal East",
+   "MN:Thoubal",
+   "MN:Ukhrul"
+  ]
  },
  {
   "id": "0826-3",
@@ -1624,6 +1773,26 @@
   "added": "2026-12-28",
   "districts": [
    "PY:Puducherry"
+  ]
+ },
+ {
+  "id": "0831-6",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "HR"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Haryana tells its assembly that AIIMS Rewari has 50 approved MBBS seats for 2026-27",
+  "hi": "हरियाणा ने विधानसभा में बताया कि एम्स रेवाड़ी को 2026-27 के लिए 50 एमबीबीएस सीटें मंज़ूर हैं",
+  "url": "https://www.newkerala.com/news/a/approval-50-mbbs-seats-aiims-rewari-haryana-minister-233.htm",
+  "added": "2026-12-29",
+  "detail": "It is the country's 22nd AIIMS. It was still being built in June.",
+  "detailHi": "यह देश का 22वां एम्स है। जून में इसका निर्माण चल रहा था।",
+  "detailUrl": "https://medicaldialogues.in/amp/news/education/medical-colleges/health-ministry-approval-to-aiims-rewari-for-50-mbbs-seats-admissions-to-begin-from-2026-academic-session-171786",
+  "districts": [
+   "HR:Rewari"
   ]
  },
  {

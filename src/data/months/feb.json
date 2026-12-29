@@ -149,6 +149,26 @@
   ]
  },
  {
+  "id": "0204-4",
+  "month": 2,
+  "day": 4,
+  "states": [
+   "MN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Nemcha Kipgen and Losii Dikho, whose seat is in Senapati, become deputy chief ministers of Manipur",
+  "hi": "नेमचा किपगेन और सेनापति की सीट से विधायक लोसी दिखो मणिपुर के उपमुख्यमंत्री बने",
+  "url": "https://en.wikipedia.org/wiki/12th_Manipur_Assembly",
+  "added": "2026-12-29",
+  "detail": "Dikho sits for Mao and Kipgen for Kangpokpi.",
+  "detailHi": "दिखो माओ से और किपगेन कांगपोकपी से विधायक हैं।",
+  "detailUrl": "https://en.wikipedia.org/wiki/Manipur_Legislative_Assembly",
+  "districts": [
+   "MN:Senapati"
+  ]
+ },
+ {
   "id": "0205-1",
   "month": 2,
   "day": 5,
@@ -1175,6 +1195,26 @@
   "detailHi": "वहां का आखिरी पुल 1 जून 2025 की आपदा में टूट गया था।",
   "districts": [
    "SK:North Sikkim"
+  ]
+ },
+ {
+  "id": "0226-10",
+  "month": 2,
+  "day": 26,
+  "states": [
+   "JH"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "President Murmu lays the foundation stone of a Jagannath temple and spiritual centre in Jamshedpur",
+  "hi": "राष्ट्रपति मुर्मू ने जमशेदपुर में जगन्नाथ मंदिर और आध्यात्मिक केंद्र की नींव रखी",
+  "url": "https://presidentofindia.nic.in/press_releases/president-india-participates-bhoomi-pujan-ceremony-sri-jagannath-temple-jamshedpur",
+  "added": "2026-12-29",
+  "detail": "The ₹100 crore project is modelled on the temple in Puri.",
+  "detailHi": "₹100 करोड़ की यह परियोजना पुरी के मंदिर की तर्ज़ पर बनेगी।",
+  "detailUrl": "https://www.etvbharat.com/en/state/president-murmu-lays-foundation-stone-for-sri-jagannath-spiritual-centre-in-jahrkhand-jamshedpur-enn26022604179",
+  "districts": [
+   "JH:East Singhbhum"
   ]
  },
  {

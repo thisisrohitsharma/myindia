@@ -245,6 +245,26 @@
   ]
  },
  {
+  "id": "0704-7",
+  "month": 7,
+  "day": 4,
+  "states": [
+   "RJ"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "PM Modi opens the HPCL refinery at Pachpadra, near Rajasthan's Barmer oil fields",
+  "hi": "पीएम मोदी ने राजस्थान के बाड़मेर तेल क्षेत्र के पास पचपदरा में एचपीसीएल रिफाइनरी का उद्घाटन किया",
+  "url": "https://theprint.in/economy/modi-inaugurates-rajasthan-refinery-why-indias-first-greenfield-plant-in-a-decade-matters/2977443/",
+  "added": "2026-12-29",
+  "detail": "It cost ₹79,459 crore and is India's first refinery on a new site in ten years. Pachpadra is now in Balotra district.",
+  "detailHi": "इस पर ₹79,459 करोड़ खर्च हुए। दस साल में यह देश की पहली पूरी तरह नई रिफाइनरी है। पचपदरा अब बालोतरा ज़िले में है।",
+  "detailUrl": "https://www.newkerala.com/news/a/rs-79459-crore-rajasthan-refinery-boost-indias-energy-872.htm",
+  "districts": [
+   "RJ:Barmer"
+  ]
+ },
+ {
   "id": "0704-1",
   "month": 7,
   "day": 4,
@@ -813,6 +833,26 @@
   "hi": "त्रिपुरा ने ₹105 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://news.webindia123.com/news/Articles/India/20260715/4474916.html",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0714-3",
+  "month": 7,
+  "day": 14,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Assam floods affect 37,032 people, nearly all in Lakhimpur; one person dies in Sonitpur",
+  "hi": "असम की बाढ़ से 37,032 लोग प्रभावित, लगभग सभी लखीमपुर में; सोनितपुर में एक की मौत",
+  "url": "https://www.deccanchronicle.com/amp/nation/current-affairs/assam-flood-fury-over-37000-people-affected-in-six-districts-1971029",
+  "added": "2026-12-29",
+  "detail": "Lakhimpur had 35,696 of them. The water reached 99 villages.",
+  "detailHi": "इनमें 35,696 लोग लखीमपुर के थे। पानी 99 गांवों तक पहुंचा।",
+  "districts": [
+   "AS:Lakhimpur",
+   "AS:Sonitpur"
+  ]
  },
  {
   "id": "0715-1",
@@ -1571,6 +1611,29 @@
   "detailUrl": "https://taxguru.in/custom-duty/government-imposes-definitive-anti-dumping-duty-ash-metallurgical-coke-imports.html"
  },
  {
+  "id": "0727-4",
+  "month": 7,
+  "day": 27,
+  "states": [
+   "OD"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Fresh floods hit Basudevpur in Bhadrak as heavy rain is forecast from Deogarh and Dhenkanal to Boudh and Nuapada",
+  "hi": "भद्रक के बासुदेवपुर में फिर बाढ़; देवगढ़ और ढेंकनाल से बौध और नुआपाड़ा तक भारी बारिश का अनुमान",
+  "url": "https://newsonair.gov.in/odisha-reeling-under-heavy-rainfall-fresh-flooding-in-several-districts/",
+  "added": "2026-12-29",
+  "detail": "A second wave of water came before the first had gone.",
+  "detailHi": "पहली बाढ़ उतरने से पहले ही पानी की दूसरी लहर आ गई।",
+  "districts": [
+   "OD:Bhadrak",
+   "OD:Dhenkanal",
+   "OD:Nuapada",
+   "OD:Boudh",
+   "OD:Deogarh"
+  ]
+ },
+ {
   "id": "0728-1",
   "month": 7,
   "day": 28,
@@ -1586,6 +1649,26 @@
   "detail": "Manufacturing rose 7.8%, and electricity and gas 10.6%.",
   "detailHi": "विनिर्माण 7.8% और बिजली व गैस 10.6% बढ़ी।",
   "detailUrl": "https://newsonair.gov.in/iip-in-june-expands-by-7-3-on-annual-basis/"
+ },
+ {
+  "id": "0728-2",
+  "month": 7,
+  "day": 28,
+  "states": [
+   "MH"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Water tankers in Marathwada double in 20 days, with 224 in Chhatrapati Sambhajinagar and 108 in Jalna",
+  "hi": "मराठवाड़ा में 20 दिन में पानी के टैंकर दोगुने, छत्रपति संभाजीनगर में 224 और जालना में 108",
+  "url": "https://theprint.in/india/water-crisis-deepens-in-marathwada-number-of-tankers-doubled-in-just-20-days/2999029/",
+  "added": "2026-12-29",
+  "detail": "There were 428 tankers in all. Nanded had taken over 207 wells.",
+  "detailHi": "कुल 428 टैंकर थे। नांदेड़ में 207 कुएं प्रशासन ने लिए थे।",
+  "districts": [
+   "MH:Jalna",
+   "MH:Aurangabad"
+  ]
  },
  {
   "id": "0729-1",

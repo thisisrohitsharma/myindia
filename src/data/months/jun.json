@@ -1155,6 +1155,29 @@
   "detailHi": "कतर के अमीर ने 23 जून को प्रधानमंत्री मोदी को फोन कर शोक जताया।"
  },
  {
+  "id": "0621-4",
+  "month": 6,
+  "day": 21,
+  "states": [
+   "HR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Haryana reviews repairs at district hospitals in Charkhi Dadri, Mahendragarh, Nuh, Palwal and elsewhere",
+  "hi": "हरियाणा ने चरखी दादरी, महेंद्रगढ़, नूंह, पलवल और दूसरे ज़िला अस्पतालों की मरम्मत की समीक्षा की",
+  "url": "https://www.5dariyanews.com/news/492812-Solar-Panels-to-be-Installed-on-Rooftops-of-Government-Hospitals-and-Medical-Colleges-says-Nayab-Singh-Saini",
+  "added": "2026-12-29",
+  "detail": "Mammography machines are planned for hospitals in Panchkula, Panipat and Karnal. Hospital roofs are to get solar panels.",
+  "detailHi": "पंचकूला, पानीपत और करनाल के अस्पतालों में मैमोग्राफी मशीनें लगनी हैं। अस्पतालों की छतों पर सोलर पैनल लगेंगे।",
+  "detailUrl": "https://www.5dariyanews.com/news/492812-Solar-Panels-to-be-Installed-on-Rooftops-of-Government-Hospitals-and-Medical-Colleges-says-Nayab-Sin",
+  "districts": [
+   "HR:Mahendragarh",
+   "HR:Nuh",
+   "HR:Palwal",
+   "HR:Charkhi Dadri"
+  ]
+ },
+ {
   "id": "0622-1",
   "month": 6,
   "day": 22,
@@ -1554,6 +1577,27 @@
   "detailUrl": "https://www.outlookbusiness.com/industry/indigo-a320-makes-history-becomes-first-passenger-jet-to-land-using-gagan-system-in-india",
   "districts": [
    "RJ:Udaipur"
+  ]
+ },
+ {
+  "id": "0627-5",
+  "month": 6,
+  "day": 27,
+  "states": [
+   "AS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Floods linger in Dibrugarh, Dhemaji and Lakhimpur, affecting 1,541 people",
+  "hi": "डिब्रूगढ़, धेमाजी और लखीमपुर में बाढ़ जारी, 1,541 लोग प्रभावित",
+  "url": "https://www.sentinelassam.com/topheadlines/assam-floods-affect-1541-people-across-three-districts",
+  "added": "2026-12-29",
+  "detail": "More than 1,659 hectares of crops were under water.",
+  "detailHi": "1,659 हेक्टेयर से ज़्यादा फसल पानी में थी।",
+  "districts": [
+   "AS:Dhemaji",
+   "AS:Dibrugarh",
+   "AS:Lakhimpur"
   ]
  },
  {

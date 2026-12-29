@@ -650,6 +650,26 @@
   "detailHi": "सत्तारूढ़ UDF और विपक्षी वाम मोर्चे ने मिलकर इसके खिलाफ वोट दिया। भाजपा के तीन सदस्यों ने समर्थन किया।"
  },
  {
+  "id": "1210-4",
+  "month": 12,
+  "day": 10,
+  "states": [
+   "HR"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Haryana sets a 31 March 2027 deadline for medical colleges in Kaithal and Yamunanagar",
+  "hi": "हरियाणा ने कैथल और यमुनानगर के मेडिकल कॉलेजों के लिए 31 मार्च 2027 की समयसीमा तय की",
+  "url": "https://www.uniindia.com/north-india/development-haryana-mega-projects/273005",
+  "added": "2026-12-29",
+  "detail": "The chief minister also asked for doctors to be hired.",
+  "detailHi": "मुख्यमंत्री ने डॉक्टरों की भर्ती शुरू करने को भी कहा।",
+  "districts": [
+   "HR:Yamunanagar",
+   "HR:Kaithal"
+  ]
+ },
+ {
   "id": "1211-1",
   "month": 12,
   "day": 11,
@@ -966,6 +986,23 @@
   "districts": [
    "AN:South Andaman"
   ]
+ },
+ {
+  "id": "1215-4",
+  "month": 12,
+  "day": 15,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Maharashtra announces a ₹57,557 crore drought relief package",
+  "hi": "महाराष्ट्र ने ₹57,557 करोड़ के सूखा राहत पैकेज की घोषणा की",
+  "url": "https://www.downtoearth.org.in/amp/story/climate-change/maharashtra-drought-nearly-nine-in-10-talukas-affected-as-water-crisis-deepens",
+  "added": "2026-12-29",
+  "detail": "The state had first set aside ₹15,000 crore.",
+  "detailHi": "राज्य ने पहले ₹15,000 करोड़ रखे थे।",
+  "detailUrl": "https://www.moneylife.in/article/maharashtras-drought-the-rain-failed-but-so-did-the-preparation/82521.html"
  },
  {
   "id": "1216-1",
@@ -1665,6 +1702,30 @@
   "added": "2026-12-28"
  },
  {
+  "id": "1225-2",
+  "month": 12,
+  "day": 25,
+  "states": [
+   "JK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Christmas snow covers Shopian, Pulwama and Anantnag and shuts passes in Kupwara and Bandipora",
+  "hi": "क्रिसमस पर शोपियां, पुलवामा और अनंतनाग में बर्फबारी, कुपवाड़ा और बांदीपोरा के दर्रे बंद",
+  "url": "https://www.siasat.com/christmas-snow-wows-kashmir-halts-road-rail-and-air-traffic-3608032/amp/",
+  "added": "2026-12-29",
+  "detail": "It was Srinagar's first major snow of the season. Road, rail and air traffic stopped.",
+  "detailHi": "यह श्रीनगर में मौसम की पहली बड़ी बर्फबारी थी। सड़क, रेल और हवाई यातायात रुक गया।",
+  "detailUrl": "https://www.greaterkashmir.com/weather/seasons-first-major-snowfall-blankets-srinagar-kashmir-plains-12949301",
+  "districts": [
+   "JK:Kupwara",
+   "JK:Bandipora",
+   "JK:Anantnag",
+   "JK:Pulwama",
+   "JK:Shopiyan"
+  ]
+ },
+ {
   "id": "1226-1",
   "month": 12,
   "day": 26,
@@ -1786,6 +1847,73 @@
   "districts": [
    "WB:Kolkata"
   ]
+ },
+ {
+  "id": "1228-1",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Rajya Sabha passes the Railways (Amendment) Bill, with rules for high-speed trains",
+  "hi": "राज्यसभा ने रेल (संशोधन) विधेयक पारित किया, इसमें तेज़ रफ्तार ट्रेनों के नियम भी हैं",
+  "url": "https://www.deccanherald.com/india/parliament-winter-session-live-updates-rss-coined-the-term-vanvasi-rahul-gandhis-remark-triggers-uproar-in-lok-sabha-4269547",
+  "added": "2026-12-29",
+  "detail": "It raises fines, such as ₹3,000 for throwing stones at a train. It still needs the Lok Sabha.",
+  "detailHi": "इसमें जुर्माने बढ़ाए गए हैं, जैसे ट्रेन पर पत्थर फेंकने पर ₹3,000। अभी लोकसभा की मंज़ूरी बाकी है।",
+  "detailUrl": "https://deccanherald.com/india/from-stone-pelting-to-stealing-blankets-railways-bill-proposes-hefty-fines-jail-terms-4267924"
+ },
+ {
+  "id": "1228-2",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Sensex gains 340 points to 82,519 and the Nifty closes at 25,391",
+  "hi": "सेंसेक्स 340 अंक चढ़कर 82,519 पर, निफ्टी 25,391 पर बंद",
+  "url": "https://www.chinimandi.com/sensex-up-340-points-nifty-near-25400/",
+  "added": "2026-12-29",
+  "detail": "Shares fell early in the day and then recovered. Banks, IT and property led the rise.",
+  "detailHi": "दिन की शुरुआत में बाज़ार गिरा, फिर संभल गया। बैंक, आईटी और रियल्टी शेयर सबसे आगे रहे।",
+  "detailUrl": "https://english.dainikjagranmpcg.com/business/sensex-rises-340-points-nifty-gains-110-on-december-28/article-54947"
+ },
+ {
+  "id": "1228-3",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "IN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Lok Sabha debates tribal affairs, with uproar over a remark by Rahul Gandhi",
+  "hi": "लोकसभा में आदिवासी मामलों पर चर्चा, राहुल गांधी की टिप्पणी पर हंगामा",
+  "url": "https://www.deccanherald.com/india/parliament-winter-session-live-updates-rss-coined-the-term-vanvasi-rahul-gandhis-remark-triggers-uproar-in-lok-sabha-4269547",
+  "added": "2026-12-29",
+  "detail": "He said the RSS coined the word vanvasi. The Rajya Sabha was to discuss Adivasi issues the next day.",
+  "detailHi": "उन्होंने कहा कि वनवासी शब्द आरएसएस ने गढ़ा। राज्यसभा में आदिवासी मुद्दों पर चर्चा अगले दिन तय थी।",
+  "detailUrl": "https://indianopinion.org/today-in-india-28-december-2026"
+ },
+ {
+  "id": "1228-4",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Finance Minister Nirmala Sitharaman moves three GST amendment bills in the Rajya Sabha",
+  "hi": "वित्त मंत्री निर्मला सीतारमण ने राज्यसभा में तीन जीएसटी संशोधन विधेयक रखे",
+  "url": "https://www.deccanherald.com/india/parliament-winter-session-live-updates-rss-coined-the-term-vanvasi-rahul-gandhis-remark-triggers-uproar-in-lok-sabha-4269547",
+  "added": "2026-12-29",
+  "detail": "They change the central, integrated and union territory GST laws.",
+  "detailHi": "ये केंद्रीय, एकीकृत और केंद्र शासित प्रदेश जीएसटी कानूनों में बदलाव करते हैं।"
  },
  {
   "id": "1200-2",
