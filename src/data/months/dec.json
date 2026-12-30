@@ -27,7 +27,10 @@
   "title": "Restaurant LPG cylinders rise by ₹20 to ₹2,840 in Delhi; the household price stays put",
   "hi": "दिल्ली में रेस्तरां वाला LPG सिलेंडर ₹20 बढ़कर ₹2,840; घरेलू दाम वही",
   "url": "https://www.goodreturns.in/news/lpg-gas-cylinder-new-rules-december-1-lpg-prices-png-subsidy-ekyc-rules-indane-gas-hp-gas-bharat-gas-1550627.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The household cylinder has cost ₹942 in Delhi since 7 June.",
+  "detailHi": "दिल्ली में घरेलू सिलेंडर 7 जून से ₹942 का है।",
+  "detailUrl": "https://telanganatoday.com/commercial-lpg-cylinder-prices-hiked-domestic-rates-unchanged"
  },
  {
   "id": "1201-2",
@@ -1818,7 +1821,10 @@
   "title": "Winter Session of Parliament opens; it is due to run until 30 December",
   "hi": "संसद का शीतकालीन सत्र शुरू; 30 दिसंबर तक चलना तय",
   "url": "https://ddnews.gov.in/en/parliaments-winter-session-to-be-held-from-december-21-to-30/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It ended on 30 December after seven sittings.",
+  "detailHi": "यह सात बैठकों के बाद 30 दिसंबर को खत्म हुआ।",
+  "detailUrl": "https://newsonair.gov.in/both-houses-of-parliament-adjourned-sine-die-as-winter-session-ends/"
  },
  {
   "id": "1221-5",
@@ -2018,6 +2024,9 @@
   "hi": "संसद ने दिल्ली के अनधिकृत निर्माणों को 2030 तक संरक्षण दिया",
   "url": "https://www.etvbharat.com/en/bharat/live-blog--parliament-winter-session-2026-live-updates-december-23-lok-sabha-rajya-sabha-india-us-trade-deal-nct-bill-fcra-bill-corporate-laws-amendment-bill-narendra-modi-rahul-gandhi-kiren-rijiju-enn26122300507",
   "added": "2026-12-27",
+  "detail": "The earlier protection was to end on 31 December 2026. It now runs to 31 December 2030.",
+  "detailHi": "पहले यह संरक्षण 31 दिसंबर 2026 को खत्म होना था। अब यह 31 दिसंबर 2030 तक है।",
+  "detailUrl": "https://newsonair.gov.in/president-gives-assent-to-national-capital-territory-of-delhi-laws-special-provisions-second-amendment-act-2026/",
   "districts": [
    "DL:Delhi"
   ]
@@ -2133,7 +2142,10 @@
   "title": "Sensex loses 786 points and the Nifty 246 in a broad fall",
   "hi": "चौतरफा गिरावट में सेंसेक्स 786 और निफ्टी 246 अंक टूटा",
   "url": "https://www.niftytrader.in/markets/why-nifty-down-3-25-in-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Sensex closed at 82,179 and the Nifty at 25,280. Foreign investors sold shares worth ₹13,805 crore over the week.",
+  "detailHi": "सेंसेक्स 82,179 और निफ्टी 25,280 पर बंद हुआ। विदेशी निवेशकों ने हफ्ते में ₹13,805 करोड़ के शेयर बेचे।",
+  "detailUrl": "https://telanganatoday.com/markets-post-steepest-weekly-fall"
  },
  {
   "id": "1224-4",
@@ -2204,7 +2216,10 @@
   "title": "PM Modi sends Christmas greetings on Christmas Day",
   "hi": "प्रधानमंत्री मोदी ने क्रिसमस की शुभकामनाएं दीं",
   "url": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2355140&reg=48&lang=2",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "President Droupadi Murmu also sent greetings to Indians at home and abroad.",
+  "detailHi": "राष्ट्रपति द्रौपदी मुर्मू ने भी देश और विदेश में रहने वाले भारतीयों को शुभकामनाएं दीं।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/president-murmu-pm-modi-extend-christmas-greetings-to-people-2017268"
  },
  {
   "id": "1225-2",

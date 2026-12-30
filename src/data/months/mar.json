@@ -691,8 +691,13 @@
   "hi": "प्रधानमंत्री के कार्यक्रम में तिरुचिरापल्ली की करीब ₹5,650 करोड़ की परियोजनाएं",
   "url": "https://ddnews.gov.in/en/pm-modi-to-visit-kerala-and-tamil-nadu-on-march-11-launch-projects-worth-around-rs-16450-crore/",
   "added": "2026-12-27",
+  "detail": "The largest is a ₹3,700 crore piped gas network for the Nilgiris and Erode districts.",
+  "detailHi": "सबसे बड़ी परियोजना नीलगिरि और इरोड ज़िलों के लिए ₹3,700 करोड़ का पाइप गैस नेटवर्क है।",
+  "detailUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2238469&reg=3&lang=2",
   "districts": [
-   "TN:Tiruchirappalli"
+   "TN:Tiruchirappalli",
+   "TN:Nilgiris",
+   "TN:Erode"
   ]
  },
  {
@@ -812,7 +817,10 @@
   "title": "Vinai Kumar Saxena takes office as lieutenant governor of Ladakh",
   "hi": "विनय कुमार सक्सेना ने लद्दाख के उपराज्यपाल का पद संभाला",
   "url": "https://en.wikipedia.org/wiki/Governor_(India)",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He is Ladakh's fourth lieutenant governor and held the same post in Delhi before.",
+  "detailHi": "वे लद्दाख के चौथे उपराज्यपाल हैं और पहले दिल्ली के उपराज्यपाल थे।",
+  "detailUrl": "https://newsonair.gov.in/former-delhi-lieutenant-governor-vinai-kumar-saxena-sworn-in-as-4th-lieutenant-governor-of-ladakh/"
  },
  {
   "id": "0313-2",
@@ -827,6 +835,9 @@
   "hi": "प्रधानमंत्री के दो दिन के असम कार्यक्रम में कोकराझार और गुवाहाटी; रेल कोच फैक्ट्री और पुल शामिल",
   "url": "https://www.newsonair.gov.in/pm-modi-to-visit-assam-launches-and-inaugurates-multiple-projects",
   "added": "2026-12-27",
+  "detail": "Bad weather kept him from Kokrajhar, so he opened its ₹4,570 crore of works by video from Guwahati.",
+  "detailHi": "खराब मौसम के कारण वे कोकराझार नहीं जा सके और ₹4,570 करोड़ के काम गुवाहाटी से वीडियो पर शुरू किए।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2239630&reg=3&lang=2",
   "districts": [
    "AS:Kokrajhar",
    "AS:Kamrup Metropolitan"

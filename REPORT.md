@@ -6,10 +6,10 @@ As of 30 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1382 |
+| Events | 823 | 1387 |
 | Days with an event | 359 | 363 |
 | Districts named by an event | 191 of 724 | 724 of 724 |
-| Events with a second line of detail | 417 | 1174 |
+| Events with a second line of detail | 417 | 1315 |
 
 Days still empty: 30/12, 31/12. The last two had not ended when this was written.
 
@@ -20,11 +20,11 @@ Days still empty: 30/12, 31/12. The last two had not ended when this was written
 | Accidents, disasters | 138 |
 | Environment | 119 |
 | Politics | 115 |
-| Culture, film | 102 |
+| Culture, film | 104 |
 | Law, crime | 86 |
 | Society, education | 86 |
 | Defence | 82 |
-| Sport | 70 |
+| Sport | 73 |
 | World, trade | 54 |
 | Health | 54 |
 | Startups, tech | 48 |
@@ -174,6 +174,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 - Round 26, 30 December. Every one of the 724 districts now has an entry. Six deadly events that were missing were added: the Tarapith hotel fire (17 August) and tainted liquor deaths in East Champaran, Pune, Bhavnagar, Sagar and Nagaland. Four tolls were raised to later counts: Thrissur fireworks unit (17), Kaziranga crash (26), Manipur liquor (17) and Balasore liquor (at least 42; reports of 27 December say over 40). The toll of about 20 for Sagar comes from a PTI count of 9 December, not from the linked report.
 - Round 26 entries dated by the day of the report: Koderma mineral survey (14 February), Gajapati college (20 February), Nadia gold (31 August), Jolarpettai coaches (2 November) and the three AIIMS Bilaspur labs (5 December). The Khowai projects are dated 30 July because the report came out before dawn on 31 July. The Pune, Bhavnagar, Sagar and East Champaran liquor entries are dated near the first deaths, which the reports do not pin to one day. In Manipur, blame for the killings in Kamjong and Tamenglong is disputed, and the entries say so.
 - Round 27, 30 December. Every big event now has a second line. The Sensex chart runs to 30 December. The rupee's record low is now given as nearly 97 on 20 May; the site said 96.53 before. Reports give 96.90 and 96.96. Five entries got an exact day: Skyroot (7 May), Sarvam (15 June), the Budgam encounter (29 September, late evening), the killing of the Mohali Congress chief (16 December) and the rupee's low. The Micron plant is now shown as opened. New: the Uttar Pradesh cabinet's approval of a new name for the Jewar airport (9 October).
+- Round 28, 30 December. A second line for 141 more events, five new events (Vaishali and Praggnanandhaa in chess, hockey gold, the Padma ceremony, Beating Retreat) and 15 more videos. Three counts were corrected: Chhindwara, Nampally and Indore. The Haldia fire title keeps the first count of 20 injured; one district official said 35 or more. The same day the site got a new design and an original background tune.
 - Sensex sources after 19 October: Investing.com for 21 to 23 October and from 30 November. For 8 to 27 November, thehawk.in, with 17 November from ad-hoc-news.de. Market reports from ad-hoc-news.de, dhanarthi.com, planmyreturns.com and riddhisiddhisharebrokers.com for 26 October to 6 November. 26 October is rounded to a whole point, and 27 October is worked out from the next day's change.
 - Reports differ on whether Hashim Moosa took part in the Pahalgam attack; the second line says so. The count of people detained in Delhi on 10 October ranges from about 2,000 to over 7,000; the second line gives both.
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
@@ -184,7 +185,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## Still open
 
 1. 30 and 31 December, once those days are over.
-2. The second line for 208 events, none of them big ones. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 72 events, none of them big ones. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

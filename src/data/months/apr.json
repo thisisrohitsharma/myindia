@@ -517,6 +517,9 @@
   "hi": "युद्धविराम के बाद होर्मुज़ से निकलने वाला पहला भारतीय जहाज़ बना मुंबई आ रहा LPG टैंकर जग विक्रम",
   "url": "https://www.hindustantimes.com/cities/mumbai-news/1st-indian-vessel-crosses-hormuz-strait-after-us-iran-ceasefire-101775935854648.html",
   "added": "2026-12-27",
+  "detail": "It reached Deendayal Port in Kutch, Gujarat, with 20,400 tonnes of LPG by 15 April.",
+  "detailHi": "यह 15 अप्रैल तक 20,400 टन LPG लेकर गुजरात के कच्छ में दीनदयाल बंदरगाह पहुंचा।",
+  "detailUrl": "https://newsonair.gov.in/indian-flagged-vessel-jag-vikram-reaches-deendayal-port-with-20400-metric-tons-of-lpg/",
   "districts": [
    "MH:Mumbai"
   ]
@@ -927,7 +930,14 @@
   "title": "Cabinet approves two rail projects worth ₹24,815 crore in Uttar Pradesh and Andhra Pradesh",
   "hi": "कैबिनेट ने उत्तर प्रदेश और आंध्र प्रदेश में ₹24,815 करोड़ की दो रेल परियोजनाएं मंज़ूर कीं",
   "url": "https://www.narendramodi.in/amp/category/news/cabinet-committee-on-economic-affairs",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "They add two more tracks on Ghaziabad to Sitapur, 403 km, and Nidadavolu to Duvvada, 198 km.",
+  "detailHi": "इनसे गाज़ियाबाद-सीतापुर (403 किमी) और निदादवोलू-दुव्वाडा (198 किमी) पर दो-दो नई पटरियां बिछेंगी।",
+  "detailUrl": "https://telanganatoday.com/cabinet-approves-2-key-railways-projects-for-up-andhra-with-rs-24815-crore-outlay",
+  "districts": [
+   "UP:Ghaziabad",
+   "UP:Sitapur"
+  ]
  },
  {
   "id": "0419-1",

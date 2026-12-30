@@ -253,7 +253,13 @@
   "title": "Magnitude 5.1 earthquake shakes Assam and hurts three people",
   "hi": "असम में 5.1 तीव्रता का भूकंप, तीन लोग घायल",
   "url": "https://timesofindia.indiatimes.com/city/guwahati/5-1-magnitude-quake-hits-ne-3-hurt-in-assam/articleshow/126358895.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It struck Morigaon district at 4:17 am, 50 km below the ground.",
+  "detailHi": "यह मोरीगांव ज़िले में सुबह 4:17 बजे, ज़मीन से 50 किमी नीचे आया।",
+  "detailUrl": "https://morungexpress.com/51-magnitude-earthquake-jolts-assam-no-damage-reported",
+  "districts": [
+   "AS:Morigaon"
+  ]
  },
  {
   "id": "0105-2",

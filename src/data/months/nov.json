@@ -12,6 +12,9 @@
   "hi": "उज्जैन में होटल के अपशिष्ट टैंक में दम घुटने से चार मज़दूरों की मौत",
   "url": "https://indianexpress.com/article/india/ujjain-hote-deaths-suffocation-cleaning-waste-chamber-10945636/",
   "added": "2026-12-27",
+  "detail": "Two others who tried to save them fell ill and were taken to hospital.",
+  "detailHi": "उन्हें बचाने की कोशिश में दो और लोग बीमार हुए और अस्पताल ले जाए गए।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/mp-4-suffocates-to-death-while-cleaning-hotel-waste-chamber-2000889",
   "districts": [
    "MP:Ujjain"
   ]
@@ -256,7 +259,10 @@
   "title": "US sanctions Indian firms and individuals over links to Iran",
   "hi": "ईरान से संबंधों पर अमेरिका ने भारतीय कंपनियों और लोगों पर प्रतिबंध लगाए",
   "url": "https://www.reuters.com/world/india/us-slaps-sanctions-indian-turkish-firms-people-aiding-iran-2026-11-04/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Four Indians and nine companies were listed. The US says the network issued fake ship flags to tankers carrying Iranian oil.",
+  "detailHi": "चार भारतीय और नौ कंपनियां सूची में हैं। अमेरिका का कहना है कि इस नेटवर्क ने ईरानी तेल ले जाने वाले टैंकरों को जहाज़ों के फ़र्ज़ी झंडे दिए।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/11/5/us-sanctions-indian-and-turkish-firms-accused-of-helping-iran"
  },
  {
   "id": "1104-2",
@@ -1285,7 +1291,10 @@
   "title": "PM Modi reaches Manila for the ASEAN-India, East Asia and Quad summits",
   "hi": "प्रधानमंत्री मोदी आसियान-भारत, पूर्वी एशिया और क्वाड सम्मेलनों के लिए मनीला पहुंचे",
   "url": "https://www.mea.gov.in/prime-minister-visits",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He offered free e-visas to tourists from ASEAN countries and held talks with President Marcos.",
+  "detailHi": "उन्होंने आसियान देशों के पर्यटकों के लिए मुफ़्त ई-वीज़ा का प्रस्ताव रखा और राष्ट्रपति मार्कोस से बातचीत की।",
+  "detailUrl": "https://newsonair.gov.in/pm-modi-returns-to-new-delhi-after-a-successful-two-day-visit-to-philippines/"
  },
  {
   "id": "1116-2",
@@ -1409,6 +1418,9 @@
   "hi": "कुलगाम हमले का संदिग्ध मुठभेड़ में मारा गया",
   "url": "https://www.ndtv.com/india-news/lashkar-terrorist-lateef-bhat-killed-in-j-k-encounter-he-was-hiding-inside-mosque-12342224/amp/1",
   "added": "2026-12-27",
+  "detail": "The first of the two men named in the 11 November attack had been killed two days earlier.",
+  "detailHi": "11 नवंबर के हमले में नामज़द दो लोगों में से पहला दो दिन पहले मारा गया था।",
+  "detailUrl": "https://telanganatoday.com/terrorist-involved-in-nov-11-kulgam-attack-on-crpf-men-killed-hunt-on-for-2nd",
   "districts": [
    "JK:Kulgam"
   ]
@@ -1754,6 +1766,9 @@
   "hi": "थ्रिथला के पास बंदूक लाए छात्र से गलती से सहपाठी को गोली लगी",
   "url": "https://www.ndtv.com/india-news/kerala-student-carrying-gun-to-show-off-accidentally-shoots-classmate-12372885",
   "added": "2026-12-27",
+  "detail": "The injured pupil had surgery and was stable. Police booked the other child's mother under the Arms Act.",
+  "detailHi": "घायल छात्र की सर्जरी हुई और हालत स्थिर थी। पुलिस ने दूसरे बच्चे की मां पर शस्त्र कानून में मामला दर्ज किया।",
+  "detailUrl": "https://telanganatoday.com/gunfire-in-keralam-school-student-s-mother-booked",
   "districts": [
    "KL:Palakkad"
   ]

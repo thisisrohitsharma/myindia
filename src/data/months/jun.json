@@ -192,6 +192,9 @@
   "hi": "अहमदाबाद में 4 से 8 जून तक पहली विश्व योगासन चैंपियनशिप",
   "url": "https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/",
   "added": "2026-12-27",
+  "detail": "India won 114 medals, 102 of them gold. Athletes came from 79 countries.",
+  "detailHi": "भारत ने 114 पदक जीते, जिनमें 102 स्वर्ण हैं। 79 देशों के खिलाड़ी आए।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2270424",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -770,7 +773,10 @@
   "title": "PM Modi leaves for France and Slovakia, with the G7 summit on the agenda",
   "hi": "प्रधानमंत्री मोदी फ्रांस और स्लोवाकिया रवाना, G7 सम्मेलन भी कार्यक्रम में",
   "url": "https://www.mea.gov.in/prime-minister-visits",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It was the first visit to Slovakia by an Indian prime minister.",
+  "detailHi": "यह किसी भारतीय प्रधानमंत्री का स्लोवाकिया का पहला दौरा था।",
+  "detailUrl": "https://telanganatoday.com/india-slovakia-forge-comprehensive-partnership-boost-trade-and-defence-ties"
  },
  {
   "id": "0613-3",
@@ -858,7 +864,10 @@
   "title": "LNG carrier Disha becomes the first Indian LNG ship out through Hormuz in three months",
   "hi": "LNG जहाज़ दिशा तीन महीने में होर्मुज़ से निकलने वाला पहला भारतीय LNG जहाज़ बना",
   "url": "https://www.telegraphindia.com/india/indian-lng-carrier-disha-safely-transits-strait-of-hormuz-first-in-three-months-after-us-iran-peace-deal/cid/2165658",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It carried 62,370 tonnes of gas for Dahej in Gujarat.",
+  "detailHi": "इसमें गुजरात के दहेज के लिए 62,370 टन गैस थी।",
+  "detailUrl": "https://newsonair.gov.in/first-indian-lng-tanker-disha-safely-crosses-the-strait-of-hormuz/"
  },
  {
   "id": "0615-4",
@@ -1484,7 +1493,10 @@
   "title": "CUET-UG results are declared",
   "hi": "CUET-UG के नतीजे घोषित",
   "url": "https://blog.indiaresults.com/news/upcoming-results/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "About 11.64 lakh of the 15.69 lakh registered candidates sat the test.",
+  "detailHi": "15.69 लाख पंजीकृत उम्मीदवारों में से करीब 11.64 लाख ने परीक्षा दी।",
+  "detailUrl": "https://telanganatoday.com/cuet-ug-2026-results-out-one-candidate-scores-100-percentile-in-four-subjects"
  },
  {
   "id": "0624-1",
@@ -2061,7 +2073,10 @@
   "title": "CBI arrests an IAS officer and two ex-bankers in a ₹504 crore public funds case",
   "hi": "₹504 करोड़ के सरकारी धन मामले में CBI ने एक IAS अधिकारी और दो पूर्व बैंककर्मियों को गिरफ्तार किया",
   "url": "https://www.thehindu.com/news/national/cbi-arrests-ias-official-in-haryana-govt-funds-misappropriation-case/article71166651.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The CBI says money from eight Haryana departments was moved out through one bank branch in Chandigarh.",
+  "detailHi": "CBI का कहना है कि हरियाणा के आठ विभागों का पैसा चंडीगढ़ की एक बैंक शाखा से निकाला गया।",
+  "detailUrl": "https://telanganatoday.com/cbi-arrests-senior-ias-officer-in-rs-60-crore-haryana-embezzlement-case"
  },
  {
   "id": "0630-5",
@@ -2076,6 +2091,9 @@
   "hi": "पूर्व मेदिनीपुर के पेट्रोकेमिकल प्लांट में आग, कम से कम 20 घायल",
   "url": "https://apnews.com/article/india-fire-naphtha-pipeline-8afe62030efd95f585c0e8e0d27a22d1",
   "added": "2026-12-27",
+  "detail": "It broke out at Haldia Petrochemicals. A district official put the number with burns at 35 or more.",
+  "detailHi": "आग हल्दिया पेट्रोकेमिकल्स में लगी। एक ज़िला अधिकारी ने झुलसे लोगों की संख्या 35 या उससे ज़्यादा बताई।",
+  "detailUrl": "https://telanganatoday.com/massive-fire-breaks-out-at-bengals-haldia-refinery-scores-injured",
   "districts": [
    "WB:Purba Medinipur"
   ]

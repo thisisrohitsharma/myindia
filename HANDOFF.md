@@ -4,7 +4,7 @@ Read this first, then WORKPLAN.md and REPORT.md. Written 30 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 1382 events on 363 days, 1174 with a second line. 12 events, none of them big, still link to exam-preparation sites.
+- State: 1387 events on 363 days, 1315 with a second line. 12 events, none of them big, still link to exam-preparation sites.
 
 ## Rules
 
@@ -50,7 +50,7 @@ The big events listed at the end, then the other events that link to exam-prepar
 3. Add an event only with a source that gives its date. Search the archive first so that nothing is added twice.
 4. Give every new event a second line, and a district in `scripts/places.txt` when the source names one.
 5. 30 and 31 December can be filled only once those days are over.
-6. Then: more videos (9 now, 24 wanted), events for Daman and Diu.
+6. Then: events for Daman and Diu.
 
 ### C. Improve the interface
 

@@ -1523,7 +1523,10 @@
   "hi": "प्रधानमंत्री मोदी दो दिन के दौरे पर इज़राइल पहुंचे",
   "url": "https://www.thestatesman.com/india/pm-modi-receives-guard-of-honour-during-state-visit-to-israel-1503562775.html",
   "added": "2026-12-27",
-  "video": "ntvthl9oPRo"
+  "video": "ntvthl9oPRo",
+  "detail": "The two sides signed more than a dozen agreements, and Israel agreed to admit 50,000 more Indians.",
+  "detailHi": "दोनों देशों ने एक दर्जन से ज़्यादा समझौते किए और इज़राइल 50,000 और भारतीयों को लेने पर राज़ी हुआ।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/2/26/india-and-israel-pledge-to-boost-cooperation-on-trade-defence"
  },
  {
   "id": "0225-2",
@@ -1920,6 +1923,9 @@
   "hi": "प्रधानमंत्री के कार्यक्रम में अजमेर की ₹16,680 करोड़ से ज़्यादा की परियोजनाएं",
   "url": "https://www.newsonair.gov.in/page/274/?cat=state",
   "added": "2026-12-27",
+  "detail": "He also started the national HPV vaccine drive there, and over 21,000 recruits got job letters.",
+  "detailHi": "उन्होंने वहीं से देशभर का HPV टीकाकरण अभियान शुरू किया, और 21,000 से ज़्यादा लोगों को नियुक्ति पत्र मिले।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2233887&reg=3&lang=1",
   "districts": [
    "RJ:Ajmer"
   ]

@@ -1,10 +1,10 @@
 # Work sheet
 
-1382 events on 363 days, as of 30 December 2026. 20 of 35 steps are done.
+1387 events on 363 days, as of 30 December 2026. 21 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 1382 of 1382 |
+| 1 | Event text in Hindi for every entry | Done | 1387 of 1387 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -35,8 +35,8 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Done | Every state has a district map. All 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 1174 of 1382 |
-| 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
+| 32 | Two-line summaries for each event | Partly | 1315 of 1387 |
+| 33 | Videos | Done | 24 of 24. All exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
 

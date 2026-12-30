@@ -297,7 +297,10 @@
   "title": "Centre lists 23 Jaish and Lashkar operatives as terrorists",
   "hi": "केंद्र ने जैश और लश्कर के 23 सदस्यों को आतंकवादी घोषित किया",
   "url": "https://indianexpress.com/article/india/centre-designates-23-jem-let-operatives-terrorists-jk-attack-links-10770706/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Home Ministry named them under the anti-terror law, UAPA. All 23 are based in Pakistan.",
+  "detailHi": "गृह मंत्रालय ने आतंकवाद विरोधी कानून UAPA के तहत यह सूची जारी की। सभी 23 पाकिस्तान में हैं।",
+  "detailUrl": "https://telanganatoday.com/centre-designates-23-pakistan-based-operatives-as-terrorists-under-uapa"
  },
  {
   "id": "0704-2",
@@ -435,7 +438,13 @@
   "title": "NIA names Lashkar founder Hafiz Saeed as an accused in the Pahalgam attack",
   "hi": "पहलगाम हमले में NIA ने लश्कर संस्थापक हाफिज़ सईद को आरोपी बनाया",
   "url": "https://www.thehindu.com/news/national/nia-names-let-founder-hafiz-saeed-as-accused-in-pahalgam-terror-attack/article71188788.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The added chargesheet went to the special NIA court in Jammu. The 2025 attack killed 26 people.",
+  "detailHi": "यह पूरक आरोपपत्र जम्मू की विशेष NIA अदालत में दाखिल हुआ। 2025 के हमले में 26 लोगों की जान गई थी।",
+  "detailUrl": "https://telanganatoday.com/nia-charges-let-chief-hafiz-saeed-in-pahalgam-attack",
+  "districts": [
+   "JK:Jammu"
+  ]
  },
  {
   "id": "0706-3",
@@ -449,7 +458,10 @@
   "title": "Madhya Pradesh is first to form a Waqf Board under the new law, with two Hindu members",
   "hi": "नए कानून के तहत वक्फ बोर्ड बनाने वाला मध्य प्रदेश पहला राज्य; दो हिंदू सदस्य",
   "url": "https://www.thehindu.com/news/national/madhya-pradesh/madhya-pradesh-waqf-board-reorganised-hindu-members-included/article71188097.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The board has ten members. Congress objected, as the Supreme Court has yet to rule on the law.",
+  "detailHi": "बोर्ड में दस सदस्य हैं। कांग्रेस ने आपत्ति की, क्योंकि कानून पर सुप्रीम कोर्ट का फैसला बाकी है।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/madhya-pradesh-congress-to-challenge-mp-waqf-boards-reconstitution-incorporation-of-hindu-members-in-sc-1969097"
  },
  {
   "id": "0706-4",
@@ -1385,7 +1397,10 @@
   "title": "Supreme Court asks AIIMS to set up a medical board on convicted preacher Asaram's bail plea",
   "hi": "दोषी आसाराम की ज़मानत अर्ज़ी पर सुप्रीम कोर्ट ने एम्स से मेडिकल बोर्ड बनाने को कहा",
   "url": "https://www.thestatesman.com/india/supreme-court-aiims-medical-board-asaram-interim-bail-1503619130.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The board said he did not need to be in hospital, and the court refused interim bail on 6 August.",
+  "detailHi": "बोर्ड ने कहा कि उसे अस्पताल में भर्ती करने की ज़रूरत नहीं, और कोर्ट ने 6 अगस्त को अंतरिम ज़मानत से इनकार किया।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/supreme-court-denies-interim-bail-to-asaram-1977177"
  },
  {
   "id": "0721-4",
