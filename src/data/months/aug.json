@@ -867,6 +867,25 @@
   "detailHi": "GI टैग वाला सामान ONDC और सरकारी GeM पोर्टल पर लाया जाएगा।"
  },
  {
+  "id": "0811-4",
+  "month": 8,
+  "day": 11,
+  "states": [
+   "ML"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on water and road projects worth about ₹16.5 crore in South West Khasi Hills",
+  "hi": "दक्षिण पश्चिम खासी हिल्स में करीब ₹16.5 करोड़ की पानी और सड़क परियोजनाएं शुरू",
+  "url": "https://highlandpost.com/rs-16-5-cr-water-road-projects-launched-in-swkh/",
+  "added": "2026-12-30",
+  "detail": "Most of it, ₹15.05 crore, is for the Jakrem water supply scheme. The road leads to Mawbasa.",
+  "detailHi": "इसमें से ₹15.05 करोड़ जकरेम जल योजना के लिए हैं। सड़क मॉबासा तक जाती है।",
+  "districts": [
+   "ML:South West Khasi Hills"
+  ]
+ },
+ {
   "id": "0812-2",
   "month": 8,
   "day": 12,
@@ -1521,6 +1540,25 @@
    "OD:Kendrapara",
    "OD:Bhadrak",
    "OD:Jajpur"
+  ]
+ },
+ {
+  "id": "0821-3",
+  "month": 8,
+  "day": 21,
+  "states": [
+   "MZ"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Mizoram considers a one-time grant for the Mara council as a new district office opens in Siaha",
+  "hi": "मिज़ोरम मारा परिषद को एक बार का अनुदान देने पर विचार कर रहा है; सियाहा में नया ज़िला कार्यालय खुला",
+  "url": "https://www.indiatodayne.in/mizoram/story/mizoram-govt-mulling-one-time-grant-for-mara-council-to-ease-financial-strain-cm-1441267-2026-08-22",
+  "added": "2026-12-30",
+  "detail": "The council has 25 members and is short of money. Chief Minister Lalduhoma spoke at the opening of the office.",
+  "detailHi": "परिषद में 25 सदस्य हैं और उसके पास पैसे की कमी है। मुख्यमंत्री लालदुहोमा कार्यालय के उद्घाटन पर बोले।",
+  "districts": [
+   "MZ:Saiha"
   ]
  },
  {

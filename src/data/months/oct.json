@@ -138,6 +138,26 @@
   ]
  },
  {
+  "id": "1003-3",
+  "month": 10,
+  "day": 3,
+  "states": [
+   "AS"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Nine people are arrested over cattle smuggling in South Salmara and Dhubri",
+  "hi": "दक्षिण सालमारा और धुबरी में पशु तस्करी के आरोप में नौ लोग गिरफ्तार",
+  "url": "https://www.indiatodayne.in/amp/assam/story/nine-cattle-smugglers-arrested-24-cows-rescued-in-assams-south-salmara-dhubri-1458743-2026-10-04",
+  "added": "2026-12-30",
+  "detail": "Police rescued 24 cattle and found a boat. The raids were in the river islands of South Salmara and in Dhubri.",
+  "detailHi": "पुलिस ने 24 मवेशी छुड़ाए और एक नाव बरामद की। छापे दक्षिण सालमारा के नदी द्वीपों और धुबरी में पड़े।",
+  "districts": [
+   "AS:South Salmara Mankachar",
+   "AS:Dhubri"
+  ]
+ },
+ {
   "id": "1004-1",
   "month": 10,
   "day": 4,
@@ -996,6 +1016,25 @@
   ]
  },
  {
+  "id": "1018-2",
+  "month": 10,
+  "day": 18,
+  "states": [
+   "HR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "NIA charges four more people over a 2025 grenade attack in Sirsa",
+  "hi": "सिरसा में 2025 के ग्रेनेड हमले में एनआईए ने चार और लोगों पर आरोप पत्र दाखिल किया",
+  "url": "https://theprint.in/india/grenade-attack-near-sirsa-women-police-station-nia-chargesheets-four-accused/3075074/",
+  "added": "2026-12-30",
+  "detail": "The attack was near a women's police station on 25 November 2025. The agency says handlers abroad were behind it.",
+  "detailHi": "हमला 25 नवंबर 2025 को महिला थाने के पास हुआ था। एजेंसी के अनुसार इसके पीछे विदेश में बैठे लोग थे।",
+  "districts": [
+   "HR:Sirsa"
+  ]
+ },
+ {
   "id": "1019-1",
   "month": 10,
   "day": 19,
@@ -1414,6 +1453,25 @@
   ]
  },
  {
+  "id": "1026-6",
+  "month": 10,
+  "day": 26,
+  "states": [
+   "MH"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Two tigers attack farm workers in Bhandara district, killing one",
+  "hi": "भंडारा ज़िले में दो बाघों का मज़दूरों पर हमला, एक की मौत",
+  "url": "https://www.uniindia.com/west-india/wildlife-maha-man/226719",
+  "added": "2026-12-30",
+  "detail": "He was 28. The group was walking home to Basora village in the evening; his four co-workers were not hurt.",
+  "detailHi": "वे 28 साल के थे। समूह शाम को बसोरा गांव लौट रहा था; साथ के चार मज़दूरों को चोट नहीं आई।",
+  "districts": [
+   "MH:Bhandara"
+  ]
+ },
+ {
   "id": "1027-1",
   "month": 10,
   "day": 27,
@@ -1511,6 +1569,25 @@
   ]
  },
  {
+  "id": "1028-3",
+  "month": 10,
+  "day": 28,
+  "states": [
+   "ML"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "West Khasi Hills district marks 50 years at Nongstoin",
+  "hi": "पश्चिम खासी हिल्स ज़िले के 50 साल पूरे, नोंगस्टोइन में समारोह",
+  "url": "https://hubnetwork.in/west-khasi-hills-marks-50-years-meghalaya-cm-highlights-development-priorities/",
+  "added": "2026-12-30",
+  "detail": "The district was formed in 1976. Two newer districts were later carved out of it, in 2012 and 2021.",
+  "detailHi": "यह ज़िला 1976 में बना था। बाद में 2012 और 2021 में इससे दो नए ज़िले बने।",
+  "districts": [
+   "ML:West Khasi Hills"
+  ]
+ },
+ {
   "id": "1029-1",
   "month": 10,
   "day": 29,
@@ -1586,6 +1663,25 @@
   "detail": "It is part of a $108 million loan signed in January. The state received ₹205.49 crore.",
   "detailHi": "यह जनवरी में हुए 10.8 करोड़ डॉलर के कर्ज़ का हिस्सा है। राज्य को ₹205.49 करोड़ मिले।",
   "detailUrl": "https://www.theweek.in/wire-updates/national/2026/11/07/adb-releases-first-tranche-of-usd-108-million-loan-for-mizoram-healthcare-scheme.html"
+ },
+ {
+  "id": "1029-5",
+  "month": 10,
+  "day": 29,
+  "states": [
+   "ML"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "East Garo Hills gets road projects worth ₹47.60 crore",
+  "hi": "पूर्वी गारो हिल्स को ₹47.60 करोड़ की सड़क परियोजनाएं",
+  "url": "https://www.indiatodayne.in/meghalaya/story/meghalaya-cm-inaugurates-rs-4760-crore-road-projects-in-east-garo-hills-1469066-2026-10-29",
+  "added": "2026-12-30",
+  "detail": "They cover about 24 km, including roads inside Williamnagar town. Rental homes costing ₹3.60 crore were opened too.",
+  "detailHi": "ये करीब 24 किमी की हैं, जिनमें विलियमनगर शहर की सड़कें शामिल हैं। ₹3.60 करोड़ के किराए के घर भी शुरू हुए।",
+  "districts": [
+   "ML:East Garo Hills"
+  ]
  },
  {
   "id": "1030-1",

@@ -129,6 +129,25 @@
   ]
  },
  {
+  "id": "1102-4",
+  "month": 11,
+  "day": 2,
+  "states": [
+   "MH"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Buldhana reports 111 farmer suicides from January to October",
+  "hi": "बुलढाणा में जनवरी से अक्टूबर तक 111 किसानों की आत्महत्या",
+  "url": "https://www.uniindia.com/west-india/buldhana-111-farmer-suicides/233927",
+  "added": "2026-12-30",
+  "detail": "The report points to drought, failed crops, debt and too little irrigation.",
+  "detailHi": "रिपोर्ट में सूखा, फसल खराब होना, कर्ज़ और सिंचाई की कमी को वजह बताया गया है।",
+  "districts": [
+   "MH:Buldhana"
+  ]
+ },
+ {
   "id": "1103-1",
   "month": 11,
   "day": 3,
@@ -1283,6 +1302,25 @@
   "hi": "भटककर बांग्लादेश सीमा पार गया BSF जवान उसी दिन लौटाया गया",
   "url": "https://www.dnaindia.com/world/report-india-bangladesh-border-tension-escalates-bsf-jawan-captured-detained-by-bgb-3224239/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1117-4",
+  "month": 11,
+  "day": 17,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Shirdi airport is to get a five-star hotel under a deal with the Tata group's hotel company",
+  "hi": "शिरडी हवाई अड्डे पर टाटा समूह की होटल कंपनी के साथ पांच सितारा होटल का समझौता",
+  "url": "https://www.freepressjournal.in/mumbai/soon-a-taj-group-hotel-at-shirdi-airport-madc-ihcl-sign-agreement-for-a-100-key-five-star-property",
+  "added": "2026-12-30",
+  "detail": "It will have at least 100 rooms on 3.7 acres leased for 49 years. Shirdi is in Ahilyanagar district.",
+  "detailHi": "इसमें 49 साल की लीज़ वाली 3.7 एकड़ ज़मीन पर कम से कम 100 कमरे होंगे। शिरडी अहिल्यानगर ज़िले में है।",
+  "districts": [
+   "MH:Ahmednagar"
+  ]
  },
  {
   "id": "1118-1",

@@ -955,8 +955,29 @@
   "hi": "प्रयागराज में इंजन फेल होने पर वायुसेना का प्रशिक्षण विमान तालाब में उतरा; कोई घायल नहीं",
   "url": "https://www.indiatvnews.com/uttar-pradesh/small-aircraft-crashes-into-pond-near-kp-college-in-prayagraj-watch-the-video-reactions-injuries-casualties-latest-updates-2026-01-21-1026810",
   "added": "2026-12-27",
+  "detail": "It was a microlight aircraft with two people on board. Divers of the disaster response force went to the pond.",
+  "detailHi": "यह दो लोगों वाला माइक्रोलाइट विमान था। आपदा राहत बल के गोताखोर तालाब पर पहुंचे।",
   "districts": [
    "UP:Prayagraj"
+  ]
+ },
+ {
+  "id": "0121-3",
+  "month": 1,
+  "day": 21,
+  "states": [
+   "ML"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Baghmara in South Garo Hills hosts the state-level Meghalaya Day for the first time",
+  "hi": "दक्षिण गारो हिल्स के बाघमारा में पहली बार राज्य स्तरीय मेघालय दिवस",
+  "url": "https://highlandpost.com/baghmara-in-the-spotlight-on-meghalaya-day-2026/",
+  "added": "2026-12-30",
+  "detail": "Chief Minister Conrad Sangma announced a ₹140 crore water supply project there and a better hospital.",
+  "detailHi": "मुख्यमंत्री कॉनराड संगमा ने वहां ₹140 करोड़ की जल परियोजना और बेहतर अस्पताल की घोषणा की।",
+  "districts": [
+   "ML:South Garo Hills"
   ]
  },
  {
@@ -1048,6 +1069,25 @@
   "detailHi": "इन पर कुल ₹47 लाख का इनाम था। इन्होंने पांच हथियार सौंपे।",
   "districts": [
    "CG:Dhamtari"
+  ]
+ },
+ {
+  "id": "0123-3",
+  "month": 1,
+  "day": 23,
+  "states": [
+   "JK"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Security forces kill a Jaish-e-Mohammed militant from Pakistan in Kathua",
+  "hi": "कठुआ में सुरक्षा बलों ने पाकिस्तान के जैश-ए-मोहम्मद के आतंकी को मार गिराया",
+  "url": "https://www.indiatvnews.com/jammu-and-kashmir/jk-jaish-terrorist-killed-in-gunfight-with-security-forces-in-kathua-2026-01-23-1027211",
+  "added": "2026-12-30",
+  "detail": "It happened in the Billawar area. A local person held hostage was freed first, and an M4 rifle was found.",
+  "detailHi": "घटना बिलावर इलाके में हुई। पहले बंधक बनाए गए एक स्थानीय व्यक्ति को छुड़ाया गया; एक एम4 राइफल मिली।",
+  "districts": [
+   "JK:Kathua"
   ]
  },
  {

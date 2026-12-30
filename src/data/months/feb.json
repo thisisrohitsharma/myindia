@@ -414,7 +414,10 @@
   "hi": "सिउड़ी में सड़क पुल खुला और आसनसोल-बोकारो ट्रेन को हरी झंडी",
   "url": "https://www.indiablooms.com/news/new-bridges-trains-to-transform-poll-bound-west-bengals-connectivity-see-details/details",
   "added": "2026-12-28",
+  "detail": "The bridge cost ₹42 crore. The train was due to run regularly from 10 February, through Purulia.",
+  "detailHi": "पुल पर ₹42 करोड़ लगे। ट्रेन 10 फरवरी से पुरुलिया होते हुए नियमित चलनी थी।",
   "districts": [
+   "WB:Purulia",
    "WB:Birbhum",
    "JH:Bokaro"
   ]
@@ -516,6 +519,27 @@
   "detail": "Of this, $125 million is a loan in rupees and $50 million a grant.",
   "detailHi": "इसमें 12.5 करोड़ डॉलर रुपये में कर्ज़ और 5 करोड़ डॉलर अनुदान है।",
   "detailUrl": "https://www.tribuneindia.com/news/world/from-joint-vision-to-economic-package-india-reinforces-seychelles-as-a-key-pillar-of-mahasagar/"
+ },
+ {
+  "id": "0209-6",
+  "month": 2,
+  "day": 9,
+  "states": [
+   "MZ"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Mizoram has recorded the biometrics of 93% of its refugees from Myanmar",
+  "hi": "मिज़ोरम ने म्यांमार के 93% शरणार्थियों का बायोमेट्रिक रिकॉर्ड पूरा किया",
+  "url": "https://assamtribune.com/north-east/mizoram-completes-93-biometric-enrolment-of-myanmar-refugees-across-11-districts-1606936",
+  "added": "2026-12-30",
+  "detail": "Champhai has the most, with 12,083 enrolled. Hnahthial had finished about 95% and Lawngtlai about 73%.",
+  "detailHi": "सबसे ज़्यादा 12,083 चम्फाई में दर्ज हुए। हनाहथियाल में करीब 95% और लॉन्गतलाई में करीब 73% काम हुआ था।",
+  "districts": [
+   "MZ:Lawngtlai",
+   "MZ:Hnahthial",
+   "MZ:Champhai"
+  ]
  },
  {
   "id": "0210-1",

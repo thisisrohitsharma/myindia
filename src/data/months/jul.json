@@ -1159,6 +1159,26 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0719-3",
+  "month": 7,
+  "day": 19,
+  "states": [
+   "JK"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Landslides after heavy rain kill at least 11 people in Rajouri and Poonch",
+  "hi": "भारी बारिश के बाद राजौरी और पुंछ में भूस्खलन, कम से कम 11 लोगों की मौत",
+  "url": "https://newsonair.gov.in/jk-at-least-11-killed-several-missing-after-heavy-rains-triggered-landslides-in-rajouri-and-poonch/",
+  "added": "2026-12-30",
+  "detail": "Seven others were missing. Villages in the Surankote area were worst hit.",
+  "detailHi": "सात और लोग लापता थे। सुरनकोट इलाके के गांवों में सबसे ज़्यादा नुकसान हुआ।",
+  "districts": [
+   "JK:Rajouri",
+   "JK:Punch"
+  ]
+ },
+ {
   "id": "0720-1",
   "month": 7,
   "day": 20,
@@ -1475,6 +1495,8 @@
   "hi": "सुप्रीम कोर्ट ने ताज क्षेत्र प्राधिकरण को गैर-प्रदूषणकारी MSME के लंबित आवेदन निपटाने दिए",
   "url": "https://www.deccanherald.com/india/supreme-court-allows-processing-of-400-msme-applications-in-taj-trapezium-zone-with-strict-safeguards-4084405",
   "added": "2026-12-27",
+  "detail": "Nearly 400 applications were waiting. If an expert at the meeting says a unit pollutes, it will need the court's permission.",
+  "detailHi": "करीब 400 आवेदन लंबित थे। बैठक में कोई विशेषज्ञ इकाई को प्रदूषण वाली बताए तो अदालत की अनुमति लेनी होगी।",
   "districts": [
    "UP:Agra"
   ]
@@ -1510,6 +1532,25 @@
   "detailHi": "मुख्यमंत्री माणिक साहा ने इसे सरकार और निजी संस्थाओं का साझा काम बताया। गाड़ियां घर-घर से कचरा लेंगी।",
   "districts": [
    "TR:West Tripura"
+  ]
+ },
+ {
+  "id": "0723-6",
+  "month": 7,
+  "day": 23,
+  "states": [
+   "MZ"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Mizoram Police seize drugs worth about ₹23 crore in four days and arrest 11 people",
+  "hi": "मिज़ोरम पुलिस ने चार दिन में करीब ₹23 करोड़ के नशीले पदार्थ पकड़े, 11 गिरफ्तार",
+  "url": "https://nenews.in/mizoram/mizoram-police-seize-drugs-worth-rs-23-23-crore-arrest-11-in-separate-operations/58410/",
+  "added": "2026-12-30",
+  "detail": "The largest haul was in Kolasib: 15 kg of methamphetamine tablets worth about ₹12 crore.",
+  "detailHi": "सबसे बड़ी बरामदगी कोलासिब में हुई: करीब ₹12 करोड़ की 15 किलो मेथामफेटामाइन गोलियां।",
+  "districts": [
+   "MZ:Kolasib"
   ]
  },
  {
@@ -1809,6 +1850,26 @@
   ]
  },
  {
+  "id": "0727-5",
+  "month": 7,
+  "day": 27,
+  "states": [
+   "JK"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "At least 20 people are reported killed as a protest march is stopped in Pakistan-occupied Kashmir",
+  "hi": "पाकिस्तान के कब्ज़े वाले कश्मीर में विरोध मार्च रोके जाने पर कम से कम 20 लोगों की मौत की खबर",
+  "url": "https://telanganatoday.com/20-killed-in-jaac-long-march-crackdown-in-pok",
+  "added": "2026-12-30",
+  "detail": "The figure is from the protest committee. The march set out from the Mirpur side for Muzaffarabad, and the deaths were in Rawalakot.",
+  "detailHi": "यह संख्या विरोध समिति की है। मार्च मीरपुर की ओर से मुज़फ़्फ़राबाद के लिए निकला था और मौतें रावलकोट में हुईं।",
+  "districts": [
+   "JK:Muzaffarabad",
+   "JK:Mirpur"
+  ]
+ },
+ {
   "id": "0728-1",
   "month": 7,
   "day": 28,
@@ -1965,7 +2026,9 @@
   "title": "Lok Sabha passes the births and deaths registration amendment without debate",
   "hi": "लोकसभा ने जन्म-मृत्यु पंजीकरण संशोधन बिना बहस पारित किया",
   "url": "https://www.siasat.com/ls-passes-births-and-deaths-amendment-bill-amid-protests-3516484/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "A birth or death reported more than two years late would need a judicial magistrate's order. Shorter delays stay with executive officers.",
+  "detailHi": "दो साल से ज़्यादा देर से बताए गए जन्म या मृत्यु के लिए न्यायिक मजिस्ट्रेट का आदेश चाहिए होगा। कम देरी के मामले कार्यपालक अधिकारी ही देखेंगे।"
  },
  {
   "id": "0731-2",
@@ -1993,7 +2056,9 @@
   "title": "Varsha Ashok Aglawe becomes the first woman to head the Geological Survey of India",
   "hi": "वर्षा अशोक अगलावे भारतीय भूवैज्ञानिक सर्वेक्षण की पहली महिला प्रमुख बनीं",
   "url": "https://www.deccanherald.com/india/varsha-ashok-aglawe-becomes-first-woman-gsi-director-general-in-176-year-history-4095124",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "She studies fossils and joined the survey in 1992. She is its 54th head in 176 years.",
+  "detailHi": "वे जीवाश्मों की विशेषज्ञ हैं और 1992 में सर्वेक्षण से जुड़ीं। 176 साल में वे इसकी 54वीं प्रमुख हैं।"
  },
  {
   "id": "0731-4",

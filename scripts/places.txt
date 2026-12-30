@@ -249,3 +249,7 @@ Roing|AR|Lower Dibang Valley
 Devanahalli|KA|Bengaluru Rural
 Nawanshahr|PB|Shahid Bhagat Singh Nagar
 Anandpur Sahib|PB|Rupnagar
+Poonch|JK|Punch
+Ahilyanagar|MH|Ahmednagar
+Siaha|MZ|Saiha
+South Salmara|AS|South Salmara Mankachar

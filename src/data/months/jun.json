@@ -371,6 +371,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0607-2",
+  "month": 6,
+  "day": 7,
+  "states": [
+   "HR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Jhajjar sets up a squad to inspect factories after fires in Bahadurgarh",
+  "hi": "बहादुरगढ़ में आग की घटनाओं के बाद झज्जर में कारखानों की जांच के लिए दल बना",
+  "url": "https://newswav.com/article/industrial-units-in-jhajjar-under-scanner-after-fire-tragedies-A2606_Wbhv9P",
+  "added": "2026-12-30",
+  "detail": "The fires killed two people and hurt several workers. Safety orders for the district were to run until 3 August.",
+  "detailHi": "इन आग की घटनाओं में दो लोगों की मौत हुई और कई मज़दूर घायल हुए। ज़िले के सुरक्षा आदेश 3 अगस्त तक लागू रहने थे।",
+  "districts": [
+   "HR:Jhajjar"
+  ]
+ },
+ {
   "id": "0608-2",
   "month": 6,
   "day": 8,
@@ -1718,7 +1737,12 @@
   "title": "State teacher eligibility test postponed a day before the exam over a suspected leak",
   "hi": "लीक के शक में राज्य शिक्षक पात्रता परीक्षा एक दिन पहले टाली गई",
   "url": "https://www.freepressjournal.in/education/maharashtra-teachers-eligibility-test-2026-postponed-after-alleged-paper-leak-official-msce-notice-issued",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Police raided a place in Bhiwandi and found questions that matched the paper. The test was to be held at 1,028 centres.",
+  "detailHi": "पुलिस को भिवंडी में छापे में पेपर से मिलते सवाल मिले। परीक्षा 1,028 केंद्रों पर होनी थी।",
+  "districts": [
+   "MH:Thane"
+  ]
  },
  {
   "id": "0627-4",
@@ -1919,7 +1943,9 @@
   "title": "Congress files a privilege notice against Rajnath Singh over Operation Sindoor casualty statements",
   "hi": "ऑपरेशन सिंदूर में हताहतों के बयान पर कांग्रेस ने राजनाथ सिंह के खिलाफ विशेषाधिकार नोटिस दिया",
   "url": "https://www.deccanherald.com/india/minister-misled-parliament-on-military-casualties-during-op-sindoor-congress-submits-breach-of-privilege-notice-against-rajnath-singh-4057005",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The minister had told the Lok Sabha in July 2025 that no soldier was killed. Six who died were later named at the National War Memorial.",
+  "detailHi": "मंत्री ने जुलाई 2025 में लोकसभा में कहा था कि कोई सैनिक नहीं मारा गया। बाद में राष्ट्रीय युद्ध स्मारक पर छह मृतकों के नाम आए।"
  },
  {
   "id": "0630-3",

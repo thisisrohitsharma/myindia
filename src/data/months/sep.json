@@ -852,7 +852,30 @@
   "title": "Cabinet approves eight rail projects in nine states worth over ₹20,800 crore",
   "hi": "कैबिनेट ने नौ राज्यों में ₹20,800 करोड़ से ज़्यादा की आठ रेल परियोजनाएं मंज़ूर कीं",
   "url": "https://newsonair.gov.in/union-cabinet-approves-seven-high-density-railway-corridors-for-four-laning/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "They add about 1,196 km of track and are due by 2029-30. Five of the projects are in four southern states.",
+  "detailHi": "इनसे करीब 1,196 किमी पटरी बढ़ेगी और काम 2029-30 तक होना है। पांच परियोजनाएं चार दक्षिणी राज्यों में हैं।"
+ },
+ {
+  "id": "0909-5",
+  "month": 9,
+  "day": 9,
+  "states": [
+   "MZ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Landslides cut roads in Mizoram and block a water project for Aizawl",
+  "hi": "मिज़ोरम में भूस्खलन से सड़कें कटीं और आइज़ोल की जल परियोजना रुकी",
+  "url": "https://www.indiatodayne.in/mizoram/story/mizoram-minister-urges-alertness-as-heavy-rains-trigger-landslides-disrupt-roads-1448770-2026-09-09",
+  "added": "2026-12-30",
+  "detail": "Mamit had 54 mm of rain in a day and Khawzawl 28.5 mm. People were asked to report slides on a phone app.",
+  "detailHi": "एक दिन में ममित में 54 मिमी और खॉज़ॉल में 28.5 मिमी बारिश हुई। लोगों से फोन ऐप पर भूस्खलन की सूचना देने को कहा गया।",
+  "districts": [
+   "MZ:Khawzawl",
+   "MZ:Aizawl",
+   "MZ:Mamit"
+  ]
  },
  {
   "id": "0910-1",
@@ -1219,6 +1242,25 @@
   "detailHi": "यहां पुराने घर और बौद्ध पांडुलिपियां हैं। गांव पानी की कमी से भी जूझ रहा है।",
   "districts": [
    "LA:Kargil"
+  ]
+ },
+ {
+  "id": "0915-5",
+  "month": 9,
+  "day": 15,
+  "states": [
+   "MH"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A tiger kills a farmer gathering fodder in Gondia district",
+  "hi": "गोंदिया ज़िले में चारा लेने गए किसान को बाघ ने मार डाला",
+  "url": "https://www.uniindia.com/west-india/farmer-tiger-attack/180796",
+  "added": "2026-12-30",
+  "detail": "He was 72. It happened in the forest near Zurkutola village in Sadak-Arjuni tehsil.",
+  "detailHi": "वे 72 साल के थे। घटना सड़क-अर्जुनी तहसील के ज़ुरकुटोला गांव के पास जंगल में हुई।",
+  "districts": [
+   "MH:Gondia"
   ]
  },
  {
@@ -1919,6 +1961,25 @@
   "detailHi": "रिज़र्व के 15 में से नौ हाथी इसमें आए। उनकी सेहत जांची गई और पसंद का खाना दिया गया।",
   "districts": [
    "MP:Umaria"
+  ]
+ },
+ {
+  "id": "0924-8",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "MH"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Farmers in Washim protest during the chief minister's visit and ask for drought status",
+  "hi": "वाशिम में मुख्यमंत्री के दौरे पर किसानों का प्रदर्शन, सूखा घोषित करने की मांग",
+  "url": "https://www.uniindia.com/west-india/agriculture-mah-washim-drought-declaration/191132",
+  "added": "2026-12-30",
+  "detail": "Devendra Fadnavis had come to see crops hurt by poor rain. The farmers also wanted relief at once.",
+  "detailHi": "देवेंद्र फडणवीस कम बारिश से खराब फसल देखने आए थे। किसानों ने तुरंत राहत भी मांगी।",
+  "districts": [
+   "MH:Washim"
   ]
  },
  {

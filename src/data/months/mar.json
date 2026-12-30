@@ -49,7 +49,12 @@
   "title": "Manipur opens road and school projects at Moirangpurel",
   "hi": "मणिपुर ने मोइरांगपुरेल में सड़क और स्कूल परियोजनाएं शुरू कीं",
   "url": "https://www.newsonair.gov.in/manipur-cm-yumnam-khemchand-inaugurates-infrastructure-and-education-projects-in-moirangpurel",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "They include a bridge and a residential school. Work also began on improving 18.5 km of road to the Thoubal Dam.",
+  "detailHi": "इनमें एक पुल और एक आवासीय स्कूल है। थौबल बांध तक 18.5 किमी सड़क सुधारने का काम भी शुरू हुआ।",
+  "districts": [
+   "MN:Thoubal"
+  ]
  },
  {
   "id": "0301-4",
@@ -151,6 +156,8 @@
   "hi": "डॉ. आंबेडकर से जुड़े स्थानों की पुदुचेरी सरकार की यात्रा पर पहला दल रवाना",
   "url": "https://www.newsonair.gov.in/first-batch-departs-under-puducherrys-dr-b-r-ambedkar-yatra-scheme",
   "added": "2026-12-28",
+  "detail": "The government spends ₹40,000 on each traveller. The Lieutenant Governor saw them off at the railway station.",
+  "detailHi": "सरकार हर यात्री पर ₹40,000 खर्च करती है। उपराज्यपाल ने रेलवे स्टेशन से उन्हें रवाना किया।",
   "districts": [
    "PY:Puducherry"
   ]
@@ -1256,6 +1263,8 @@
   "hi": "राष्ट्रपति मुर्मू का अयोध्या, मथुरा और वृंदावन का तीन दिन का दौरा शुरू",
   "url": "https://www.indiatvnews.com/uttar-pradesh/president-droupadi-murmu-offers-prayers-in-ayodhya-and-mathura-attends-rituals-and-cultural-events-2026-03-19-1034404",
   "added": "2026-12-27",
+  "detail": "In Ayodhya she installed a gold-plated Ram Yantra weighing 150 kg. She was also to open a cancer block at a Vrindavan hospital.",
+  "detailHi": "अयोध्या में उन्होंने 150 किलो का सोने की परत वाला राम यंत्र स्थापित किया। उन्हें वृंदावन के एक अस्पताल में कैंसर ब्लॉक का उद्घाटन भी करना था।",
   "districts": [
    "UP:Mathura",
    "UP:Ayodhya"
@@ -1763,6 +1772,8 @@
   "hi": "श्री विजयपुरम के गाराचर्मा अस्पताल में जन स्वास्थ्य प्रयोगशाला खुली",
   "url": "https://andamansheekha.com/154081/",
   "added": "2026-12-28",
+  "detail": "Tests for infections, blood and body chemistry will be done in one place. The money comes from a central health mission.",
+  "detailHi": "संक्रमण, खून और बायोकेमिस्ट्री की जांच एक ही जगह होगी। पैसा केंद्र के स्वास्थ्य मिशन से आया है।",
   "districts": [
    "AN:South Andaman"
   ]

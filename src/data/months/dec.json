@@ -598,6 +598,25 @@
   ]
  },
  {
+  "id": "1208-7",
+  "month": 12,
+  "day": 8,
+  "states": [
+   "ML"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A police station in North Garo Hills opens a room for children",
+  "hi": "उत्तरी गारो हिल्स के एक थाने में बच्चों के लिए कमरा शुरू",
+  "url": "https://nenews.in/meghalaya/meghalaya-mendipathar-women-police-station-gets-first-child-friendly-room-in-north-garo-hills/73663/",
+  "added": "2026-12-30",
+  "detail": "It is at the Mendipathar women's police station, the first in the district. It is for child victims, witnesses and children who come with parents.",
+  "detailHi": "यह मेंदीपाथर महिला थाने में है और ज़िले में पहला है। यह पीड़ित या गवाह बच्चों और माता-पिता के साथ आए बच्चों के लिए है।",
+  "districts": [
+   "ML:North Garo Hills"
+  ]
+ },
+ {
   "id": "1209-1",
   "month": 12,
   "day": 9,
@@ -738,6 +757,45 @@
   "detailHi": "थाना, प्रशिक्षण संस्थान और खेल परिसर खुले। लंबे समय से अटकी अकाजन-लिकाबाली-बसर-बामे सड़क राष्ट्रीय राजमार्ग बनेगी।",
   "districts": [
    "AR:Lepa Rada"
+  ]
+ },
+ {
+  "id": "1210-6",
+  "month": 12,
+  "day": 10,
+  "states": [
+   "MH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Bus and motorcycle collide in Dhule district, killing three young men",
+  "hi": "धुले ज़िले में बस और बाइक की टक्कर, तीन युवकों की मौत",
+  "url": "https://www.uniindia.com/west-india/road-accident-maha-three-killed/272224",
+  "added": "2026-12-30",
+  "detail": "It happened on the Nizampur-Nandurbar road in Sakri taluka. Two died on the spot and one in hospital.",
+  "detailHi": "हादसा साक्री तालुका में निज़ामपुर-नंदुरबार सड़क पर हुआ। दो की मौके पर और एक की अस्पताल में मौत हुई।",
+  "districts": [
+   "MH:Nandurbar",
+   "MH:Dhule"
+  ]
+ },
+ {
+  "id": "1210-7",
+  "month": 12,
+  "day": 10,
+  "states": [
+   "MZ"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Mizoram announces a ₹13,500 crore plan for a new town at Thenzawl",
+  "hi": "मिज़ोरम ने थेनज़ॉल में ₹13,500 करोड़ के नए शहर की योजना घोषित की",
+  "url": "https://nenews.in/mizoram/mizoram-unveils-rs-13500-crore-plan-to-transform-thenzawl-into-peace-city/73999/",
+  "added": "2026-12-30",
+  "detail": "The \"Peace City\" in Serchhip district is meant for nearly five lakh people by 2045. The first phase runs from 2027 to 2030.",
+  "detailHi": "सेरछिप ज़िले की यह \"पीस सिटी\" 2045 तक करीब पांच लाख लोगों के लिए है। पहला चरण 2027 से 2030 तक चलेगा।",
+  "districts": [
+   "MZ:Serchhip"
   ]
  },
  {
@@ -926,6 +984,25 @@
   "districts": [
    "BR:Darbhanga",
    "BR:Begusarai"
+  ]
+ },
+ {
+  "id": "1212-7",
+  "month": 12,
+  "day": 12,
+  "states": [
+   "JK"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "BSF stops an attempt to cross the border in Samba, official sources say",
+  "hi": "सूत्रों के अनुसार बीएसएफ ने सांबा में सीमा पार करने की कोशिश रोकी",
+  "url": "https://telanganatoday.com/bsf-foils-major-infiltration-bid-on-india-pakistan-in-j-k-s-samba",
+  "added": "2026-12-30",
+  "detail": "It was near Ghagwal at about 9 pm. The BSF had not issued a statement when this was reported.",
+  "detailHi": "घटना रात करीब 9 बजे घगवाल के पास की है। खबर आने तक बीएसएफ ने बयान जारी नहीं किया था।",
+  "districts": [
+   "JK:Samba"
   ]
  },
  {
@@ -1125,6 +1202,25 @@
   "detail": "The state had first set aside ₹15,000 crore.",
   "detailHi": "राज्य ने पहले ₹15,000 करोड़ रखे थे।",
   "detailUrl": "https://www.moneylife.in/article/maharashtras-drought-the-rain-failed-but-so-did-the-preparation/82521.html"
+ },
+ {
+  "id": "1215-5",
+  "month": 12,
+  "day": 15,
+  "states": [
+   "HR"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Farmers block the national highway in Fatehabad after a 43-day protest",
+  "hi": "43 दिन के धरने के बाद किसानों ने फतेहाबाद में राष्ट्रीय राजमार्ग रोका",
+  "url": "https://www.tribuneindia.com/news/haryana/after-43-day-protest-farmers-block-national-highway-in-fatehabad/",
+  "added": "2026-12-30",
+  "detail": "They want canal water for two weeks a month again, not one, and payment for crops lost to hail. The road was shut for two hours.",
+  "detailHi": "वे महीने में एक की जगह फिर दो हफ्ते नहर का पानी और ओलों से खराब फसल का मुआवज़ा चाहते हैं। सड़क दो घंटे बंद रही।",
+  "districts": [
+   "HR:Fatehabad"
+  ]
  },
  {
   "id": "1216-1",
@@ -2225,6 +2321,44 @@
   "detailHi": "भारतीय सूत्रों ने कहा कि बांग्लादेश ने उन्हें लेने से मना किया। उन्होंने कहा कि वे जनवरी 2027 में फिर कोशिश करेंगी।",
   "districts": [
    "WB:North 24 Parganas"
+  ]
+ },
+ {
+  "id": "1228-6",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "MH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "State bus falls into a roadside pit in Nandurbar, hurting about 28 people",
+  "hi": "नंदुरबार में सरकारी बस सड़क किनारे गड्ढे में गिरी, करीब 28 लोग घायल",
+  "url": "https://www.uniindia.com/west-india/accident-maha-road-bus-28by32/292475",
+  "added": "2026-12-30",
+  "detail": "The injuries were minor. Twelve of the hurt were school and college students.",
+  "detailHi": "चोटें मामूली थीं। घायलों में 12 स्कूल और कॉलेज के छात्र थे।",
+  "districts": [
+   "MH:Nandurbar"
+  ]
+ },
+ {
+  "id": "1228-7",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "ML"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Elephants damage houses in three villages of South West Garo Hills",
+  "hi": "दक्षिण पश्चिम गारो हिल्स के तीन गांवों में हाथियों ने घर तोड़े",
+  "url": "https://highlandpost.com/elephants-damage-houses-in-3-swgh-villages/",
+  "added": "2026-12-30",
+  "detail": "The villages are in the Betasing block. At Dakupara it happened at about 1 am and hit three families.",
+  "detailHi": "ये गांव बेटासिंग ब्लॉक में हैं। डाकूपारा में घटना रात करीब 1 बजे हुई और तीन परिवार प्रभावित हुए।",
+  "districts": [
+   "ML:South West Garo Hills"
   ]
  },
  {
