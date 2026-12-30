@@ -130,7 +130,7 @@ Kanda Express|MH|Nashik
 Daman|DN|Daman
 Puducherry Police|PY|Puducherry
 SCO|XX|
-Yamuna Expressway|UP|Mathura
+Greater Noida|UP|Gautam Buddha Nagar
 Karwar|KA|Uttara Kannada
 DRDL|TS|Hyderabad
 Jorhat|AS|Jorhat
@@ -240,3 +240,6 @@ Sircilla|TS|Rajanna Sircilla
 Petrapole|WB|North 24 Parganas
 Minamarg|LA|Kargil
 Gurez|JK|Bandipora
+Agar|MP|Agar Malwa
+Narmadapuram|MP|Hoshangabad
+Pachmarhi|MP|Hoshangabad

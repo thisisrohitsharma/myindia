@@ -1222,6 +1222,25 @@
   ]
  },
  {
+  "id": "1217-6",
+  "month": 12,
+  "day": 17,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Tata Electronics, with plants in Krishnagiri, says it has hired over 1.87 lakh people in Tamil Nadu since 2020",
+  "hi": "कृष्णगिरि में कारखाने वाली टाटा इलेक्ट्रॉनिक्स के मुताबिक 2020 से तमिलनाडु में 1.87 लाख से ज़्यादा भर्तियां",
+  "url": "https://www.theweek.in/wire-updates/business/2026/12/17/tata-electronics-records-over-1-87-lakh-hires-in-tn.html",
+  "added": "2026-12-30",
+  "detail": "More than 45,000 people work at its three sites in the state now. Women are 79% of the shopfloor staff.",
+  "detailHi": "राज्य में उसके तीन कारखानों में अभी 45,000 से ज़्यादा लोग हैं। कारखाने के कर्मचारियों में 79% महिलाएं हैं।",
+  "districts": [
+   "TN:Krishnagiri"
+  ]
+ },
+ {
   "id": "1218-1",
   "month": 12,
   "day": 18,
@@ -1696,6 +1715,22 @@
   ]
  },
  {
+  "id": "1224-5",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "TN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Tamil Nadu's cabinet clears 17 industrial projects worth ₹97,060 crore",
+  "hi": "तमिलनाडु कैबिनेट ने ₹97,060 करोड़ की 17 औद्योगिक परियोजनाएं मंज़ूर कीं",
+  "url": "https://thesouthfirst.com/tamilnadu/vijay-stresses-clean-governance-as-tamil-nadu-cabinet-clears-17-projects-worth-%E2%82%B997060-crore/",
+  "added": "2026-12-30",
+  "detail": "They are expected to create 40,335 jobs. The state is offering incentives of ₹54,783.64 crore.",
+  "detailHi": "इनसे 40,335 नौकरियां बनने की उम्मीद है। राज्य ₹54,783.64 करोड़ की रियायतें दे रहा है।"
+ },
+ {
   "id": "1224-1",
   "month": 12,
   "day": 24,
@@ -1793,6 +1828,25 @@
    "JK:Kupwara",
    "JK:Pulwama",
    "JK:Shopiyan"
+  ]
+ },
+ {
+  "id": "1225-3",
+  "month": 12,
+  "day": 25,
+  "states": [
+   "MP"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The four-day Pachmarhi festival is set to open in Narmadapuram district",
+  "hi": "नर्मदापुरम ज़िले में चार दिन का पचमढ़ी महोत्सव शुरू होना तय",
+  "url": "https://www.patrika.com/narmadapuram-news/pachmarhi-mahotsav-2026-nikita-gandhi-sukriti-prakriti-kakkar-christmas-2026-21288830",
+  "added": "2026-12-30",
+  "detail": "The plan had a carnival, a marathon and concerts, ending on 28 December.",
+  "detailHi": "कार्यक्रम में कार्निवल, मैराथन और संगीत था, जो 28 दिसंबर तक चलना था।",
+  "districts": [
+   "MP:Hoshangabad"
   ]
  },
  {

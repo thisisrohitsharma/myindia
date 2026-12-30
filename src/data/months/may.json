@@ -446,7 +446,14 @@
   "title": "Dust storms and lightning kill at least 96 people",
   "hi": "आंधी और बिजली गिरने से कम से कम 96 लोगों की मौत",
   "url": "https://apnews.com/article/india-storm-uttar-pradesh-79623d4ba5d46e7c402a2398a8b8eec2",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "More than 50 people were hurt. Prayagraj and Bhadohi were among the places hit.",
+  "detailHi": "50 से ज़्यादा लोग घायल हुए। प्रयागराज और भदोही भी चपेट में आए।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/5/14/duststorms-and-lightning-kill-at-least-96-people-in-northern-india",
+  "districts": [
+   "UP:Prayagraj",
+   "UP:Bhadohi"
+  ]
  },
  {
   "id": "0513-3",
@@ -614,6 +621,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0517-2",
+  "month": 5,
+  "day": 17,
+  "states": [
+   "MP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A coach of a Delhi-bound Rajdhani Express catches fire in Ratlam; nobody is hurt",
+  "hi": "रतलाम में दिल्ली जा रही राजधानी एक्सप्रेस के एक डिब्बे में आग; कोई घायल नहीं",
+  "url": "https://newsonair.gov.in/major-rail-accident-averted-in-ratlam-madhya-pradesh/",
+  "added": "2026-12-30",
+  "detail": "It began at about 5:20 am in coach B-1 of the train from Thiruvananthapuram. The coach was cut off from the train.",
+  "detailHi": "आग सुबह करीब 5:20 बजे तिरुवनंतपुरम से आ रही ट्रेन के B-1 डिब्बे में लगी। डिब्बे को ट्रेन से अलग किया गया।",
+  "districts": [
+   "MP:Ratlam"
+  ]
+ },
+ {
   "id": "0518-2",
   "month": 5,
   "day": 18,
@@ -645,6 +671,9 @@
   "hi": "लखीमपुर खीरी में ट्रक और यात्री वैन की टक्कर; 10 की मौत",
   "url": "https://english.news.cn/20260518/f80bfd4b08714559b0d74acff23379e2/c.html",
   "added": "2026-12-27",
+  "detail": "Everyone in the van died: nine passengers and the driver.",
+  "detailHi": "वैन में सवार सभी लोग मारे गए: नौ यात्री और ड्राइवर।",
+  "detailUrl": "https://www.indiatvnews.com/uttar-pradesh/10-killed-in-van-truck-collision-in-up-s-lakhimpur-pm-cm-express-grief-ex-gratia-announced-2026-05-18-1041610",
   "districts": [
    "UP:Lakhimpur Kheri"
   ]
@@ -1205,6 +1234,26 @@
    "BR:Muzaffarpur",
    "BR:Khagaria",
    "BR:Munger"
+  ]
+ },
+ {
+  "id": "0528-3",
+  "month": 5,
+  "day": 28,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Sri Ganganagar reaches 47.1°C, the hottest place in Rajasthan that day",
+  "hi": "श्रीगंगानगर में पारा 47.1°C, उस दिन राजस्थान में सबसे गर्म",
+  "url": "https://newsable.asianetnews.com/amp/india/rajasthan-heatwave-sri-ganganagar-sizzles-at-471-degrees-celsius-articleshow-ifv6qne",
+  "added": "2026-12-30",
+  "detail": "It had been the hottest two days earlier as well, at 47°C.",
+  "detailHi": "दो दिन पहले भी यह 47°C के साथ सबसे गर्म था।",
+  "detailUrl": "https://theprint.in/india/heatwave-conditions-continue-in-rajasthan-sri-ganganagar-hottest-with-47-degrees-celsius/2942310/",
+  "districts": [
+   "RJ:Ganganagar"
   ]
  },
  {

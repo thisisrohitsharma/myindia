@@ -28,7 +28,9 @@
   "title": "Air Marshal Ashutosh Dixit becomes Vice Chief of the Air Staff",
   "hi": "एयर मार्शल आशुतोष दीक्षित वायुसेना के उप प्रमुख बने",
   "url": "https://ddnews.gov.in/en/air-marshal-ashutosh-dixit-assumes-charge-as-51st-vice-chief-of-air-staff/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He took over from Air Marshal Nagesh Kapoor. He is a test pilot with over 3,300 flying hours.",
+  "detailHi": "उन्होंने एयर मार्शल नागेश कपूर की जगह ली। वे 3,300 से ज़्यादा उड़ान घंटों वाले टेस्ट पायलट हैं।"
  },
  {
   "id": "0701-3",
@@ -342,6 +344,8 @@
   "hi": "देहरादून में ₹219.29 करोड़ की 51 परियोजनाएं",
   "url": "https://governoruk.gov.in/?p=61469",
   "added": "2026-12-28",
+  "detail": "Of these, 13 were finished and 38 were new. The event was held in Rishikesh.",
+  "detailHi": "इनमें 13 पूरे हो चुके थे और 38 नए थे। कार्यक्रम ऋषिकेश में हुआ।",
   "districts": [
    "UK:Dehradun"
   ]
@@ -587,6 +591,8 @@
   "hi": "कन्याकुमारी के 17 साल के अश्वत एस पुणे में भारत के 98वें शतरंज ग्रैंडमास्टर बने",
   "url": "https://newsonair.gov.in/indias-aswath-s-becomes-countrys-98th-chess-grandmaster/",
   "added": "2026-12-28",
+  "detail": "He won his last game with the black pieces and finished second with 7 points from 9 rounds.",
+  "detailHi": "उन्होंने आखिरी बाज़ी काले मोहरों से जीती और 9 दौर में 7 अंक लेकर दूसरे रहे।",
   "districts": [
    "TN:Kanyakumari",
    "MH:Pune"
@@ -856,7 +862,12 @@
   "title": "Tripura opens projects worth ₹105 crore",
   "hi": "त्रिपुरा ने ₹105 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://news.webindia123.com/news/Articles/India/20260715/4474916.html",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "There were 11 projects, opened at an event in Udaipur, Gomati district. A new 50-bed city hospital was also announced as open.",
+  "detailHi": "कुल 11 परियोजनाएं थीं, जो गोमती ज़िले के उदयपुर में एक कार्यक्रम में खुलीं। 50 बिस्तर का नया शहरी अस्पताल खुलने की भी जानकारी दी गई।",
+  "districts": [
+   "TR:Gomati"
+  ]
  },
  {
   "id": "0714-3",
@@ -1077,6 +1088,25 @@
   "detailUrl": "https://www.greaterkashmir.com/ladakh/ladakh-declared-indias-first-100-organic-union-territory-12749413/amp"
  },
  {
+  "id": "0718-4",
+  "month": 7,
+  "day": 18,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Two power substations open in Ashoknagar for 12 villages",
+  "hi": "अशोकनगर में 12 गांवों के लिए दो बिजली उपकेंद्र खुले",
+  "url": "https://www.newkerala.com/news/a/mp-scindia-inaugurates-two-power-substations-ashoknagar-871.htm",
+  "added": "2026-12-30",
+  "detail": "They cost about ₹4.40 crore and should help around 15,000 people.",
+  "detailHi": "इन पर करीब ₹4.40 करोड़ लगे और करीब 15,000 लोगों को फायदा होना है।",
+  "districts": [
+   "MP:Ashoknagar"
+  ]
+ },
+ {
   "id": "0719-1",
   "month": 7,
   "day": 19,
@@ -1133,7 +1163,10 @@
   "title": "Hydropower tunnel under construction collapses, killing 25 workers",
   "hi": "निर्माणाधीन पनबिजली सुरंग ढही, 25 मज़दूरों की मौत",
   "url": "https://www.bbc.com/news/articles/c80nv79204eo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Methane gas had built up and exploded in the tunnel of the 500 MW Teesta project. The rescue ended on 23 July.",
+  "detailHi": "500 मेगावाट की तीस्ता परियोजना की सुरंग में जमा मीथेन गैस में धमाका हुआ। बचाव अभियान 23 जुलाई को खत्म हुआ।",
+  "detailUrl": "https://www.cp24.com/news/world/2026/07/23/india-hydropower-tunnel-collapse-death-toll-rises-to-25-as-rescue-effort-ends/"
  },
  {
   "id": "0720-2",
@@ -1430,6 +1463,8 @@
   "hi": "अगरतला ने नशा मुक्त शहर अभियान शुरू किया और कचरा उठाने को 51 गाड़ियां जोड़ीं",
   "url": "https://news.webindia123.com/news/articles/India/20260723/4478333.html",
   "added": "2026-12-28",
+  "detail": "Chief Minister Manik Saha called it a joint effort of the government and private groups. The vans collect waste from door to door.",
+  "detailHi": "मुख्यमंत्री माणिक साहा ने इसे सरकार और निजी संस्थाओं का साझा काम बताया। गाड़ियां घर-घर से कचरा लेंगी।",
   "districts": [
    "TR:West Tripura"
   ]
@@ -1947,6 +1982,9 @@
   "hi": "भिवंडी में मरम्मत के दौरान इमारत ढही; कम से कम 10 की मौत",
   "url": "https://indianexpress.com/article/cities/mumbai/maharashtra-bhiwandi-building-collapse-death-toll-trapped-10811431/",
   "added": "2026-12-27",
+  "detail": "Three more people were badly hurt. By early September two people had been arrested and the builder was still missing.",
+  "detailHi": "तीन और लोग गंभीर घायल हुए। सितंबर की शुरुआत तक दो लोग गिरफ्तार हुए थे और बिल्डर फरार था।",
+  "detailUrl": "https://www.freepressjournal.in/mumbai/bhiwandi-kohinoor-building-collapse-builder-still-absconding-as-close-aide-surrenders-sent-to-police-custody",
   "districts": [
    "MH:Thane"
   ]

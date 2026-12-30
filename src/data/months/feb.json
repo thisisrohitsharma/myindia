@@ -102,6 +102,25 @@
   "detailUrl": "https://newsable.asianetnews.com/india/drdo-successfully-tests-sfdr-tech-for-longrange-airtoair-missiles-articleshow-3nbwytw"
  },
  {
+  "id": "0203-3",
+  "month": 2,
+  "day": 3,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Works worth ₹6.52 crore are opened or started at Veppur in Perambalur",
+  "hi": "पेरम्बलूर के वेप्पुर में ₹6.52 करोड़ के काम खुले या शुरू हुए",
+  "url": "https://perambalur.nic.in/honorable-minister-for-transport-and-electricity-laid-the-foundation-stone-for-various-new-development-projects-03-02-2026/",
+  "added": "2026-12-30",
+  "detail": "State transport and electricity minister S. S. Sivasankar led the event.",
+  "detailHi": "राज्य के परिवहन और बिजली मंत्री एस. एस. शिवशंकर ने कार्यक्रम की अगुवाई की।",
+  "districts": [
+   "TN:Perambalur"
+  ]
+ },
+ {
   "id": "0204-1",
   "month": 2,
   "day": 4,
@@ -241,6 +260,25 @@
   "detail": "It was his first visit since taking office. He met PM Modi in New Delhi on 9 February.",
   "detailHi": "पद संभालने के बाद यह उनका पहला दौरा था। 9 फरवरी को नई दिल्ली में वे प्रधानमंत्री मोदी से मिले।",
   "detailUrl": "https://www.tribuneindia.com/news/india/175-million-package-digital-push-anchor-new-phase-in-india-seychelles-ties/"
+ },
+ {
+  "id": "0205-5",
+  "month": 2,
+  "day": 5,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Two tiger cubs found beside a temple in Seoni are moved to Satpura Tiger Reserve",
+  "hi": "सिवनी में मंदिर के पास मिले बाघ के दो शावक सतपुड़ा टाइगर रिज़र्व भेजे गए",
+  "url": "https://www.thehitavada.com/Encyc/2026/2/5/pench-team-rescues-2-tiger-cubs-from-farm-land-in-seoni-translocate-to-satpura-reserve.html",
+  "added": "2026-12-30",
+  "detail": "They were 7 to 8 months old and weak. The move was reported on 5 February.",
+  "detailHi": "वे 7 से 8 महीने के और कमज़ोर थे। उन्हें भेजने की खबर 5 फरवरी को आई।",
+  "districts": [
+   "MP:Seoni"
+  ]
  },
  {
   "id": "0206-1",
@@ -1163,9 +1201,12 @@
   "hi": "होली से पहले मध्य प्रदेश में भील समुदाय का हफ्ते भर का भगोरिया पर्व शुरू",
   "url": "https://newsable.asianetnews.com/amp/india/mps-joyous-bhagoria-tribal-festival-marks-springs-arrival-ahead-of-holi-articleshow-anv4lzm",
   "added": "2026-12-29",
-  "detail": "It has markets, music and dancing. By custom, young people may choose partners there.",
-  "detailHi": "इसमें बाज़ार, संगीत और नाच होते हैं। परंपरा से युवा यहां जीवनसाथी चुन सकते हैं।",
-  "detailUrl": "https://www.lokmattimes.com/national/madhya-pradesh-tribals-week-long-bhagoria-festival-to-begin-tomorrow/amp"
+  "detail": "It has markets, music and dancing. By custom, young people may choose partners there. It also opened that day in Thandla, Jhabua.",
+  "detailHi": "इसमें बाज़ार, संगीत और नाच होते हैं। परंपरा से युवा यहां जीवनसाथी चुन सकते हैं। उसी दिन यह झाबुआ के थांदला में भी शुरू हुआ।",
+  "detailUrl": "https://www.lokmattimes.com/national/madhya-pradesh-tribals-week-long-bhagoria-festival-to-begin-tomorrow/amp",
+  "districts": [
+   "MP:Jhabua"
+  ]
  },
  {
   "id": "0225-1",

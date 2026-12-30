@@ -406,10 +406,12 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Boat overturns on the Yamuna near Mathura; at least 10 drown",
-  "hi": "मथुरा के पास यमुना में नाव पलटी; कम से कम 10 डूबे",
-  "url": "https://www.indiatoday.in/india/story/yamuna-river-boat-capsizes-keshighat-vrindavan-mathura-pilgrims-dead-chief-minister-yogi-adityanath-cognisance-2894405-2026-04-10",
+  "title": "Boat overturns on the Yamuna near Mathura; at least 15 drown",
+  "hi": "मथुरा के पास यमुना में नाव पलटी; कम से कम 15 डूबे",
+  "url": "https://www.tribuneindia.com/news/india/mathura-boat-tragedy-two-more-bodies-found-death-toll-climbs-to-15/",
   "added": "2026-12-27",
+  "detail": "It hit a float of a pontoon bridge near Keshi Ghat in Vrindavan. Most on board were visitors from Punjab.",
+  "detailHi": "नाव वृंदावन में केशी घाट के पास पीपे के पुल से टकराई। ज़्यादातर सवार पंजाब से आए थे।",
   "districts": [
    "UP:Mathura"
   ]
@@ -440,7 +442,9 @@
   "title": "Work begins on two road projects worth about ₹303 crore in Jharkhand",
   "hi": "झारखंड में करीब ₹303 करोड़ की दो सड़क परियोजनाओं का शिलान्यास",
   "url": "https://newsonair.gov.in/union-minister-sanjay-seth-launches-road-projects-to-boost-connectivity-in-jharkhand/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Union minister Sanjay Seth laid the foundation stones. A 195 km outer ring road is also planned.",
+  "detailHi": "केंद्रीय मंत्री संजय सेठ ने शिलान्यास किया। 195 किमी की बाहरी रिंग रोड की भी योजना है।"
  },
  {
   "id": "0411-2",
@@ -455,6 +459,9 @@
   "hi": "कटिहार में बस दो ट्रकों से टकराई; 13 की मौत, 30 घायल",
   "url": "https://www.hindustantimes.com/india-news/13-dead-30-injured-in-major-collision-involving-bus-truck-in-bihar-katihar-101775925779975.html",
   "added": "2026-12-27",
+  "detail": "It happened near Basgadha Chowk on National Highway 31. Devotees returning from Jharkhand were in one of the vehicles.",
+  "detailHi": "हादसा राष्ट्रीय राजमार्ग 31 पर बसगढ़ा चौक के पास हुआ। एक गाड़ी में झारखंड से लौट रहे श्रद्धालु थे।",
+  "detailUrl": "https://www.newsonair.gov.in/bihar-13-people-killed-several-injured-in-tragic-road-accident-in-katihar-district",
   "districts": [
    "BR:Katihar"
   ]
@@ -547,6 +554,9 @@
   "hi": "ठाणे ज़िले में सीमेंट मिक्सर ने वैन को टक्कर मारी, 11 की मौत",
   "url": "https://indianexpress.com/article/cities/mumbai/thane-road-accident-cement-truck-eco-van-11-dead-10634308/",
   "added": "2026-12-27",
+  "detail": "The van was allowed to carry six people but had 11 passengers. The mixer's driver was arrested.",
+  "detailHi": "वैन में छह लोगों की अनुमति थी पर 11 सवार थे। मिक्सर का ड्राइवर गिरफ्तार हुआ।",
+  "detailUrl": "https://www.dtnext.in/news/national/thane-van-crash-cement-mixer-driver-held-rto-warns-against-unauthorised-travel",
   "districts": [
    "MH:Thane"
   ]
@@ -758,6 +768,25 @@
   "detailUrl": "https://news.careers360.com/aicte-vaani-2026-27-200-colleges-jamia-millia-jadavpur-university-tech-ai-data-science-21-regional-languages-hindi-tamil-telugu/amp"
  },
  {
+  "id": "0417-4",
+  "month": 4,
+  "day": 17,
+  "states": [
+   "MP"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Five armed men rob a bank branch in Singrauli of pledged gold and cash",
+  "hi": "सिंगरौली में पांच हथियारबंद लोगों ने बैंक से गिरवी सोना और नकदी लूटी",
+  "url": "https://www.thehitavada.com/Encyc/2026/4/20/singrauli-bank-robbery-police-get-8-day-remand-of-accused.html",
+  "added": "2026-12-30",
+  "detail": "About 9 to 10 kg of gold and ₹15 lakh were reported taken. Police made one arrest within days.",
+  "detailHi": "करीब 9 से 10 किलो सोना और ₹15 लाख लूटे जाने की खबर थी। पुलिस ने कुछ ही दिनों में एक गिरफ्तारी की।",
+  "districts": [
+   "MP:Singrauli"
+  ]
+ },
+ {
   "id": "0418-1",
   "month": 4,
   "day": 18,
@@ -842,10 +871,12 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Firecracker factory explosion near Virudhunagar kills at least 23",
-  "hi": "विरुधुनगर के पास पटाखा फैक्ट्री में धमाका, कम से कम 23 की मौत",
-  "url": "https://www.thehindu.com/news/national/tamil-nadu/virudhunagar-fireworks-factory-explosion-tamil-nadu-death-toll-updates/article70880724.ece",
+  "title": "Firecracker factory explosion near Virudhunagar kills at least 25",
+  "hi": "विरुधुनगर के पास पटाखा फैक्ट्री में धमाका, कम से कम 25 की मौत",
+  "url": "https://telanganatoday.com/virudhunagar-firecracker-unit-blast-toll-climbs-to-25-rs-5-5-lakh-ex-gratia-announced",
   "added": "2026-12-27",
+  "detail": "Of the dead, 22 were women. A second blast during the rescue hurt 12 more people.",
+  "detailHi": "मरने वालों में 22 महिलाएं थीं। बचाव के दौरान दूसरे धमाके में 12 और लोग घायल हुए।",
   "districts": [
    "TN:Virudhunagar"
   ]
@@ -1262,6 +1293,25 @@
   ]
  },
  {
+  "id": "0426-5",
+  "month": 4,
+  "day": 26,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A third tiger cub from one litter is found dead at Kanha, in Mandla",
+  "hi": "मंडला के कान्हा में एक ही बाघिन का तीसरा शावक मृत मिला",
+  "url": "https://www.thehitavada.com/Encyc/2026/4/28/shocking.html",
+  "added": "2026-12-30",
+  "detail": "The first was found on 21 April. Officials suspected starvation; the mother and a fourth cub were in critical condition.",
+  "detailHi": "पहला 21 अप्रैल को मिला था। अधिकारियों को भूख से मौत का शक था; बाघिन और चौथे शावक की हालत गंभीर थी।",
+  "districts": [
+   "MP:Mandla"
+  ]
+ },
+ {
   "id": "0427-1",
   "month": 4,
   "day": 27,
@@ -1381,6 +1431,9 @@
   "hi": "बरगी बांध पर पर्यटकों की नाव पलटी; 13 की मौत",
   "url": "https://www.thehindu.com/news/national/madhya-pradesh/mp-boat-tragedy-government-forms-judicial-probe-panel-to-submit-report-in-three-months/article70964272.ece",
   "added": "2026-12-27",
+  "detail": "The state tourism department ran the boat, and 28 people were rescued. A retired High Court judge heads the inquiry.",
+  "detailHi": "नाव राज्य पर्यटन विभाग की थी और 28 लोग बचाए गए। जांच हाई कोर्ट के एक सेवानिवृत्त जज कर रहे हैं।",
+  "detailUrl": "https://www.siasat.com/mp-boat-tragedy-govt-forms-judicial-probe-panel-to-submit-report-in-3-months-3468881/",
   "districts": [
    "MP:Jabalpur"
   ]

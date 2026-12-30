@@ -46,6 +46,9 @@
   "hi": "इंदौर में दूषित नल के पानी से कम से कम 14 लोगों की मौत, कई अस्पताल में भर्ती",
   "url": "https://www.firstpost.com/explainers/indore-water-contamination-cause-death-toll-13964777.html",
   "added": "2026-12-27",
+  "detail": "Sewage from a toilet drain leaked into the main supply line at Bhagirathpura. One official was dismissed and two suspended.",
+  "detailHi": "भागीरथपुरा में शौचालय की नाली का गंदा पानी मुख्य लाइन में मिल गया। एक अधिकारी बर्खास्त और दो निलंबित हुए।",
+  "detailUrl": "https://www.outlookindia.com/national/indore-water-contamination-official-dismissed-two-suspended-as-death-toll-rises-to-10",
   "districts": [
    "MP:Indore"
   ]
@@ -340,6 +343,9 @@
   "hi": "हिमाचल के नाहन के पास बस खाई में गिरी: 14 की मौत, 30 से ज़्यादा घायल",
   "url": "https://www.hindustantimes.com/india-news/himachal-bus-tragedy-14-killed-over-30-injured-as-private-bus-falls-into-500-feet-deep-gorge-in-sirmaur-101767970619309.html",
   "added": "2026-12-27",
+  "detail": "The bus had 39 seats but carried 75 people. It is believed to have skidded on ice.",
+  "detailHi": "बस में 39 सीटें थीं पर 75 लोग सवार थे। माना जाता है कि वह बर्फ पर फिसली।",
+  "detailUrl": "https://www.etvbharat.com/en/state/himachal-bus-accident-75-passengers-found-aboard-overloaded-39-seater-enn26011003350",
   "districts": [
    "HP:Sirmaur"
   ]
@@ -357,6 +363,9 @@
   "hi": "पश्चिमी सिंहभूम में नए साल से अब तक कम से कम 20 मौतों के पीछे एक जंगली हाथी बताया गया",
   "url": "https://www.bbc.com/news/articles/cn0ygqjvq1ko",
   "added": "2026-12-27",
+  "detail": "By 21 January the reported toll was 22. More than 300 forest staff were searching for it.",
+  "detailHi": "21 जनवरी तक मौतों की संख्या 22 बताई गई। 300 से ज़्यादा वनकर्मी उसे खोज रहे थे।",
+  "detailUrl": "https://www.discovermagazine.com/a-deadly-elephant-rampage-highlights-growing-human-wildlife-crisis-48567",
   "districts": [
    "JH:West Singhbhum"
   ]
@@ -775,10 +784,12 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Bus with wedding guests overturns in Latehar, killing nine and injuring about 80",
-  "hi": "लातेहार में बारातियों की बस पलटी, नौ की मौत और करीब 80 घायल",
-  "url": "https://news.abplive.com/cities/jharkhand-bus-accident-9-killed-80-injured-as-bus-overturns-in-latehar-1822438",
+  "title": "Bus with wedding guests overturns in Latehar, killing 10 and injuring over 80",
+  "hi": "लातेहार में बारातियों की बस पलटी, 10 की मौत और 80 से ज़्यादा घायल",
+  "url": "https://www.devdiscourse.com/article/business/3774689-tragic-bus-accident-in-jharkhand-death-toll-rises-to-10",
   "added": "2026-12-27",
+  "detail": "The guests came from Chhattisgarh. The driver said the brakes had failed.",
+  "detailHi": "मेहमान छत्तीसगढ़ से आए थे। ड्राइवर ने कहा कि ब्रेक फेल हो गए थे।",
   "districts": [
    "JH:Latehar"
   ]
@@ -883,6 +894,9 @@
   "hi": "डोडा में सेना का वाहन खाई में गिरा: 10 सैनिकों की मौत, 10 घायल",
   "url": "https://www.ndtv.com/india-news/4-army-personnel-killed-9-injured-as-vehicle-falls-into-gorge-in-jammu-and-kashmirs-doda-10828692",
   "added": "2026-12-27",
+  "detail": "It skidded off the Bhaderwah-Chamba road at Khanni Top, about 9,000 feet up. All India Radio put the injured at 11.",
+  "detailHi": "गाड़ी करीब 9,000 फुट ऊंचे खन्नी टॉप पर भद्रवाह-चंबा सड़क से फिसली। आकाशवाणी ने घायलों की संख्या 11 बताई।",
+  "detailUrl": "https://www.newsonair.gov.in/jk-ten-soldiers-killed-11-injured-as-army-truck-plunges-into-gorge",
   "districts": [
    "JK:Doda"
   ]

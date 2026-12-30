@@ -660,6 +660,9 @@
   "hi": "जोरहाट में उतरते समय वायुसेना का An-32 गिरा; सवार छह में से पांच की मौत",
   "url": "https://indianexpress.com/article/india/indian-air-force-plane-crash-in-assam-jorhat-10737534/",
   "added": "2026-12-27",
+  "detail": "The co-pilot survived. Early information pointed to a technical problem, and the Air Force ordered an inquiry.",
+  "detailHi": "सह-पायलट बच गए। शुरुआती जानकारी में तकनीकी खराबी की बात थी और वायुसेना ने जांच के आदेश दिए।",
+  "detailUrl": "https://www.freepressjournal.in/india/iaf-confirms-death-of-5-personnel-in-jorhat-an-32-crash-injured-co-pilot-undergoing-treatment-inquiry-ordered",
   "districts": [
    "AS:Jorhat"
   ]
@@ -711,7 +714,9 @@
   "title": "Jharkhand gets GI tags for 11 traditional products",
   "hi": "झारखंड के 11 पारंपरिक उत्पादों को GI टैग",
   "url": "https://newsonair.gov.in/jharkhand-gets-gi-tags-for-11-traditional-products/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "They include Kuchai silk saris, Dokra craft, Munda jewellery and Jadopatia painting.",
+  "detailHi": "इनमें कुचाई सिल्क साड़ी, डोकरा शिल्प, मुंडा आभूषण और जादोपटिया चित्रकला शामिल हैं।"
  },
  {
   "id": "0615-1",
@@ -884,6 +889,8 @@
   "hi": "धलाई ज़िले में 15 परियोजनाएं शुरू",
   "url": "https://news.webindia123.com/news/Articles/India/20260616/4463419.html",
   "added": "2026-12-28",
+  "detail": "They include school buildings at Kamalpur and Halahali and two Anganwadi centres.",
+  "detailHi": "इनमें कमलपुर और हालाहाली के स्कूल भवन और दो आंगनवाड़ी केंद्र शामिल हैं।",
   "districts": [
    "TR:Dhalai"
   ]
@@ -1070,6 +1077,8 @@
   "hi": "पुदुचेरी के बीच रोड पर नए आपराधिक कानूनों की प्रदर्शनी खुली",
   "url": "https://newsonair.gov.in/nyaya-sanhita-exhibition-on-new-criminal-laws-inaugurated-in-puducherry/",
   "added": "2026-12-28",
+  "detail": "The police set it up. Stalls explained the work of the police, the courts and other bodies.",
+  "detailHi": "इसे पुलिस ने लगाया। स्टॉलों पर पुलिस, अदालतों और दूसरी संस्थाओं का काम समझाया गया।",
   "districts": [
    "PY:Puducherry"
   ]
@@ -1352,6 +1361,25 @@
   "detail": "That is the engine without its thrust chamber. A later test reached the full 200 tonnes.",
   "detailHi": "यानी थ्रस्ट चैंबर के बिना इंजन। बाद के एक परीक्षण में पूरा 200 टन हासिल हुआ।",
   "detailUrl": "https://www.isro.gov.in/ISRO_EN/Semicryogenic_Engine_Power_Head_Test.html"
+ },
+ {
+  "id": "0624-3",
+  "month": 6,
+  "day": 24,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A tiger raised by people after losing its mother goes free in Ramgarh Vishdhari reserve, Bundi",
+  "hi": "मां को खोने के बाद इंसानों की देखरेख में पला बाघ बूंदी के रामगढ़ विषधारी रिज़र्व में आज़ाद",
+  "url": "https://telanganatoday.com/translocated-tiger-released-into-open-forest-recently-in-rajasthan-adapts-to-the-wild",
+  "added": "2026-12-30",
+  "detail": "The male is three and a half years old. He was hunting and marking territory within 18 days.",
+  "detailHi": "यह नर बाघ साढ़े तीन साल का है। 18 दिन के अंदर वह शिकार करने और इलाका चिह्नित करने लगा।",
+  "districts": [
+   "RJ:Bundi"
+  ]
  },
  {
   "id": "0625-1",

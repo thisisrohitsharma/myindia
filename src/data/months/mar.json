@@ -345,6 +345,25 @@
   ]
  },
  {
+  "id": "0307-3",
+  "month": 3,
+  "day": 7,
+  "states": [
+   "MP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Shamshabad in Vidisha gets 97 projects: 41 finished and 56 new",
+  "hi": "विदिशा के शमशाबाद को 97 परियोजनाएं: 41 पूरी और 56 नई",
+  "url": "https://www.thehitavada.com/Encyc/2026/3/9/cm-declares-rs-163-crore-devpt-works-in-vidisha-.html",
+  "added": "2026-12-30",
+  "detail": "The new works are worth ₹104.56 crore. A district fingerprint laboratory opened too.",
+  "detailHi": "नए काम ₹104.56 करोड़ के हैं। ज़िले की फिंगरप्रिंट प्रयोगशाला भी खुली।",
+  "districts": [
+   "MP:Vidisha"
+  ]
+ },
+ {
   "id": "0308-1",
   "month": 3,
   "day": 8,
@@ -949,6 +968,25 @@
   ]
  },
  {
+  "id": "0317-2",
+  "month": 3,
+  "day": 17,
+  "states": [
+   "RJ"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A sleeper bus hits a trailer truck in Hanumangarh, killing five",
+  "hi": "हनुमानगढ़ में स्लीपर बस ट्रेलर से टकराई, पांच की मौत",
+  "url": "https://www.indiatvnews.com/amp/rajasthan/rajasthan-one-dead-after-fuel-tanker-catches-fire-on-nh-48-in-jalore-video-2026-03-18-1034210",
+  "added": "2026-12-30",
+  "detail": "Seven or eight people were hurt. The bus was passing two parked trolleys loaded with mustard.",
+  "detailHi": "सात या आठ लोग घायल हुए। बस सरसों से लदी दो खड़ी ट्रॉलियों के पास से निकल रही थी।",
+  "districts": [
+   "RJ:Hanumangarh"
+  ]
+ },
+ {
   "id": "0318-1",
   "month": 3,
   "day": 18,
@@ -1049,6 +1087,25 @@
   "added": "2026-12-28",
   "detail": "It runs from 2026-27 to 2030-31.",
   "detailHi": "यह 2026-27 से 2030-31 तक चलेगी।"
+ },
+ {
+  "id": "0318-7",
+  "month": 3,
+  "day": 18,
+  "states": [
+   "RJ"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A fuel tanker overturns and burns on a highway in Jalore, killing one",
+  "hi": "जालोर में हाईवे पर ईंधन का टैंकर पलटकर जला, एक की मौत",
+  "url": "https://www.indiatvnews.com/amp/rajasthan/rajasthan-one-dead-after-fuel-tanker-catches-fire-on-nh-48-in-jalore-video-2026-03-18-1034210",
+  "added": "2026-12-30",
+  "detail": "A second person in the tanker got out. Burning fuel spread over several metres of road.",
+  "detailHi": "टैंकर में सवार दूसरा व्यक्ति बच निकला। जलता ईंधन सड़क पर कई मीटर तक फैला।",
+  "districts": [
+   "RJ:Jalore"
+  ]
  },
  {
   "id": "0319-1",

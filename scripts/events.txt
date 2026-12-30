@@ -6,7 +6,7 @@
 0112|AP|C|1|PSLV-C62 fails to put the EOS-N1 satellite in orbit, ISRO's first launch of the year|https://shattered.io/isro-2026-launches-three-confirmed-pslv-c62-miss-gaganyaan-queue-dec-13/
 0100|KA|S|0|Payments firm Juspay becomes the year's first unicorn, valued at $1.2 billion|https://yourstory.com/2026/01/juspay-valued-at-12b-after-securing-50m-from-westbridge
 0119|IN|P|1|Nitin Nabin takes over as BJP national president after an unopposed election|https://www.livemint.com/news/india/nitin-nabin-becomes-bjp-president-after-unopposed-election-youngest-ever-to-hold-post-11768834575427.html
-0119|JH|A|0|Bus with wedding guests overturns in Latehar, killing nine and injuring about 80|https://news.abplive.com/cities/jharkhand-bus-accident-9-killed-80-injured-as-bus-overturns-in-latehar-1822438
+0119|JH|A|0|Bus with wedding guests overturns in Latehar, killing 10 and injuring over 80|https://www.devdiscourse.com/article/business/3774689-tragic-bus-accident-in-jharkhand-death-toll-rises-to-10
 0120|AS|Y|0|Two people die in clashes in Kokrajhar; mobile internet is suspended|https://www.news18.com/india/two-killed-in-assams-kokrajhar-as-violence-erupts-after-youths-murder-mobile-internet-suspended-ws-l-9844018.html
 0121|WB|H|1|Nipah virus outbreak reported, with at least two cases in Barasat|https://www.telegraph.co.uk/global-health/science-and-disease/health-experts-scramble-to-contain-nipah-outbreak-india/
 0121|UP|D|0|Air Force trainer comes down in a pond in Prayagraj after engine failure; nobody hurt|https://www.indiatvnews.com/uttar-pradesh/small-aircraft-crashes-into-pond-near-kp-college-in-prayagraj-watch-the-video-reactions-injuries-casualties-latest-updates-2026-01-21-1026810
@@ -68,7 +68,7 @@
 0409|AS|P|1|Assam votes; the BJP wins 82 of 126 seats when results come on 4 May|https://en.wikipedia.org/wiki/2026_Assam_Legislative_Assembly_election
 0409|KL|P|1|Kerala votes; the Congress-led UDF wins 102 of 140 seats when results come on 4 May|https://frontline.thehindu.com/politics/kerala-assembly-election-udf-comeback-ldf-congress-bjp/article70942174.ece
 0409|PY|P|0|Puducherry votes; N. Rangaswamy returns as chief minister in May|https://lotusarise.com/chief-ministers-of-india-list/
-0410|UP|A|1|Boat overturns on the Yamuna near Mathura; at least 10 drown|https://www.indiatoday.in/india/story/yamuna-river-boat-capsizes-keshighat-vrindavan-mathura-pilgrims-dead-chief-minister-yogi-adityanath-cognisance-2894405-2026-04-10
+0410|UP|A|1|Boat overturns on the Yamuna near Mathura; at least 15 drown|https://www.tribuneindia.com/news/india/mathura-boat-tragedy-two-more-bodies-found-death-toll-climbs-to-15/
 0410|IN|C|0|Second Gaganyaan air-drop test checks the crew module's parachutes|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
 0411|MH|E|0|LPG tanker Jag Vikram, bound for Mumbai, is the first Indian ship through Hormuz since the ceasefire|https://www.hindustantimes.com/cities/mumbai-news/1st-indian-vessel-crosses-hormuz-strait-after-us-iran-ceasefire-101775935854648.html
 0411|BR|A|1|Bus rams two trucks in Katihar; 13 dead, 30 injured|https://www.hindustantimes.com/india-news/13-dead-30-injured-in-major-collision-involving-bus-truck-in-bihar-katihar-101775925779975.html
@@ -78,7 +78,7 @@
 0414|CG|A|1|Boiler blast at a power plant in Sakti district kills 13 workers|https://www.theweek.in/wire-updates/business/2026/04/14/13-killed-21-injured-in-massive-boiler-explosion-at-vedanta-power-plant-in-chhattisgarh.html
 0414|UP|E|0|State raises minimum wages after worker protests in Noida|https://www.cnbctv18.com/india/up-approves-revised-minimum-wages-across-categories-after-noida-workers-unrest-ws-l-19886337.htm
 0417|IN|P|1|Bill to redraw seats and bring in women's quota falls short of two-thirds in the Lok Sabha|https://www.indiatoday.in/india/story/bills-to-fast-track-womens-quota-carry-out-delimitation-without-new-census-defeated-in-lok-sabha-2897883-2026-04-17
-0419|TN|A|1|Firecracker factory explosion near Virudhunagar kills at least 23|https://www.thehindu.com/news/national/tamil-nadu/virudhunagar-fireworks-factory-explosion-tamil-nadu-death-toll-updates/article70880724.ece
+0419|TN|A|1|Firecracker factory explosion near Virudhunagar kills at least 25|https://telanganatoday.com/virudhunagar-firecracker-unit-blast-toll-climbs-to-25-rs-5-5-lakh-ex-gratia-announced
 0420|JK|A|1|Bus leaves the road in Udhampur and falls into a gorge; 21 dead, 45 injured|https://www.aljazeera.com/news/2026/4/20/at-least-21-killed-as-bus-skids-off-kashmir-road-into-gorge
 0421|KL|A|1|Fireworks unit blast in Thrissur before the Pooram kills at least 13|https://www.thehindu.com/news/national/kerala/several-injured-in-blast-at-fireworks-unit-in-keralas-thrissur-ahead-of-pooram/article70888297.ece
 0423|TN|P|1|Tamil Nadu votes with 85.1% turnout; Vijay's TVK finishes first with 108 of 234 seats|https://www.bbc.com/news/articles/c8xwjx54zggo
@@ -174,7 +174,7 @@
 0808|UK|P|0|Row over a "purification" ritual at a Haldwani ground after Mallikarjun Kharge's rally|https://www.thehindu.com/news/national/uttarakhand/row-erupts-over-shuddhikaran-of-venue-after-mallikarjun-kharges-rally-in-haldwani-uttarakhand/article71337907.ece
 0812|IN|C|0|Physicist Deepak Dhar is reported to have won the 2026 Dirac Medal|https://yourstory.com/2026/08/deepak-dhar-dirac-medal-2026
 0813|IN|K|0|President presents Sangeet Natak Akademi honours for 2024 and 2025|https://www.etvbharat.com/en/state/telugu-artists-receive-sangeet-natak-akademi-fellowship-awards-enn26081404588
-0813|UK|A|0|Flash flood hits a hydropower tunnel site; seven dead, 13 injured|https://www.aljazeera.com/news/2026/8/14/seven-killed-in-tunnel-accident-at-indian-hydropower-project
+0813|UK|A|0|Flash flood hits a hydropower tunnel site in Chamoli; 10 dead, 12 injured|https://newsable.asianetnews.com/india/uttarakhand-tunnel-accident-rescue-ops-end-death-toll-reaches-10-articleshow-qr0icgq
 0817|BR|A|0|Seven die in a crush at Ashokdham temple, Lakhisarai|https://www.aljazeera.com/news/2026/8/17/at-least-six-dead-in-stampede-like-incident-at-india-temple
 0818|BR|Y|0|Student protests take place in Patna|https://en.wikipedia.org/wiki/2026_in_India
 0819|WB|A|0|Hotel fire in Kolkata leaves nine dead|https://www.reuters.com/world/asia-pacific/least-nine-killed-hotel-fire-indias-kolkata-2026-08-19/
@@ -195,7 +195,7 @@
 0915|IN|D|1|Indian and Pakistani naval ships collide in the Arabian Sea; both sides protest|https://www.bbc.com/news/articles/ckge48jggv8go
 0918|HR|E|0|Haryana enacts its Right to Business Act|https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf
 0921|UP|L|0|Teacher shot dead inside a school in Lakhimpur Kheri; the gunman also dies|https://timesofindia.indiatimes.com/city/lucknow/26-year-old-teacher-shot-dead-inside-school-in-ups-lakhimpur-kheri-accused-dies-by-suicide/articleshow/134387795.cms
-0923|UP|A|0|Bus catches fire on the Yamuna Expressway; nine dead|https://www.hindustantimes.com/cities/noida-news/yamuna-expressway-bus-fire-police-identify-all-9-victims-arrest-travel-firm-manager-101790360181988-amp.html
+0923|UP|A|0|Bus catches fire on the Yamuna Expressway in Greater Noida; nine dead|https://www.hindustantimes.com/cities/noida-news/yamuna-expressway-bus-fire-police-identify-all-9-victims-arrest-travel-firm-manager-101790360181988-amp.html
 0927|PB|Y|1|Unrest at Lovely Professional University after reports of an assault on campus|https://www.bbc.com/news/articles/c6kg8dxrv54do
 0930|JK|D|1|Hashim Moosa, wanted for the Pahalgam attack, killed in a Budgam encounter|https://www.newindianexpress.com/india/2026/Sep/29/let-terrorist-hashim-moosa-wanted-in-pahalgam-attack-killed-in-jks-budgam
 0930|KA|A|0|Refinery fire at MRPL, Mangaluru: one dead, eight injured|https://www.ndtv.com/india-news/1-dead-8-injured-in-fire-at-mangalore-refinery-and-petrochemicals-limited-mrpl-in-karnataka-12120738/amp/1

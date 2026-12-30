@@ -225,6 +225,25 @@
   ]
  },
  {
+  "id": "0902-8",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Wildlife Institute of India is reported to have begun a three-year study of wild elephants at Bandhavgarh",
+  "hi": "बांधवगढ़ में जंगली हाथियों पर भारतीय वन्यजीव संस्थान का तीन साल का अध्ययन शुरू होने की खबर",
+  "url": "https://www.freepressjournal.in/bhopal/mps-elephant-population-nears-100-wii-begins-3-year-study-to-reduce-human-elephant-conflict",
+  "added": "2026-12-30",
+  "detail": "Madhya Pradesh has about 97 wild elephants. In Shahdol, two of them killed three villagers in May 2025.",
+  "detailHi": "मध्य प्रदेश में करीब 97 जंगली हाथी हैं। शहडोल में मई 2025 में दो हाथियों ने तीन ग्रामीणों को मार डाला था।",
+  "districts": [
+   "MP:Shahdol"
+  ]
+ },
+ {
   "id": "0903-1",
   "month": 9,
   "day": 3,
@@ -1033,6 +1052,25 @@
   "detailHi": "जुलाई में यह 4.45% थी। प्याज एक साल पहले से करीब 48% और अदरक करीब 74% महंगी थी।"
  },
  {
+  "id": "0914-4",
+  "month": 9,
+  "day": 14,
+  "states": [
+   "RJ"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Congress wins a majority on Tonk's municipal council",
+  "hi": "टोंक नगर परिषद में कांग्रेस को बहुमत",
+  "url": "https://morungexpress.com/cong-holds-tonk-fort-bjp-sweeps-five-municipalities-deoli-niwai-face-hung-boards",
+  "added": "2026-12-30",
+  "detail": "It took 32 of the 59 wards declared, and the BJP 19. The BJP won five smaller towns nearby.",
+  "detailHi": "घोषित 59 वार्डों में से उसे 32 और भाजपा को 19 मिले। आसपास के पांच छोटे शहर भाजपा ने जीते।",
+  "districts": [
+   "RJ:Tonk"
+  ]
+ },
+ {
   "id": "0915-1",
   "month": 9,
   "day": 15,
@@ -1117,6 +1155,30 @@
   "detail": "Actors Preity Zinta, Pankaj Tripathi and Suniel Shetty are on it. The last full change was in 2017.",
   "detailHi": "इसमें अभिनेता प्रीति ज़िंटा, पंकज त्रिपाठी और सुनील शेट्टी हैं। पिछला पूरा बदलाव 2017 में हुआ था।",
   "detailUrl": "https://gulfnews.com/amp/story/entertainment%2Fbollywood%2Fpreity-zinta-priyadarshan-pankaj-tripathi-suniel-shetty-join-reconstituted-cbfc-1.500677474"
+ },
+ {
+  "id": "0916-2",
+  "month": 9,
+  "day": 16,
+  "states": [
+   "TN"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Tamil Nadu orders six new nursing colleges, among them Namakkal, Dharmapuri and Vellore",
+  "hi": "तमिलनाडु में छह नए नर्सिंग कॉलेजों का आदेश, इनमें नामक्कल, धर्मपुरी और वेल्लोर शामिल",
+  "url": "https://theprint.in/india/tn-govt-to-establish-new-nursing-colleges-in-six-districts/3047151/",
+  "added": "2026-12-30",
+  "detail": "Each will take 100 students a year. The other three are in Tiruchirappalli, Tiruvannamalai and Tirunelveli.",
+  "detailHi": "हर कॉलेज में साल में 100 छात्र होंगे। बाकी तीन तिरुचिरापल्ली, तिरुवन्नामलाई और तिरुनेलवेली में हैं।",
+  "districts": [
+   "TN:Tiruchirappalli",
+   "TN:Tiruvannamalai",
+   "TN:Tirunelveli",
+   "TN:Dharmapuri",
+   "TN:Namakkal",
+   "TN:Vellore"
+  ]
  },
  {
   "id": "0917-4",
@@ -1391,6 +1453,22 @@
   ]
  },
  {
+  "id": "0921-4",
+  "month": 9,
+  "day": 21,
+  "states": [
+   "RJ"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "BJP takes control of 197 of the 301 Rajasthan town bodies declared so far",
+  "hi": "राजस्थान में अब तक घोषित 301 नगर निकायों में से 197 में भाजपा का बोर्ड",
+  "url": "https://newsonair.gov.in/results-declared-for-301-of-309-urban-local-bodies-in-rajasthan-bjp-forms-boards-in-197-urban-local-bodies/",
+  "added": "2026-12-30",
+  "detail": "Congress has 94. The state has 309 such bodies, and three big cities were still to choose mayors.",
+  "detailHi": "कांग्रेस के पास 94 हैं। राज्य में ऐसे 309 निकाय हैं और तीन बड़े शहरों में मेयर चुना जाना बाकी था।"
+ },
+ {
   "id": "0921-1",
   "month": 9,
   "day": 21,
@@ -1542,12 +1620,16 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Bus catches fire on the Yamuna Expressway; nine dead",
-  "hi": "यमुना एक्सप्रेसवे पर बस में आग; नौ की मौत",
+  "title": "Bus catches fire on the Yamuna Expressway in Greater Noida; nine dead",
+  "hi": "ग्रेटर नोएडा में यमुना एक्सप्रेसवे पर बस में आग; नौ की मौत",
   "url": "https://www.hindustantimes.com/cities/noida-news/yamuna-expressway-bus-fire-police-identify-all-9-victims-arrest-travel-firm-manager-101790360181988-amp.html",
   "added": "2026-12-27",
+  "detail": "It was going from Delhi to Mahoba. Early findings pointed to a short circuit, and the driver and conductor were arrested.",
+  "detailHi": "बस दिल्ली से महोबा जा रही थी। शुरुआती जांच में शॉर्ट सर्किट की बात आई और ड्राइवर व कंडक्टर गिरफ्तार हुए।",
+  "detailUrl": "https://gulfnews.com/world/asia/india/india-bus-fire-passengers-warned-of-burning-smell-fir-says-1.500686212",
   "districts": [
-   "UP:Mathura"
+   "UP:Gautam Buddha Nagar",
+   "UP:Mahoba"
   ]
  },
  {
@@ -1717,6 +1799,25 @@
   "detailUrl": "https://www.uniindia.com/east-india/music-festival-arunachal-governor/192772",
   "districts": [
    "AR:Lower Subansiri"
+  ]
+ },
+ {
+  "id": "0924-7",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Working elephants at Bandhavgarh, in Umaria, get a five-day rest camp",
+  "hi": "उमरिया के बांधवगढ़ में काम करने वाले हाथियों के लिए पांच दिन का आराम शिविर",
+  "url": "https://newsonair.gov.in/5-day-elephant-festival-rejuvenation-camp-begins-at-bandhavgarh-tiger-reserve-madhya-pradesh/",
+  "added": "2026-12-30",
+  "detail": "Nine of the reserve's 15 camp elephants took part. They got health checks and their favourite food.",
+  "detailHi": "रिज़र्व के 15 में से नौ हाथी इसमें आए। उनकी सेहत जांची गई और पसंद का खाना दिया गया।",
+  "districts": [
+   "MP:Umaria"
   ]
  },
  {

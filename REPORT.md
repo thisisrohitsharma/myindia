@@ -6,29 +6,29 @@ As of 30 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1210 |
+| Events | 823 | 1239 |
 | Days with an event | 359 | 363 |
-| Districts named by an event | 191 of 724 | 548 of 724 |
-| Events with a second line of detail | 417 | 837 |
+| Districts named by an event | 191 of 724 | 585 of 724 |
+| Events with a second line of detail | 417 | 902 |
 
 Days still empty: 30/12, 31/12. The last two had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 164 |
-| Politics | 102 |
-| Accidents, disasters | 110 |
-| Infrastructure | 181 |
+| Economy | 166 |
+| Politics | 107 |
+| Accidents, disasters | 114 |
+| Infrastructure | 185 |
 | Defence | 77 |
 | Society, education | 78 |
-| Law, crime | 64 |
-| Culture, film | 90 |
-| Environment | 89 |
+| Law, crime | 65 |
+| Culture, film | 91 |
+| Environment | 100 |
 | World, trade | 53 |
 | Sport | 69 |
 | Startups, tech | 48 |
 | Science, space | 44 |
-| Health | 41 |
+| Health | 42 |
 
 ## What the night of 28 December added
 
@@ -165,6 +165,8 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 - Four entries link to a list of headlines or a topic page: the Mansa killing (13 October), the Maidan Cup in Dantewada (22 April), and the second links for Morbi and Upper Siang. The national volleyball opening (4 January) rests on a study portal run by IIT Kanpur.
 - From 29 December a district counts when the headline or the detail line names it. Before that only the headline counted. This rule alone added about 20 districts.
 - Added on 30 December with weaker links. A list of headlines or a topic page: Mirzapur crash (23 April), Auraiya car (18 February), Maharajganj rescue teams and Ankit Balyan killing (26 August), Mount Abu renaming (27 February), Telangana town polls (13 February). A daily digest, indianopinion.org: anti-doping bill, P. V. Sindhu and Manipur BJP (29 December), Sheikh Hasina at Petrapole (28 December).
+- Round 22, 30 December. Four tolls were raised to later counts: Latehar bus (10), Yamuna boat (15), Virudhunagar explosion (25) and Chamoli tunnel (10 dead, 12 injured). The Yamuna Expressway bus fire is now placed in Greater Noida, not Mathura.
+- Round 22 entries dated by the day of the report, because the source gives no event day: Biaora rain (12 August), tiger cubs from Seoni (5 February) and the Bandhavgarh elephant study (2 September). The Pachmarhi festival (25 December) and the Harda visit (9 October) rest on reports published before the events.
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
@@ -173,7 +175,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## Still open
 
 1. 30 and 31 December, once those days are over.
-2. The second line for 373 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 337 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

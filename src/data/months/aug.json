@@ -171,6 +171,25 @@
   ]
  },
  {
+  "id": "0803-4",
+  "month": 8,
+  "day": 3,
+  "states": [
+   "TN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chief Minister Vijay visits the Saint-Gobain and Renault plants in Kancheepuram",
+  "hi": "मुख्यमंत्री विजय कांचीपुरम में सेंट-गोबेन और रेनो के कारखानों में पहुंचे",
+  "url": "https://www.deccanchronicle.com/amp/southern-states/tamil-nadu/tamil-nadu-vijay-inspects-sipcot-industrial-parks-1976311",
+  "added": "2026-12-30",
+  "detail": "At Renault he drove a Duster on the test track. At Saint-Gobain he asked about jobs for trainees.",
+  "detailHi": "रेनो में उन्होंने टेस्ट ट्रैक पर डस्टर चलाई। सेंट-गोबेन में उन्होंने प्रशिक्षुओं की नौकरी के बारे में पूछा।",
+  "districts": [
+   "TN:Kancheepuram"
+  ]
+ },
+ {
   "id": "0804-1",
   "month": 8,
   "day": 4,
@@ -299,6 +318,26 @@
    "UP:Muzaffarnagar",
    "UP:Ghaziabad",
    "UP:Meerut"
+  ]
+ },
+ {
+  "id": "0804-8",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "TN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "A new bridge over the Noyyal opens in Tiruppur, and work starts on a Dindigul bus stand",
+  "hi": "तिरुप्पूर में नोय्यल नदी पर नया पुल खुला और डिंडीगुल में बस अड्डे का काम शुरू",
+  "url": "https://theprint.in/india/tamil-nadu-cm-vijay-virtually-inaugurates-infra-projects-worth-rs-112-85-crore/3005355/",
+  "added": "2026-12-30",
+  "detail": "The bridge cost ₹18 crore. The bus stand will cost ₹74.89 crore and have 60 bays.",
+  "detailHi": "पुल पर ₹18 करोड़ लगे। बस अड्डा ₹74.89 करोड़ का होगा और इसमें 60 बसों की जगह होगी।",
+  "districts": [
+   "TN:Tiruppur",
+   "TN:Dindigul"
   ]
  },
  {
@@ -668,6 +707,8 @@
   "hi": "उपराष्ट्रपति ने श्री विजयपुरम में हर घर तिरंगा अभियान शुरू किया",
   "url": "https://vicepresidentofindia.nic.in/vice-president-shri-c-p-radhakrishnan-launches-har-ghar-tiranga-abhiyan-in-andaman-nicobar-islands/",
   "added": "2026-12-28",
+  "detail": "He raised the national flag at Flag Point on the anniversary of the Quit India Movement.",
+  "detailHi": "उन्होंने भारत छोड़ो आंदोलन की वर्षगांठ पर फ्लैग पॉइंट पर राष्ट्रीय ध्वज फहराया।",
   "districts": [
    "AN:South Andaman"
   ]
@@ -871,6 +912,51 @@
   ]
  },
  {
+  "id": "0812-6",
+  "month": 8,
+  "day": 12,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Biaora in Rajgarh records 229 mm of rain, Madhya Pradesh's highest daily figure of the season so far",
+  "hi": "राजगढ़ के ब्यावरा में 229 मिमी बारिश, मध्य प्रदेश में मौसम का अब तक का सबसे बड़ा दैनिक आंकड़ा",
+  "url": "https://www.thehitavada.com//Encyc/2026/8/12/monsoon-hits-peak-season-intensity-as-biaora-records-seasons-highest-229-mm-rainfall-.html",
+  "added": "2026-12-30",
+  "detail": "The figure was reported on 12 August. Shajapur had 83 mm and Agar 80 mm.",
+  "detailHi": "यह आंकड़ा 12 अगस्त को छपा। शाजापुर में 83 मिमी और आगर में 80 मिमी बारिश हुई।",
+  "districts": [
+   "MP:Shajapur",
+   "MP:Rajgarh",
+   "MP:Agar Malwa"
+  ]
+ },
+ {
+  "id": "0812-7",
+  "month": 8,
+  "day": 12,
+  "states": [
+   "RJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Bassi in Chittorgarh gets 227 mm of rain in a day as downpours disrupt Rajasthan",
+  "hi": "चित्तौड़गढ़ के बस्सी में एक दिन में 227 मिमी बारिश, राजस्थान में जनजीवन पर असर",
+  "url": "https://theprint.in/india/heavy-rain-disrupts-life-across-rajasthan-kota-tunnel-shut-udaipur-dam-gates-opened/3012998/",
+  "added": "2026-12-30",
+  "detail": "Houses flooded in Banswara. Baran, Jhalawar and Pratapgarh had heavy rain, and an expressway tunnel in Kota was shut.",
+  "detailHi": "बांसवाड़ा में घरों में पानी भरा। बारां, झालावाड़ और प्रतापगढ़ में भारी बारिश हुई और कोटा में एक्सप्रेसवे की सुरंग बंद की गई।",
+  "districts": [
+   "RJ:Chittorgarh",
+   "RJ:Pratapgarh",
+   "RJ:Jhalawar",
+   "RJ:Banswara",
+   "RJ:Baran",
+   "RJ:Kota"
+  ]
+ },
+ {
   "id": "0813-1",
   "month": 8,
   "day": 13,
@@ -893,10 +979,15 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Flash flood hits a hydropower tunnel site; seven dead, 13 injured",
-  "hi": "पनबिजली सुरंग स्थल पर अचानक बाढ़; सात की मौत, 13 घायल",
-  "url": "https://www.aljazeera.com/news/2026/8/14/seven-killed-in-tunnel-accident-at-indian-hydropower-project",
-  "added": "2026-12-27"
+  "title": "Flash flood hits a hydropower tunnel site in Chamoli; 10 dead, 12 injured",
+  "hi": "चमोली में पनबिजली सुरंग स्थल पर अचानक बाढ़; 10 की मौत, 12 घायल",
+  "url": "https://newsable.asianetnews.com/india/uttarakhand-tunnel-accident-rescue-ops-end-death-toll-reaches-10-articleshow-qr0icgq",
+  "added": "2026-12-27",
+  "detail": "A landslide near the Birhi river pushed water and debris into the tunnel at Pipalkoti. The last two bodies were found by 18 August.",
+  "detailHi": "बिरही नदी के पास भूस्खलन से पानी और मलबा पीपलकोटी की सुरंग में घुसा। आखिरी दो शव 18 अगस्त तक मिले।",
+  "districts": [
+   "UK:Chamoli"
+  ]
  },
  {
   "id": "0813-3",
@@ -948,6 +1039,8 @@
   "hi": "उनाकोटी में ₹45.18 करोड़ की 18 परियोजनाओं का उद्घाटन और शिलान्यास",
   "url": "https://news.webindia123.com/news/articles/India/20260814/4486938.html",
   "added": "2026-12-28",
+  "detail": "Six were finished and 12 were new. Since December 2022 the district has had 56 projects.",
+  "detailHi": "छह पूरे हो चुके थे और 12 नए थे। दिसंबर 2022 से ज़िले को 56 परियोजनाएं मिली हैं।",
   "districts": [
    "TR:Unokoti"
   ]
@@ -1042,6 +1135,8 @@
   "hi": "लखीसराय के अशोकधाम मंदिर में भगदड़, सात की मौत",
   "url": "https://www.aljazeera.com/news/2026/8/17/at-least-six-dead-in-stampede-like-incident-at-india-temple",
   "added": "2026-12-27",
+  "detail": "An electric pole is reported to have fallen on people who had come to pray to Shiva. More than a dozen were hurt.",
+  "detailHi": "खबर है कि शिव की पूजा करने आए लोगों पर बिजली का खंभा गिरा। एक दर्जन से ज़्यादा लोग घायल हुए।",
   "districts": [
    "BR:Lakhisarai"
   ]
@@ -1100,6 +1195,26 @@
   "detailHi": "इस पर ₹1,296 करोड़ लगे और जापान की सहायता एजेंसी ने मदद की।",
   "districts": [
    "WB:Purulia"
+  ]
+ },
+ {
+  "id": "0817-5",
+  "month": 8,
+  "day": 17,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Orange alert for extremely heavy rain covers Dindori, Sidhi and Mauganj",
+  "hi": "डिंडोरी, सीधी और मऊगंज में बेहद भारी बारिश का ऑरेंज अलर्ट",
+  "url": "https://www.freepressjournal.in/bhopal/madhya-pradesh-august-17-2026-weather-update-heavy-rain-likely-till-august-19-orange-alert-in-sidhi-mauganj-dindori",
+  "added": "2026-12-30",
+  "detail": "Even so, the state's rain for the season was about 12% below normal.",
+  "detailHi": "फिर भी राज्य में मौसम की बारिश सामान्य से करीब 12% कम थी।",
+  "districts": [
+   "MP:Dindori",
+   "MP:Sidhi"
   ]
  },
  {
@@ -1202,6 +1317,25 @@
   "detailHi": "राज्य को ₹7,000 करोड़ के निवेश और 88,000 नौकरियों की उम्मीद है।",
   "districts": [
    "KA:Tumakuru"
+  ]
+ },
+ {
+  "id": "0818-6",
+  "month": 8,
+  "day": 18,
+  "states": [
+   "MP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A pickup and a dumper collide in Bhind, killing eight farm workers",
+  "hi": "भिंड में पिकअप और डंपर की टक्कर, आठ खेत मज़दूरों की मौत",
+  "url": "https://telanganatoday.com/8-labourers-killed-over-30-injured-in-truck-collision-in-mps-bhind",
+  "added": "2026-12-30",
+  "detail": "Another 32 were hurt. They were going home to Uttar Pradesh after planting paddy.",
+  "detailHi": "32 और लोग घायल हुए। वे धान रोपकर उत्तर प्रदेश अपने घर लौट रहे थे।",
+  "districts": [
+   "MP:Bhind"
   ]
  },
  {
@@ -1702,6 +1836,25 @@
   ]
  },
  {
+  "id": "0827-4",
+  "month": 8,
+  "day": 27,
+  "states": [
+   "MP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Rain floods roads and two housing colonies in Tikamgarh",
+  "hi": "टीकमगढ़ में बारिश से सड़कों और दो कॉलोनियों में पानी भरा",
+  "url": "https://www.freepressjournal.in/bhopal/madhya-pradesh-august-27-2026-weather-update-heavy-rain-alert-in-17-districts-tikamgarh-roads-colonies-face-waterlogging-video",
+  "added": "2026-12-30",
+  "detail": "Palera and Mohangarh had about 4 inches. A heavy rain alert covered 17 districts that day.",
+  "detailHi": "पलेरा और मोहनगढ़ में करीब 4 इंच बारिश हुई। उस दिन 17 ज़िलों में भारी बारिश का अलर्ट था।",
+  "districts": [
+   "MP:Tikamgarh"
+  ]
+ },
+ {
   "id": "0828-1",
   "month": 8,
   "day": 28,
@@ -1758,6 +1911,8 @@
   "hi": "गोवा के हरवलें में नई जन सुविधाएं शुरू",
   "url": "https://dip.goa.gov.in/?p=15800",
   "added": "2026-12-28",
+  "detail": "They include a bus shelter, better parking and solar panels for homes.",
+  "detailHi": "इनमें बस स्टॉप, बेहतर पार्किंग और घरों के लिए सोलर पैनल शामिल हैं।",
   "districts": [
    "GA:North Goa"
   ]
@@ -1908,8 +2063,11 @@
   "hi": "पुदुचेरी विधानसभा ने कर्नाटक के प्रस्तावित मेकेदाटु बांध का एकमत से विरोध किया",
   "url": "https://newsonair.gov.in/puducherry-assembly-unanimously-opposes-karnatakas-proposed-mekedatu-dam/",
   "added": "2026-12-28",
+  "detail": "Chief Minister N. Rangasamy moved it. The government said it would act to protect farmers in Karaikal.",
+  "detailHi": "मुख्यमंत्री एन. रंगासामी ने प्रस्ताव रखा। सरकार कराईकल के किसानों के हित बचाने के लिए कदम उठाएगी।",
   "districts": [
-   "PY:Puducherry"
+   "PY:Puducherry",
+   "PY:Karaikal"
   ]
  },
  {

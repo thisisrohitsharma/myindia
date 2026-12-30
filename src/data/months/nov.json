@@ -1219,6 +1219,22 @@
   "detailUrl": "https://newsonair.gov.in/57th-iffi-opens-with-house-full-film-fatherland/"
  },
  {
+  "id": "1120-3",
+  "month": 11,
+  "day": 20,
+  "states": [
+   "RJ"
+  ],
+  "sector": "P",
+  "major": true,
+  "title": "Congress leads Rajasthan's village council polls with 3,701 panchayat samiti seats to the BJP's 2,181",
+  "hi": "राजस्थान के पंचायत चुनाव में कांग्रेस आगे, पंचायत समिति की 3,701 सीटें; भाजपा को 2,181",
+  "url": "https://www.thedailyjagran.com/india/news/rajasthan-panchayat-election-results-congress-wins-big-over-bjp-in-panchayat-samitis-zila-parishads-10337059",
+  "added": "2026-12-30",
+  "detail": "In district councils it won 599 seats to the BJP's 301. Votes in four districts were to be counted on 17 December.",
+  "detailHi": "ज़िला परिषदों में उसे 599 और भाजपा को 301 सीटें मिलीं। चार ज़िलों की गिनती 17 दिसंबर को होनी थी।"
+ },
+ {
   "id": "1120-1",
   "month": 11,
   "day": 20,

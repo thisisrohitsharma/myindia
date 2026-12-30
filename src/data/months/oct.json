@@ -128,6 +128,8 @@
   "hi": "अगरतला के उजान अभयनगर का उपेक्षित तालाब सफाई के बाद फिर खुला",
   "url": "https://news.webindia123.com/news/Articles/India/20261003/4506819.html",
   "added": "2026-12-28",
+  "detail": "It now has strong banks, lit walkways and plants, and should ease waterlogging.",
+  "detailHi": "अब इसमें पक्के किनारे, रोशनी वाले रास्ते और पौधे हैं, और इससे जलभराव घटना चाहिए।",
   "districts": [
    "TR:West Tripura"
   ]
@@ -446,6 +448,25 @@
   "detailUrl": "https://www.newsbytesapp.com/news/india/indian-passport-climbs-to-84th-on-henley-passport-index/tldr"
  },
  {
+  "id": "1009-2",
+  "month": 10,
+  "day": 9,
+  "states": [
+   "MP"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Chief Minister Mohan Yadav is due in Harda to inspect the hospital and meet farmers",
+  "hi": "मुख्यमंत्री मोहन यादव का हरदा दौरा तय, अस्पताल देखेंगे और किसानों से मिलेंगे",
+  "url": "https://www.newkerala.com/news/a/mp-cm-mohan-yadav-visit-harda-today-inspect-597.htm",
+  "added": "2026-12-30",
+  "detail": "The plan also had a public meeting and a review of government schemes.",
+  "detailHi": "कार्यक्रम में जनता से बातचीत और सरकारी योजनाओं की समीक्षा भी थी।",
+  "districts": [
+   "MP:Harda"
+  ]
+ },
+ {
   "id": "1010-1",
   "month": 10,
   "day": 10,
@@ -665,6 +686,9 @@
   "hi": "वैशाली में नाव पलटी; 13 डूबे, ज़्यादातर बच्चे",
   "url": "https://www.reuters.com/world/india-boat-capsize-drowns-13-mostly-children-2026-10-14/",
   "added": "2026-12-27",
+  "detail": "A large hole was found in the boat. Six people were rescued, and an inquiry was ordered.",
+  "detailHi": "नाव में बड़ा छेद मिला। छह लोग बचाए गए और जांच के आदेश हुए।",
+  "detailUrl": "https://www.freepressjournal.in/bihar/bihar-boat-tragedy-claims-13-childrens-lives-in-vaishali-large-hole-found-in-vessel-officials-face-action",
   "districts": [
    "BR:Vaishali"
   ]
@@ -884,6 +908,9 @@
   "hi": "कोलकाता के दुर्गा पूजा पंडाल में भगदड़, 19 की मौत",
   "url": "https://www.thehindu.com/news/cities/kolkata/kolkata-durga-puja-stampede-toll-rises-to-19-sitting-hc-judge-to-probe-incident/article71598984.ece",
   "added": "2026-12-27",
+  "detail": "It happened at the Chorbagan pandal. The High Court told the state to have a retired judge lead the inquiry.",
+  "detailHi": "हादसा चोरबागान पंडाल में हुआ। हाई कोर्ट ने राज्य से सेवानिवृत्त जज से जांच कराने को कहा।",
+  "detailUrl": "https://www.thehansindia.com/kolkata/kolkata-puja-pandal-stampede-calcutta-hc-directs-bengal-govt-to-form-judicial-probe-panel-led-by-retired-judge-1134185",
   "districts": [
    "WB:Kolkata"
   ]
@@ -901,6 +928,9 @@
   "hi": "कोटा में दिल्ली-मुंबई एक्सप्रेसवे के पास मिनीबस नाले में गिरी; आठ की मौत",
   "url": "https://www.thehindu.com/news/national/rajasthan/8-killed-15-injured-as-minibus-falls-into-15-foot-drain-along-delhi-mumbai-expressway-in-kota/article71595511.ece/",
   "added": "2026-12-27",
+  "detail": "They were pilgrims from Madhya Pradesh on the way to the Khatu Shyam temple. The driver may have dozed off.",
+  "detailHi": "वे मध्य प्रदेश के श्रद्धालु थे और खाटू श्याम मंदिर जा रहे थे। हो सकता है ड्राइवर को झपकी आ गई हो।",
+  "detailUrl": "https://newsonair.gov.in/eight-killed-as-tempo-traveller-plunges-into-drain-on-delhi-mumbai-expressway-in-rajasthan/",
   "districts": [
    "RJ:Kota"
   ]
@@ -935,6 +965,9 @@
   "hi": "ग्वालियर में ट्रक ने तीर्थयात्रियों को कुचला; 15 की मौत, 29 घायल",
   "url": "https://indianexpress.com/article/india/gwalior-road-accident-truck-hits-devotees-sheetlamata-mandir-10926443/",
   "added": "2026-12-27",
+  "detail": "It broke through police barriers outside the Sheetla Mata temple. Eight police personnel were suspended.",
+  "detailHi": "ट्रक शीतला माता मंदिर के बाहर पुलिस के बैरियर तोड़कर घुसा। आठ पुलिसकर्मी निलंबित हुए।",
+  "detailUrl": "https://www.thequint.com/news/breaking-news/gwalior-temple-tragedy-truck-kills-fifteen-sparks-probe",
   "districts": [
    "MP:Gwalior"
   ]
@@ -1325,6 +1358,29 @@
   "detailUrl": "https://swarajyamag.com/news-brief/gaya-airport-restores-international-flights-for-winter-season-with-connections-to-bangkok-yangon-and-paro",
   "districts": [
    "BR:Gaya"
+  ]
+ },
+ {
+  "id": "1026-5",
+  "month": 10,
+  "day": 26,
+  "states": [
+   "TN"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Rain shuts schools in Coimbatore, Dindigul and Ramanathapuram, and some in Kallakurichi",
+  "hi": "बारिश से कोयंबटूर, डिंडीगुल और रामनाथपुरम के स्कूल बंद, कल्लाकुरिची में भी कुछ बंद",
+  "url": "https://www.thehansindia.com/news/cities/chennai/heavy-rain-forces-school-closures-in-parts-of-tn-today-1135884",
+  "added": "2026-12-30",
+  "detail": "Theni had a red alert. In Palani, night rain brought down walls and damaged houses.",
+  "detailHi": "थेनी में रेड अलर्ट था। पलनी में रात की बारिश से दीवारें गिरीं और घरों को नुकसान हुआ।",
+  "districts": [
+   "TN:Ramanathapuram",
+   "TN:Kallakurichi",
+   "TN:Coimbatore",
+   "TN:Dindigul",
+   "TN:Theni"
   ]
  },
  {
