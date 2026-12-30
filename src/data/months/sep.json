@@ -475,6 +475,9 @@
   "hi": "2013 के दरभा घाटी माओवादी हमले में दस दोषी; 16 सितंबर को मौत की सज़ा",
   "url": "https://www.ndtv.com/india-news/all-10-convicts-sentenced-to-death-in-2013-maoist-attack-in-bastars-jhiram-valley-that-killed-29-12054638/amp/1",
   "added": "2026-12-27",
+  "detail": "The ambush hit a Congress convoy and killed 29 people. The High Court must confirm the sentences before they can be carried out.",
+  "detailHi": "हमला कांग्रेस के काफिले पर हुआ था और 29 लोग मारे गए थे। सज़ा पर अमल से पहले हाई कोर्ट की मंज़ूरी ज़रूरी है।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/2013-jhiram-valley-maoist-attack-case-all-10-convicts-get-death-sentence-1987933",
   "districts": [
    "CG:Bastar"
   ]
@@ -491,7 +494,10 @@
   "title": "Semi-cryogenic engine test article reaches its full 200-tonne thrust",
   "hi": "सेमी-क्रायोजेनिक इंजन के परीक्षण मॉडल ने पूरा 200 टन थ्रस्ट हासिल किया",
   "url": "https://chartforest.com/isro-achievements-2026-eos-05-navic-vikram-i-launch/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It had run at 175 tonnes in June. The engine is meant for a stronger version of the LVM3 rocket.",
+  "detailHi": "जून में यह 175 टन पर चला था। यह इंजन LVM3 रॉकेट के ज़्यादा ताकतवर रूप के लिए है।",
+  "detailUrl": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/"
  },
  {
   "id": "0905-3",
@@ -1778,6 +1784,9 @@
   "hi": "राष्ट्रीय फिल्म पुरस्कार पहली बार दिल्ली से बाहर, एकता नगर में दिए गए",
   "url": "https://vviptimes.com/72nd-national-film-awards-2026-winners-list-kartik-aaryan-mammootty-article-370/",
   "added": "2026-12-27",
+  "detail": "Article 370 was named best film. Mammootty and Kartik Aaryan shared best actor, and Yami Gautam was best actress.",
+  "detailHi": "आर्टिकल 370 सर्वश्रेष्ठ फिल्म रही। ममूटी और कार्तिक आर्यन को साझा सर्वश्रेष्ठ अभिनेता और यामी गौतम को सर्वश्रेष्ठ अभिनेत्री का पुरस्कार मिला।",
+  "detailUrl": "https://newsonair.gov.in/president-murmu-presents-72nd-national-film-awards-at-ekta-nagar-in-gujarat/",
   "districts": [
    "GJ:Narmada"
   ]
@@ -1827,7 +1836,9 @@
   "title": "Karnataka's list of drought-hit taluks reaches 177 of 240",
   "hi": "कर्नाटक के सूखाग्रस्त तालुकों की सूची 240 में से 177 पर पहुंची",
   "url": "https://www.downtoearth.org.in/natural-disasters/maharashtra-declares-drought-in-265-talukas-as-crop-losses-mount-after-weak-monsoon",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It was the first state to declare drought this year. Maharashtra followed on 25 September with 265 talukas.",
+  "detailHi": "इस साल सूखा घोषित करने वाला यह पहला राज्य था। 25 सितंबर को महाराष्ट्र ने 265 तालुकों के साथ यही किया।"
  },
  {
   "id": "0922-5",
@@ -2200,6 +2211,8 @@
   "hi": "हुसैन सागर तक शोभायात्रा के साथ हैदराबाद का गणेश उत्सव समाप्त",
   "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
   "added": "2026-12-27",
+  "detail": "The festival had run for 11 days. Police and city staff were on duty round the clock.",
+  "detailHi": "उत्सव 11 दिन चला। पुलिस और नगर निगम के कर्मचारी चौबीसों घंटे तैनात रहे।",
   "districts": [
    "TS:Hyderabad"
   ]

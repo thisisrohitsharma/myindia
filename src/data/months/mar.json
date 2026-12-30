@@ -177,7 +177,10 @@
   "title": "US gives India a one-month window to keep buying Russian oil",
   "hi": "अमेरिका ने भारत को रूसी तेल खरीदते रहने के लिए एक महीने की छूट दी",
   "url": "https://apnews.com/article/treasury-india-russia-oil-iran-war-c29383f5ceb25e768b1ad4095807dd6e",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It covered only oil already at sea. The US said the aim was to hold prices down during the Iran war.",
+  "detailHi": "यह छूट सिर्फ समुद्र में मौजूद तेल के लिए थी। अमेरिका ने कहा कि मकसद ईरान युद्ध के दौरान दाम काबू में रखना है।",
+  "detailUrl": "https://www.outlookindia.com/international/us-grants-india-30-day-waiver-to-accept-russian-oil-already-at-sea-amid-iran-conflict"
  },
  {
   "id": "0304-2",
@@ -228,8 +231,12 @@
   "hi": "कार्बी आंगलोंग में प्रशिक्षण के दौरान Su-30MKI गिरा; दोनों पायलटों की मौत",
   "url": "https://apnews.com/article/india-fighter-jet-sukhoi-crash-063aae0943b9201ddd5dffd7219d8334",
   "added": "2026-12-27",
+  "detail": "The jet had taken off from Jorhat in the evening. It was found about 60 km away at around 1 am.",
+  "detailHi": "विमान ने शाम को जोरहाट से उड़ान भरी थी। रात करीब 1 बजे वह लगभग 60 किमी दूर मिला।",
+  "detailUrl": "https://telanganatoday.com/two-pilots-killed-in-crash-of-sukhoi-30-fighter-jet-in-assam",
   "districts": [
-   "AS:Karbi Anglong"
+   "AS:Karbi Anglong",
+   "AS:Jorhat"
   ]
  },
  {
@@ -501,7 +508,9 @@
   "title": "Indian women end their Australia tour with a 2-1 win in T20Is, after losing the ODIs 3-0 and the Test",
   "hi": "भारतीय महिला टीम का ऑस्ट्रेलिया दौरा खत्म: टी20 में 2-1 से जीत, वनडे 3-0 और टेस्ट में हार",
   "url": "https://en.wikipedia.org/wiki/India_women%27s_cricket_team_in_Australia_in_2025%E2%80%9326",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Smriti Mandhana made 82 in the last T20, which India won by 17 runs. Australia won the only Test by ten wickets.",
+  "detailHi": "आखिरी टी20 में स्मृति मंधाना ने 82 रन बनाए और भारत 17 रन से जीता। इकलौता टेस्ट ऑस्ट्रेलिया ने दस विकेट से जीता।"
  },
  {
   "id": "0310-4",
@@ -531,7 +540,9 @@
   "title": "ISRO tests the CE20 cryogenic engine at a higher thrust of 22 tonnes",
   "hi": "इसरो ने CE20 क्रायोजेनिक इंजन का 22 टन के ज़्यादा थ्रस्ट पर परीक्षण किया",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The engine was run with its full-size nozzle. It powers the top stage of the LVM3 rocket.",
+  "detailHi": "इंजन को उसके पूरे आकार के नोज़ल के साथ चलाया गया। यह LVM3 रॉकेट के ऊपरी चरण में लगता है।"
  },
  {
   "id": "0310-2",
@@ -637,7 +648,10 @@
   "title": "Lok Sabha votes down a no-confidence motion against Speaker Om Birla",
   "hi": "लोकसभा ने अध्यक्ष ओम बिरला के खिलाफ अविश्वास प्रस्ताव गिराया",
   "url": "https://www.thehindu.com/news/national/parliament-budget-session-march-11-2026-rajya-sabha-lok-sabha-speaker-om-birla-no-confidence-motion/article70729683.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The opposition questioned his fairness, and the government called him neutral. Two days of debate ended in a voice vote.",
+  "detailHi": "विपक्ष ने उनकी निष्पक्षता पर सवाल उठाए और सरकार ने उन्हें तटस्थ बताया। दो दिन की बहस के बाद ध्वनिमत हुआ।",
+  "detailUrl": "https://telanganatoday.com/resolution-to-remove-om-birla-as-speaker-defeated-by-voice-vote-in-lok-sabha"
  },
  {
   "id": "0311-4",
@@ -1119,10 +1133,13 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Short circuit at an EV charging point in Indore starts a blaze that kills seven",
-  "hi": "इंदौर में EV चार्जिंग पॉइंट पर शॉर्ट सर्किट से लगी आग में सात की मौत",
+  "title": "Short circuit at an EV charging point in Indore starts a blaze that kills eight",
+  "hi": "इंदौर में EV चार्जिंग पॉइंट पर शॉर्ट सर्किट से लगी आग में आठ की मौत",
   "url": "https://www.ndtv.com/india-news/indore-fire-news-7-dead-after-short-circuit-at-indore-ev-charging-station-sparks-blast-11231560",
   "added": "2026-12-27",
+  "detail": "All eight were from one family. The fire spread from a car to the house, where gas cylinders exploded.",
+  "detailHi": "आठों एक ही परिवार के थे। आग एक कार से घर तक फैली, जहां गैस सिलेंडर फट गए।",
+  "detailUrl": "https://telanganatoday.com/eight-killed-in-indore-house-fire-triggered-by-ev-charging-explosion",
   "districts": [
    "MP:Indore"
   ]
@@ -1140,6 +1157,9 @@
   "hi": "पालम के एक घर में आग से नौ लोगों की मौत, इनमें तीन बच्चे",
   "url": "https://timesofindia.indiatimes.com/city/delhi/several-people-trapped-inside-as-fire-breaks-out-in-southwest-delhis-palam-residential-building/articleshow/129646975.cms",
   "added": "2026-12-27",
+  "detail": "They were one family living above their cloth and cosmetics shop. Three more were hurt.",
+  "detailHi": "वे एक ही परिवार के थे और अपनी कपड़े व कॉस्मेटिक की दुकान के ऊपर रहते थे। तीन और लोग घायल हुए।",
+  "detailUrl": "https://telanganatoday.com/nine-killed-in-massive-fire-at-residential-building-in-delhis-palam",
   "districts": [
    "DL:Delhi"
   ]
@@ -1501,7 +1521,10 @@
   "title": "Separatist Asiya Andrabi gets a life term in an NIA case",
   "hi": "NIA मामले में अलगाववादी आसिया अंद्राबी को उम्रकैद",
   "url": "https://www.ndtv.com/india-news/separatist-asiya-andrabi-gets-life-term-under-anti-terror-law-uapa-11259531",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Two associates, Sofi Fehmeeda and Nahida Nasreen, got 30 years each. She has appealed to the Delhi High Court.",
+  "detailHi": "उनकी दो साथियों सोफी फहमीदा और नाहिदा नसरीन को 30-30 साल की सज़ा मिली। उन्होंने दिल्ली हाई कोर्ट में अपील की है।",
+  "detailUrl": "https://newsonair.gov.in/delhi-court-sentences-kashmiri-separatist-asiya-andrabi-to-life-imprisonment-following-her-conviction-in-unlawful-activities-act-case/"
  },
  {
   "id": "0324-2",
@@ -1859,6 +1882,9 @@
   "hi": "नालंदा के मंदिर में भगदड़, आठ महिलाओं की मौत",
   "url": "https://www.indiatoday.in/india/story/8-people-killed-in-stampede-like-situation-at-temple-in-bihars-nalanda-2889450-2026-03-31",
   "added": "2026-12-27",
+  "detail": "It happened at the Sheetla Mata temple in Bihar Sharif. Eight people were hurt and the local police chief was suspended.",
+  "detailHi": "हादसा बिहार शरीफ के शीतला माता मंदिर में हुआ। आठ लोग घायल हुए और थाना प्रभारी निलंबित हुए।",
+  "detailUrl": "https://telanganatoday.com/nalanda-temple-stampede-kills-eight-sho-suspended",
   "districts": [
    "BR:Nalanda"
   ]
@@ -1914,7 +1940,9 @@
   "title": "Wealth manager Neo Group crosses a $1 billion valuation",
   "hi": "वेल्थ मैनेजर नियो ग्रुप का मूल्यांकन 1 अरब डॉलर के पार",
   "url": "https://yourstory.com/2026/12/india-new-unicorns-2026-list",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It manages money for rich families and institutions. TVS Capital invested ₹500 crore.",
+  "detailHi": "यह अमीर परिवारों और संस्थाओं का पैसा संभालता है। टीवीएस कैपिटल ने ₹500 करोड़ लगाए।"
  },
  {
   "id": "0300-2",

@@ -383,7 +383,9 @@
   "title": "States receive a first instalment of ₹25,863 crore for VB-G RAM G",
   "hi": "राज्यों को VB-G RAM G के लिए ₹25,863 करोड़ की पहली किस्त मिली",
   "url": "https://easternmirrornagaland.com/centre-releases-inr-25863-crore-to-states-under-vb-g-ram-g-scheme",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "This rural jobs scheme replaced MGNREGA on 1 July. No state's daily wage is now below ₹300.",
+  "detailHi": "ग्रामीण रोज़गार की इस योजना ने 1 जुलाई से मनरेगा की जगह ली। अब किसी राज्य में दिहाड़ी ₹300 से कम नहीं है।"
  },
  {
   "id": "0705-2",
@@ -415,6 +417,8 @@
   "hi": "गुवाहाटी में ब्रिक्स की नशा-रोधी बैठक",
   "url": "https://www.deccanchronicle.com/nation/guwahati-india-proposes-virtual-working-group-on-narcotics-trafficking-at-brics-anti-drug-meet-1968847",
   "added": "2026-12-27",
+  "detail": "India proposed an online working group so that member countries can share intelligence quickly.",
+  "detailHi": "भारत ने एक ऑनलाइन कार्य समूह का प्रस्ताव रखा, ताकि सदस्य देश खुफिया जानकारी जल्दी बांट सकें।",
   "districts": [
    "AS:Kamrup Metropolitan"
   ]
@@ -543,6 +547,8 @@
   "hi": "श्योपुर में गगनयान के मुख्य पैराशूट का एयर-ड्रॉप परीक्षण सफल",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27",
+  "detail": "It was done at a defence drop zone in Sheopur district and is part of the preparation for India's first crewed spaceflight.",
+  "detailHi": "यह श्योपुर ज़िले के एक रक्षा ड्रॉप ज़ोन में हुआ और भारत की पहली मानव अंतरिक्ष उड़ान की तैयारी का हिस्सा है।",
   "districts": [
    "MP:Sheopur"
   ]
@@ -1181,7 +1187,9 @@
   "title": "India finish their England tour without a series win: 2-1 down in ODIs and 4-0 in T20Is",
   "hi": "इंग्लैंड दौरे पर भारत कोई सीरीज़ नहीं जीता: वनडे में 2-1, टी20 में 4-0 से हार",
   "url": "https://en.wikipedia.org/wiki/Indian_cricket_team_in_England_in_2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India won only the first ODI, by six wickets. Rain washed out one of the five T20s.",
+  "detailHi": "भारत सिर्फ पहला वनडे जीता, छह विकेट से। पांच में से एक टी20 बारिश में धुल गया।"
  },
  {
   "id": "0719-3",
@@ -1269,7 +1277,9 @@
   "title": "Monsoon Session of Parliament opens",
   "hi": "संसद का मानसून सत्र शुरू",
   "url": "https://prsindia.org/sessiontrack/monsoon-session-2026/plan-performance",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It ran to 13 August and passed 12 bills. Protests cut the Lok Sabha to 15% of its planned time.",
+  "detailHi": "सत्र 13 अगस्त तक चला और 12 विधेयक पास हुए। लोकसभा में तय समय का सिर्फ 15% काम हुआ।"
  },
  {
   "id": "0720-5",
@@ -1443,7 +1453,10 @@
   "title": "Lok Sabha suspends TMC's Kalyan Banerjee over remarks about two women MPs; opposition objects",
   "hi": "दो महिला सांसदों पर टिप्पणी के लिए लोकसभा ने TMC के कल्याण बनर्जी को निलंबित किया; विपक्ष ने आपत्ति जताई",
   "url": "https://indianexpress.com/article/india/kalyan-banerjee-suspended-from-lok-sabha-over-complaints-by-party-defectors-on-abusive-language-10798211/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The suspension was for the rest of the Monsoon Session, to 13 August. It passed by voice vote.",
+  "detailHi": "निलंबन 13 अगस्त तक, यानी बाकी मानसून सत्र के लिए था। प्रस्ताव ध्वनिमत से पास हुआ।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/lok-sabha-suspends-mp-kalyan-banerjee-for-rest-of-monsoon-session-1973059"
  },
  {
   "id": "0722-2",
@@ -2013,7 +2026,9 @@
   "title": "Bank of Baroda, which wrote off ₹35,715 crore of large loans, declines an RTI request for names",
   "hi": "₹35,715 करोड़ के बड़े कर्ज़ बट्टे खाते में डालने वाले बैंक ऑफ बड़ौदा ने RTI में नाम बताने से मना किया",
   "url": "https://nagalandpost.com/bob-writes-off-rs-35715-cr-in-big-loans/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The loans were written off over six years to March 2026. The bank has got back ₹9,946 crore, or about 28%.",
+  "detailHi": "ये कर्ज़ मार्च 2026 तक के छह साल में बट्टे खाते में डाले गए। बैंक ₹9,946 करोड़ यानी करीब 28% वसूल चुका है।"
  },
  {
   "id": "0730-3",
@@ -2133,6 +2148,9 @@
   "hi": "2020 के दंगों में IB कर्मी की हत्या पर पूर्व पार्षद ताहिर हुसैन और चार अन्य को उम्रकैद",
   "url": "https://www.thehindu.com/news/national/tahir-hussain-ib-staff-ankit-sharma-murder-case-life-imprisonment/article71290118.ece",
   "added": "2026-12-27",
+  "detail": "The victim was Intelligence Bureau officer Ankit Sharma. The Delhi court turned down the death penalty.",
+  "detailHi": "मारे गए अधिकारी इंटेलिजेंस ब्यूरो के अंकित शर्मा थे। दिल्ली की अदालत ने मौत की सज़ा देने से इनकार किया।",
+  "detailUrl": "https://telanganatoday.com/tahir-hussain-four-co-convicts-sentenced-to-life-for-ib-officers-murder",
   "districts": [
    "DL:Delhi"
   ]
@@ -2169,7 +2187,10 @@
   "title": "Cabinet approves ₹36,441 crore for Khelo India and national federations up to 2030-31",
   "hi": "कैबिनेट ने 2030-31 तक खेलो इंडिया और राष्ट्रीय महासंघों के लिए ₹36,441 करोड़ मंज़ूर किए",
   "url": "https://www.aninews.in/news/sports/others/year-end-review-2026-major-achievements-milestones-of-department-of-sports20261216224315/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The government calls it about eight times the earlier budget. It adds feeder schools and a board to certify coaches.",
+  "detailHi": "सरकार के मुताबिक यह पिछले बजट का करीब आठ गुना है। इसमें फीडर स्कूल और कोचों को प्रमाणित करने वाला बोर्ड जुड़ेगा।",
+  "detailUrl": "https://sundayguardianlive.com/india/cabinet-approves-4-lakh-crore-package-for-farmers-sports-renewable-energy-and-offshore-exploration-250500/"
  },
  {
   "id": "0731-7",
@@ -2183,7 +2204,9 @@
   "title": "Cabinet extends PM-KISAN payments to farmers up to 2030-31, at ₹3.15 lakh crore",
   "hi": "कैबिनेट ने किसानों के लिए पीएम-किसान को 2030-31 तक बढ़ाया, राशि ₹3.15 लाख करोड़",
   "url": "https://sundayguardianlive.com/india/cabinet-approves-4-lakh-crore-package-for-farmers-sports-renewable-energy-and-offshore-exploration-250500/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Farmer families get ₹6,000 a year in three parts. The last instalment had reached over 9.49 crore farmers.",
+  "detailHi": "किसान परिवारों को साल में ₹6,000 तीन किस्तों में मिलते हैं। पिछली किस्त 9.49 करोड़ से ज़्यादा किसानों तक पहुंची थी।"
  },
  {
   "id": "0731-8",
@@ -2197,7 +2220,9 @@
   "title": "Cabinet approves ₹84,084 crore for offshore oil and gas search and ₹5,070 crore for floating solar",
   "hi": "कैबिनेट ने समुद्र में तेल-गैस खोज के लिए ₹84,084 करोड़ और तैरते सोलर के लिए ₹5,070 करोड़ मंज़ूर किए",
   "url": "https://sundayguardianlive.com/india/cabinet-approves-4-lakh-crore-package-for-farmers-sports-renewable-energy-and-offshore-exploration-250500/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "The solar part aims for 5,000 MW of panels on water, each project with at least two hours of storage.",
+  "detailHi": "सौर हिस्से में पानी पर 5,000 मेगावाट के पैनल लगाने का लक्ष्य है, हर परियोजना में कम से कम दो घंटे का भंडारण होगा।"
  },
  {
   "id": "0731-9",
@@ -2265,7 +2290,10 @@
   "title": "App-building startup Emergent raises $130 million at a $1.5 billion valuation",
   "hi": "ऐप बनाने वाले स्टार्टअप इमर्जेंट ने 1.5 अरब डॉलर के मूल्यांकन पर 13 करोड़ डॉलर जुटाए",
   "url": "https://yourstory.com/2026/07/ai-startup-emergent-unicorn-130-million-series-c-funding",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Users describe an app in plain words and AI builds it. The firm was started by twin brothers Mukund and Madhav Jha.",
+  "detailHi": "लोग आम शब्दों में ऐप बताते हैं और AI उसे बनाता है। कंपनी जुड़वां भाइयों मुकुंद और माधव झा ने शुरू की।",
+  "detailUrl": "https://yourstory.com/2026/12/india-new-unicorns-2026-list"
  },
  {
   "id": "0700-4",

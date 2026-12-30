@@ -11,7 +11,7 @@
 0121|WB|H|1|Nipah virus outbreak reported, with at least two cases in Barasat|https://www.telegraph.co.uk/global-health/science-and-disease/health-experts-scramble-to-contain-nipah-outbreak-india/
 0121|UP|D|0|Air Force trainer comes down in a pond in Prayagraj after engine failure; nobody hurt|https://www.indiatvnews.com/uttar-pradesh/small-aircraft-crashes-into-pond-near-kp-college-in-prayagraj-watch-the-video-reactions-injuries-casualties-latest-updates-2026-01-21-1026810
 0122|JK|D|1|Army vehicle falls into a gorge in Doda: 10 soldiers killed, 10 injured|https://www.ndtv.com/india-news/4-army-personnel-killed-9-injured-as-vehicle-falls-into-gorge-in-jammu-and-kashmirs-doda-10828692
-0124|TS|A|0|Building fire in Hyderabad's Nampally claims six lives|https://economictimes.indiatimes.com/news/india/hyderabad-fire-five-including-two-children-feared-trapped-in-basement-of-building-in-nampally/articleshow/127448313.cms?from=mdr
+0124|TS|A|0|Building fire in Hyderabad's Nampally claims five lives|https://economictimes.indiatimes.com/news/india/hyderabad-fire-five-including-two-children-feared-trapped-in-basement-of-building-in-nampally/articleshow/127448313.cms?from=mdr
 0126|IN|Y|1|Student protests spread across several states over UGC's 2026 equity rules|https://www.indiatoday.in/education-today/news/story/ugc-bill-protest-live-updates-equity-regulations-row-guidelines-2858313-2026-01-27
 0127|IN|W|1|India and the European Union conclude a free trade agreement (signed on 16 December)|https://www.bbc.com/news/articles/crrnee01r9jo
 0128|MH|P|1|Deputy CM Ajit Pawar and four others die in a Learjet crash at Baramati|https://www.hindustantimes.com/india-news/ajit-pawar-maharashtra-deputy-cm-dies-in-baramati-plane-crash-101769573704960.html
@@ -43,7 +43,7 @@
 0311|IN|L|1|Supreme Court allows passive euthanasia for a patient for the first time in India|https://www.bbc.com/news/articles/c62v64rz6mko
 0314|LA|P|1|Government drops the NSA case against Sonam Wangchuk and frees him|https://timesofindia.indiatimes.com/india/ladakh-protest-climate-activist-sonam-wangchuk-to-be-released-as-govt-revokes-nsa-detention/articleshow/129569858.cms
 0316|OD|A|1|Fire at SCB Medical College in Cuttack kills at least 11 patients|https://www.deccanherald.com/india/odisha/odisha-hospital-fire-toll-rises-to-11-as-one-more-person-succumbs-to-burn-injuries-3934734
-0318|MP|A|0|Short circuit at an EV charging point in Indore starts a blaze that kills seven|https://www.ndtv.com/india-news/indore-fire-news-7-dead-after-short-circuit-at-indore-ev-charging-station-sparks-blast-11231560
+0318|MP|A|0|Short circuit at an EV charging point in Indore starts a blaze that kills eight|https://www.ndtv.com/india-news/indore-fire-news-7-dead-after-short-circuit-at-indore-ev-charging-station-sparks-blast-11231560
 0318|DL|A|0|Nine people, three of them children, die in a residential fire in Palam|https://timesofindia.indiatimes.com/city/delhi/several-people-trapped-inside-as-fire-breaks-out-in-southwest-delhis-palam-residential-building/articleshow/129646975.cms
 0319|IN|H|0|National Dental Commission takes the place of the Dental Council of India|https://www.insightsonindia.com/2026/03/21/upsc-current-affairs-21-march-2026/
 0319|UP|K|0|President Murmu starts a three-day visit to Ayodhya, Mathura and Vrindavan|https://www.indiatvnews.com/uttar-pradesh/president-droupadi-murmu-offers-prayers-in-ayodhya-and-mathura-attends-rituals-and-cultural-events-2026-03-19-1034404

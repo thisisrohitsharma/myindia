@@ -543,7 +543,9 @@
   "title": "Lakshita Thilagaraj of Tamil Nadu is crowned Miss Grand India",
   "hi": "तमिलनाडु की लक्षिता तिलगराज बनीं मिस ग्रैंड इंडिया",
   "url": "https://en.wikipedia.org/wiki/Miss_Grand_India_2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The final was at Talkatora Stadium in Delhi with 26 contestants. The title came with a place at Miss Grand International.",
+  "detailHi": "फाइनल दिल्ली के तालकटोरा स्टेडियम में 26 प्रतिभागियों के साथ हुआ। खिताब के साथ मिस ग्रैंड इंटरनेशनल में जगह मिली।"
  },
  {
   "id": "0512-3",
@@ -665,7 +667,10 @@
   "title": "Cabinet approves ₹37,500 crore to turn coal and lignite into gas",
   "hi": "कैबिनेट ने कोयले और लिग्नाइट से गैस बनाने के लिए ₹37,500 करोड़ मंज़ूर किए",
   "url": "https://www.narendramodi.in/amp/category/news/cabinet",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Companies can get up to 20% of their plant and machinery cost. The scheme aims to gasify 75 million tonnes.",
+  "detailHi": "कंपनियों को मशीनों और संयंत्र की लागत का 20% तक मिल सकता है। लक्ष्य 7.5 करोड़ टन कोयले और लिग्नाइट से गैस बनाना है।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2260621&reg=3&lang=1"
  },
  {
   "id": "0513-7",
@@ -715,7 +720,9 @@
   "title": "Election Commission extends its special voter roll revision to 16 states and three union territories",
   "hi": "चुनाव आयोग ने मतदाता सूची का विशेष पुनरीक्षण 16 राज्यों और तीन केंद्र शासित प्रदेशों तक बढ़ाया",
   "url": "https://www.socialnews.xyz/2026/05/16/seven-northeastern-states-gear-up-for-sir-of-electoral-rolls",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "In Meghalaya, officers were to visit every house from 30 June and publish the final list on 7 October.",
+  "detailHi": "मेघालय में अधिकारियों को 30 जून से घर-घर जाना था और अंतिम सूची 7 अक्टूबर को आनी थी।"
  },
  {
   "id": "0515-1",
@@ -776,7 +783,9 @@
   "title": "JEE Advanced is held, run this year by IIT Roorkee",
   "hi": "JEE एडवांस्ड परीक्षा हुई; इस साल आयोजक IIT रुड़की",
   "url": "https://engineering.careers360.com/articles/jee-advanced-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Candidates sat two papers of three hours each on a computer. Both were compulsory.",
+  "detailHi": "छात्रों ने कंप्यूटर पर तीन-तीन घंटे के दो पेपर दिए। दोनों अनिवार्य थे।"
  },
  {
   "id": "0517-2",
@@ -1663,7 +1672,10 @@
   "title": "General N. S. Raja Subramani becomes Chief of Defence Staff",
   "hi": "जनरल एन. एस. राजा सुब्रमणि चीफ ऑफ डिफेंस स्टाफ बने",
   "url": "https://en.wikipedia.org/wiki/2026_in_India",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He is the third person in the post. He joined the Garhwal Rifles in 1985 and was once vice chief of the Army.",
+  "detailHi": "वे इस पद पर तीसरे अधिकारी हैं। वे 1985 में गढ़वाल राइफल्स में आए और सेना के उप प्रमुख रह चुके हैं।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2267339&reg=3&lang=1"
  },
  {
   "id": "0531-3",
@@ -1678,6 +1690,8 @@
   "hi": "गढ़वाल हीरोज़ ने दिल्ली की फुटबॉल लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
   "added": "2026-12-28",
+  "detail": "Fourteen teams played from late December. Royal Rangers were runners-up.",
+  "detailHi": "दिसंबर के अंत से 14 टीमें खेलीं। रॉयल रेंजर्स उपविजेता रही।",
   "districts": [
    "DL:Delhi"
   ]
@@ -1694,7 +1708,9 @@
   "title": "Gokulam Kerala's second team win the Kerala Premier League",
   "hi": "गोकुलम केरल की दूसरी टीम ने केरल प्रीमियर लीग जीती",
   "url": "https://en.wikipedia.org/wiki/2025%E2%80%9326_Indian_State_Leagues",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Calicut were runners-up in the 14-team league. They too earned a place in I-League 3.",
+  "detailHi": "14 टीमों की लीग में कालीकट उपविजेता रही। उसे भी आई-लीग 3 में जगह मिली।"
  },
  {
   "id": "0531-5",
@@ -1709,6 +1725,8 @@
   "hi": "अल्मोड़ा में ₹138 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
   "url": "https://www.constructionworld.in/amp/policy-updates-and-economic-news/uttarakhand-cm-inaugurates-rs-138-crore-projects-in-almora/92479",
   "added": "2026-12-28",
+  "detail": "They cover roads, sanitation and town services in the district.",
+  "detailHi": "इनमें ज़िले की सड़कें, सफाई और शहरी सुविधाएं शामिल हैं।",
   "districts": [
    "UK:Almora"
   ]

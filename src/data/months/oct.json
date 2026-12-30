@@ -566,7 +566,10 @@
   "title": "NIA takes up the mid-air attack on the captain of a flydubai flight",
   "hi": "उड़ान के दौरान फ्लाईदुबई के कैप्टन पर हमले की जांच NIA को",
   "url": "https://www.thehindu.com/news/national/nia-to-probe-mid-air-attack-on-captain-smit-machchhar-aboard-flydubai-flight/article71567788.ece/amp/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "His co-pilot is accused of stabbing him on a Dubai to Tel Aviv flight with 174 passengers. The captain is from Gujarat.",
+  "detailHi": "आरोप है कि दुबई से तेल अवीव की उड़ान में उनके को-पायलट ने उन्हें चाकू मारा। विमान में 174 यात्री थे। कैप्टन गुजरात के हैं।",
+  "detailUrl": "https://newsonair.gov.in/nia-registers-case-to-probe-attack-on-flydubai-captain-smit-machchhar/"
  },
  {
   "id": "1010-3",
@@ -671,7 +674,9 @@
   "title": "The two SpaDeX docking satellites re-enter the atmosphere, ending the mission",
   "hi": "SpaDeX के दोनों डॉकिंग उपग्रह वायुमंडल में लौटे, मिशन समाप्त",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "They had finished their tasks and run out of fuel.",
+  "detailHi": "वे अपना काम पूरा कर चुके थे और उनका ईंधन खत्म हो गया था।"
  },
  {
   "id": "1012-2",
@@ -685,7 +690,9 @@
   "title": "Arunachal Pradesh is scheduled to host the eight-state North East Games, 12 to 18 October",
   "hi": "अरुणाचल में 12 से 18 अक्टूबर तक आठ राज्यों के नॉर्थ ईस्ट गेम्स तय",
   "url": "https://en.wikipedia.org/wiki/2026_North_East_Games",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The games were last held in Nagaland in 2024.",
+  "detailHi": "पिछली बार ये खेल 2024 में नगालैंड में हुए थे।"
  },
  {
   "id": "1012-3",
@@ -1272,6 +1279,9 @@
   "hi": "सिवान के एक घर में रखे पटाखों में धमाका, सात की मौत",
   "url": "https://www.thehindu.com/news/national/bihar/several-feared-dead-in-a-firecracker-factory-blast-in-bihars-siwan-district/article71616766.ece/",
   "added": "2026-12-27",
+  "detail": "It happened in Alampur village. All India Radio's report the next day gave five deaths.",
+  "detailHi": "यह आलमपुर गांव में हुआ। अगले दिन आकाशवाणी की खबर में पांच मौतें बताई गई थीं।",
+  "detailUrl": "https://newsonair.gov.in/5-killed-in-explosion-at-illegal-firecracker-unit-in-bihars-siwan/",
   "districts": [
    "BR:Siwan"
   ]
@@ -1416,6 +1426,9 @@
   "hi": "थेनी जेल से 17 कैदी भागे, दो दिन में सभी पकड़े गए",
   "url": "https://www.bbc.com/news/articles/cmx2qrgy591ro",
   "added": "2026-12-27",
+  "detail": "They faked an epileptic fit to draw the guards in, then attacked three of them. Nine prison staff were suspended.",
+  "detailHi": "उन्होंने मिर्गी के दौरे का नाटक कर गार्डों को बुलाया और तीन पर हमला किया। नौ जेलकर्मी निलंबित हुए।",
+  "detailUrl": "https://www.dtnext.in/news/tamilnadu/theni-jailbreak-last-four-inmates-nabbed-all-17-back-in-custody",
   "districts": [
    "TN:Theni"
   ]

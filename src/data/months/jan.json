@@ -517,7 +517,9 @@
   "title": "Jharkhand launches a grassroots innovation internship for students",
   "hi": "झारखंड ने छात्रों के लिए ज़मीनी नवाचार इंटर्नशिप शुरू की",
   "url": "https://news.careers360.com/education-key-jharkhand-development-says-chief-minister-after-launching-new-grassroots-innovation-internship-internship-scheme/amp",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It runs for two months and pays ₹10,000 to graduate and postgraduate students.",
+  "detailHi": "यह दो महीने की है और स्नातक व स्नातकोत्तर छात्रों को ₹10,000 मिलते हैं।"
  },
  {
   "id": "0111-2",
@@ -805,6 +807,8 @@
   "hi": "दिल्ली की हवा अमेरिकी सूचकांक पर 545 पहुंची; सात महानगरों में साल का सबसे खराब दिन",
   "url": "https://www.aqi.in/blog/in/india-7-metro-cities-air-quality-298-day-analysis-data-2026/",
   "added": "2026-12-27",
+  "detail": "Delhi's average over 298 days was about 152, the worst of the seven. It did not have one day rated good.",
+  "detailHi": "298 दिनों का दिल्ली का औसत करीब 152 रहा, सातों में सबसे खराब। एक भी दिन हवा अच्छी श्रेणी में नहीं रही।",
   "districts": [
    "DL:Delhi"
   ]
@@ -912,6 +916,8 @@
   "hi": "भारत कोकिंग कोल ₹23 के निर्गम मूल्य से लगभग दोगुने पर सूचीबद्ध",
   "url": "https://www.incredmoney.com/blog/best-and-worst-ipos-2026/",
   "added": "2026-12-27",
+  "detail": "It opened at ₹45 a share. The issue had raised ₹1,071 crore.",
+  "detailHi": "शेयर ₹45 पर खुला। कंपनी ने इस इश्यू से ₹1,071 करोड़ जुटाए थे।",
   "districts": [
    "JH:Dhanbad"
   ]
@@ -948,6 +954,9 @@
   "hi": "कोकराझार में झड़पों में दो की मौत; मोबाइल इंटरनेट बंद",
   "url": "https://www.news18.com/india/two-killed-in-assams-kokrajhar-as-violence-erupts-after-youths-murder-mobile-internet-suspended-ws-l-9844018.html",
   "added": "2026-12-27",
+  "detail": "At least 1,200 people had to leave their homes. The Army sent four columns and held flag marches.",
+  "detailHi": "कम से कम 1,200 लोगों को घर छोड़ना पड़ा। सेना ने चार टुकड़ियां भेजीं और फ्लैग मार्च किया।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/situation-in-kokrajhar-limping-back-to-normal-no-fresh-violence-army-carry-out-flag-march-as-over-1200-displaced-in-violence-1931784",
   "districts": [
    "AS:Kokrajhar"
   ]
@@ -1148,10 +1157,13 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Building fire in Hyderabad's Nampally claims six lives",
-  "hi": "हैदराबाद के नामपल्ली में इमारत में आग, छह की मौत",
+  "title": "Building fire in Hyderabad's Nampally claims five lives",
+  "hi": "हैदराबाद के नामपल्ली में इमारत में आग, पांच की मौत",
   "url": "https://economictimes.indiatimes.com/news/india/hyderabad-fire-five-including-two-children-feared-trapped-in-basement-of-building-in-nampally/articleshow/127448313.cms?from=mdr",
   "added": "2026-12-27",
+  "detail": "It was a furniture showroom. Stored chemicals blocked the ramp, so people could not get out.",
+  "detailHi": "यह फर्नीचर का शोरूम था। वहां रखे रसायनों से रैंप बंद था, इसलिए लोग बाहर नहीं निकल सके।",
+  "detailUrl": "https://www.newsonair.gov.in/five-killed-as-fire-engulfs-furniture-showroom-in-hyderabad/",
   "districts": [
    "TS:Hyderabad"
   ]
@@ -1660,7 +1672,10 @@
   "title": "Payments firm Juspay becomes the year's first unicorn, valued at $1.2 billion",
   "hi": "पेमेंट कंपनी जसपे 1.2 अरब डॉलर के मूल्यांकन पर साल की पहली यूनिकॉर्न बनी",
   "url": "https://yourstory.com/2026/01/juspay-valued-at-12b-after-securing-50m-from-westbridge",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Its software runs the checkout at Amazon, Flipkart and Swiggy. WestBridge Capital put in $50 million.",
+  "detailHi": "इसका सॉफ्टवेयर अमेज़न, फ्लिपकार्ट और स्विगी के भुगतान चलाता है। वेस्टब्रिज कैपिटल ने $5 करोड़ लगाए।",
+  "detailUrl": "https://yourstory.com/2026/12/india-new-unicorns-2026-list"
  },
  {
   "id": "0100-2",

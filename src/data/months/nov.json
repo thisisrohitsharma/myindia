@@ -346,6 +346,9 @@
   "hi": "पुरानी दिल्ली में इमारत गिरी, छह की मौत",
   "url": "https://www.ndtv.com/india-news/old-delhi-building-collapse-news-death-count-in-delhi-building-collapse-rises-to-6-all-victims-identified-12297612",
   "added": "2026-12-27",
+  "detail": "It was still being built, near Chawri Bazar metro station, and police called the work illegal. The owner and three contractors were arrested.",
+  "detailHi": "चावड़ी बाज़ार मेट्रो स्टेशन के पास यह इमारत बन रही थी और पुलिस ने निर्माण को अवैध बताया। मालिक और तीन ठेकेदार गिरफ्तार हुए।",
+  "detailUrl": "https://telanganatoday.com/chawri-bazaar-collapse-six-bodies-recovered-building-owner-and-contractors-held",
   "districts": [
    "DL:Delhi"
   ]
@@ -368,6 +371,8 @@
   "hi": "चुनाव आयोग ने चार राज्यों और दो केंद्र शासित प्रदेशों में मतदाता सूची के संक्षिप्त पुनरीक्षण का आदेश दिया",
   "url": "https://www.newsgram.com/mizoram/2026/11/05/special-summary-revision-eci",
   "added": "2026-12-27",
+  "detail": "Draft lists were due on 30 November and final ones on 21 January 2027.",
+  "detailHi": "मसौदा सूची 30 नवंबर को और अंतिम सूची 21 जनवरी 2027 को आनी थी।",
   "districts": [
    "CH:Chandigarh"
   ]
@@ -743,6 +748,9 @@
   "hi": "दिगारू के पास कोलकाता-सायरंग एक्सप्रेस पटरी से उतरी",
   "url": "https://www.ndtv.com/india-news/several-injured-after-6-coaches-of-kolkata-sairang-express-derail-in-assam-12310632/amp/1",
   "added": "2026-12-27",
+  "detail": "The engine and five coaches left the track. Officials said the driver could not control the speed, and an inquiry was ordered.",
+  "detailHi": "इंजन और पांच डिब्बे पटरी से उतरे। अधिकारियों ने कहा कि चालक रफ्तार काबू नहीं कर सका और जांच के आदेश दिए।",
+  "detailUrl": "https://www.morungexpress.com/kolkatasairang-express-derailed-in-assam-as-driver-was-unable-to-control-speed-all-passengers-safe-officials",
   "districts": [
    "AS:Kamrup Metropolitan"
   ]
@@ -989,6 +997,8 @@
   "hi": "हैदराबाद में दूसरा भारत समिट, 70 से ज़्यादा देशों के प्रतिनिधि",
   "url": "https://www.thehansindia.com/telangana/telangana-2026-year-in-review-major-events-developments-investments-and-milestones-that-shaped-the-state-1155907",
   "added": "2026-12-27",
+  "detail": "It ran for two days at the HICC centre. The talks covered world affairs, democracy and artificial intelligence.",
+  "detailHi": "यह HICC केंद्र में दो दिन चला। चर्चा विश्व राजनीति, लोकतंत्र और कृत्रिम बुद्धिमत्ता पर हुई।",
   "districts": [
    "TS:Hyderabad"
   ]

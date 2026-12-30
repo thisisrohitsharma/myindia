@@ -184,6 +184,9 @@
   "hi": "यौन उत्पीड़न के आरोपों से कुश्ती संघ के पूर्व प्रमुख बृज भूषण शरण सिंह बरी",
   "url": "https://www.bbc.com/news/articles/c0rd0r055nqo",
   "added": "2026-12-27",
+  "detail": "Women wrestlers had accused him over events from 2016 to 2019. They have since appealed against the acquittal.",
+  "detailHi": "महिला पहलवानों ने 2016 से 2019 की घटनाओं को लेकर आरोप लगाए थे। उन्होंने फैसले के खिलाफ अपील की है।",
+  "detailUrl": "https://www.livelaw.in/news-updates/brij-bhushan-sharan-singh-acquitted-wrestlers-sexual-harassment-544010",
   "districts": [
    "DL:Delhi"
   ]
@@ -970,7 +973,9 @@
   "title": "Physicist Deepak Dhar is reported to have won the 2026 Dirac Medal",
   "hi": "भौतिकविद दीपक धर को 2026 का डिराक मेडल मिलने की खबर",
   "url": "https://yourstory.com/2026/08/deepak-dhar-dirac-medal-2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He shares it with three others for work on statistical mechanics. He is at the ICTS institute in Bengaluru.",
+  "detailHi": "सांख्यिकीय यांत्रिकी पर काम के लिए यह सम्मान उन्हें तीन और वैज्ञानिकों के साथ मिला। वे बेंगलुरु के ICTS संस्थान में हैं।"
  },
  {
   "id": "0812-3",
@@ -1084,7 +1089,9 @@
   "title": "President presents Sangeet Natak Akademi honours for 2024 and 2025",
   "hi": "राष्ट्रपति ने 2024 और 2025 के संगीत नाटक अकादमी सम्मान दिए",
   "url": "https://www.etvbharat.com/en/state/telugu-artists-receive-sangeet-natak-akademi-fellowship-awards-enn26081404588",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The ceremony was at Vigyan Bhawan in Delhi. Kuchipudi dancer Pasumarthi Rattayya Sarma received a fellowship.",
+  "detailHi": "समारोह दिल्ली के विज्ञान भवन में हुआ। कुचिपुड़ी नर्तक पसुमर्ती रत्तय्या शर्मा को फेलोशिप मिली।"
  },
  {
   "id": "0813-2",
@@ -1527,6 +1534,9 @@
   "hi": "कोलकाता के होटल में आग, नौ की मौत",
   "url": "https://www.reuters.com/world/asia-pacific/least-nine-killed-hotel-fire-indias-kolkata-2026-08-19/",
   "added": "2026-12-27",
+  "detail": "It began on the third floor of a hotel on Free School Street around 2 am. Six people were hurt, and the hotel reportedly had no fire safety system.",
+  "detailHi": "आग रात करीब 2 बजे फ्री स्कूल स्ट्रीट के एक होटल की तीसरी मंज़िल पर लगी। छह लोग घायल हुए और बताया गया कि होटल में आग से बचाव का इंतज़ाम नहीं था।",
+  "detailUrl": "https://newsonair.gov.in/nine-people-killed-in-fire-at-hotel-on-free-school-street-in-kolkata/",
   "districts": [
    "WB:Kolkata"
   ]
@@ -1747,6 +1757,8 @@
   "hi": "अहमदाबाद में तीसरा राष्ट्रीय अंतरिक्ष दिवस",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27",
+  "detail": "The day marks Chandrayaan-3's landing near the Moon's south pole in 2023.",
+  "detailHi": "यह दिन 2023 में चंद्रमा के दक्षिणी ध्रुव के पास चंद्रयान-3 के उतरने की याद में मनाया जाता है।",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -2122,7 +2134,9 @@
   "title": "Tempsens Instruments more than doubles on debut, the best mainboard listing of the year",
   "hi": "टेम्पसेंस इंस्ट्रूमेंट्स पहले दिन दोगुने से ऊपर; साल की सबसे अच्छी मेनबोर्ड लिस्टिंग",
   "url": "https://www.incredmoney.com/blog/best-and-worst-ipos-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Shares sold at ₹300 opened at ₹634. Buyers had asked for 184 times the shares on offer.",
+  "detailHi": "₹300 में बिके शेयर ₹634 पर खुले। निवेशकों ने उपलब्ध शेयरों से 184 गुना ज़्यादा की मांग की थी।"
  },
  {
   "id": "0828-2",
@@ -2377,7 +2391,13 @@
   "title": "AstroTalk reaches a $1 billion valuation through an employee share buyback",
   "hi": "कर्मचारी शेयर बायबैक के ज़रिए एस्ट्रोटॉक का मूल्यांकन 1 अरब डॉलर पहुंचा",
   "url": "https://yourstory.com/2026/08/astrotalk-turns-unicorn-via-esop-buyback",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Noida company links people with astrologers for a fee. It bought shares from over 100 employees with its own profits.",
+  "detailHi": "नोएडा की यह कंपनी फीस लेकर लोगों को ज्योतिषियों से जोड़ती है। उसने अपने मुनाफे से 100 से ज़्यादा कर्मचारियों के शेयर खरीदे।",
+  "detailUrl": "https://yourstory.com/2026/12/india-new-unicorns-2026-list",
+  "districts": [
+   "UP:Gautam Buddha Nagar"
+  ]
  },
  {
   "id": "0800-2",

@@ -268,6 +268,8 @@
   "hi": "प्रधानमंत्री के दमन कार्यक्रम में लक्षद्वीप की करीब ₹885 करोड़ की परियोजनाओं का शिलान्यास भी शामिल",
   "url": "https://thenewsmill.com/2026/06/pm-modi-inaugurates-projects-worth-%E2%82%B91340-crore-and-lays-foundation-for-%E2%82%B91630-crore-in-daman/",
   "added": "2026-12-27",
+  "detail": "The money is for port works at Kalpeni and Kadmat islands.",
+  "detailHi": "यह पैसा कल्पेनी और कदमत द्वीपों पर बंदरगाह के काम के लिए है।",
   "districts": [
    "LD:Lakshadweep"
   ]
@@ -374,7 +376,10 @@
   "title": "Household LPG price changes for the last time this year; Delhi pays ₹942 from here on",
   "hi": "घरेलू LPG के दाम इस साल आखिरी बार बदले; दिल्ली में अब से ₹942",
   "url": "https://www.careerindia.com/features/commercial-lpg-price-hike-december-2026-new-rates-011-69547.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Household prices were still the same in December: ₹941.50 in Mumbai, ₹968 in Kolkata and ₹957.50 in Chennai.",
+  "detailHi": "घरेलू दाम दिसंबर में भी वही थे: मुंबई में ₹941.50, कोलकाता में ₹968 और चेन्नई में ₹957.50।",
+  "detailUrl": "https://www.goodreturns.in/news/lpg-gas-cylinder-new-rules-december-1-lpg-prices-png-subsidy-ekyc-rules-indane-gas-hp-gas-bharat-gas-1550627.html"
  },
  {
   "id": "0607-2",
@@ -427,7 +432,9 @@
   "title": "India complete an innings win over Afghanistan in their only Test, their largest by that margin",
   "hi": "भारत ने एकमात्र टेस्ट में अफगानिस्तान को पारी से हराया; पारी के अंतर से उसकी सबसे बड़ी जीत",
   "url": "https://en.wikipedia.org/wiki/Afghan_cricket_team_in_India_in_2026",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The margin was an innings and 300 runs. It was the first Test at the New Chandigarh ground.",
+  "detailHi": "अंतर एक पारी और 300 रन का रहा। न्यू चंडीगढ़ के मैदान पर यह पहला टेस्ट था।"
  },
  {
   "id": "0608-3",
@@ -816,7 +823,10 @@
   "title": "DRDO flight-tests a long-range land attack cruise missile off the Odisha coast",
   "hi": "DRDO ने ओडिशा तट से लंबी दूरी की क्रूज़ मिसाइल का परीक्षण किया",
   "url": "https://www.thehindu.com/news/national/flight-test-of-indigenous-long-range-land-attack-cruise-missile-successful/article71105492.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It was fired from Abdul Kalam Island. DRDO labs and Indian companies made all its main systems.",
+  "detailHi": "इसे अब्दुल कलाम द्वीप से दागा गया। इसकी सभी मुख्य प्रणालियां DRDO और भारतीय कंपनियों ने बनाईं।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2273160&reg=48&lang=2"
  },
  {
   "id": "0615-2",
@@ -2080,7 +2090,10 @@
   "title": "Property platform Square Yards turns unicorn after a ₹900 crore round",
   "hi": "प्रॉपर्टी प्लेटफॉर्म स्क्वायर यार्ड्स ₹900 करोड़ के दौर के बाद यूनिकॉर्न बना",
   "url": "https://yourstory.com/2026/06/square-yards-raises-rs-900-crore-at-unicorn-valuation",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It also arranges home loans and interiors, and works in India, the UAE, Australia and Canada.",
+  "detailHi": "यह होम लोन और इंटीरियर का काम भी करती है और भारत, UAE, ऑस्ट्रेलिया और कनाडा में चलती है।",
+  "detailUrl": "https://yourstory.com/2026/12/india-new-unicorns-2026-list"
  },
  {
   "id": "0600-2",
