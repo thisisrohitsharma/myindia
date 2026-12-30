@@ -648,6 +648,33 @@
   ]
  },
  {
+  "id": "0213-4",
+  "month": 2,
+  "day": 13,
+  "states": [
+   "TS"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Congress wins most of Telangana's town polls",
+  "hi": "तेलंगाना के नगर चुनावों में कांग्रेस की जीत",
+  "url": "https://www.indiatvnews.com/topic/telangana-municipalities-elections",
+  "added": "2026-12-30",
+  "detail": "Turnout was 73%. Medak, Sangareddy, Suryapet, Wanaparthy, Nagarkurnool, Narayanpet, Gadwal and Sircilla were among the places voting.",
+  "detailHi": "मतदान 73% रहा। मेदक, संगारेड्डी, सूर्यापेट, वनपर्ती, नागरकर्नूल, नारायणपेट, गद्वाल और सिरसिल्ला में भी वोट पड़े।",
+  "detailUrl": "https://businessconnectindia.in/municipal-elections-in-telangana-2026/",
+  "districts": [
+   "TS:Nagarkurnool",
+   "TS:Sangareddy",
+   "TS:Wanaparthy",
+   "TS:Narayanpet",
+   "TS:Suryapet",
+   "TS:Rajanna Sircilla",
+   "TS:Jogulamba Gadwal",
+   "TS:Medak"
+  ]
+ },
+ {
   "id": "0214-1",
   "month": 2,
   "day": 14,
@@ -911,6 +938,25 @@
   ]
  },
  {
+  "id": "0218-4",
+  "month": 2,
+  "day": 18,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A car falls into a canal in Auraiya, killing three",
+  "hi": "औरैया में कार नहर में गिरी, तीन की मौत",
+  "url": "https://www.uniindia.com/hearing-on-sir-notices-in-up-begins-on-january-21/north/news/3713457.html",
+  "added": "2026-12-30",
+  "detail": "It happened late at night. One of the dead was a woman.",
+  "detailHi": "हादसा देर रात हुआ। मरने वालों में एक महिला थी।",
+  "districts": [
+   "UP:Auraiya"
+  ]
+ },
+ {
   "id": "0219-1",
   "month": 2,
   "day": 19,
@@ -1068,6 +1114,26 @@
   ]
  },
  {
+  "id": "0223-2",
+  "month": 2,
+  "day": 23,
+  "states": [
+   "JH"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Jharkhand votes for its 48 town bodies, and Seraikela has the highest turnout",
+  "hi": "झारखंड में 48 शहरी निकायों के लिए मतदान, सरायकेला में सबसे ज़्यादा वोट पड़े",
+  "url": "https://www.indiatvnews.com/jharkhand/sahibganj-municipal-council-election-results-2026-latest-updates-2026-02-27-1031739",
+  "added": "2026-12-30",
+  "detail": "Turnout was 62% overall. People voted on paper ballots.",
+  "detailHi": "कुल मतदान 62% रहा। वोट मतपत्र से डाले गए।",
+  "detailUrl": "https://voterlist.co.in/jharkhand-municipal-corporation-election-results-2026/",
+  "districts": [
+   "JH:Saraikela-Kharsawan"
+  ]
+ },
+ {
   "id": "0224-1",
   "month": 2,
   "day": 24,
@@ -1114,6 +1180,25 @@
   "hi": "प्रधानमंत्री मोदी दो दिन के दौरे पर इज़राइल पहुंचे",
   "url": "https://www.thestatesman.com/india/pm-modi-receives-guard-of-honour-during-state-visit-to-israel-1503562775.html",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0225-2",
+  "month": 2,
+  "day": 25,
+  "states": [
+   "CG"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Maoist commander Mallesh surrenders in Kanker",
+  "hi": "माओवादी कमांडर मल्लेश ने कांकेर में आत्मसमर्पण किया",
+  "url": "https://www.newsonair.gov.in/maoist-commander-mallesh-member-ranu-podiyam-surrender-in-kanker",
+  "added": "2026-12-30",
+  "detail": "Ranu Podiyam, a member, surrendered with him.",
+  "detailHi": "उसके साथ सदस्य रानू पोडियम ने भी आत्मसमर्पण किया।",
+  "districts": [
+   "CG:Uttar Bastar Kanker"
+  ]
  },
  {
   "id": "0226-1",
@@ -1351,6 +1436,56 @@
   "hi": "DRDO ने चांदीपुर में बहुत कम दूरी की वायु रक्षा मिसाइल के तीन परीक्षण किए",
   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2233776",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0227-3",
+  "month": 2,
+  "day": 27,
+  "states": [
+   "JH"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "BJP wins the mayor's post in Ranchi and Medininagar, JMM in Giridih and Deoghar; Arvind Rana wins Hazaribagh",
+  "hi": "रांची और मेदिनीनगर में भाजपा, गिरिडीह और देवघर में झामुमो के महापौर; हज़ारीबाग में अरविंद राणा जीते",
+  "url": "https://www.outlookindia.com/national/jharkhand-civic-polls-2026-bjp-wins-ranchi-mayor-post-congress-takes-mango",
+  "added": "2026-12-30",
+  "detail": "Votes for town councils were counted the same day in Dumka, Chatra, Garhwa, Lohardaga, Simdega, Sahibganj and Pakur.",
+  "detailHi": "उसी दिन दुमका, चतरा, गढ़वा, लोहरदगा, सिमडेगा, साहिबगंज और पाकुड़ की नगर परिषदों के वोट भी गिने गए।",
+  "detailUrl": "https://www.indiatvnews.com/topic/jharkhand-municipal-council",
+  "districts": [
+   "JH:Palamu",
+   "JH:Hazaribagh",
+   "JH:Sahibganj",
+   "JH:Lohardaga",
+   "JH:Giridih",
+   "JH:Deoghar",
+   "JH:Simdega",
+   "JH:Chatra",
+   "JH:Garhwa",
+   "JH:Ranchi",
+   "JH:Pakur",
+   "JH:Dumka"
+  ]
+ },
+ {
+  "id": "0227-4",
+  "month": 2,
+  "day": 27,
+  "states": [
+   "RJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Rajasthan renames Mount Abu as Abu Raj",
+  "hi": "राजस्थान ने माउंट आबू का नाम आबू राज किया",
+  "url": "https://www.indiatvnews.com/rajasthan/4",
+  "added": "2026-12-30",
+  "detail": "Jahazpur becomes Yagyapur and Kama becomes Kamvan.",
+  "detailHi": "जहाज़पुर का नाम यज्ञपुर और कामां का नाम कामवन हुआ।",
+  "districts": [
+   "RJ:Sirohi"
+  ]
  },
  {
   "id": "0228-1",

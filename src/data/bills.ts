@@ -34,7 +34,7 @@ export const bills: Bill[] = [
   { name: "National Capital Territory of Delhi Laws Amendment Bill, 2026", what: "Protects unauthorised structures in Delhi until 2030.", status: "Passed", session: "Winter", url: L, note: "Reported as passed on 23 December" },
   { name: "GST amendment Bills, 2026 (three)", what: "Change central, integrated and union territory GST law. Taken up in the Rajya Sabha on 28 December; the outcome is not recorded here.", introduced: "2026-12-21", status: "Pending", session: "Winter", url: L },
   { name: "Railways (Amendment) Bill, 2026", what: "Raises penalties for offences on trains and sets rules for high-speed rail. Passed by the Rajya Sabha on 28 December; the Lok Sabha stage is not recorded here.", introduced: "2026-12-28", rs: "2026-12-28", status: "Pending", session: "Winter", url: "https://www.deccanherald.com/india/parliament-winter-session-live-updates-rss-coined-the-term-vanvasi-rahul-gandhis-remark-triggers-uproar-in-lok-sabha-4269547" },
-  { name: "National Anti Doping (Amendment) Bill, 2026", what: "Reported as passed by the Rajya Sabha on 23 December. The Lok Sabha stage is not recorded here.", rs: "2026-12-23", status: "Pending", session: "Winter", url: L },
+  { name: "National Anti Doping (Amendment) Bill, 2026", what: "Raises penalties for doping offences. Reported as passed by the Rajya Sabha on 23 December and by the Lok Sabha on 29 December. The President's assent is not recorded here.", rs: "2026-12-23", ls: "2026-12-29", status: "Passed", session: "Winter", url: L },
 ];
 /* Recorded votes that a source gives. No count was found for the other bills. */
 export const votes = [

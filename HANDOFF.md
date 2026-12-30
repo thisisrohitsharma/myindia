@@ -1,10 +1,10 @@
 # Handoff: India 2026 archive
 
-Read this first, then WORKPLAN.md and REPORT.md. Written 29 December 2026.
+Read this first, then WORKPLAN.md and REPORT.md. Written 30 December 2026.
 
 - Live site: https://myindia-seven.vercel.app. Vercel deploys every push to `main`.
 - Owner: Rohit Sharma. Reply to him in short Hinglish.
-- State: 1178 events on 361 days, 805 with a second line. 12 events, none of them big, still link to exam-preparation sites.
+- State: 1210 events on 363 days, 837 with a second line. 12 events, none of them big, still link to exam-preparation sites.
 
 ## Rules
 
@@ -49,7 +49,7 @@ The big events listed at the end, then the other events that link to exam-prepar
 2. For each day, look for what is missing: politics, economy, courts, science, defence, sport, films, health, environment, accidents, and news from states with few entries (REPORT.md and WORKPLAN.md list them).
 3. Add an event only with a source that gives its date. Search the archive first so that nothing is added twice.
 4. Give every new event a second line, and a district in `scripts/places.txt` when the source names one.
-5. 1 May is empty and hard to fill. 29 to 31 December can be filled only once those days are over.
+5. 30 and 31 December can be filled only once those days are over.
 6. Then: Sensex closes after 19 October, more videos (9 now, 24 wanted), events for Daman and Diu.
 
 ### C. Improve the interface

@@ -1796,6 +1796,29 @@
   ]
  },
  {
+  "id": "1226-4",
+  "month": 12,
+  "day": 26,
+  "states": [
+   "JK",
+   "LA"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Avalanches hit Gurez in Bandipora and Minamarg in Ladakh, killing at least five",
+  "hi": "बांदीपोरा के गुरेज़ और लद्दाख के मिनामर्ग में हिमस्खलन, कम से कम पांच की मौत",
+  "url": "https://sg.news.yahoo.com/avalanches-kill-five-people-heavy-113505035.html",
+  "added": "2026-12-30",
+  "detail": "At Minamarg 63 people were rescued from vehicles. The next day an avalanche killed four soldiers in Kupwara.",
+  "detailHi": "मिनामर्ग में गाड़ियों से 63 लोग बचाए गए। अगले दिन कुपवाड़ा में हिमस्खलन से चार सैनिकों की मौत हुई।",
+  "detailUrl": "https://www.nationpress.com/national/kashmir-snow-fury-24-dead-1000-rescued",
+  "districts": [
+   "JK:Bandipora",
+   "JK:Kupwara",
+   "LA:Kargil"
+  ]
+ },
+ {
   "id": "1226-1",
   "month": 12,
   "day": 26,
@@ -2003,6 +2026,114 @@
   "added": "2026-12-29",
   "detail": "They change the central, integrated and union territory GST laws.",
   "detailHi": "ये केंद्रीय, एकीकृत और केंद्र शासित प्रदेश जीएसटी कानूनों में बदलाव करते हैं।"
+ },
+ {
+  "id": "1228-5",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "WB",
+   "XX"
+  ],
+  "sector": "W",
+  "major": false,
+  "title": "Sheikh Hasina reaches the Petrapole border but cannot enter Bangladesh",
+  "hi": "शेख हसीना पेट्रापोल सीमा पहुंचीं, पर बांग्लादेश में प्रवेश नहीं कर सकीं",
+  "url": "https://indianopinion.org/today-in-india-29-december-2026",
+  "added": "2026-12-30",
+  "detail": "Indian sources said Bangladesh refused to accept her. She said she would try again in January 2027.",
+  "detailHi": "भारतीय सूत्रों ने कहा कि बांग्लादेश ने उन्हें लेने से मना किया। उन्होंने कहा कि वे जनवरी 2027 में फिर कोशिश करेंगी।",
+  "districts": [
+   "WB:North 24 Parganas"
+  ]
+ },
+ {
+  "id": "1229-1",
+  "month": 12,
+  "day": 29,
+  "states": [
+   "JK",
+   "LA",
+   "HP"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Six more bodies are found in Gurez as the snow toll across Kashmir, Ladakh and Himachal reaches 27",
+  "hi": "गुरेज़ में छह और शव मिले; कश्मीर, लद्दाख और हिमाचल में बर्फबारी से मौतें 27 हुईं",
+  "url": "https://www.indiatvnews.com/news/india/27-dead-as-weather-fury-turns-lethal-in-jammu-kashmir-ladakh-himachal-two-rescued-from-snow-after-4-days-2026-12-30-1063170",
+  "added": "2026-12-30",
+  "detail": "Gurez is in Bandipora district. Two tourists also died when their car fell into a gorge in Kinnaur.",
+  "detailHi": "गुरेज़ बांदीपोरा ज़िले में है। किन्नौर में गाड़ी खाई में गिरने से दो पर्यटकों की भी मौत हुई।",
+  "detailUrl": "https://www.nationpress.com/national/kashmir-snow-fury-24-dead-1000-rescued",
+  "districts": [
+   "JK:Bandipora",
+   "HP:Kinnaur"
+  ]
+ },
+ {
+  "id": "1229-2",
+  "month": 12,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "Lok Sabha passes the anti-doping amendment bill",
+  "hi": "लोकसभा ने डोपिंग रोधी संशोधन विधेयक पारित किया",
+  "url": "https://indianopinion.org/today-in-india-29-december-2026",
+  "added": "2026-12-30",
+  "detail": "The worst offences can bring ten years in prison and a ₹5 lakh fine.",
+  "detailHi": "सबसे गंभीर अपराधों में दस साल की जेल और ₹5 लाख जुर्माना हो सकता है।"
+ },
+ {
+  "id": "1229-3",
+  "month": 12,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Sensex falls 337 points to 82,182 and the Nifty closes at 25,275",
+  "hi": "सेंसेक्स 337 अंक गिरकर 82,182 पर, निफ्टी 25,275 पर बंद",
+  "url": "https://www.aninews.in/news/business/sensex-closes-337-points-down-nifty-falls-046-as-rising-crude-and-rupee-depreciation-drag-markets20261229155545/",
+  "added": "2026-12-30",
+  "detail": "Oil prices rose and the rupee weakened. Bank shares led the fall.",
+  "detailHi": "तेल महंगा हुआ और रुपया कमज़ोर पड़ा। बैंक शेयर सबसे ज़्यादा गिरे।",
+  "detailUrl": "https://hdfcsky.com/news/market-close-report-today-december-29-2026-sensex-nifty-end-lower-as-oil-expiry-day-weigh"
+ },
+ {
+  "id": "1229-4",
+  "month": 12,
+  "day": 29,
+  "states": [
+   "IN"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "P. V. Sindhu ends her two-year partnership with coach Irwansyah",
+  "hi": "पी. वी. सिंधु ने कोच इरवानस्याह के साथ दो साल की साझेदारी खत्म की",
+  "url": "https://indianopinion.org/today-in-india-29-december-2026",
+  "added": "2026-12-30",
+  "detail": "The Indonesian's contract runs until 31 December.",
+  "detailHi": "उनका अनुबंध 31 दिसंबर तक है।"
+ },
+ {
+  "id": "1229-5",
+  "month": 12,
+  "day": 29,
+  "states": [
+   "MN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Sapam Ranjan Singh becomes BJP president in Manipur",
+  "hi": "सपम रंजन सिंह मणिपुर में भाजपा के अध्यक्ष बने",
+  "url": "https://indianopinion.org/today-in-india-29-december-2026",
+  "added": "2026-12-30",
+  "detail": "He replaces Adhikarimayum Sharda Devi. Former chief minister N. Biren Singh will run the election campaign committee.",
+  "detailHi": "वे अधिकारीमयुम शारदा देवी की जगह लेंगे। पूर्व मुख्यमंत्री एन. बीरेन सिंह चुनाव अभियान समिति संभालेंगे।"
  },
  {
   "id": "1200-2",

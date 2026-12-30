@@ -1112,6 +1112,25 @@
   ]
  },
  {
+  "id": "0423-5",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Eleven people die in a crash involving several vehicles in Mirzapur",
+  "hi": "मिर्ज़ापुर में कई गाड़ियों की टक्कर में ग्यारह लोगों की मौत",
+  "url": "https://www.business-standard.com/amp/topic/uttar-pradesh",
+  "added": "2026-12-30",
+  "detail": "Police suspected that a truck's brakes had failed.",
+  "detailHi": "पुलिस को शक था कि एक ट्रक के ब्रेक फेल हुए थे।",
+  "districts": [
+   "UP:Mirzapur"
+  ]
+ },
+ {
   "id": "0424-1",
   "month": 4,
   "day": 24,
@@ -1321,12 +1340,15 @@
   "hi": "प्रधानमंत्री मोदी ने हरदोई में 594 किमी के गंगा एक्सप्रेसवे का उद्घाटन किया",
   "url": "https://www.newsonair.gov.in/pm-narendra-modi-inaugurates-ganga-expressway-in-hardoi-district",
   "added": "2026-12-28",
-  "detail": "It links Meerut and Prayagraj through 12 districts.",
-  "detailHi": "यह 12 ज़िलों से होकर मेरठ और प्रयागराज को जोड़ता है।",
+  "detail": "It links Meerut and Prayagraj through 12 districts, among them Hapur, Sambhal and Budaun.",
+  "detailHi": "यह 12 ज़िलों से होकर मेरठ और प्रयागराज को जोड़ता है, इनमें हापुड़, संभल और बदायूं शामिल हैं।",
   "districts": [
    "UP:Prayagraj",
+   "UP:Sambhal",
+   "UP:Budaun",
    "UP:Hardoi",
-   "UP:Meerut"
+   "UP:Meerut",
+   "UP:Hapur"
   ]
  },
  {

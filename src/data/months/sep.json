@@ -368,6 +368,25 @@
   ]
  },
  {
+  "id": "0904-6",
+  "month": 9,
+  "day": 4,
+  "states": [
+   "GJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Pilgrims from across India gather at Dwarka for Janmashtami",
+  "hi": "जन्माष्टमी पर देश भर से श्रद्धालु द्वारका पहुंचे",
+  "url": "https://newsonair.gov.in/janmashtami-being-celebrated-across-gujarat-with-immense-grandeur-and-deep-devotion/",
+  "added": "2026-12-30",
+  "detail": "There were big celebrations at the Dakor and Shamalaji temples too.",
+  "detailHi": "डाकोर और शामलाजी मंदिरों में भी बड़े आयोजन हुए।",
+  "districts": [
+   "GJ:Devbhumi Dwarka"
+  ]
+ },
+ {
   "id": "0905-1",
   "month": 9,
   "day": 5,
@@ -416,6 +435,29 @@
   "detailUrl": "https://swarajyamag.com/infrastructure/indore-metro-priority-corridor2-inaugurated-network-expands-to-16-operational-stations-covering-around-17-km",
   "districts": [
    "MP:Indore"
+  ]
+ },
+ {
+  "id": "0905-4",
+  "month": 9,
+  "day": 5,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Floods stay severe in 14 Bihar districts, among them Jehanabad, Aurangabad, Munger and Begusarai",
+  "hi": "बिहार के 14 ज़िलों में बाढ़ गंभीर, इनमें जहानाबाद, औरंगाबाद, मुंगेर और बेगूसराय शामिल",
+  "url": "https://newsonair.gov.in/flood-situation-remains-critical-in-bihars-districts/",
+  "added": "2026-12-30",
+  "detail": "Patna was still under water in low areas. Several rivers were above the danger mark.",
+  "detailHi": "पटना के निचले इलाकों में अब भी पानी था। कई नदियां खतरे के निशान से ऊपर थीं।",
+  "districts": [
+   "BR:Aurangabad",
+   "BR:Begusarai",
+   "BR:Jehanabad",
+   "BR:Munger",
+   "BR:Patna"
   ]
  },
  {

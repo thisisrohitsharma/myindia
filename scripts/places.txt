@@ -227,3 +227,16 @@ Kothagudem|TS|Bhadradri Kothagudem
 Jakranpally|TS|Nizamabad
 Villupuram|TN|Viluppuram
 Dantewada|CG|Dakshin Bastar Dantewada
+Motihari|BR|East Champaran
+Medininagar|JH|Palamu
+Seraikela|JH|Saraikela-Kharsawan
+Dwarka|GJ|Devbhumi Dwarka
+Chhota Udepur|GJ|Chhota Udaipur
+Mount Abu|RJ|Sirohi
+Kanker|CG|Uttar Bastar Kanker
+Bagalkot|KA|Bagalkote
+Gadwal|TS|Jogulamba Gadwal
+Sircilla|TS|Rajanna Sircilla
+Petrapole|WB|North 24 Parganas
+Minamarg|LA|Kargil
+Gurez|JK|Bandipora

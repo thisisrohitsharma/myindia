@@ -1,5 +1,22 @@
 [
  {
+  "id": "0501-1",
+  "month": 5,
+  "day": 1,
+  "states": [
+   "IN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "New rules for online games come into force",
+  "hi": "ऑनलाइन गेम के नए नियम लागू हुए",
+  "url": "https://www.medianews4u.com/online-gaming-rules-2026-come-into-force-industry-sees-structural-reset/",
+  "added": "2026-12-30",
+  "detail": "They separate esports from games played for money.",
+  "detailHi": "ये ई-स्पोर्ट्स को पैसे वाले खेलों से अलग करते हैं।",
+  "detailUrl": "https://www.exchange4media.com/digital-news/2026inreview-indias-gaming-industry-the-year-that-changed-the-game-161780.html"
+ },
+ {
   "id": "0502-1",
   "month": 5,
   "day": 2,
@@ -102,6 +119,27 @@
   "detail": "An ordinance notified on 16 May put it into effect.",
   "detailHi": "16 मई को अधिसूचित अध्यादेश से यह लागू हुआ।",
   "detailUrl": "https://www.barandbench.com/news/law-policy/president-promulgates-ordinance-to-increase-supreme-court-judge-strength-to-38"
+ },
+ {
+  "id": "0505-2",
+  "month": 5,
+  "day": 5,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Lightning and storms are reported to have killed 14 in Bihar, five of them in Motihari and four in Aurangabad",
+  "hi": "बिहार में बिजली और आंधी से 14 मौतों की खबर, पांच मोतिहारी में और चार औरंगाबाद में",
+  "url": "https://patnapress.com/?p=72676",
+  "added": "2026-12-30",
+  "detail": "The four in Aurangabad were children. Three people died in Gaya.",
+  "detailHi": "औरंगाबाद में मरने वाले चारों बच्चे थे। गया में तीन लोगों की मौत हुई।",
+  "districts": [
+   "BR:Aurangabad",
+   "BR:East Champaran",
+   "BR:Gaya"
+  ]
  },
  {
   "id": "0506-1",
@@ -970,6 +1008,29 @@
   ]
  },
  {
+  "id": "0525-3",
+  "month": 5,
+  "day": 25,
+  "states": [
+   "KA"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Orange rain alert covers Bagalkot, Koppal and Vijayapura",
+  "hi": "बागलकोट, कोप्पल और विजयपुरा में बारिश का ऑरेंज अलर्ट",
+  "url": "https://newsable.asianetnews.com/amp/gallery/india/karnataka-rains-imd-issues-orange-alert-in-karnataka-as-heavy-rain-batters-several-districts-wgys75s",
+  "added": "2026-12-30",
+  "detail": "Heavy showers were also expected in Dharwad and Haveri.",
+  "detailHi": "धारवाड़ और हावेरी में भी तेज़ बारिश का अनुमान था।",
+  "districts": [
+   "KA:Vijayapura",
+   "KA:Bagalkote",
+   "KA:Dharwad",
+   "KA:Koppal",
+   "KA:Haveri"
+  ]
+ },
+ {
   "id": "0526-1",
   "month": 5,
   "day": 26,
@@ -1126,6 +1187,27 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0528-2",
+  "month": 5,
+  "day": 28,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Lightning, storms and hail kill at least eight in Bihar, in Munger, Khagaria and four other districts",
+  "hi": "बिहार में बिजली, आंधी और ओलों से कम से कम आठ की मौत, मुंगेर, खगड़िया और चार और ज़िलों में",
+  "url": "https://newsonair.gov.in/at-least-8-killed-in-thunderstorms-lightning-strikes-and-hailstorms-across-bihar/",
+  "added": "2026-12-30",
+  "detail": "Khagaria and Muzaffarpur lost two people each.",
+  "detailHi": "खगड़िया और मुज़फ्फरपुर में दो-दो लोगों की मौत हुई।",
+  "districts": [
+   "BR:Muzaffarpur",
+   "BR:Khagaria",
+   "BR:Munger"
+  ]
+ },
+ {
   "id": "0529-1",
   "month": 5,
   "day": 29,
@@ -1218,6 +1300,26 @@
    "GJ:Kutch",
    "GJ:Bharuch",
    "GJ:Jamnagar"
+  ]
+ },
+ {
+  "id": "0529-6",
+  "month": 5,
+  "day": 29,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Part of an unfinished bridge over the Betwa falls in a storm in Hamirpur; six workers die",
+  "hi": "हमीरपुर में आंधी के दौरान बेतवा पर बन रहे पुल का हिस्सा गिरा; छह मज़दूरों की मौत",
+  "url": "https://www.business-standard.com/india-news/six-labourers-killed-as-under-construction-bridge-collapses-in-up-126052900314_1.html",
+  "added": "2026-12-30",
+  "detail": "Three others were hurt. Police opened a case against the builders.",
+  "detailHi": "तीन लोग घायल हुए। पुलिस ने निर्माण कंपनी और ठेकेदार पर मामला दर्ज किया।",
+  "detailUrl": "https://www.thequint.com/news/breaking-news/hamirpur-bridge-collapse-six-dead-case-filed",
+  "districts": [
+   "UP:Hamirpur"
   ]
  },
  {

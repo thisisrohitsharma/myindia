@@ -35,11 +35,13 @@ for f in ('events.txt','extra-events.txt','new-events.txt'):
         if (d,c) in VID:e['video']=VID[d,c]
         if u.startswith('https://www.youtube.com/watch?v='):e['video']=VURL.get(u.split('=')[1],u.split('=')[1])
         ev.append(e)
+last=set(open('added-2026-12-30.txt',encoding='utf8').read().split('\n'))
 newest=set(open('added-2026-12-29.txt',encoding='utf8').read().split('\n'))
 late=set(open('added-2026-12-28.txt',encoding='utf8').read().split('\n'))
 for e in ev:
     if e['title'] in late:e['added']='2026-12-28'
     if e['title'] in newest:e['added']='2026-12-29'
+    if e['title'] in last:e['added']='2026-12-30'
 for l in open('details.txt',encoding='utf8'):
     if l[0]=='#' or not l.strip():continue
     a,b,c,*du=l.rstrip('\n').split('|');m=[e for e in ev if e['title'].startswith(a)]

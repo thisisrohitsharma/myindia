@@ -921,6 +921,25 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0123-2",
+  "month": 1,
+  "day": 23,
+  "states": [
+   "CG"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Nine Maoists give themselves up in Dhamtari",
+  "hi": "धमतरी में नौ माओवादियों ने आत्मसमर्पण किया",
+  "url": "https://organiser.org/2026/01/23/336552/bharat/chhattisgarh-9-maoists-carrying-cumulative-reward-of-rs-47-lakh-surrender-in-dhamtari/",
+  "added": "2026-12-30",
+  "detail": "Rewards of ₹47 lakh in all had been offered for them. They handed over five guns.",
+  "detailHi": "इन पर कुल ₹47 लाख का इनाम था। इन्होंने पांच हथियार सौंपे।",
+  "districts": [
+   "CG:Dhamtari"
+  ]
+ },
+ {
   "id": "0124-1",
   "month": 1,
   "day": 24,

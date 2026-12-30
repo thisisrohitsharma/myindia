@@ -730,6 +730,31 @@
   "detailHi": "गेहूं, सरसों और चना मुख्य रबी फसलें हैं।"
  },
  {
+  "id": "1111-9",
+  "month": 11,
+  "day": 11,
+  "states": [
+   "UP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A seven-district economic region around Varanasi is planned, taking in Mirzapur and Sonbhadra",
+  "hi": "वाराणसी के आसपास सात ज़िलों के आर्थिक क्षेत्र की योजना, मिर्ज़ापुर और सोनभद्र भी शामिल",
+  "url": "https://indianmasterminds.com/news/kashi-vindhya-city-economic-region-32-projects-249691/",
+  "added": "2026-12-30",
+  "detail": "The World Bank is reported to be meeting 70% of the cost. Chandauli, Ghazipur, Jaunpur and Bhadohi are the others.",
+  "detailHi": "खबर है कि 70% खर्च विश्व बैंक देगा। चंदौली, गाज़ीपुर, जौनपुर और भदोही भी इसमें हैं।",
+  "districts": [
+   "UP:Chandauli",
+   "UP:Sonbhadra",
+   "UP:Ghazipur",
+   "UP:Varanasi",
+   "UP:Mirzapur",
+   "UP:Jaunpur",
+   "UP:Bhadohi"
+  ]
+ },
+ {
   "id": "1112-1",
   "month": 11,
   "day": 12,

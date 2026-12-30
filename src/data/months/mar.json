@@ -50,6 +50,26 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0301-4",
+  "month": 3,
+  "day": 1,
+  "states": [
+   "CG"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Fifteen Maoists, nine of them women, surrender in Mahasamund",
+  "hi": "महासमुंद में 15 माओवादियों ने आत्मसमर्पण किया, इनमें नौ महिलाएं",
+  "url": "https://www.newsonair.gov.in/chhattisgarh-15-maoists-including-9-women-surrender-before-police-in-mahasamund",
+  "added": "2026-12-30",
+  "detail": "Three weeks later a ropeway trolley crash in the same district killed one woman.",
+  "detailHi": "तीन हफ्ते बाद इसी ज़िले में रोपवे ट्रॉली हादसे में एक महिला की मौत हुई।",
+  "detailUrl": "https://thefederal.com/category/states/east/chhattisgarh",
+  "districts": [
+   "CG:Mahasamund"
+  ]
+ },
+ {
   "id": "0302-1",
   "month": 3,
   "day": 2,
@@ -1132,6 +1152,25 @@
   "added": "2026-12-27",
   "detail": "The fiscal deficit is put at ₹9,698 crore.",
   "detailHi": "राजकोषीय घाटा ₹9,698 करोड़ आंका गया है।"
+ },
+ {
+  "id": "0321-2",
+  "month": 3,
+  "day": 21,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Storms and lightning kill six in Bihar, and rain floods parts of Sheohar",
+  "hi": "बिहार में आंधी और बिजली से छह की मौत, शिवहर के कई हिस्सों में पानी भरा",
+  "url": "https://telanganatoday.com/storms-and-lightning-claim-six-lives-in-bihar-several-injured",
+  "added": "2026-12-30",
+  "detail": "Crops were damaged as well.",
+  "detailHi": "फसलों को भी नुकसान हुआ।",
+  "districts": [
+   "BR:Sheohar"
+  ]
  },
  {
   "id": "0322-1",

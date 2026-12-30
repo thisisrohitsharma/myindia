@@ -464,6 +464,28 @@
   ]
  },
  {
+  "id": "0706-6",
+  "month": 7,
+  "day": 6,
+  "states": [
+   "UP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Uttar Pradesh offers half-price land for data centres in Bundelkhand and the east",
+  "hi": "उत्तर प्रदेश ने बुंदेलखंड और पूर्वांचल में डेटा सेंटर के लिए आधी कीमत पर ज़मीन की पेशकश की",
+  "url": "https://swarajyamag.com/amp/story/uttar-pradesh/up-is-offering-cheap-land-to-two-regions-that-cannot-host-a-data-centre",
+  "added": "2026-12-30",
+  "detail": "Critics point to water. Mahoba, Lalitpur, Hamirpur and Chitrakoot already use over 70% of their yearly groundwater refill.",
+  "detailHi": "आलोचक पानी का सवाल उठाते हैं। महोबा, ललितपुर, हमीरपुर और चित्रकूट हर साल भरने वाले भूजल का 70% से ज़्यादा पहले ही निकालते हैं।",
+  "districts": [
+   "UP:Chitrakoot",
+   "UP:Lalitpur",
+   "UP:Hamirpur",
+   "UP:Mahoba"
+  ]
+ },
+ {
   "id": "0707-1",
   "month": 7,
   "day": 7,
@@ -1427,6 +1449,28 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0724-4",
+  "month": 7,
+  "day": 24,
+  "states": [
+   "GJ"
+  ],
+  "sector": "A",
+  "major": true,
+  "title": "Over 38,000 people are moved as rain floods Gujarat, from Navsari and Valsad to Banaskantha",
+  "hi": "गुजरात में बारिश से बाढ़, 38,000 से ज़्यादा लोग हटाए गए; नवसारी और वलसाड से बनासकांठा तक असर",
+  "url": "https://telanganatoday.com/over-38000-evacuated-in-gujarat-as-heavy-rains-trigger-massive-rescue-operations",
+  "added": "2026-12-30",
+  "detail": "Rescuers saved more than 5,500 people. Officials later counted 35 deaths in two days.",
+  "detailHi": "बचाव दलों ने 5,500 से ज़्यादा लोगों को बचाया। बाद में अधिकारियों ने दो दिन में 35 मौतें गिनीं।",
+  "detailUrl": "https://dailypioneer.com/news/slug-lite/gujarat-flood-35-dead-in-2-days-restoration-speeds-up?year=2026",
+  "districts": [
+   "GJ:Banaskantha",
+   "GJ:Navsari",
+   "GJ:Valsad"
+  ]
+ },
+ {
   "id": "0724-2",
   "month": 7,
   "day": 24,
@@ -1525,6 +1569,34 @@
   "detail": "Petroleum minister Hardeep Singh Puri launched it. ONGC found gas there on 18 September.",
   "detailHi": "पेट्रोलियम मंत्री हरदीप सिंह पुरी ने शुरुआत की। ONGC को यहां 18 सितंबर को गैस मिली।",
   "detailUrl": "https://themachinemaker.com/news/ongc-strikes-gas-in-mahanadi-deepwater-block/"
+ },
+ {
+  "id": "0725-5",
+  "month": 7,
+  "day": 25,
+  "states": [
+   "GJ"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Red rain alert covers nine Gujarat districts, among them Patan, Sabarkantha, Aravalli, Kheda and Surendranagar",
+  "hi": "गुजरात के नौ ज़िलों में बारिश का रेड अलर्ट, इनमें पाटन, साबरकांठा, अरावली, खेड़ा और सुरेंद्रनगर शामिल",
+  "url": "https://deshgujarat.com/2026/07/25/imd-issues-red-alert-for-9-gujarat-districts-warns-of-extremely-heavy-rain-in-next-24-hours/",
+  "added": "2026-12-30",
+  "detail": "Santalpur in Patan had 309 mm of rain in 12 hours. Amreli, Botad, Mahisagar and Chhota Udepur had a lower alert.",
+  "detailHi": "पाटन के सांतलपुर में 12 घंटे में 309 मिमी बारिश हुई। अमरेली, बोटाद, महिसागर और छोटा उदेपुर में इससे नीचे का अलर्ट था।",
+  "detailUrl": "https://dailypioneer.com/news/slug-lite/gujarat-rains-40k-shifted-2637-rescued-5-dead?year=2026",
+  "districts": [
+   "GJ:Surendranagar",
+   "GJ:Chhota Udaipur",
+   "GJ:Sabarkantha",
+   "GJ:Mahisagar",
+   "GJ:Aravalli",
+   "GJ:Amreli",
+   "GJ:Botad",
+   "GJ:Patan",
+   "GJ:Kheda"
+  ]
  },
  {
   "id": "0726-1",

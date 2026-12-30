@@ -1,31 +1,31 @@
 # Report: India 2026
 
-As of 29 December 2026.
+As of 30 December 2026.
 
 ## Numbers
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1178 |
-| Days with an event | 359 | 361 |
-| Districts named by an event | 191 of 724 | 493 of 724 |
-| Events with a second line of detail | 417 | 805 |
+| Events | 823 | 1210 |
+| Days with an event | 359 | 363 |
+| Districts named by an event | 191 of 724 | 548 of 724 |
+| Events with a second line of detail | 417 | 837 |
 
-Days still empty: 1/5, 29/12, 30/12, 31/12. The last three had not ended when this was written.
+Days still empty: 30/12, 31/12. The last two had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Economy | 161 |
-| Politics | 97 |
-| Accidents, disasters | 99 |
+| Economy | 164 |
+| Politics | 102 |
+| Accidents, disasters | 110 |
 | Infrastructure | 181 |
-| Defence | 74 |
+| Defence | 77 |
 | Society, education | 78 |
-| Law, crime | 62 |
-| Culture, film | 87 |
-| Environment | 87 |
-| World, trade | 52 |
-| Sport | 67 |
+| Law, crime | 64 |
+| Culture, film | 90 |
+| Environment | 89 |
+| World, trade | 53 |
+| Sport | 69 |
 | Startups, tech | 48 |
 | Science, space | 44 |
 | Health | 41 |
@@ -36,7 +36,7 @@ The "before" column is the state at 02:20 that night.
 
 - 137 more events (22 of them the next morning): Cabinet decisions, the Asian Para Games, and states and territories that had few.
 - A menu button with every page in it.
-- New pages: 37 topics, 29 ministries, 493 districts, and Proud India, a timeline of firsts and wins.
+- New pages: 37 topics, 29 ministries, 548 districts, and Proud India, a timeline of firsts and wins.
 - Charts by month and by state on every sector page.
 
 ## Corrected that night
@@ -164,6 +164,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 - The Manipur voter roll figures (25 August) come from one local site that credits the state's election office. The two deputy chief ministers of Manipur (4 February) rest on Wikipedia.
 - Four entries link to a list of headlines or a topic page: the Mansa killing (13 October), the Maidan Cup in Dantewada (22 April), and the second links for Morbi and Upper Siang. The national volleyball opening (4 January) rests on a study portal run by IIT Kanpur.
 - From 29 December a district counts when the headline or the detail line names it. Before that only the headline counted. This rule alone added about 20 districts.
+- Added on 30 December with weaker links. A list of headlines or a topic page: Mirzapur crash (23 April), Auraiya car (18 February), Maharajganj rescue teams and Ankit Balyan killing (26 August), Mount Abu renaming (27 February), Telangana town polls (13 February). A daily digest, indianopinion.org: anti-doping bill, P. V. Sindhu and Manipur BJP (29 December), Sheikh Hasina at Petrapole (28 December).
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
@@ -171,7 +172,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 
 ## Still open
 
-1. 4 January and 1 May. No event with a source that can be linked was found for them.
+1. 30 and 31 December, once those days are over.
 2. The second line for 373 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.

@@ -151,6 +151,26 @@
   ]
  },
  {
+  "id": "0803-3",
+  "month": 8,
+  "day": 3,
+  "states": [
+   "MP"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Congress keeps the Datia assembly seat in a by-election",
+  "hi": "उपचुनाव में कांग्रेस ने दतिया विधानसभा सीट बरकरार रखी",
+  "url": "https://theprint.in/india/mp-congress-retains-datia-assembly-seat-ghanshyam-singh-defeats-bjps-tiwari-by-6000-votes/3004273/",
+  "added": "2026-12-30",
+  "detail": "Ghanshyam Singh beat the BJP's Ashutosh Tiwari by 6,016 votes.",
+  "detailHi": "घनश्याम सिंह ने भाजपा के आशुतोष तिवारी को 6,016 वोटों से हराया।",
+  "detailUrl": "https://results.eci.gov.in/ResultAcByeAugust2026/candidateswise-S1222.htm",
+  "districts": [
+   "MP:Datia"
+  ]
+ },
+ {
   "id": "0804-1",
   "month": 8,
   "day": 4,
@@ -573,6 +593,25 @@
   "detailHi": "कई हिंदू मानते हैं कि सीता का जन्म यहीं हुआ था। राज्य को इससे पर्यटक और रोज़गार आने की उम्मीद है।",
   "districts": [
    "BR:Sitamarhi"
+  ]
+ },
+ {
+  "id": "0808-4",
+  "month": 8,
+  "day": 8,
+  "states": [
+   "GJ"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Saputara Monsoon Festival opens in the hills of Dang",
+  "hi": "डांग की पहाड़ियों में सापुतारा मॉनसून उत्सव शुरू",
+  "url": "https://deshgujarat.com/2026/08/08/saputara-monsoon-festival-2026-kicks-off-to-continue-till-aug-29/",
+  "added": "2026-12-30",
+  "detail": "It runs until 29 August. Local tribal artists and craftspeople take part.",
+  "detailHi": "यह 29 अगस्त तक चला। इसमें स्थानीय आदिवासी कलाकार और कारीगर हिस्सा लेते हैं।",
+  "districts": [
+   "GJ:Dang"
   ]
  },
  {
@@ -1563,6 +1602,46 @@
   "detailUrl": "https://theprint.in/economy/kanda-express-carrying-453-tonnes-of-onion-from-nashik-reaches-delhi-to-help-cool-prices/3027455/",
   "districts": [
    "MH:Nashik"
+  ]
+ },
+ {
+  "id": "0826-4",
+  "month": 8,
+  "day": 26,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Uttar Pradesh sends rescue teams to Maharajganj, Kushinagar and Deoria as Nepal floods",
+  "hi": "नेपाल में बाढ़ के बाद उत्तर प्रदेश ने महाराजगंज, कुशीनगर और देवरिया में बचाव दल भेजे",
+  "url": "https://www.indiatvnews.com/topic/uttarpradesh/3",
+  "added": "2026-12-30",
+  "detail": "Disaster response and border force teams were put on alert.",
+  "detailHi": "आपदा मोचन और सीमा बल की टीमें तैनात की गईं।",
+  "districts": [
+   "UP:Maharajganj",
+   "UP:Kushinagar",
+   "UP:Deoria"
+  ]
+ },
+ {
+  "id": "0826-5",
+  "month": 8,
+  "day": 26,
+  "states": [
+   "UP"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Haryanvi singer Ankit Balyan is shot dead in Shamli",
+  "hi": "हरियाणवी गायक अंकित बालियान की शामली में गोली मारकर हत्या",
+  "url": "https://www.indiatvnews.com/uttar-pradesh/8",
+  "added": "2026-12-30",
+  "detail": "Police later shot dead two men accused of the killing.",
+  "detailHi": "बाद में पुलिस ने हत्या के दो आरोपियों को मार गिराया।",
+  "districts": [
+   "UP:Shamli"
   ]
  },
  {
