@@ -400,6 +400,9 @@
   "hi": "ईरानी नौसैनिक जहाज़ IRIS लावन को मानवीय आधार पर कोच्चि में रुकने की इजाज़त",
   "url": "https://www.france24.com/en/live-news/20260308-sri-lanka-hospital-releases-22-rescued-iranian-sailors",
   "added": "2026-12-27",
+  "detail": "It had technical trouble and docked on 4 March. The crew of 183 stayed at naval quarters in Kochi.",
+  "detailHi": "जहाज़ में तकनीकी खराबी थी और वह 4 मार्च को पहुंचा। चालक दल के 183 लोग कोच्चि में नौसेना के आवास में रहे।",
+  "detailUrl": "https://www.outlookindia.com/national/india-allowed-another-iranian-warship-to-dock-in-kochi-days-before-us-sank-iris-dena",
   "districts": [
    "KL:Ernakulam"
   ]
@@ -436,6 +439,7 @@
   "hi": "भारत ने फाइनल में न्यूज़ीलैंड को हराकर तीसरी बार पुरुष टी20 विश्व कप जीता",
   "url": "https://www.skysports.com/cricket/news/12123/13516965/t20-world-cup-final-india-thrash-new-zealand-to-make-history-with-third-title-and-first-for-any-team-on-home-turf",
   "added": "2026-12-27",
+  "video": "ZKusB0FTHOs",
   "detail": "India made 255 for 5 and bowled New Zealand out for 159. Sanju Samson hit 89 and Jasprit Bumrah took 4 for 15.",
   "detailHi": "भारत ने 5 विकेट पर 255 बनाए और न्यूज़ीलैंड को 159 पर समेटा। संजू सैमसन ने 89 रन बनाए और जसप्रीत बुमराह ने 15 रन देकर 4 विकेट लिए।"
  },
@@ -666,7 +670,11 @@
   "hi": "प्रधानमंत्री मोदी ने एर्नाकुलम में ₹10,000 करोड़ से ज़्यादा की परियोजनाएं शुरू कीं",
   "url": "https://www.indiatvnews.com/news/india/pm-modi-kerala-and-tamil-nadu-visit-live-updates-projects-worth-rs-16-450-crore-launch-kerala-ernakulam-election-rally-tiruchirappalli-2026-03-11-1033348",
   "added": "2026-12-27",
+  "detail": "They include a plastics unit at the Kochi refinery and wider stretches of the NH-66 coastal highway, with the Kozhikode bypass.",
+  "detailHi": "इनमें कोच्चि रिफाइनरी की प्लास्टिक इकाई और कोझिकोड बाईपास समेत तटीय NH-66 के चौड़े हिस्से शामिल हैं।",
+  "detailUrl": "https://newsonair.gov.in/pm-modi-launches-multiple-development-projects-worth-11000-crore-rupees-in-ernakulum-kerala/",
   "districts": [
+   "KL:Kozhikode",
    "KL:Ernakulam"
   ]
  },
@@ -1283,7 +1291,10 @@
   "title": "National Dental Commission takes the place of the Dental Council of India",
   "hi": "भारतीय दंत परिषद की जगह राष्ट्रीय दंत आयोग ने ली",
   "url": "https://www.insightsonindia.com/2026/03/21/upsc-current-affairs-21-march-2026/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It will set standards for dental colleges and issue guidelines on fees in private ones. The 1948 Dentists Act ended the same day.",
+  "detailHi": "यह डेंटल कॉलेजों के मानक तय करेगा और निजी कॉलेजों की फीस पर दिशा-निर्देश देगा। 1948 का दंत चिकित्सक कानून उसी दिन खत्म हुआ।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2242888&reg=48&lang=2"
  },
  {
   "id": "0319-2",
@@ -1485,6 +1496,9 @@
   "hi": "प्रयागराज में ढांचा गिरने से पांच की मौत, नौ घायल",
   "url": "https://www.newindianexpress.com/states/uttar-pradesh/2026/Mar/23/five-killed-nine-injured-in-wall-collapse-in-uttar-pradeshs-prayagraj",
   "added": "2026-12-27",
+  "detail": "Part of a cold storage fell after a blast in its ammonia chamber. A report the next day gave four deaths and three arrests.",
+  "detailHi": "अमोनिया चैंबर में धमाके के बाद कोल्ड स्टोरेज का हिस्सा गिर गया। अगले दिन की एक रिपोर्ट में चार मौतें और तीन गिरफ्तारियां बताई गईं।",
+  "detailUrl": "https://www.lokmattimes.com/national/three-arrested-after-building-collapse-in-prayagraj-leaves-four-dead/amp",
   "districts": [
    "UP:Prayagraj"
   ]
@@ -1610,10 +1624,13 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Nine killed as a bus and truck collide in Chhindwara",
-  "hi": "छिंदवाड़ा में बस और ट्रक की टक्कर में नौ की मौत",
+  "title": "Ten killed as a bus and truck collide in Chhindwara",
+  "hi": "छिंदवाड़ा में बस और ट्रक की टक्कर में दस की मौत",
   "url": "https://www.hindustantimes.com/india-news/9-dead-30-injured-in-bus-truck-collision-in-mp-s-chhindwara-police-101774540563582.html",
   "added": "2026-12-27",
+  "detail": "The bus was coming back from a government programme in Saunsar. The state gave ₹4 lakh to each family that lost someone.",
+  "detailHi": "बस सौसर के एक सरकारी कार्यक्रम से लौट रही थी। राज्य ने हर मृतक के परिवार को ₹4 लाख देने की घोषणा की।",
+  "detailUrl": "https://telanganatoday.com/10-killed-scores-injured-as-bus-collides-with-truck-in-mps-chhindwara",
   "districts": [
    "MP:Chhindwara"
   ]

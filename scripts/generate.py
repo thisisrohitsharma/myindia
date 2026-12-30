@@ -17,7 +17,10 @@ for x in N.split(';'):
     G[c]=geo[n]
 codes=set(G)|{'IN','XX'}
 TIMES={('0201','E'):'11:00',('0718','C'):'12:05',('1030','C'):'23:51'}
-VID={('0718','C'):'gVAKo2iaqnA',('0328','I'):'HdkMlFBeLKI',('0216','S'):'ziwwnV5vd7w',('0912','W'):'IiCojpN2d9Y',('1030','C'):'zRS0t0FJxNo'}
+VID={('0718','C'):'gVAKo2iaqnA',('0328','I'):'HdkMlFBeLKI',('0216','S'):'ziwwnV5vd7w',('0912','W'):'IiCojpN2d9Y',('1030','C'):'zRS0t0FJxNo',
+     ('0308','G'):'ZKusB0FTHOs',('0201','E'):'E6KesJL2RFg',('0117','I'):'H6f6rcEFPLA',('0922','K'):'TNGMIQVqgSA',('0225','W'):'ntvthl9oPRo',('0510','P'):'jLEOxOdA9PQ',('0509','P'):'80DUQ08c9xg',
+     ('1002','G'):'D2O4esMSoRA',('1003','G'):'z8nsySP0Fc8',('0605','G'):'NHj5ifNFzO8',('0415','G'):'ikDIYE-0nqc',('0525','K'):'ET4TEaYtXdY',('0127','W'):'UTJlAd6Wiak'}
+VIDT={'The Global Fintech Fest is on in Mumbai':'sMh-ehDghII'}
 VURL={'6VKFINk0pr0':'URRaOe2HuiQ','5fOWrGtaT0M':'5fOWrGtaT0M'}
 ev=[];seen={}
 HI=[l.rstrip('\n').split('|',1) for l in open('hindi.txt',encoding='utf8') if l.strip()];hn=0
@@ -32,7 +35,9 @@ for f in ('events.txt','extra-events.txt','new-events.txt'):
         k=seen[d]=seen.get(d,0)+1
         e=dict(id=f'{d}-{k}',month=int(d[:2]),day=int(d[2:]) or None,states=s.split('/'),sector=c,major=x=='1',title=t,hi=hi,url=u,added='2026-12-27')
         if (d,c) in TIMES:e['time']=TIMES[d,c]
-        if (d,c) in VID:e['video']=VID[d,c]
+        if (d,c) in VID and not(d=='0605' and 'Norway Chess' not in t):e['video']=VID[d,c]
+        for k,v in VIDT.items():
+            if t.startswith(k):e['video']=v
         if u.startswith('https://www.youtube.com/watch?v='):e['video']=VURL.get(u.split('=')[1],u.split('=')[1])
         ev.append(e)
 last=set(open('added-2026-12-30.txt',encoding='utf8').read().split('\n'))

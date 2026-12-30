@@ -94,9 +94,27 @@
   "hi": "एशियाई खेलों में भारतीय महिला हॉकी टीम ने चीन को 1-0 से हराकर स्वर्ण जीता",
   "url": "https://www.outlookindia.com/sports/hockey/india-vs-china-ind-vs-chn-gold-medal-44-year-womens-hockey-match-asian-games-2026-match-report",
   "added": "2026-12-27",
+  "video": "D2O4esMSoRA",
   "detail": "Lalremsiami scored the goal, in her 200th international. India's only earlier gold was in 1982.",
   "detailHi": "लालरेमसियामी ने अपने 200वें अंतरराष्ट्रीय मैच में गोल किया। इससे पहले भारत का इकलौता स्वर्ण 1982 में था।",
   "detailUrl": "https://www.nationalheraldindia.com/sports/asian-games-2026-india-win-womens-hockey-gold-after-44-years-qualify-for-la-2028"
+ },
+ {
+  "id": "1003-4",
+  "month": 10,
+  "day": 3,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "India's men keep the Asian Games hockey title, beating Malaysia 5-1",
+  "hi": "भारतीय पुरुष टीम ने मलेशिया को 5-1 से हराकर एशियाई खेलों का हॉकी खिताब बरकरार रखा",
+  "url": "https://www.outlookindia.com/sports/hockey/india-vs-malaysia-asian-games-2026-hockey-mens-final-kakamigahara-in-pics",
+  "added": "2026-12-30",
+  "video": "z8nsySP0Fc8",
+  "detail": "The win also gives them a place at the 2028 Los Angeles Olympics.",
+  "detailHi": "इस जीत से टीम को 2028 के लॉस एंजिल्स ओलंपिक में भी जगह मिल गई।"
  },
  {
   "id": "1003-1",
@@ -321,7 +339,10 @@
   "title": "Cabinet commits ₹10,000 crore to a fund that buys stakes in small and medium firms",
   "hi": "कैबिनेट ने छोटी और मझोली कंपनियों में हिस्सेदारी के लिए ₹10,000 करोड़ का फंड मंज़ूर किया",
   "url": "https://pib.gov.in/newsite/pmreleases.aspx?mincode=61",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "Most of the money is meant for manufacturers. The idea was in this year's Union Budget.",
+  "detailHi": "ज़्यादातर पैसा सामान बनाने वाली कंपनियों के लिए है। इसकी घोषणा इस साल के केंद्रीय बजट में हुई थी।",
+  "detailUrl": "https://www.pib.gov.in/PressReleseDetailm.aspx?PRID=2319532&lang=1&reg=3"
  },
  {
   "id": "1006-3",
@@ -1164,7 +1185,10 @@
   "title": "The India-New Zealand trade deal takes effect",
   "hi": "भारत-न्यूज़ीलैंड व्यापार समझौता लागू",
   "url": "https://www.rnz.co.nz/news/country/2040253/india-fta-builds-resilience-in-global-markets-for-nz-primary-sector",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "All Indian goods now enter New Zealand duty-free. The deal also offers 5,000 temporary work visas a year.",
+  "detailHi": "अब सभी भारतीय सामान न्यूज़ीलैंड में बिना शुल्क जाते हैं। समझौते में हर साल 5,000 अस्थायी वर्क वीज़ा भी हैं।",
+  "detailUrl": "https://telanganatoday.com/india-new-zealand-fta-comes-into-force-opening-duty-free-access-for-indian-exports"
  },
  {
   "id": "1020-2",
@@ -1357,6 +1381,9 @@
   "hi": "अहमदाबाद को 2029 विश्व भारोत्तोलन चैंपियनशिप की मेज़बानी मिली",
   "url": "https://www.bbc.com/sport/olympics/articles/cmq5ny00gzy0o",
   "added": "2026-12-27",
+  "detail": "India has never hosted the senior event before. The world weightlifting body chose the city at a meeting in Ningbo, China.",
+  "detailHi": "भारत पहली बार सीनियर प्रतियोगिता की मेज़बानी करेगा। विश्व भारोत्तोलन संस्था ने चीन के निंगबो की बैठक में यह शहर चुना।",
+  "detailUrl": "https://newsonair.gov.in/ahmedabad-to-host-senior-world-weightlifting-championships-in-2029/",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -1446,6 +1473,9 @@
   "hi": "कारोबारी विवाद के बाद गुवाहाटी के होटल में पांच लोगों की गोली मारकर हत्या",
   "url": "https://www.ndtv.com/india-news/four-shot-dead-two-critically-injured-at-guwahati-hotel-12239778",
   "added": "2026-12-27",
+  "detail": "The quarrel was over the hotel's lease. The accused was held within an hour and later died in police custody; police say he grabbed an officer's gun.",
+  "detailHi": "झगड़ा होटल की लीज़ को लेकर था। आरोपी एक घंटे में पकड़ा गया और बाद में पुलिस हिरासत में मारा गया। पुलिस के मुताबिक उसने एक अधिकारी की पिस्तौल छीनी थी।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/assam-police-shoot-dead-guwahati-hotel-firing-case-accused-2001692",
   "districts": [
    "AS:Kamrup Metropolitan"
   ]
@@ -1813,6 +1843,9 @@
   "hi": "दिल्ली की जूता फैक्ट्री में आग, चार की मौत",
   "url": "https://indianexpress.com/article/cities/delhi/fire-breaks-out-at-shoe-factory-in-delhi-10944137/lite/",
   "added": "2026-12-27",
+  "detail": "It broke out at night in Mangolpuri. Six workers were found unconscious, and four of them died from the smoke.",
+  "detailHi": "आग रात में मंगोलपुरी में लगी। छह मज़दूर बेहोश मिले, जिनमें चार की धुएं से मौत हो गई।",
+  "detailUrl": "https://www.outlookindia.com/national/6-found-unconscious-after-fire-breaks-out-at-garment-factory-in-delhi-s-mangolpuri",
   "districts": [
    "DL:Delhi"
   ]

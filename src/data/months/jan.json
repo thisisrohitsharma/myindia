@@ -786,6 +786,7 @@
   "hi": "मालदा से भारत की पहली वंदे भारत स्लीपर और नई अमृत भारत ट्रेनों को हरी झंडी",
   "url": "https://indianexpress.com/article/india/vande-bharat-sleeper-amrit-bharat-express-pm-modi-flags-off-7-new-trains-west-bengal-malda-10477730/",
   "added": "2026-12-27",
+  "video": "H6f6rcEFPLA",
   "detail": "It runs between Howrah and Guwahati (Kamakhya) and cuts about 2.5 hours from the trip. Four Amrit Bharat trains were launched too.",
   "detailHi": "यह हावड़ा और गुवाहाटी (कामाख्या) के बीच चलती है और सफर करीब 2.5 घंटे घटाती है। चार अमृत भारत ट्रेनें भी शुरू हुईं।",
   "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215594&reg=3&lang=1",
@@ -1331,6 +1332,7 @@
   "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौता पूरा किया (हस्ताक्षर 16 दिसंबर को)",
   "url": "https://www.bbc.com/news/articles/crrnee01r9jo",
   "added": "2026-12-27",
+  "video": "UTJlAd6Wiak",
   "detail": "Talks had begun in 2007. Indian duty on European cars will fall in steps to 10% for up to 250,000 cars a year, and on wine to 20-30%.",
   "detailHi": "बातचीत 2007 में शुरू हुई थी। साल में 2,50,000 तक यूरोपीय कारों पर शुल्क धीरे-धीरे घटकर 10% और वाइन पर 20-30% हो जाएगा।",
   "detailUrl": "https://www.aljazeera.com/news/2026/1/27/india-eu-agree-on-mother-of-all-trade-deals"
@@ -1485,6 +1487,24 @@
   "detail": "These are raw materials for common antibiotics. The floor for penicillin G is ₹2,216 a kg.",
   "detailHi": "ये आम एंटीबायोटिक का कच्चा माल हैं। पेनिसिलिन जी की न्यूनतम कीमत ₹2,216 किलो है।",
   "detailUrl": "https://egazette.gov.in/WriteReadData/2026/269759.pdf"
+ },
+ {
+  "id": "0129-5",
+  "month": 1,
+  "day": 29,
+  "states": [
+   "DL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Beating Retreat at Vijay Chowk closes the Republic Day celebrations",
+  "hi": "विजय चौक पर बीटिंग रिट्रीट के साथ गणतंत्र दिवस समारोह पूरा हुआ",
+  "url": "https://www.youtube.com/watch?v=eRF2uV_dqXQ",
+  "added": "2026-12-30",
+  "video": "eRF2uV_dqXQ",
+  "districts": [
+   "DL:Delhi"
+  ]
  },
  {
   "id": "0130-1",

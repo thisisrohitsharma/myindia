@@ -256,6 +256,24 @@
   ]
  },
  {
+  "id": "0605-5",
+  "month": 6,
+  "day": 5,
+  "states": [
+   "XX"
+  ],
+  "sector": "G",
+  "major": true,
+  "title": "R. Praggnanandhaa becomes the first Indian to win Norway Chess",
+  "hi": "आर. प्रज्ञानानंदा नॉर्वे चेस जीतने वाले पहले भारतीय बने",
+  "url": "https://www.fide.com/norway-chess-2026-praggnanandhaa-r-and-bibisara-assaubayeva-win-titles/",
+  "added": "2026-12-30",
+  "video": "NHj5ifNFzO8",
+  "detail": "He beat Germany's Vincent Keymer in the last round in Oslo to take the title.",
+  "detailHi": "उन्होंने ओस्लो में आखिरी दौर में जर्मनी के विंसेंट कीमर को हराकर खिताब जीता।",
+  "detailUrl": "https://www.thestatesman.com/sports/praggnanandhaa-scripts-history-beats-vincent-keymer-to-become-first-indian-norway-chess-champion-1503602443.html/amp"
+ },
+ {
   "id": "0605-2",
   "month": 6,
   "day": 5,
@@ -1782,6 +1800,9 @@
   "hi": "2025 के लाल किला धमाके में NIA ने तीन और लोगों पर आरोप लगाए",
   "url": "https://www.thehindu.com/news/cities/Delhi/nia-charge-sheets-three-more-accused-in-red-fort-area-blast-case/article71154005.ece",
   "added": "2026-12-27",
+  "detail": "That makes 13 accused, one of them the bomber who died. The car bomb of 10 November 2025 killed 11 people.",
+  "detailHi": "अब 13 आरोपी हैं, जिनमें मारा गया हमलावर भी है। 10 नवंबर 2025 के कार बम धमाके में 11 लोगों की जान गई थी।",
+  "detailUrl": "https://telanganatoday.com/nia-chargesheets-three-more-accused-in-2025-red-fort-car-bomb-blast-case",
   "districts": [
    "DL:Delhi"
   ]

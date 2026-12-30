@@ -418,6 +418,7 @@
   "hi": "शुभेंदु अधिकारी पश्चिम बंगाल के पहले भाजपा मुख्यमंत्री बने",
   "url": "https://www.bbc.com/news/articles/cwy2gp1wewjo",
   "added": "2026-12-27",
+  "video": "80DUQ08c9xg",
   "detail": "Five ministers took the oath with him at the Brigade Parade Ground in Kolkata. PM Modi attended.",
   "detailHi": "कोलकाता के ब्रिगेड परेड ग्राउंड में उनके साथ पांच मंत्रियों ने शपथ ली। PM मोदी भी मौजूद थे।",
   "detailUrl": "https://newsonair.gov.in/suvendu-adhikari-to-take-oath-as-first-bjp-cm-of-west-bengal-today/",
@@ -438,6 +439,7 @@
   "hi": "अभिनेता से नेता बने सी. जोसेफ विजय ने मुख्यमंत्री पद की शपथ ली",
   "url": "https://www.thenewsminute.com/tamil-nadu/joseph-vijay-takes-oath-as-tamil-nadu-cm-shattering-decades-of-dravidian-duopoly",
   "added": "2026-12-27",
+  "video": "jLEOxOdA9PQ",
   "detail": "His TVK has 108 of 234 seats. The Congress, CPI, CPI(M) and VCK back his government.",
   "detailHi": "उनकी TVK के पास 234 में से 108 सीटें हैं। कांग्रेस, CPI, CPI(M) और VCK सरकार को समर्थन दे रही हैं।"
  },
@@ -1245,6 +1247,26 @@
    "KA:Dharwad",
    "KA:Koppal",
    "KA:Haveri"
+  ]
+ },
+ {
+  "id": "0525-4",
+  "month": 5,
+  "day": 25,
+  "states": [
+   "DL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "President Murmu presents 66 Padma Awards at Rashtrapati Bhavan",
+  "hi": "राष्ट्रपति मुर्मू ने राष्ट्रपति भवन में 66 पद्म पुरस्कार दिए",
+  "url": "https://newsonair.gov.in/president-murmu-presents-padma-awards-2026-late-dharmendra-violin-maestro-n-rajam-conferred-with-padma-vibhushan/",
+  "added": "2026-12-30",
+  "video": "ET4TEaYtXdY",
+  "detail": "Actor Dharmendra, who had died, and violinist N. Rajam were given the Padma Vibhushan.",
+  "detailHi": "दिवंगत अभिनेता धर्मेंद्र और वायलिन वादक एन. राजम को पद्म विभूषण दिया गया।",
+  "districts": [
+   "DL:Delhi"
   ]
  },
  {

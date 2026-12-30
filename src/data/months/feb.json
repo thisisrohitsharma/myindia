@@ -13,6 +13,7 @@
   "url": "https://scroll.in/latest/1090413/scroll_in",
   "added": "2026-12-27",
   "time": "11:00",
+  "video": "E6KesJL2RFg",
   "detail": "Capital spending is ₹12.2 lakh crore and gross borrowing ₹17.2 lakh crore.",
   "detailHi": "पूंजीगत खर्च ₹12.2 लाख करोड़ और कुल उधारी ₹17.2 लाख करोड़ है।"
  },
@@ -413,7 +414,10 @@
   "title": "PM Modi begins a two-day visit to Malaysia",
   "hi": "प्रधानमंत्री मोदी का मलेशिया का दो दिन का दौरा शुरू",
   "url": "https://en.wikipedia.org/wiki/List_of_international_prime_ministerial_trips_made_by_Narendra_Modi",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The two sides exchanged 11 agreements. They want to settle more trade in their own currencies and work together on chips.",
+  "detailHi": "दोनों पक्षों ने 11 समझौते किए। वे अपनी मुद्राओं में ज़्यादा व्यापार करना और चिप पर साथ काम करना चाहते हैं।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/2/8/india-and-malaysia-pledge-to-bolster-trade-defence-collaborations"
  },
  {
   "id": "0207-3",
@@ -1518,7 +1522,8 @@
   "title": "PM Modi arrives in Israel for a two-day visit",
   "hi": "प्रधानमंत्री मोदी दो दिन के दौरे पर इज़राइल पहुंचे",
   "url": "https://www.thestatesman.com/india/pm-modi-receives-guard-of-honour-during-state-visit-to-israel-1503562775.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "video": "ntvthl9oPRo"
  },
  {
   "id": "0225-2",
@@ -1897,7 +1902,10 @@
   "title": "Nine cheetahs arrive from Botswana to widen the gene pool of Project Cheetah",
   "hi": "प्रोजेक्ट चीता के लिए बोत्सवाना से नौ चीते आए",
   "url": "https://bigcatrescue.org/conservation-news/the-second-generation-rises",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Six are female and three are male. They took India's total to 48, of which 28 were born here.",
+  "detailHi": "इनमें छह मादा और तीन नर हैं। इससे भारत में चीतों की संख्या 48 हुई, जिनमें 28 यहीं जन्मे हैं।",
+  "detailUrl": "https://newsonair.gov.in/kuno-national-park-receives-six-female-and-three-male-cheetahs-from-botswana/"
  },
  {
   "id": "0228-4",

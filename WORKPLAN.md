@@ -80,5 +80,5 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Madhya Pradesh | 57 | 52 of 52 |
 | Tamil Nadu | 57 | 37 of 37 |
 | Gujarat | 58 | 34 of 34 |
-| Delhi | 66 | 1 of 1 |
+| Delhi | 68 | 1 of 1 |
 | Uttar Pradesh | 73 | 75 of 75 |

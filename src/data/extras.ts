@@ -12,7 +12,22 @@ export const facts: Record<string, [string, string][]> = {
 export const videos = [
   { id: "gVAKo2iaqnA", title: "Vikram-1 lifts off from Sriharikota", day: "2026-07-18" }, { id: "2lnPOdi5wsE", title: "Behind the scenes of the Skyroot launch", day: "2026-07-18" }, { id: "HdkMlFBeLKI", title: "Noida International Airport opens", day: "2026-03-28" },
   { id: "ziwwnV5vd7w", title: "DD News at the AI Impact Summit", day: "2026-02-16" }, { id: "YGjAMbF8D28", title: "The New Delhi declaration on AI", day: "2026-02-20" }, { id: "URRaOe2HuiQ", title: "Republic Day parade", day: "2026-01-26" }, { id: "5fOWrGtaT0M", title: "PM Modi speaks from the Red Fort", day: "2026-08-15" }, { id: "zRS0t0FJxNo", title: "GSLV-F18 takes off with NVS-03", day: "2026-10-30" },
-  { id: "IiCojpN2d9Y", title: "BRICS summit in New Delhi", day: "2026-09-12" }];
+  { id: "IiCojpN2d9Y", title: "BRICS summit in New Delhi", day: "2026-09-12" },
+  { id: "E6KesJL2RFg", title: "The Union Budget speech", day: "2026-02-01" },
+  { id: "H6f6rcEFPLA", title: "First Vande Bharat sleeper train sets off", day: "2026-01-17" },
+  { id: "eRF2uV_dqXQ", title: "Beating Retreat at Vijay Chowk", day: "2026-01-29" },
+  { id: "UTJlAd6Wiak", title: "India and the EU agree a trade deal", day: "2026-01-27" },
+  { id: "ntvthl9oPRo", title: "PM Modi speaks in Israel's parliament", day: "2026-02-25" },
+  { id: "ZKusB0FTHOs", title: "India win the T20 World Cup final", day: "2026-03-08" },
+  { id: "ikDIYE-0nqc", title: "Vaishali after winning the Candidates", day: "2026-04-15" },
+  { id: "80DUQ08c9xg", title: "West Bengal's new government is sworn in", day: "2026-05-09" },
+  { id: "jLEOxOdA9PQ", title: "Vijay takes oath in Tamil Nadu", day: "2026-05-10" },
+  { id: "ET4TEaYtXdY", title: "Padma Awards at Rashtrapati Bhavan", day: "2026-05-25" },
+  { id: "NHj5ifNFzO8", title: "Praggnanandhaa wins Norway Chess", day: "2026-06-05" },
+  { id: "sMh-ehDghII", title: "Global Fintech Fest opens in Mumbai", day: "2026-09-08" },
+  { id: "TNGMIQVqgSA", title: "National Film Awards at Ekta Nagar", day: "2026-09-22" },
+  { id: "D2O4esMSoRA", title: "India's women win hockey gold", day: "2026-10-02" },
+  { id: "z8nsySP0Fc8", title: "India's men win hockey gold", day: "2026-10-03" }];
 const C = "https://commons.wikimedia.org/wiki/File:";
 export const moments = [
   { img: "stadium", title: "India win the T20 World Cup", text: "New Zealand lose the final by 96 runs. No team had won three titles before.", day: "2026-03-08", alt: "Narendra Modi Stadium, Ahmedabad", credit: "Brihaspati, CC BY-SA 4.0", file: C + "Aerial_view_of_Narendra_Modi_Stadium.jpg" },
