@@ -1,4 +1,4 @@
-import fs from "node:fs"; import path from "node:path"; import Link from "next/link";
+import fs from "node:fs"; import path from "node:path"; import Link from "@/components/Go";
 import { domestic, trips } from "@/data/trips"; import { base } from "@/data/site"; import { L } from "./i18n";
 /* Shows public/img/pm.(webp|jpg|jpeg|png) when that file exists, with the credit from public/img/pm-credit.txt. */
 const dir = path.join(process.cwd(), "public/img"), file = ["webp", "jpg", "jpeg", "png"].map(x => `pm.${x}`).find(f => fs.existsSync(path.join(dir, f))), cr = path.join(dir, "pm-credit.txt"), credit = fs.existsSync(cr) ? fs.readFileSync(cr, "utf8").trim() : "";

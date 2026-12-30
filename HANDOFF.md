@@ -64,6 +64,12 @@ One improvement a round, finished and tested, rather than many half done. Look a
 
 Keep the dark tricolour look, the Ashok Chakra footer, both languages, the credits and every existing page. Keep text readable and buttons big enough to tap. Take a screenshot before and after at 360 and 1280 pixels and look at both.
 
+Design and speed, since 30 December:
+- Link with `@/components/Go`, not `next/link`. It loads the next page on hover or touch only. The default link made the home page download 9.6 MB.
+- The home and states maps fetch `/lite.json` when they come near the screen. Do not pass the full event list into them.
+- `public/audio/desh.mp3` is an original tune written by `scripts/music.py`, so it needs no licence. It is off until someone presses Music, and it stops when a video starts. Do not swap in the national anthem, Vande Mataram or a film song.
+- Colours are the variables at the top of `src/app/globals.css`, one set for dark and one for light.
+
 ### Limits
 
 At most three rounds a day, to spare the plan's usage limits. Tell Rohit once, at the end: what was added, corrected and improved, the counts before and after, and what needs him.

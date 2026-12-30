@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
-import Link from "next/link";
+import Link from "@/components/Go";
 import { events, states } from "@/data";
 import { MONTHS, sectors } from "@/data/labels";
 import { find } from "@/data/searchIndex";

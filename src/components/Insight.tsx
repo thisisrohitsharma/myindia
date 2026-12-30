@@ -1,4 +1,4 @@
-import Link from "next/link"; import type { ArchiveEvent } from "@/data/schema"; import { byCode, MONTHS, monthSlug } from "@/data/labels"; import { L, Month, StateName } from "./i18n";
+import Link from "@/components/Go"; import type { ArchiveEvent } from "@/data/schema"; import { byCode, MONTHS, monthSlug } from "@/data/labels"; import { L, Month, StateName } from "./i18n";
 /* Two small charts for a set of events: how many each month, and which states come up most. */
 export default function Insight({ items, code }: { items: ArchiveEvent[]; code?: string }) {
   const by = MONTHS.map((_, i) => items.filter(e => e.month === i + 1).length), mx = Math.max(1, ...by), n: Record<string, number> = {}; items.forEach(e => e.states.forEach(c => c !== "IN" && c !== "XX" && c !== code && (n[c] = (n[c] ?? 0) + 1))); const st = Object.entries(n).sort((a, b) => b[1] - a[1]).slice(0, 6), top = st[0]?.[1] ?? 1;

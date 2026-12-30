@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/Go";
 import { sectors } from "@/data/labels";
 import { L, monthName, SectorName, useI18n } from "./i18n";
 /* Sector by month. Bigger circles have more events; each opens that list. */

@@ -1,4 +1,4 @@
-import Link from "next/link"; import { ministries, pages } from "@/data/ministries"; import { host } from "@/data/labels"; import { L } from "@/components/i18n";
+import Link from "@/components/Go"; import { ministries, pages } from "@/data/ministries"; import { host } from "@/data/labels"; import { L } from "@/components/i18n";
 export const metadata = { title: "Ministries", description: "What each central ministry got in the 2026-27 Budget, and the events of 2026 in its area." };
 export default function P() { const b = ministries.filter(m => m.crore), fin = b.find(m => m.slug === "finance")!, rest = b.filter(m => m !== fin).sort((x, y) => y.crore! - x.crore!), mx = rest[0].crore!, srcs = [...new Set(b.map(m => m.src!))];
   return <div className="w"><h1><L en="Ministries" hi="मंत्रालय" /></h1><p className="mut prose" style={{ marginTop: 10 }}><L en="Pick a ministry to see the events of the year in its area. Events are sorted by words in their headlines, so a few may be missed." hi="साल की घटनाएं देखने के लिए मंत्रालय चुनें। घटनाएं शीर्षक के शब्दों से छांटी गई हैं, इसलिए कुछ छूट सकती हैं।" /></p>

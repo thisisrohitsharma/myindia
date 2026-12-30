@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/Go";
 import { useRouter } from "next/navigation";
 import { useEffect } from "react";
 import { DateText, T, useI18n } from "./i18n";

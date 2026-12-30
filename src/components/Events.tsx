@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Go";
 import type { ArchiveEvent } from "@/data/schema";
 import { byCode, districtSlug, host, human, iso, monthSlug, sectors } from "@/data/labels";
 import { DateText, L, SectorName, StateName, T } from "./i18n";

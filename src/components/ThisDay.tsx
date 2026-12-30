@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link"; import { useEffect, useState } from "react"; import { iso } from "@/data/labels"; import { DateText, L } from "./i18n";
+import Link from "@/components/Go"; import { useEffect, useState } from "react"; import { iso } from "@/data/labels"; import { DateText, L } from "./i18n";
 type E = { t: string; h: string }; const B = process.env.NEXT_PUBLIC_BASE_PATH || "";
 /* What happened on today's date in 2026. If that day has no entry, the nearest earlier day that does. */
 export default function ThisDay() {

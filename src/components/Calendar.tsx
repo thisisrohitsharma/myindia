@@ -1,4 +1,4 @@
-import Link from "next/link";
+import Link from "@/components/Go";
 import { countByDay } from "@/data";
 import { daysIn, human, iso, MONTHS, monthSlug } from "@/data/labels";
 import { Month } from "./i18n";

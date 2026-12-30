@@ -1,4 +1,4 @@
-import Link from "next/link"; import { events } from "@/data"; import { MONTHS, monthSlug, sectors, human } from "@/data/labels"; import { bills } from "@/data/bills"; import { trips, domestic } from "@/data/trips"; import { cpi, goldHigh, goldLow, nifty, upi } from "@/data/prices";
+import Link from "@/components/Go"; import { events } from "@/data"; import { MONTHS, monthSlug, sectors, human } from "@/data/labels"; import { bills } from "@/data/bills"; import { trips, domestic } from "@/data/trips"; import { cpi, goldHigh, goldLow, nifty, upi } from "@/data/prices";
 import { EventList } from "@/components/Events"; import { MonthGrid, Legend } from "@/components/Calendar"; import { Month, SectorName, T } from "@/components/i18n";
 export const dynamicParams = false; export const generateStaticParams = () => MONTHS.map((_, i) => ({ month: monthSlug(i + 1) }));
 type Q = { params: Promise<{ month: string }> }; const num = (s: string) => MONTHS.findIndex(m => m.toLowerCase() === s) + 1; export async function generateMetadata({ params }: Q) { return { title: MONTHS[num((await params).month) - 1] + " 2026" }; }

@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link";
+import Link from "@/components/Go";
 import { useMemo, useState } from "react";
 import type { ArchiveEvent } from "@/data/schema";
 import { byCode } from "@/data/labels";

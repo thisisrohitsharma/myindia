@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link"; import { useState } from "react"; import type { ArchiveEvent } from "@/data/schema"; import { host, iso, monthSlug } from "@/data/labels"; import { DateText, L, T } from "./i18n"; import Video from "./Video";
+import Link from "@/components/Go"; import { useState } from "react"; import type { ArchiveEvent } from "@/data/schema"; import { host, iso, monthSlug } from "@/data/labels"; import { DateText, L, T } from "./i18n"; import Video from "./Video";
 export default function Timeline({ items, kinds }: { items: (ArchiveEvent & { kind: string })[]; kinds: [string, string, string][] }) {
   const [k, set] = useState(""), out = items.filter(e => !k || e.kind === k);
   return <><div className="chips" role="group" aria-label="Kind"><button className="btn" aria-pressed={!k} onClick={() => set("")}><T k="all" /> <span className="mono">{items.length}</span></button>{kinds.map(([c, en, hi]) => <button key={c} className="btn" aria-pressed={k === c} onClick={() => set(k === c ? "" : c)}><L en={en} hi={hi} /> <span className="mono">{items.filter(e => e.kind === c).length}</span></button>)}</div>

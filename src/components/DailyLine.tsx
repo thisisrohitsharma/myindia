@@ -1,5 +1,5 @@
 "use client";
-import Link from "next/link"; import { useEffect, useState } from "react"; import { human } from "@/data/labels"; import { monthName, useI18n } from "./i18n";
+import Link from "@/components/Go"; import { useEffect, useState } from "react"; import { human } from "@/data/labels"; import { monthName, useI18n } from "./i18n";
 const H = 300, day = (d: string) => (Date.UTC(2026, +d.slice(0, 2) - 1, +d.slice(2)) - Date.UTC(2026, 0, 1)) / 864e5;
 /* A close for every trading day. The axis does not start at zero, which suits a line. */
 export default function DailyLine({ rows, title, note, source, url }: { rows: [string, number][]; title: string; note: string; source: string; url: string }) {
