@@ -523,6 +523,9 @@
   "hi": "2008 के अहमदाबाद धमाकों में हाई कोर्ट ने 38 मौत और 11 उम्रकैद की सज़ाएं बरकरार रखीं",
   "url": "https://www.thehindu.com/news/national/gujarat/2008-ahmedabad-serial-blasts-gujarat-hc-upholds-death-sentence-for-38-life-term-for-11-convicts/article71192493.ece",
   "added": "2026-12-27",
+  "detail": "The bombs of 26 July 2008 killed 56 people, some of them at hospitals. The High Court upheld a special court's 2022 verdict.",
+  "detailHi": "26 जुलाई 2008 के धमाकों में 56 लोग मारे गए थे, कुछ अस्पतालों में। हाई कोर्ट ने विशेष अदालत का 2022 का फैसला बरकरार रखा।",
+  "detailUrl": "https://www.livelaw.in/amp/high-court/gujarat-high-court/2008-ahmedabad-serial-blast-death-penalty-upheld-38-convicts-540186",
   "districts": [
    "GJ:Ahmedabad"
   ]
@@ -1161,7 +1164,10 @@
   "title": "Assam goes through unusually severe floods",
   "hi": "असम में असामान्य रूप से भीषण बाढ़",
   "url": "https://indianexpress.com/article/explained/explained-climate/assam-floods-2026-causes-explained-10802845/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "By 8 August the year's floods had killed 98 people in the state.",
+  "detailHi": "8 अगस्त तक साल की बाढ़ से राज्य में 98 लोगों की मौत हो चुकी थी।",
+  "detailUrl": "https://www.morungexpress.com/assam-floods-over-155-lakh-people-affected-in-13-districts-toll-reaches-98"
  },
  {
   "id": "0719-2",
@@ -1210,6 +1216,9 @@
   "hi": "NEET पर छात्रों का संसद की ओर मार्च; पुलिस कार्रवाई राष्ट्रीय मुद्दा बनी",
   "url": "https://timesofindia.indiatimes.com/india/dipke-ends-hunger-strike-cjp-spokespersons-to-meet-nadda-key-points-from-sansad-chalo-march/articleshow/132504100.cms",
   "added": "2026-12-27",
+  "detail": "Police used tear gas and batons and said over 170 people, officers included, were hurt. Organisers accused them of brutality.",
+  "detailHi": "पुलिस ने आंसू गैस और लाठियां चलाईं और कहा कि पुलिसकर्मियों समेत 170 से ज़्यादा लोग घायल हुए। आयोजकों ने बर्बरता का आरोप लगाया।",
+  "detailUrl": "https://www.outlookindia.com/national/over-170-injured-in-delhi-during-cjps-sansad-chalo-march-protest-enters-day-24",
   "districts": [
    "DL:Delhi"
   ]
@@ -1330,6 +1339,9 @@
   "hi": "प्रधानमंत्री आवास के पास प्रदर्शन में राहुल गांधी, प्रियंका गांधी और अखिलेश यादव हिरासत में",
   "url": "https://www.telegraphindia.com/india/delhi-police-detain-rahul-gandhi-priyanka-akhilesh-after-forceful-removal-from-protest-site/cid/2171134",
   "added": "2026-12-27",
+  "detail": "They were protesting against the police action on students a day earlier. They wanted the education minister to resign.",
+  "detailHi": "वे एक दिन पहले छात्रों पर हुई पुलिस कार्रवाई का विरोध कर रहे थे। उनकी मांग थी कि शिक्षा मंत्री इस्तीफा दें।",
+  "detailUrl": "https://telanganatoday.com/rahul-priyanka-akhilesh-detained-during-protest-outside-pm-modis-residence",
   "districts": [
    "DL:Delhi"
   ]
@@ -1480,6 +1492,9 @@
   "hi": "सोनम वांगचुक ने 26 दिन बाद अनशन तोड़ा",
   "url": "https://indianexpress.com/article/india/sonam-wangchuk-ends-hunger-strike-after-26-days-in-presence-of-union-ministers-after-pms-announcement-10800743/",
   "added": "2026-12-27",
+  "detail": "PM Modi had promised a tougher law against paper leaks. Wangchuk said he also stopped because he feared violence.",
+  "detailHi": "PM मोदी ने पेपर लीक के खिलाफ कड़े कानून का वादा किया था। वांगचुक ने कहा कि हिंसा की आशंका भी अनशन तोड़ने की एक वजह थी।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/7/23/indian-activist-wangchuk-ends-26-day-hunger-strike-over-exam-paper-leaks",
   "districts": [
    "DL:Delhi"
   ]
@@ -1584,7 +1599,10 @@
   "title": "US imposes a 10% tariff on India, citing alleged forced labour in supply chains",
   "hi": "सप्लाई चेन में जबरन श्रम का आरोप लगाकर अमेरिका ने भारत पर 10% शुल्क लगाया",
   "url": "https://www.bbc.com/news/articles/cvgj61j6l08o",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India's commerce ministry said about 45% of its exports to the US were exempt, among them generic medicines and smartphones.",
+  "detailHi": "भारत के वाणिज्य मंत्रालय ने कहा कि अमेरिका को जाने वाले करीब 45% निर्यात पर छूट है, जिनमें जेनेरिक दवाएं और स्मार्टफोन शामिल हैं।",
+  "detailUrl": "https://telanganatoday.com/forty-five-per-cent-of-indias-exports-remain-exempt-from-new-us-duty"
  },
  {
   "id": "0724-4",
@@ -1653,7 +1671,10 @@
   "title": "Dharmendra Pradhan resigns as education minister; Pralhad Joshi takes over",
   "hi": "धर्मेंद्र प्रधान ने शिक्षा मंत्री पद छोड़ा; प्रह्लाद जोशी ने ज़िम्मेदारी संभाली",
   "url": "https://www.thehindu.com/news/national/pralhad-joshi-appointed-union-education-minister/article71266932.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Protesters had demanded it for weeks. In his letter he said anti-national forces were taking advantage of the unrest.",
+  "detailHi": "प्रदर्शनकारी कई हफ्तों से यह मांग कर रहे थे। अपने पत्र में उन्होंने कहा कि राष्ट्रविरोधी ताकतें अशांति का फायदा उठा रही हैं।",
+  "detailUrl": "https://www.outlookindia.com/national/union-education-minister-dharmendra-pradhan-resigns"
  },
  {
   "id": "0725-2",

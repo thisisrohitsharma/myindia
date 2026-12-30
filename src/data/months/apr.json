@@ -138,6 +138,9 @@
   "hi": "अदालत ने सथानकुलम मामले के नौ पुलिसकर्मियों को मौत की सज़ा सुनाई",
   "url": "https://www.ndtv.com/india-news/tamil-nadu-sathankulam-9-tamil-nadu-cops-get-death-sentence-over-father-son-custodial-torture-case-11318637",
   "added": "2026-12-27",
+  "detail": "The judge said a life term would not deter the police. Fines of ₹1.40 crore in all are to go to the family of Jeyaraj and Benniks.",
+  "detailHi": "जज ने कहा कि उम्रकैद से पुलिस में डर नहीं बनेगा। कुल ₹1.40 करोड़ का जुर्माना जयराज और बेनिक्स के परिवार को मिलेगा।",
+  "detailUrl": "https://www.deccanchronicle.com/southern-states/tamil-nadu/sathankulam-custodial-deaths-madurai-court-sentences-9-policemen-to-death-1948864",
   "districts": [
    "TN:Thoothukkudi"
   ]
@@ -218,6 +221,9 @@
   "hi": "बिष्णुपुर में बम से दो बच्चों की मौत; बाद के विरोध में दो और लोग मारे गए",
   "url": "https://www.news18.com/india/4-killed-several-injured-why-violence-is-flaring-again-in-manipur-explained-ws-l-10019795.html",
   "added": "2026-12-27",
+  "detail": "They were a boy of five and his five-month-old sister. The two protesters died when firing broke out at a CRPF camp that a crowd had stormed.",
+  "detailHi": "वे पांच साल का लड़का और उसकी पांच महीने की बहन थे। दो प्रदर्शनकारियों की मौत तब हुई जब भीड़ के घुसने पर CRPF कैंप में गोली चली।",
+  "detailUrl": "https://morungexpress.com/manipur-hands-bomb-attack-probe-to-nia-protests-leave-two-dead-curfew-and-internet-shutdown-imposed",
   "districts": [
    "MN:Bishnupur"
   ]
@@ -378,7 +384,10 @@
   "title": "Kerala votes; the Congress-led UDF wins 102 of 140 seats when results come on 4 May",
   "hi": "केरल में मतदान; 4 मई के नतीजों में कांग्रेस की अगुवाई वाले UDF ने 140 में से 102 सीटें जीतीं",
   "url": "https://frontline.thehindu.com/politics/kerala-assembly-election-udf-comeback-ldf-congress-bjp/article70942174.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Left front fell to 35 seats after ten years in power, and the BJP won three.",
+  "detailHi": "दस साल सत्ता में रहने के बाद वाम मोर्चा 35 सीटों पर आ गया और BJP को तीन सीटें मिलीं।",
+  "detailUrl": "https://telanganatoday.com/pinarayi-resigns-after-ldfs-crushing-defeat-in-kerala"
  },
  {
   "id": "0409-3",
@@ -611,7 +620,10 @@
   "title": "Nitish Kumar resigns as Bihar CM; Samrat Choudhary succeeds him",
   "hi": "नीतीश कुमार ने बिहार के मुख्यमंत्री पद से इस्तीफा दिया; सम्राट चौधरी नए मुख्यमंत्री",
   "url": "https://www.indiatoday.in/elections/story/nitish-kumar-resigns-as-bihar-chief-minister-2895968-2026-04-14",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Choudhary was sworn in the next day. He is the first BJP leader to hold the post in Bihar.",
+  "detailHi": "चौधरी ने अगले दिन शपथ ली। वे बिहार में यह पद पाने वाले BJP के पहले नेता हैं।",
+  "detailUrl": "https://telanganatoday.com/bjps-samrat-choudhary-sworn-in-as-bihar-chief-minister"
  },
  {
   "id": "0414-3",
@@ -1141,7 +1153,10 @@
   "title": "Tamil Nadu votes with 85.1% turnout; Vijay's TVK finishes first with 108 of 234 seats",
   "hi": "तमिलनाडु में 85.1% मतदान; विजय की TVK 234 में से 108 सीटों के साथ सबसे आगे",
   "url": "https://www.bbc.com/news/articles/c8xwjx54zggo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The DMK won 59 seats and the AIADMK 47. A majority needed 118.",
+  "detailHi": "DMK को 59 और AIADMK को 47 सीटें मिलीं। बहुमत के लिए 118 सीटें चाहिए थीं।",
+  "detailUrl": "https://www.outlookindia.com/elections/vijay-led-tvk-wins-108-seats-holds-key-meet-to-form-government"
  },
  {
   "id": "0423-2",
@@ -1492,7 +1507,10 @@
   "title": "West Bengal finishes voting; the BJP wins the state for the first time with 208 of 294 seats",
   "hi": "पश्चिम बंगाल में मतदान पूरा; भाजपा ने 294 में से 208 सीटें जीतकर पहली बार राज्य जीता",
   "url": "https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Turnout was a record of about 93%. The voter list had been cut by more than 90 lakh names before the vote, which was widely disputed.",
+  "detailHi": "मतदान का रिकॉर्ड करीब 93% रहा। चुनाव से पहले मतदाता सूची से 90 लाख से ज़्यादा नाम हटे थे, जिस पर काफी विवाद हुआ।",
+  "detailUrl": "https://www.aljazeera.com/features/2026/5/4/hegemonic-power-how-modis-bjp-won-indias-bengal-for-the-first-time"
  },
  {
   "id": "0429-3",

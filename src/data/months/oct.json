@@ -302,6 +302,9 @@
   "hi": "चुनाव आयोग तक मार्च रोके जाने पर INDIA गठबंधन के सांसदों का विरोध",
   "url": "https://www.outlookindia.com/national/outlook-year-ender-2026-the-fall-and-fall-of-election-commission-a-timeline",
   "added": "2026-12-27",
+  "detail": "They wanted Chief Election Commissioner Gyanesh Kumar to resign. Akhilesh Yadav and Abhishek Banerjee were among those detained.",
+  "detailHi": "वे मुख्य चुनाव आयुक्त ज्ञानेश कुमार का इस्तीफा चाहते थे। हिरासत में लिए गए नेताओं में अखिलेश यादव और अभिषेक बनर्जी थे।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/opposition-leaders-detained-during-india-bloc-march-to-election-commission-1993547",
   "districts": [
    "DL:Delhi"
   ]
@@ -431,7 +434,10 @@
   "title": "Nifty closes at 22,231.80, its lowest in 18 months",
   "hi": "निफ्टी 22,231.80 पर बंद, 18 महीने का सबसे निचला स्तर",
   "url": "https://thewealthpalette.substack.com/p/2026-wrap-up-the-nifty-fell-to-an",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The RBI had just raised its main rate to 5.50%, and oil had climbed to about $104 a barrel. The Sensex lost 1,045 points.",
+  "detailHi": "RBI ने अपनी मुख्य दर बढ़ाकर 5.50% की थी और तेल करीब $104 प्रति बैरल पहुंच गया था। सेंसेक्स 1,045 अंक गिरा।",
+  "detailUrl": "https://www.outlookbusiness.com/markets/nifty-hits-2026-low-what-triggered-the-market-bloodbath"
  },
  {
   "id": "1008-2",
@@ -510,6 +516,25 @@
   ]
  },
  {
+  "id": "1009-3",
+  "month": 10,
+  "day": 9,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Uttar Pradesh's cabinet approves naming the Jewar airport after Narendra Modi",
+  "hi": "उत्तर प्रदेश कैबिनेट ने जेवर हवाई अड्डे का नाम नरेंद्र मोदी के नाम पर रखने को मंज़ूरी दी",
+  "url": "https://www.deccanchronicle.com/nation/ups-jewar-airport-named-after-modi-1994571",
+  "added": "2026-12-30",
+  "detail": "It would become Narendra Modi International Airport, Noida-Jewar. The airport opened in March.",
+  "detailHi": "इसका नाम नरेंद्र मोदी इंटरनेशनल एयरपोर्ट, नोएडा-जेवर होगा। हवाई अड्डे का उद्घाटन मार्च में हुआ था।",
+  "districts": [
+   "UP:Gautam Buddha Nagar"
+  ]
+ },
+ {
   "id": "1010-1",
   "month": 10,
   "day": 10,
@@ -522,6 +547,9 @@
   "hi": "मुख्य चुनाव आयुक्त को हटाने की मांग वाली रैली से पहले दिल्ली सील",
   "url": "https://www.reuters.com/world/india/delhi-sealed-off-ahead-youth-protest-against-indian-election-chief-2026-10-10/",
   "added": "2026-12-27",
+  "detail": "Counts of the people detained range from about 2,000 to over 7,000. The Election Commission and the BJP deny the protesters' charge of bias.",
+  "detailHi": "हिरासत में लिए गए लोगों की गिनती करीब 2,000 से 7,000 से ज़्यादा तक बताई गई। चुनाव आयोग और BJP पक्षपात के आरोप से इनकार करते हैं।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/10/10/indias-cockroach-leaders-detained-new-delhi-in-lockdown",
   "districts": [
    "DL:Delhi"
   ]

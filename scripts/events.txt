@@ -96,8 +96,8 @@
 0516|IN|P|1|Abhijeet Dipke starts the Cockroach Janta Party after a row over remarks by the CJI, who said he was misquoted|https://m.thewire.in/article/rights/offends-spirit-of-democracy-outrage-over-cji-surya-kants-cockroaches-parasites-remarks
 0518|UP|A|0|Truck and passenger van collide in Lakhimpur Kheri; 10 killed|https://english.news.cn/20260518/f80bfd4b08714559b0d74acff23379e2/c.html
 0518|MH|A|1|Trailer truck hits a wedding minitruck in Palghar; 13 dead, 25 hurt|https://english.news.cn/20260519/5c32c7a7427b49ed860041313c99bfe1/c.html
-0519|IN|E|1|Rupee touches its record low of 96.53 to the US dollar|https://www.crispidea.com/indian-stock-market-outlook-2027/
-0500|TS|S|1|Skyroot Aerospace becomes India's first spacetech unicorn|https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india
+0520|IN|E|1|Rupee sinks to a record low of nearly 97 to the US dollar|https://telanganatoday.com/rupee-stages-sharp-recovery-in-2026-after-hitting-record-low-gains-support-from-foreign-inflows-and-india-us-trade-deal
+0507|TS|S|1|Skyroot Aerospace becomes India's first spacetech unicorn|https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india
 0500|HR|E|0|Haryana clears an industrial policy aimed at ₹5 lakh crore of investment and 10 lakh jobs|https://statesinmotion.substack.com/p/states-in-motion-whats-happening-eaf
 0527|IN|L|1|Supreme Court upholds the Election Commission's special revision of voter rolls|https://www.livelaw.in/top-stories/supreme-court-upholds-election-commissions-power-to-conduct-sir-of-electoral-rolls-535850
 0528|KA|P|1|D. K. Shivakumar chosen to replace Siddaramaiah as chief minister|https://www.thehindu.com/news/national/karnataka/dk-shivakumar-congress-troubleshooter-poised-to-become-chief-minister-of-karnataka/article71032582.ece
@@ -114,7 +114,7 @@
 0621|TN|A|1|Ammonia leak in Tiruvallur district; the toll later rises to 18|https://www.thehindu.com/news/cities/chennai/ammonia-gas-leak-death-toll-rises-to-18/article71177445.ece
 0622|UP|A|1|Fire in a Lucknow building with a coaching centre kills 15|https://www.ndtv.com/india-news/massive-fire-at-coaching-centre-in-lucknow-students-jump-from-1st-floor-11670747
 0623|KA|C|0|Bengaluru hosts the heads of BRICS space agencies|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
-0600|KA|S|1|Sarvam AI raises $234 million at a $1.5 billion valuation|https://yourstory.com/ai-story/sarvam-ai-unicorn-raising-234m-india-home-grown-ai
+0615|KA|S|1|Sarvam AI raises $234 million at a $1.5 billion valuation|https://yourstory.com/ai-story/sarvam-ai-unicorn-raising-234m-india-home-grown-ai
 0600|HR|S|0|Property platform Square Yards turns unicorn after a ₹900 crore round|https://yourstory.com/2026/06/square-yards-raises-rs-900-crore-at-unicorn-valuation
 0627|IN|P|0|Report says minister Bhagirath Choudhary got a ₹99 lakh farm subsidy from his own ministry; he denies wrongdoing|https://indianexpress.com/article/express-exclusive/union-minister-gets-rs-99-lakh-subsidy-for-his-cucumber-farm-from-scheme-under-own-ministry-10759494/
 0627|DL/JK|L|0|NIA charges three more people in the 2025 Red Fort area blast|https://www.thehindu.com/news/cities/Delhi/nia-charge-sheets-three-more-accused-in-red-fort-area-blast-case/article71154005.ece
@@ -197,7 +197,7 @@
 0921|UP|L|0|Teacher shot dead inside a school in Lakhimpur Kheri; the gunman also dies|https://timesofindia.indiatimes.com/city/lucknow/26-year-old-teacher-shot-dead-inside-school-in-ups-lakhimpur-kheri-accused-dies-by-suicide/articleshow/134387795.cms
 0923|UP|A|0|Bus catches fire on the Yamuna Expressway in Greater Noida; nine dead|https://www.hindustantimes.com/cities/noida-news/yamuna-expressway-bus-fire-police-identify-all-9-victims-arrest-travel-firm-manager-101790360181988-amp.html
 0927|PB|Y|1|Unrest at Lovely Professional University after reports of an assault on campus|https://www.bbc.com/news/articles/c6kg8dxrv54do
-0930|JK|D|1|Hashim Moosa, wanted for the Pahalgam attack, killed in a Budgam encounter|https://www.newindianexpress.com/india/2026/Sep/29/let-terrorist-hashim-moosa-wanted-in-pahalgam-attack-killed-in-jks-budgam
+0929|JK|D|1|Hashim Moosa, wanted for the Pahalgam attack, killed in a Budgam encounter|https://www.newindianexpress.com/india/2026/Sep/29/let-terrorist-hashim-moosa-wanted-in-pahalgam-attack-killed-in-jks-budgam
 0930|KA|A|0|Refinery fire at MRPL, Mangaluru: one dead, eight injured|https://www.ndtv.com/india-news/1-dead-8-injured-in-fire-at-mangalore-refinery-and-petrochemicals-limited-mrpl-in-karnataka-12120738/amp/1
 0900|MZ|H|0|Mizoram adopts a three-year plan (2026-2029) against drug abuse|https://nfprc.org/images/pdf/states-in-motion-16th-september-to-30th-september-2026.pdf
 1003|AP|A|0|Boiler explosion at Sri City in Tirupati district kills five workers|https://www.thehindu.com/news/national/andhra-pradesh/workers-killed-injured-in-a-boiler-explosion-at-a-sri-city-sez-facility/article71539836.ece/amp/

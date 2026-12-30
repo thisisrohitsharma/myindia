@@ -139,7 +139,13 @@
   "title": "Counting day: results declared for the April assembly elections",
   "hi": "मतगणना: अप्रैल के विधानसभा चुनावों के नतीजे घोषित",
   "url": "https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The BJP kept Assam with 82 of 126 seats, and its alliance kept Puducherry with 18 of 30.",
+  "detailHi": "BJP ने असम में 126 में से 82 सीटें जीतकर सत्ता बचाई और उसके गठबंधन ने पुडुचेरी में 30 में से 18 सीटें जीतीं।",
+  "detailUrl": "https://newsonair.gov.in/bjp-set-to-form-government-in-west-bengal-and-assam-nda-retains-puducherry/",
+  "districts": [
+   "PY:Puducherry"
+  ]
  },
  {
   "id": "0504-2",
@@ -274,6 +280,26 @@
   "month": 5,
   "day": 7,
   "states": [
+   "TS"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Skyroot Aerospace becomes India's first spacetech unicorn",
+  "hi": "स्काईरूट एयरोस्पेस भारत की पहली स्पेसटेक यूनिकॉर्न बनी",
+  "url": "https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india",
+  "added": "2026-12-27",
+  "detail": "It raised $60 million at a value of $1.1 billion. The money will pay for more Vikram-1 launches and the larger Vikram-2.",
+  "detailHi": "कंपनी ने $1.1 अरब के मूल्य पर $6 करोड़ जुटाए। इससे विक्रम-1 की और उड़ानें होंगी और बड़ा रॉकेट विक्रम-2 बनेगा।",
+  "detailUrl": "https://telanganatoday.com/skyroot-aerospace-becomes-indias-first-space-tech-unicorn-raises-60-million",
+  "districts": [
+   "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "0507-2",
+  "month": 5,
+  "day": 7,
+  "states": [
    "OD"
   ],
   "sector": "D",
@@ -287,7 +313,7 @@
   "detailUrl": "https://www.janes.com/defence-intelligence-insights/defence-news/defence/india-tests-tara-air-launched-weapon-for-first-time"
  },
  {
-  "id": "0507-2",
+  "id": "0507-3",
   "month": 5,
   "day": 7,
   "states": [
@@ -307,7 +333,7 @@
   ]
  },
  {
-  "id": "0507-3",
+  "id": "0507-4",
   "month": 5,
   "day": 7,
   "states": [
@@ -324,7 +350,7 @@
   ]
  },
  {
-  "id": "0507-4",
+  "id": "0507-5",
   "month": 5,
   "day": 7,
   "states": [
@@ -391,7 +417,13 @@
   "title": "Suvendu Adhikari sworn in as West Bengal's first BJP chief minister",
   "hi": "शुभेंदु अधिकारी पश्चिम बंगाल के पहले भाजपा मुख्यमंत्री बने",
   "url": "https://www.bbc.com/news/articles/cwy2gp1wewjo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Five ministers took the oath with him at the Brigade Parade Ground in Kolkata. PM Modi attended.",
+  "detailHi": "कोलकाता के ब्रिगेड परेड ग्राउंड में उनके साथ पांच मंत्रियों ने शपथ ली। PM मोदी भी मौजूद थे।",
+  "detailUrl": "https://newsonair.gov.in/suvendu-adhikari-to-take-oath-as-first-bjp-cm-of-west-bengal-today/",
+  "districts": [
+   "WB:Kolkata"
+  ]
  },
  {
   "id": "0510-1",
@@ -565,7 +597,10 @@
   "title": "CBSE Class 12 results are out with an 85.20% pass rate, down from 88.39%",
   "hi": "CBSE कक्षा 12 के नतीजे: 85.20% पास, पिछली बार 88.39%",
   "url": "https://www.thinkforeducation.com/news/cbse-12th-result-2026-declared-pass-percentage",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Girls did better, with 88.86% passing against 82.13% of boys. Thiruvananthapuram was the top region with 95.62%.",
+  "detailHi": "लड़कियां आगे रहीं: 88.86% पास हुईं, जबकि लड़कों में 82.13%। 95.62% के साथ तिरुवनंतपुरम क्षेत्र सबसे ऊपर रहा।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/cbse-class-xii-results-out-girls-excel-board-records-8520-pass-rate-1956442"
  },
  {
   "id": "0513-1",
@@ -663,7 +698,10 @@
   "title": "Congress picks V. D. Satheesan to lead Kerala",
   "hi": "कांग्रेस ने केरल के नेतृत्व के लिए वी. डी. सतीशन को चुना",
   "url": "https://www.ndtv.com/india-news/vd-satheesan-to-be-kerala-chief-minister-congress-ends-suspense-11493431",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He was sworn in on 18 May with 20 ministers, 16 of them first-timers.",
+  "detailHi": "उन्होंने 18 मई को 20 मंत्रियों के साथ शपथ ली, जिनमें 16 पहली बार मंत्री बने।",
+  "detailUrl": "https://newsonair.gov.in/congress-leader-v-d-satheesan-takes-oath-as-keralam-cm-along-with-20-cabinet-ministers/"
  },
  {
   "id": "0514-2",
@@ -705,7 +743,10 @@
   "title": "Abhijeet Dipke starts the Cockroach Janta Party after a row over remarks by the CJI, who said he was misquoted",
   "hi": "CJI की टिप्पणी पर विवाद के बाद अभिजीत दिपके ने कॉकरोच जनता पार्टी शुरू की; CJI ने कहा कि उन्हें गलत उद्धृत किया गया",
   "url": "https://m.thewire.in/article/rights/offends-spirit-of-democracy-outrage-over-cji-surya-kants-cockroaches-parasites-remarks",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "A later clarification said the court remarks had been misread. The group's first campaign asked the education minister to resign over the NEET leak.",
+  "detailHi": "बाद में सफाई दी गई कि अदालत की टिप्पणी का गलत मतलब निकाला गया। समूह के पहले अभियान में NEET लीक पर शिक्षा मंत्री का इस्तीफा मांगा गया।",
+  "detailUrl": "https://telanganatoday.com/how-cockroach-janta-party-became-indias-viral-political-talking-point"
  },
  {
   "id": "0516-2",
@@ -874,20 +915,6 @@
   "month": 5,
   "day": 19,
   "states": [
-   "IN"
-  ],
-  "sector": "E",
-  "major": true,
-  "title": "Rupee touches its record low of 96.53 to the US dollar",
-  "hi": "रुपया डॉलर के मुकाबले 96.53 के रिकॉर्ड निचले स्तर पर",
-  "url": "https://www.crispidea.com/indian-stock-market-outlook-2027/",
-  "added": "2026-12-27"
- },
- {
-  "id": "0519-2",
-  "month": 5,
-  "day": 19,
-  "states": [
    "GJ"
   ],
   "sector": "E",
@@ -908,6 +935,22 @@
   "month": 5,
   "day": 20,
   "states": [
+   "IN"
+  ],
+  "sector": "E",
+  "major": true,
+  "title": "Rupee sinks to a record low of nearly 97 to the US dollar",
+  "hi": "रुपया डॉलर के मुकाबले करीब 97 के रिकॉर्ड निचले स्तर पर",
+  "url": "https://telanganatoday.com/rupee-stages-sharp-recovery-in-2026-after-hitting-record-low-gains-support-from-foreign-inflows-and-india-us-trade-deal",
+  "added": "2026-12-27",
+  "detail": "Foreign investors were selling and oil was costly. By 18 December the rupee had recovered to about 92.31.",
+  "detailHi": "विदेशी निवेशक बिकवाली कर रहे थे और तेल महंगा था। 18 दिसंबर तक रुपया सुधरकर करीब 92.31 पर आ गया।"
+ },
+ {
+  "id": "0520-2",
+  "month": 5,
+  "day": 20,
+  "states": [
    "OD"
   ],
   "sector": "Y",
@@ -918,7 +961,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0520-2",
+  "id": "0520-3",
   "month": 5,
   "day": 20,
   "states": [
@@ -935,7 +978,7 @@
   ]
  },
  {
-  "id": "0520-3",
+  "id": "0520-4",
   "month": 5,
   "day": 20,
   "states": [
@@ -1349,7 +1392,10 @@
   "title": "D. K. Shivakumar chosen to replace Siddaramaiah as chief minister",
   "hi": "सिद्धारमैया की जगह डी. के. शिवकुमार मुख्यमंत्री चुने गए",
   "url": "https://www.thehindu.com/news/national/karnataka/dk-shivakumar-congress-troubleshooter-poised-to-become-chief-minister-of-karnataka/article71032582.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Siddaramaiah resigned that day after a long contest between the two. Shivakumar took the oath on 3 June with 13 ministers.",
+  "detailHi": "दोनों के बीच लंबी खींचतान के बाद सिद्धारमैया ने उसी दिन इस्तीफा दिया। शिवकुमार ने 3 जून को 13 मंत्रियों के साथ शपथ ली।",
+  "detailUrl": "https://telanganatoday.com/dk-shivakumar-takes-oath-as-karnataka-cm-launches-youth-focused-initiatives"
  },
  {
   "id": "0528-4",
@@ -1707,24 +1753,7 @@
   ]
  },
  {
-  "id": "0500-1",
-  "month": 5,
-  "day": null,
-  "states": [
-   "TS"
-  ],
-  "sector": "S",
-  "major": true,
-  "title": "Skyroot Aerospace becomes India's first spacetech unicorn",
-  "hi": "स्काईरूट एयरोस्पेस भारत की पहली स्पेसटेक यूनिकॉर्न बनी",
-  "url": "https://yourstory.com/2026/05/skyroot-aerospace-60m-first-spacetech-unicorn-from-india",
-  "added": "2026-12-27",
-  "districts": [
-   "TS:Hyderabad"
-  ]
- },
- {
-  "id": "0500-3",
+  "id": "0500-2",
   "month": 5,
   "day": null,
   "states": [
@@ -1735,10 +1764,13 @@
   "title": "Petrol and diesel prices rise in steps; Delhi petrol goes from ₹94.77 to ₹102.12 by 1 June",
   "hi": "पेट्रोल-डीज़ल किस्तों में महंगे; दिल्ली में पेट्रोल 1 जून तक ₹94.77 से ₹102.12",
   "url": "https://asktotalk.com/petrol-price-today/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "There were four increases between 15 and 25 May. Crude oil had become over 50% dearer since the war in West Asia began in late February.",
+  "detailHi": "15 से 25 मई के बीच चार बार दाम बढ़े। फरवरी के अंत में पश्चिम एशिया का युद्ध शुरू होने के बाद से कच्चा तेल 50% से ज़्यादा महंगा हो चुका था।",
+  "detailUrl": "https://telanganatoday.com/petrol-and-diesel-prices-hiked-again-fuel-rates-rise-over-rs-7-5-per-litre-in-two-weeks"
  },
  {
-  "id": "0500-2",
+  "id": "0500-1",
   "month": 5,
   "day": null,
   "states": [
@@ -1752,7 +1784,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0500-4",
+  "id": "0500-3",
   "month": 5,
   "day": null,
   "states": [

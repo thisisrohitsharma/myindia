@@ -1,10 +1,10 @@
 # Work sheet
 
-1381 events on 363 days, as of 30 December 2026. 19 of 35 steps are done.
+1382 events on 363 days, as of 30 December 2026. 20 of 35 steps are done.
 
 | # | Step | Status | Note |
 |---|---|---|---|
-| 1 | Event text in Hindi for every entry | Done | 1381 of 1381 |
+| 1 | Event text in Hindi for every entry | Done | 1382 of 1382 |
 | 2 | A page for every day, month, state and sector | Done |  |
 | 3 | Search in English and Hindi, with typo help | Done |  |
 | 4 | Opening screen: 3D ring and 3D map of India, tricolour map, Ashoka Chakra | Done | Phones get a light 2D version |
@@ -19,7 +19,7 @@
 | 13 | Gold, inflation, UPI, Nifty by month | Done |  |
 | 14 | Petrol and diesel in four metros | Done |  |
 | 15 | Onion, tomato, 22K gold | Partly | Change on the year for November. No monthly rupee series found |
-| 16 | Sensex and daily closes | Partly | Sensex closes for every trading day to 19 October |
+| 16 | Sensex and daily closes | Done | Sensex closes for every trading day to 30 December |
 | 17 | IPOs, unicorns, electric cars | Done |  |
 | 18 | Cricket: series, champions | Done | Match-by-match scores are open |
 | 19 | Asian Games and Commonwealth Games golds | Done | All 34 |
@@ -35,7 +35,7 @@
 | 29 | Phones, 5G and 6G, CERT-In | Partly | Smartphone makers added. CERT-In figures not confirmed |
 | 30 | Festivals and public holidays | Done | 86 entries |
 | 31 | District maps and district news | Done | Every state has a district map. All 724 districts have an entry |
-| 32 | Two-line summaries for each event | Partly | 1111 of 1381 |
+| 32 | Two-line summaries for each event | Partly | 1174 of 1382 |
 | 33 | Videos | Partly | 9 of a target of 24. All nine exist on YouTube |
 | 34 | Share image, sitemap, install and offline use | Done |  |
 | 35 | 28 to 31 December, then a last check of source links and Hindi | To do | After the year ends |
@@ -81,4 +81,4 @@ Thinnest first. "Districts with entries" counts districts named by at least one 
 | Tamil Nadu | 57 | 37 of 37 |
 | Gujarat | 58 | 34 of 34 |
 | Delhi | 66 | 1 of 1 |
-| Uttar Pradesh | 72 | 75 of 75 |
+| Uttar Pradesh | 73 | 75 of 75 |

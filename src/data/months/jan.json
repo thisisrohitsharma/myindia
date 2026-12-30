@@ -784,7 +784,11 @@
   "hi": "मालदा से भारत की पहली वंदे भारत स्लीपर और नई अमृत भारत ट्रेनों को हरी झंडी",
   "url": "https://indianexpress.com/article/india/vande-bharat-sleeper-amrit-bharat-express-pm-modi-flags-off-7-new-trains-west-bengal-malda-10477730/",
   "added": "2026-12-27",
+  "detail": "It runs between Howrah and Guwahati (Kamakhya) and cuts about 2.5 hours from the trip. Four Amrit Bharat trains were launched too.",
+  "detailHi": "यह हावड़ा और गुवाहाटी (कामाख्या) के बीच चलती है और सफर करीब 2.5 घंटे घटाती है। चार अमृत भारत ट्रेनें भी शुरू हुईं।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2215594&reg=3&lang=1",
   "districts": [
+   "WB:Howrah",
    "WB:Malda"
   ]
  },
@@ -871,7 +875,10 @@
   "title": "Nitin Nabin takes over as BJP national president after an unopposed election",
   "hi": "नितिन नबीन निर्विरोध चुनाव के बाद भाजपा के राष्ट्रीय अध्यक्ष बने",
   "url": "https://www.livemint.com/news/india/nitin-nabin-becomes-bjp-president-after-unopposed-election-youngest-ever-to-hold-post-11768834575427.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He is 46, the youngest person to lead the party, and succeeds J. P. Nadda. He is a five-time MLA from Bihar.",
+  "detailHi": "46 साल के नबीन पार्टी के सबसे युवा अध्यक्ष हैं और जे. पी. नड्डा की जगह आए हैं। वे बिहार से पांच बार विधायक रहे हैं।",
+  "detailUrl": "https://www.lokmattimes.com/national/nitin-nabin-elected-bjps-new-national-president-replaces-jp-nadda-becomes-partys-youngest-chief-at-46-a475/"
  },
  {
   "id": "0119-2",
@@ -977,6 +984,9 @@
   "hi": "निपाह वायरस का प्रकोप, बारासात में कम से कम दो मामले",
   "url": "https://www.telegraph.co.uk/global-health/science-and-disease/health-experts-scramble-to-contain-nipah-outbreak-india/",
   "added": "2026-12-27",
+  "detail": "Only two cases were confirmed. All 196 people traced as contacts tested negative.",
+  "detailHi": "सिर्फ दो मामलों की पुष्टि हुई। संपर्क में आए सभी 196 लोगों की जांच नेगेटिव रही।",
+  "detailUrl": "https://newsonair.gov.in/ncdc-confirms-only-two-nipah-virus-cases-reported-in-west-bengal-since-december/",
   "districts": [
    "WB:North 24 Parganas"
   ]
@@ -1253,7 +1263,10 @@
   "title": "Student protests spread across several states over UGC's 2026 equity rules",
   "hi": "UGC के 2026 समता नियमों पर कई राज्यों में छात्रों का विरोध फैला",
   "url": "https://www.indiatoday.in/education-today/news/story/ugc-bill-protest-live-updates-equity-regulations-row-guidelines-2858313-2026-01-27",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The rules were meant to curb caste discrimination on campuses. Critics said they left out students of the general category.",
+  "detailHi": "नियम कैंपस में जातिगत भेदभाव रोकने के लिए थे। विरोधियों का कहना था कि इनमें सामान्य वर्ग के छात्रों को छोड़ दिया गया।",
+  "detailUrl": "https://www.livelaw.in/top-stories/supreme-court-stays-ugc-equity-regulations-2026-521055"
  },
  {
   "id": "0126-2",
@@ -1269,6 +1282,9 @@
   "url": "https://www.youtube.com/watch?v=URRaOe2HuiQ",
   "added": "2026-12-27",
   "video": "URRaOe2HuiQ",
+  "detail": "European Council President António Costa and European Commission President Ursula von der Leyen were the chief guests. Thirty tableaux took part.",
+  "detailHi": "यूरोपीय परिषद के अध्यक्ष अंतोनियो कोस्टा और यूरोपीय आयोग की अध्यक्ष उर्सुला फॉन डेर लेयेन मुख्य अतिथि थे। तीस झांकियां निकलीं।",
+  "detailUrl": "https://newsonair.gov.in/nation-celebrates-77th-republic-day-showcasing-countrys-cultural-diversity-economic-progress-military-strength-at-kartavya-path/",
   "districts": [
    "DL:Delhi"
   ]
@@ -1302,7 +1318,10 @@
   "title": "India and the European Union conclude a free trade agreement (signed on 16 December)",
   "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौता पूरा किया (हस्ताक्षर 16 दिसंबर को)",
   "url": "https://www.bbc.com/news/articles/crrnee01r9jo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Talks had begun in 2007. Indian duty on European cars will fall in steps to 10% for up to 250,000 cars a year, and on wine to 20-30%.",
+  "detailHi": "बातचीत 2007 में शुरू हुई थी। साल में 2,50,000 तक यूरोपीय कारों पर शुल्क धीरे-धीरे घटकर 10% और वाइन पर 20-30% हो जाएगा।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/1/27/india-eu-agree-on-mother-of-all-trade-deals"
  },
  {
   "id": "0127-2",
@@ -1396,7 +1415,10 @@
   "title": "Supreme Court puts UGC's 2026 equity regulations on hold; the 2012 rules stay",
   "hi": "सुप्रीम कोर्ट ने UGC के 2026 समता नियमों पर रोक लगाई; 2012 के नियम लागू रहेंगे",
   "url": "https://news.abplive.com/education/ugc-equity-regulations-2026-supreme-court-says-2012-rules-to-remain-in-force-for-now-1824303",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The bench said the rules looked vague and could be misused. In December the government told the court a committee was reviewing them.",
+  "detailHi": "पीठ ने कहा कि नियम अस्पष्ट लगते हैं और इनका दुरुपयोग हो सकता है। दिसंबर में सरकार ने अदालत को बताया कि एक समिति इनकी समीक्षा कर रही है।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/education/centre-committee-review-ugc-2026-regulations-supreme-court-2011584"
  },
  {
   "id": "0129-2",
@@ -1410,7 +1432,10 @@
   "title": "Gold futures hit a record ₹1,80,779 per 10 g and silver ₹4,20,048 per kg on MCX",
   "hi": "MCX पर सोना रिकॉर्ड ₹1,80,779 प्रति 10 ग्राम और चांदी ₹4,20,048 प्रति किलो",
   "url": "https://www.zoomnews.in/en/news-detail/gold-and-silver-prices-witness-massive-crash-as-2026-proves-tough-for-the-investors.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The next day MCX gold fell as low as ₹1,54,157 and silver to ₹3,32,002, as the US dollar grew stronger.",
+  "detailHi": "अगले ही दिन अमेरिकी डॉलर मज़बूत होने पर MCX पर सोना ₹1,54,157 और चांदी ₹3,32,002 तक गिर गई।",
+  "detailUrl": "https://www.deccanchronicle.com/business/gold-plunge-12-pc-silver-21-per-cent-after-making-historic-monthly-gains-1933785"
  },
  {
   "id": "0129-3",
@@ -1462,6 +1487,9 @@
   "hi": "कोलकाता के आनंदपुर में वाओ! मोमो यूनिट की आग में मृतकों की संख्या 25 हुई",
   "url": "https://www.cnbctv18.com/india/kolkata-anandpur-fire-wow-momos-manager-and-deputy-manager-arrested-toll-rises-to-25-ws-l-19836757.htm",
   "added": "2026-12-27",
+  "detail": "The fire broke out on the night of 26 January. The toll later rose to 27, and DNA tests were used to name the dead.",
+  "detailHi": "आग 26 जनवरी की रात लगी थी। बाद में मृतकों की संख्या 27 हुई और उनकी पहचान DNA जांच से की गई।",
+  "detailUrl": "https://www.lokmattimes.com/national/kolkata-warehouse-fire-bodies-of-18-victims-handed-over-to-families-after-dna-identification/amp",
   "districts": [
    "WB:Kolkata"
   ]

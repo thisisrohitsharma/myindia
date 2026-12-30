@@ -88,7 +88,10 @@
   "title": "India and Canada agree on an economic partnership, easing two years of strain",
   "hi": "भारत और कनाडा आर्थिक साझेदारी पर सहमत, दो साल का तनाव घटा",
   "url": "https://apnews.com/article/india-canada-trade-modi-carney-632cf32892560ab18a72e67f39df6c15",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "A uranium supply deal worth $2.6 billion was signed. The two want trade to reach $50 billion by 2030.",
+  "detailHi": "$2.6 अरब का यूरेनियम सप्लाई समझौता हुआ। दोनों देश 2030 तक व्यापार $50 अरब तक ले जाना चाहते हैं।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/3/2/india-canada-aim-for-trade-pact-by-year-end-agree-uranium-deal"
  },
  {
   "id": "0302-2",
@@ -207,7 +210,10 @@
   "title": "Nitish Kumar says he will leave the chief minister's post for the Rajya Sabha",
   "hi": "नीतीश कुमार ने कहा कि वे मुख्यमंत्री पद छोड़कर राज्यसभा जाएंगे",
   "url": "https://www.bbc.com/news/articles/cr455pr24wpo",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He filed his nomination for the upper house the same day. He had taken the oath as chief minister ten times.",
+  "detailHi": "उन्होंने उसी दिन राज्यसभा के लिए नामांकन भरा। वे दस बार मुख्यमंत्री पद की शपथ ले चुके थे।",
+  "detailUrl": "https://www.outlookindia.com/national/sushasan-babu-nitish-kumar-to-step-down-10-time-bihar-cm-files-nomination-for-rajya-sabha-in-pics"
  },
  {
   "id": "0305-2",
@@ -836,7 +842,13 @@
   "title": "Government drops the NSA case against Sonam Wangchuk and frees him",
   "hi": "सरकार ने सोनम वांगचुक पर NSA मामला वापस लिया और उन्हें रिहा किया",
   "url": "https://timesofindia.indiatimes.com/india/ladakh-protest-climate-activist-sonam-wangchuk-to-be-released-as-govt-revokes-nsa-detention/articleshow/129569858.cms",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He had spent 170 days in Jodhpur jail. He was detained in September 2025 after violence in Leh during a hunger strike he led.",
+  "detailHi": "वे 170 दिन जोधपुर जेल में रहे। सितंबर 2025 में उनकी भूख हड़ताल के दौरान लेह में हिंसा के बाद उन्हें हिरासत में लिया गया था।",
+  "detailUrl": "https://telanganatoday.com/sonam-wangchuk-released-from-jodhpur-jail-after-170-days",
+  "districts": [
+   "LA:Leh"
+  ]
  },
  {
   "id": "0314-2",
@@ -1433,6 +1445,9 @@
   "hi": "2020 के सथानकुलम हिरासत मौत मामले में नौ पुलिसकर्मी दोषी करार",
   "url": "https://www.ndtv.com/india-news/all-9-cops-convicted-in-tamil-nadu-father-son-custodial-death-case-11255763",
   "added": "2026-12-27",
+  "detail": "Jeyaraj and his son Benniks were picked up in June 2020, accused of breaking lockdown rules. The CBI investigated the case.",
+  "detailHi": "जयराज और उनके बेटे बेनिक्स को जून 2020 में लॉकडाउन नियम तोड़ने के आरोप में पकड़ा गया था। मामले की जांच CBI ने की।",
+  "detailUrl": "https://www.dtnext.in/news/tamilnadu/sathankulam-custodial-death-case-court-defers-sentencing-of-9-cops-to-apr-6",
   "districts": [
    "TN:Thoothukkudi"
   ]
@@ -1661,6 +1676,9 @@
   "url": "https://www.thehindu.com/news/national/uttar-pradesh/noida-international-airport-pm-modi-inauguration/article70795653.ece",
   "added": "2026-12-27",
   "video": "HdkMlFBeLKI",
+  "detail": "The first phase cost about ₹11,200 crore and can handle 1.2 crore passengers a year. Passenger flights began on 15 June.",
+  "detailHi": "पहले चरण पर करीब ₹11,200 करोड़ खर्च हुए और यह साल में 1.2 करोड़ यात्री संभाल सकता है। यात्री उड़ानें 15 जून से शुरू हुईं।",
+  "detailUrl": "https://newsonair.gov.in/pm-modi-inaugurates-noida-international-airport-phase-i-at-jewar/",
   "districts": [
    "UP:Gautam Buddha Nagar"
   ]
@@ -1746,7 +1764,10 @@
   "title": "Government declares the Maoist insurgency over; remaining commanders say they will fight on",
   "hi": "सरकार ने माओवादी उग्रवाद खत्म घोषित किया; बचे कमांडरों ने लड़ाई जारी रखने की बात कही",
   "url": "https://www.france24.com/en/live-news/20260330-india-declares-victory-over-maoist-insurgency",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The home minister told the Lok Sabha that 706 Maoists had been killed, over 2,200 jailed and about 4,800 had surrendered.",
+  "detailHi": "गृह मंत्री ने लोकसभा को बताया कि 706 माओवादी मारे गए, 2,200 से ज़्यादा जेल में हैं और करीब 4,800 ने आत्मसमर्पण किया।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/india-is-free-of-maoist-insurgency-home-minister-1947347"
  },
  {
   "id": "0330-2",
@@ -1817,8 +1838,12 @@
   "hi": "प्रधानमंत्री मोदी ने उत्तर गुजरात के वाव-थराद में करीब ₹20,000 करोड़ की परियोजनाएं शुरू कीं",
   "url": "https://www.pmindia.gov.in/en/news_updates/pm-lays-foundation-stone-inaugurates-and-dedicates-to-the-nation-development-projects-worth-more-than-%E2%82%B920000-crore-in-vav-tharadgujarat/?comment=disable",
   "added": "2026-12-27",
+  "detail": "They include the Ahmedabad-Dholera expressway, power lines for the Khavda solar and wind park, and a rail line to Khedbrahma.",
+  "detailHi": "इनमें अहमदाबाद-धोलेरा एक्सप्रेसवे, खावड़ा के सौर और पवन ऊर्जा पार्क की बिजली लाइनें और खेडब्रह्मा तक की रेल लाइन शामिल हैं।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2247377&reg=20&lang=1",
   "districts": [
-   "GJ:Vav-Tharad"
+   "GJ:Vav-Tharad",
+   "GJ:Ahmedabad"
   ]
  },
  {

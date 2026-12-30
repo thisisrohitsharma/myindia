@@ -11,7 +11,10 @@
   "title": "JEE Advanced results are out; Shubham Kumar ranks first",
   "hi": "JEE एडवांस्ड के नतीजे आए; शुभम कुमार पहले स्थान पर",
   "url": "https://www.kollegeapply.com/exams/jee-advanced-result",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He scored 330 out of 360. Of 1,79,694 who sat both papers, 56,880 qualified.",
+  "detailHi": "उन्हें 360 में से 330 अंक मिले। दोनों पेपर देने वाले 1,79,694 छात्रों में से 56,880 सफल हुए।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/current-affairs/over-56000-qualify-jee-advanced-2026-shubham-kumar-secures-air-1-1960482"
  },
  {
   "id": "0601-2",
@@ -316,6 +319,9 @@
   "hi": "NEET पर शिक्षा मंत्री के इस्तीफे की मांग को लेकर जंतर-मंतर पर युवाओं का प्रदर्शन शुरू",
   "url": "https://www.reuters.com/world/india/indias-cockroach-youth-movement-founder-arrives-new-delhi-protest-modi-2026-06-06/",
   "added": "2026-12-27",
+  "detail": "It was called by the Cockroach Janta Party. The group's longer sit-in at the same place began on 20 June.",
+  "detailHi": "इसे कॉकरोच जनता पार्टी ने बुलाया था। इसी जगह समूह का लंबा धरना 20 जून से शुरू हुआ।",
+  "detailUrl": "https://www.outlookindia.com/national/a-fast-unto-death-why-is-sonam-wangchuk-at-the-forefront-of-cjp-protest",
   "districts": [
    "DL:Delhi"
   ]
@@ -779,6 +785,26 @@
   "detailHi": "इनमें कुचाई सिल्क साड़ी, डोकरा शिल्प, मुंडा आभूषण और जादोपटिया चित्रकला शामिल हैं।"
  },
  {
+  "id": "0615-3",
+  "month": 6,
+  "day": 15,
+  "states": [
+   "KA"
+  ],
+  "sector": "S",
+  "major": true,
+  "title": "Sarvam AI raises $234 million at a $1.5 billion valuation",
+  "hi": "सर्वम AI ने 1.5 अरब डॉलर के मूल्यांकन पर 23.4 करोड़ डॉलर जुटाए",
+  "url": "https://yourstory.com/ai-story/sarvam-ai-unicorn-raising-234m-india-home-grown-ai",
+  "added": "2026-12-27",
+  "detail": "The Bengaluru company builds AI models for Indian languages. HCLTech is buying a 10.5% stake.",
+  "detailHi": "बेंगलुरु की यह कंपनी भारतीय भाषाओं के लिए AI मॉडल बनाती है। HCLTech इसमें 10.5% हिस्सा खरीद रही है।",
+  "detailUrl": "https://www.outlookbusiness.com/deeptech/sarvam-ai-joins-unicorn-club-hcltech-buys-105-stake",
+  "districts": [
+   "KA:Bengaluru Urban"
+  ]
+ },
+ {
   "id": "0615-1",
   "month": 6,
   "day": 15,
@@ -807,7 +833,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0615-3",
+  "id": "0615-4",
   "month": 6,
   "day": 15,
   "states": [
@@ -827,7 +853,7 @@
   ]
  },
  {
-  "id": "0615-4",
+  "id": "0615-5",
   "month": 6,
   "day": 15,
   "states": [
@@ -847,7 +873,7 @@
   ]
  },
  {
-  "id": "0615-5",
+  "id": "0615-6",
   "month": 6,
   "day": 15,
   "states": [
@@ -864,7 +890,7 @@
   "detailUrl": "https://thesouthfirst.com/telangana/telangana-government-launches-breakfast-and-milk-scheme-at-state-run-schools/"
  },
  {
-  "id": "0615-6",
+  "id": "0615-7",
   "month": 6,
   "day": 15,
   "states": [
@@ -884,7 +910,7 @@
   ]
  },
  {
-  "id": "0615-7",
+  "id": "0615-8",
   "month": 6,
   "day": 15,
   "states": [
@@ -917,7 +943,10 @@
   "title": "Government blocks Telegram until 22 June over exam leak worries",
   "hi": "परीक्षा लीक की आशंका पर सरकार ने 22 जून तक टेलीग्राम बंद किया",
   "url": "https://indianexpress.com/article/india/telegram-app-blocked-till-june-22-neet-security-concerns-nta-paper-leak-10741793/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Delhi High Court upheld the block as lawful. The app came back on 23 June, two days after the NEET retest.",
+  "detailHi": "दिल्ली हाई कोर्ट ने रोक को कानूनी माना। NEET की दोबारा परीक्षा के दो दिन बाद, 23 जून को ऐप लौट आया।",
+  "detailUrl": "https://www.deccanchronicle.com/nation/telegram-returns-in-india-after-week-long-ban-over-neet-fraud-concerns-1965626"
  },
  {
   "id": "0616-2",
@@ -1820,6 +1849,9 @@
   "hi": "सोनम वांगचुक भूख हड़ताल के साथ जंतर-मंतर प्रदर्शन में शामिल हुए",
   "url": "https://www.thehindu.com/news/national/sonam-wangchuk-joins-cjp-protest-begins-hunger-strike-at-jantar-mantar/article71157421.ece",
   "added": "2026-12-27",
+  "detail": "He asked for the education minister to resign over exam leaks, and called it a citizens' movement with no party colour.",
+  "detailHi": "उन्होंने परीक्षा लीक पर शिक्षा मंत्री का इस्तीफा मांगा और इसे बिना राजनीतिक रंग का नागरिक आंदोलन बताया।",
+  "detailUrl": "https://www.outlookindia.com/national/a-fast-unto-death-why-is-sonam-wangchuk-at-the-forefront-of-cjp-protest",
   "districts": [
    "DL:Delhi"
   ]
@@ -2041,20 +2073,6 @@
   "month": 6,
   "day": null,
   "states": [
-   "KA"
-  ],
-  "sector": "S",
-  "major": true,
-  "title": "Sarvam AI raises $234 million at a $1.5 billion valuation",
-  "hi": "सर्वम AI ने 1.5 अरब डॉलर के मूल्यांकन पर 23.4 करोड़ डॉलर जुटाए",
-  "url": "https://yourstory.com/ai-story/sarvam-ai-unicorn-raising-234m-india-home-grown-ai",
-  "added": "2026-12-27"
- },
- {
-  "id": "0600-2",
-  "month": 6,
-  "day": null,
-  "states": [
    "HR"
   ],
   "sector": "S",
@@ -2065,7 +2083,7 @@
   "added": "2026-12-27"
  },
  {
-  "id": "0600-3",
+  "id": "0600-2",
   "month": 6,
   "day": null,
   "states": [

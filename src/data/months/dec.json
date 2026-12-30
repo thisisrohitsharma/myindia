@@ -434,7 +434,13 @@
   "title": "Congress wins 50 seats and five of eight councils in Ladakh's hill council polls",
   "hi": "लद्दाख पर्वतीय परिषद चुनाव में कांग्रेस ने 50 सीटें और आठ में से पांच परिषदें जीतीं",
   "url": "https://www.newindianexpress.com/amp/story/india/2026/Dec/06/ladakh-hill-council-polls-major-blow-to-bjp-as-congress-bags-50-seats-sweeps-5-out-of-8-councils-2",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Independents won 23 seats and the BJP 20. The BJP took Zanskar.",
+  "detailHi": "निर्दलीयों को 23 और BJP को 20 सीटें मिलीं। ज़ांस्कर BJP के पास गया।",
+  "detailUrl": "https://newsonair.gov.in/congress-emerges-as-single-largest-party-in-lahdc-elections-wins-50-seats/",
+  "districts": [
+   "LA:Kargil"
+  ]
  },
  {
   "id": "1206-2",
@@ -935,7 +941,10 @@
   "title": "The 1996 Ganga water treaty with Bangladesh lapses without renewal",
   "hi": "बांग्लादेश के साथ 1996 की गंगा जल संधि बिना नवीनीकरण खत्म",
   "url": "https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India is no longer bound to a fixed share for Bangladesh in the dry months from January to May. The river still flows on.",
+  "detailHi": "जनवरी से मई के सूखे महीनों में बांग्लादेश को तय हिस्सा देने की बाध्यता अब भारत पर नहीं है। नदी का बहना जारी है।",
+  "detailUrl": "https://www.deccanchronicle.com/opinion/columnists/a-river-treaty-drowned-in-india-bangladesh-mistrust-2013601"
  },
  {
   "id": "1212-2",
@@ -967,6 +976,9 @@
   "hi": "नए फ्रंटियर नागालैंड टेरिटोरियल अथॉरिटी के लिए नागालैंड ने 13 सदस्यों की अंतरिम परिषद बनाई",
   "url": "https://theprint.in/india/nagaland-2026-fnta-breakthrough-political-realignment-unresolved-naga-issue-shape-year/3136793/",
   "added": "2026-12-27",
+  "detail": "The names came from the Eastern Nagaland Peoples' Organisation. The council will serve for a year at most.",
+  "detailHi": "नाम ईस्टर्न नगालैंड पीपुल्स ऑर्गनाइज़ेशन ने सुझाए थे। परिषद ज़्यादा से ज़्यादा एक साल काम करेगी।",
+  "detailUrl": "https://www.morungexpress.com/fnta-act-2026-nagaland-constitutes-interim-council",
   "districts": [
    "NL:Tuensang"
   ]
@@ -1298,10 +1310,35 @@
   "title": "Punjab assembly passes a resolution on the Gujarat gurdwara demolition",
   "hi": "गुजरात में गुरुद्वारा गिराए जाने पर पंजाब विधानसभा ने प्रस्ताव पारित किया",
   "url": "https://www.tribuneindia.com/liveblog/aap-government/punjab-assembly-special-session-live-gujarat-gurdwara-demolition-sacrilege-issue-to-dominate-proceedings",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The decades-old gurdwara stood in Visnagar and was pulled down on 8 December. Gujarat's deputy chief minister apologised at the Akal Takht.",
+  "detailHi": "दशकों पुराना यह गुरुद्वारा विसनगर में था और 8 दिसंबर को गिराया गया। गुजरात के उपमुख्यमंत्री ने अकाल तख्त पर माफी मांगी।",
+  "detailUrl": "https://www.thehansindia.com/news/national/gujarat-dy-cm-harsh-sanghavi-apologises-at-akal-takht-over-visnagar-gurdwara-demolition-1151534"
  },
  {
-  "id": "1216-6",
+  "id": "1216-3",
+  "month": 12,
+  "day": 16,
+  "states": [
+   "CH",
+   "PB"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Mohali district Congress chief Kamal Kishore Sharma is killed in Chandigarh",
+  "hi": "मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा की चंडीगढ़ में हत्या",
+  "url": "https://bhaskarlive.in/others/ians-year-ender-gang-wars-extortion-threats-targeted-killings-mark-punjabs-crime-landscape-in-2026-2183592",
+  "added": "2026-12-27",
+  "detail": "He was shot in his car outside the party office in Sector 15. Seven people had been arrested by 24 December, two of them minors.",
+  "detailHi": "सेक्टर 15 में पार्टी दफ्तर के बाहर कार में उन्हें गोली मारी गई। 24 दिसंबर तक सात लोग गिरफ्तार हुए, जिनमें दो नाबालिग थे।",
+  "detailUrl": "https://www.thehansindia.com/news/cities/new-delhi/key-man-behind-cong-leaders-killing-nabbed-after-encounter-1155062",
+  "districts": [
+   "CH:Chandigarh",
+   "PB:S.A.S. Nagar"
+  ]
+ },
+ {
+  "id": "1216-7",
   "month": 12,
   "day": 16,
   "states": [
@@ -1317,7 +1354,7 @@
   "detailHi": "गंगा बेसिन के 11 राज्यों को बाढ़ क्षेत्र चिह्नित करने और अवैध निर्माण हटाने होंगे।"
  },
  {
-  "id": "1216-3",
+  "id": "1216-4",
   "month": 12,
   "day": 16,
   "states": [
@@ -1337,7 +1374,7 @@
   ]
  },
  {
-  "id": "1216-4",
+  "id": "1216-5",
   "month": 12,
   "day": 16,
   "states": [
@@ -1357,7 +1394,7 @@
   ]
  },
  {
-  "id": "1216-5",
+  "id": "1216-6",
   "month": 12,
   "day": 16,
   "states": [
@@ -1373,7 +1410,7 @@
   "detailHi": "यह किसी भी IPL नीलामी की सबसे ऊंची बोली है। नियमों के अनुसार उन्हें इसमें से ₹18 करोड़ मिलेंगे।"
  },
  {
-  "id": "1216-7",
+  "id": "1216-8",
   "month": 12,
   "day": 16,
   "states": [
@@ -2614,25 +2651,6 @@
   "detailHi": "वे अधिकारीमयुम शारदा देवी की जगह लेंगे। पूर्व मुख्यमंत्री एन. बीरेन सिंह चुनाव अभियान समिति संभालेंगे।"
  },
  {
-  "id": "1200-2",
-  "month": 12,
-  "day": null,
-  "states": [
-   "CH",
-   "PB"
-  ],
-  "sector": "L",
-  "major": true,
-  "title": "Mohali district Congress chief Kamal Kishore Sharma is killed in Chandigarh",
-  "hi": "मोहाली ज़िला कांग्रेस अध्यक्ष कमल किशोर शर्मा की चंडीगढ़ में हत्या",
-  "url": "https://bhaskarlive.in/others/ians-year-ender-gang-wars-extortion-threats-targeted-killings-mark-punjabs-crime-landscape-in-2026-2183592",
-  "added": "2026-12-27",
-  "districts": [
-   "CH:Chandigarh",
-   "PB:S.A.S. Nagar"
-  ]
- },
- {
   "id": "1200-1",
   "month": 12,
   "day": null,
@@ -2650,7 +2668,7 @@
   ]
  },
  {
-  "id": "1200-3",
+  "id": "1200-2",
   "month": 12,
   "day": null,
   "states": [

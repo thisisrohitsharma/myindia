@@ -1233,6 +1233,9 @@
   "url": "https://www.youtube.com/watch?v=5fOWrGtaT0M",
   "added": "2026-12-27",
   "video": "5fOWrGtaT0M",
+  "detail": "He promised AI training for 1 crore young people within a year and five to eight more chip plants in seven to eight years.",
+  "detailHi": "उन्होंने एक साल में 1 करोड़ युवाओं को AI प्रशिक्षण और सात-आठ साल में पांच से आठ नए चिप कारखानों का वादा किया।",
+  "detailUrl": "https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=2299890&reg=48&lang=2",
   "districts": [
    "DL:Delhi"
   ]
@@ -1633,7 +1636,10 @@
   "title": "IN-SPACe chief says ISRO will hand rocket building over to private industry",
   "hi": "IN-SPACe प्रमुख ने कहा कि इसरो रॉकेट निर्माण निजी उद्योग को सौंपेगा",
   "url": "https://www.msn.com/en-in/news/other/isro-will-not-make-any-launch-vehicle-all-tech-to-be-handed-to-private-sector/ar-AA2aEArl",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "In September ISRO's own chief said the agency was not being privatised, after nine staff groups asked him to explain the plan.",
+  "detailHi": "सितंबर में नौ कर्मचारी संगठनों के सवाल पर ISRO प्रमुख ने कहा कि एजेंसी का निजीकरण नहीं हो रहा है।",
+  "detailUrl": "https://www.outlookindia.com/national/isro-is-not-being-privatised-says-chief-v-narayanan-as-private-sector-role-grows"
  },
  {
   "id": "0821-2",

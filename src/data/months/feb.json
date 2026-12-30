@@ -193,7 +193,10 @@
   "title": "Yumnam Khemchand Singh sworn in as chief minister hours after President's rule ends",
   "hi": "राष्ट्रपति शासन हटने के कुछ घंटे बाद युमनाम खेमचंद सिंह मणिपुर के मुख्यमंत्री बने",
   "url": "https://www.livemint.com/news/india/manipur-gets-new-cm-yumnam-khemchand-singh-takes-oath-hours-after-president-s-rule-lifted-11770207668044.html",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "His deputies are Nemcha Kipgen, from the Kuki community, and L. Dikho of the Naga People's Front. President's rule had begun in February 2025.",
+  "detailHi": "उनके उपमुख्यमंत्री कुकी समुदाय की नेमचा किपगेन और नगा पीपुल्स फ्रंट के एल. दिखो हैं। राष्ट्रपति शासन फरवरी 2025 में लगा था।",
+  "detailUrl": "https://www.outlookindia.com/national/bjp-s-y-khemchand-singh-sworn-in-as-manipur-chief-minister-kuki-naga-mlas-become-dy-cms"
  },
  {
   "id": "0204-2",
@@ -281,6 +284,9 @@
   "hi": "वडोदरा में दिल्ली कैपिटल्स को हराकर रॉयल चैलेंजर्स बेंगलुरु ने दूसरा महिला प्रीमियर लीग खिताब जीता",
   "url": "https://thecricscope.com/cricket-statistics/wpl-winners-list/",
   "added": "2026-12-27",
+  "detail": "They chased 204 with two balls left. Smriti Mandhana made 87 off 41 balls and Georgia Voll 79.",
+  "detailHi": "टीम ने दो गेंद बाकी रहते 204 का लक्ष्य पा लिया। स्मृति मंधाना ने 41 गेंदों में 87 और जॉर्जिया वोल ने 79 रन बनाए।",
+  "detailUrl": "https://telanganatoday.com/rcb-clinch-second-wpl-crown-with-win-over-delhi-capitals",
   "districts": [
    "GJ:Vadodara"
   ]
@@ -941,6 +947,9 @@
   "url": "https://www.bbc.com/news/articles/ceqvjgrvpn3o",
   "added": "2026-12-27",
   "video": "ziwwnV5vd7w",
+  "detail": "About 6 lakh people attended, from more than 100 countries. The closing declaration was backed by 92 countries and organisations.",
+  "detailHi": "100 से ज़्यादा देशों से करीब 6 लाख लोग आए। समापन घोषणा का 92 देशों और संगठनों ने समर्थन किया।",
+  "detailUrl": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2238195&reg=3&lang=2",
   "districts": [
    "DL:Delhi"
   ]
@@ -1860,10 +1869,12 @@
   ],
   "sector": "S",
   "major": true,
-  "title": "Micron's chip assembly and test plant in Sanand is due to be opened by the PM",
-  "hi": "साणंद में माइक्रोन के चिप असेंबली और टेस्ट प्लांट का प्रधानमंत्री के हाथों उद्घाटन तय",
-  "url": "https://www.newsonair.gov.in/page/274/?cat=state",
+  "title": "Micron opens its chip assembly and test plant in Sanand",
+  "hi": "माइक्रॉन ने साणंद में चिप असेंबली और टेस्ट कारखाना खोला",
+  "url": "https://newsonair.gov.in/pm-modi-to-inaugurate-micron-technologys-state-of-the-art-semiconductor-atmp-facility-in-gujarat/",
   "added": "2026-12-27",
+  "detail": "The company is putting in over ₹22,500 crore. The plant turns chip wafers into finished memory products and has shipped its first modules.",
+  "detailHi": "कंपनी इसमें ₹22,500 करोड़ से ज़्यादा लगा रही है। यहां चिप वेफर से तैयार मेमोरी उत्पाद बनते हैं और पहली खेप भेजी जा चुकी है।",
   "districts": [
    "GJ:Ahmedabad"
   ]

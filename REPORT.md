@@ -6,16 +6,16 @@ As of 30 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1381 |
+| Events | 823 | 1382 |
 | Days with an event | 359 | 363 |
 | Districts named by an event | 191 of 724 | 724 of 724 |
-| Events with a second line of detail | 417 | 1111 |
+| Events with a second line of detail | 417 | 1174 |
 
 Days still empty: 30/12, 31/12. The last two had not ended when this was written.
 
 | Sector | Events |
 |---|---|
-| Infrastructure | 210 |
+| Infrastructure | 211 |
 | Economy | 172 |
 | Accidents, disasters | 138 |
 | Environment | 119 |
@@ -173,6 +173,9 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 - Round 25, 30 December. Every district of Maharashtra, Haryana, Jammu and Kashmir, Meghalaya, Mizoram and Assam now has an entry. Entries dated by the day of the report: farmer suicides in Buldhana (2 November, covering January to October), the Bahadurgarh factory checks (7 June), refugee biometrics in Mizoram (9 February) and the Mizoram drug seizures (23 July). The Fatehabad road block is dated 15 December, the day before the report. The toll in Pakistan-occupied Kashmir (27 July) comes from the protest committee, and other reports give other figures.
 - Round 26, 30 December. Every one of the 724 districts now has an entry. Six deadly events that were missing were added: the Tarapith hotel fire (17 August) and tainted liquor deaths in East Champaran, Pune, Bhavnagar, Sagar and Nagaland. Four tolls were raised to later counts: Thrissur fireworks unit (17), Kaziranga crash (26), Manipur liquor (17) and Balasore liquor (at least 42; reports of 27 December say over 40). The toll of about 20 for Sagar comes from a PTI count of 9 December, not from the linked report.
 - Round 26 entries dated by the day of the report: Koderma mineral survey (14 February), Gajapati college (20 February), Nadia gold (31 August), Jolarpettai coaches (2 November) and the three AIIMS Bilaspur labs (5 December). The Khowai projects are dated 30 July because the report came out before dawn on 31 July. The Pune, Bhavnagar, Sagar and East Champaran liquor entries are dated near the first deaths, which the reports do not pin to one day. In Manipur, blame for the killings in Kamjong and Tamenglong is disputed, and the entries say so.
+- Round 27, 30 December. Every big event now has a second line. The Sensex chart runs to 30 December. The rupee's record low is now given as nearly 97 on 20 May; the site said 96.53 before. Reports give 96.90 and 96.96. Five entries got an exact day: Skyroot (7 May), Sarvam (15 June), the Budgam encounter (29 September, late evening), the killing of the Mohali Congress chief (16 December) and the rupee's low. The Micron plant is now shown as opened. New: the Uttar Pradesh cabinet's approval of a new name for the Jewar airport (9 October).
+- Sensex sources after 19 October: Investing.com for 21 to 23 October and from 30 November. For 8 to 27 November, thehawk.in, with 17 November from ad-hoc-news.de. Market reports from ad-hoc-news.de, dhanarthi.com, planmyreturns.com and riddhisiddhisharebrokers.com for 26 October to 6 November. 26 October is rounded to a whole point, and 27 October is worked out from the next day's change.
+- Reports differ on whether Hashim Moosa took part in the Pahalgam attack; the second line says so. The count of people detained in Delhi on 10 October ranges from about 2,000 to over 7,000; the second line gives both.
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
@@ -181,9 +184,9 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## Still open
 
 1. 30 and 31 December, once those days are over.
-2. The second line for 270 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 208 events, none of them big ones. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
-4. Sensex closes after 19 October, and vegetable prices in rupees by month.
+4. Vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.
 6. Pro Kabaddi season 13 has no result yet. At the end of October it had not started, and late December was reported as likely.
 7. More videos. There are nine. All exist on YouTube. Rohit confirmed on 28 December that one plays inside the page.
