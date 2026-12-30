@@ -244,6 +244,25 @@
   ]
  },
  {
+  "id": "0902-9",
+  "month": 9,
+  "day": 2,
+  "states": [
+   "WB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Balurghat airport is to open within a year, says West Bengal's chief minister",
+  "hi": "पश्चिम बंगाल के मुख्यमंत्री ने कहा, बालुरघाट हवाई अड्डा एक साल में शुरू होगा",
+  "url": "https://theprint.in/india/balurghat-airport-will-start-ops-in-a-year-west-bengal-cm/3032111/",
+  "added": "2026-12-30",
+  "detail": "It would start with 19-seat planes. He also promised Dakshin Dinajpur ₹100 crore for a medical college.",
+  "detailHi": "शुरुआत 19 सीटों वाले विमान से होगी। उन्होंने दक्षिण दिनाजपुर को मेडिकल कॉलेज के लिए ₹100 करोड़ का भी वादा किया।",
+  "districts": [
+   "WB:Dakshin Dinajpur"
+  ]
+ },
+ {
   "id": "0903-1",
   "month": 9,
   "day": 3,
@@ -422,6 +441,25 @@
   "detailHi": "डाकोर और शामलाजी मंदिरों में भी बड़े आयोजन हुए।",
   "districts": [
    "GJ:Devbhumi Dwarka"
+  ]
+ },
+ {
+  "id": "0905-5",
+  "month": 9,
+  "day": 5,
+  "states": [
+   "MP"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Tainted liquor kills people in two villages of Sagar district; the toll later reaches about 20",
+  "hi": "सागर ज़िले के दो गांवों में ज़हरीली शराब से मौतें; बाद में संख्या करीब 20 हुई",
+  "url": "https://newsonair.gov.in/nine-die-after-drinking-suspected-spurious-liquor-in-madhya-pradesh/",
+  "added": "2026-12-30",
+  "detail": "The villages are Naoroja and Ghughra Khurd. About 35 people were in hospital the next day.",
+  "detailHi": "गांव नौरोजा और घुघरा खुर्द हैं। अगले दिन करीब 35 लोग अस्पताल में थे।",
+  "districts": [
+   "MP:Sagar"
   ]
  },
  {
@@ -711,6 +749,25 @@
   "detailHi": "अधिकारियों ने कहा कि घर खेती की ज़मीन पर थे और नाले रोक रहे थे। कुछ परिवारों ने कहा कि नदी उनके पुराने घर बहा ले गई थी।",
   "districts": [
    "AS:Goalpara"
+  ]
+ },
+ {
+  "id": "0907-8",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Peren sets its Mini Hornbill Festival for 29 to 31 October",
+  "hi": "पेरेन ने मिनी हॉर्नबिल उत्सव 29 से 31 अक्टूबर को तय किया",
+  "url": "https://ipr.nagaland.gov.in/node/22069",
+  "added": "2026-12-30",
+  "detail": "The district board also backed a second King Chilli Festival at New Puilwa village.",
+  "detailHi": "ज़िला बोर्ड ने न्यू पुइलवा गांव में दूसरे किंग चिली उत्सव का भी समर्थन किया।",
+  "districts": [
+   "NL:Peren"
   ]
  },
  {
@@ -1187,7 +1244,10 @@
   "title": "Indian and Pakistani naval ships collide in the Arabian Sea; both sides protest",
   "hi": "अरब सागर में भारतीय और पाकिस्तानी नौसैनिक जहाज़ टकराए; दोनों ने विरोध जताया",
   "url": "https://www.bbc.com/news/articles/ckge48jggv8go",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "India said Pakistan broke a 1991 agreement that keeps the two navies' ships three nautical miles apart.",
+  "detailHi": "भारत ने कहा कि पाकिस्तान ने 1991 का वह समझौता तोड़ा जो दोनों नौसेनाओं के जहाज़ों को तीन समुद्री मील दूर रखता है।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/9/16/india-summons-pakistani-diplomat-after-incident-in-arabian-sea"
  },
  {
   "id": "0915-2",
@@ -1261,6 +1321,25 @@
   "detailHi": "वे 72 साल के थे। घटना सड़क-अर्जुनी तहसील के ज़ुरकुटोला गांव के पास जंगल में हुई।",
   "districts": [
    "MH:Gondia"
+  ]
+ },
+ {
+  "id": "0915-6",
+  "month": 9,
+  "day": 15,
+  "states": [
+   "SK"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Landslides and floods force people from their homes at Rimbi in West Sikkim",
+  "hi": "पश्चिम सिक्किम के रिम्बी में भूस्खलन और बाढ़ से लोगों को घर छोड़ने पड़े",
+  "url": "https://theprint.in/india/161-people-evacuated-as-landslide-threat-intensifies-in-west-sikkims-gyalshing-district/3044370/",
+  "added": "2026-12-30",
+  "detail": "About 161 people were moved. The bridge at Rimbi was washed away and the river changed course.",
+  "detailHi": "करीब 161 लोग हटाए गए। रिम्बी का पुल बह गया और नदी ने रास्ता बदल लिया।",
+  "districts": [
+   "SK:West Sikkim"
   ]
  },
  {
@@ -1668,6 +1747,25 @@
   ]
  },
  {
+  "id": "0921-6",
+  "month": 9,
+  "day": 21,
+  "states": [
+   "MN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "A Naga teenager is shot dead in Tamenglong on his way to buy supplies",
+  "hi": "तामेंगलोंग में सामान खरीदने जा रहे नगा किशोर की गोली मारकर हत्या",
+  "url": "https://theprint.in/india/naga-teen-shot-dead-in-manipur-ex-cm-biren-singh-condemns-killing-asks-who-will-be-next/3049114/",
+  "added": "2026-12-30",
+  "detail": "Naga and Kuki groups each blamed the other side's militants. At least 27 people had been killed in such clashes since February.",
+  "detailHi": "नगा और कुकी संगठनों ने एक-दूसरे के उग्रवादियों पर आरोप लगाया। फरवरी से ऐसी झड़पों में कम से कम 27 लोग मारे जा चुके थे।",
+  "districts": [
+   "MN:Tamenglong"
+  ]
+ },
+ {
   "id": "0922-1",
   "month": 9,
   "day": 22,
@@ -1752,6 +1850,25 @@
    "TS:Mahabubabad",
    "TS:Peddapalli",
    "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "0922-6",
+  "month": 9,
+  "day": 22,
+  "states": [
+   "GJ"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "A 317-bed hospital opens at Vyara in Tapi district",
+  "hi": "तापी ज़िले के व्यारा में 317 बिस्तरों का अस्पताल खुला",
+  "url": "https://www.newkerala.com/news/a/gujarat-cm-inaugurates-317-bed-hospital-tapi-lays-foundation-186.htm",
+  "added": "2026-12-30",
+  "detail": "It will serve until an 800-bed hospital with a 150-seat medical college is built. That project is put at ₹910 crore.",
+  "detailHi": "यह तब तक चलेगा जब तक 800 बिस्तरों का अस्पताल और 150 सीटों का मेडिकल कॉलेज नहीं बन जाता। उस परियोजना की लागत ₹910 करोड़ है।",
+  "districts": [
+   "GJ:Tapi"
   ]
  },
  {
@@ -1983,6 +2100,25 @@
   ]
  },
  {
+  "id": "0924-9",
+  "month": 9,
+  "day": 24,
+  "states": [
+   "MN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Four Naga villagers are killed in an attack near the Myanmar border in Kamjong",
+  "hi": "कामजोंग में म्यांमार सीमा के पास हमले में चार नगा ग्रामीणों की मौत",
+  "url": "https://theprint.in/india/four-nagas-killed-in-kamjong-amid-fresh-manipur-violence-afspa-extended-for-six-months/3053676/",
+  "added": "2026-12-30",
+  "detail": "It happened at Pilong village. A Tangkhul Naga body blamed Kuki armed groups; a Kuki organisation denied any link.",
+  "detailHi": "घटना पिलोंग गांव की है। एक तांगखुल नगा संगठन ने कुकी हथियारबंद गुटों पर आरोप लगाया; एक कुकी संगठन ने इनकार किया।",
+  "districts": [
+   "MN:Kamjong"
+  ]
+ },
+ {
   "id": "0925-2",
   "month": 9,
   "day": 25,
@@ -2085,6 +2221,26 @@
   "detailHi": "परियोजनाएं ₹738 करोड़ की हैं। कार्यालय पर ₹33 करोड़ लगे।",
   "districts": [
    "GJ:Bhavnagar"
+  ]
+ },
+ {
+  "id": "0926-5",
+  "month": 9,
+  "day": 26,
+  "states": [
+   "NL"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Suspected tainted liquor kills at least 19 people in Mokokchung and Tuensang",
+  "hi": "मोकोकचुंग और तुएनसांग में ज़हरीली शराब के शक में कम से कम 19 की मौत",
+  "url": "https://www.orissapost.com/at-least-19-dead-in-nagaland-after-suspected-hooch-consumption-police-arrest-19/",
+  "added": "2026-12-30",
+  "detail": "Police arrested 19 people and seized nearly 3,000 bottles. Samples were sent to Guwahati for tests.",
+  "detailHi": "पुलिस ने 19 लोगों को गिरफ्तार किया और करीब 3,000 बोतलें ज़ब्त कीं। नमूने जांच के लिए गुवाहाटी भेजे गए।",
+  "districts": [
+   "NL:Mokokchung",
+   "NL:Tuensang"
   ]
  },
  {
@@ -2533,6 +2689,46 @@
    "BR:Samastipur",
    "BR:Saharsa",
    "BR:Supaul"
+  ]
+ },
+ {
+  "id": "0930-9",
+  "month": 9,
+  "day": 30,
+  "states": [
+   "MN"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Pherzawl groups ask Manipur's chief minister for a highway, power and a bank",
+  "hi": "फेरज़ॉल के संगठनों ने मुख्यमंत्री से हाईवे, बिजली और बैंक मांगा",
+  "url": "https://eastmojo.com/manipur/2026/09/30/manipur-tipaimukh-mla-csos-raise-road-power-banking-issues-with-cm/",
+  "added": "2026-12-30",
+  "detail": "They want the Jiribam-Tipaimukh road made a national highway. The area has no bank.",
+  "detailHi": "वे जिरिबाम-तिपाईमुख सड़क को राष्ट्रीय राजमार्ग बनवाना चाहते हैं। इलाके में कोई बैंक नहीं है।",
+  "districts": [
+   "MN:Pherzawl",
+   "MN:Jiribam"
+  ]
+ },
+ {
+  "id": "0930-10",
+  "month": 9,
+  "day": 30,
+  "states": [
+   "TS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Narsampet ends the monsoon with less than half its normal rain",
+  "hi": "नरसमपेट में मानसून की बारिश सामान्य के आधे से भी कम रही",
+  "url": "https://www.thehansindia.com/news/cities/warangal/warangal-records-32-rainfall-deficit-11-mandals-face-deficit-only-two-record-normal-rainfall-1127266",
+  "added": "2026-12-30",
+  "detail": "It received 428.6 mm against 950 mm. Eleven of the 13 mandals in Warangal district fell short.",
+  "detailHi": "यहां 950 मिमी के मुकाबले 428.6 मिमी बारिश हुई। वारंगल ज़िले के 13 में से 11 मंडलों में कमी रही।",
+  "districts": [
+   "TS:Warangal Rural",
+   "TS:Warangal Urban"
   ]
  },
  {

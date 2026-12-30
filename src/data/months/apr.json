@@ -50,6 +50,25 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0404-2",
+  "month": 4,
+  "day": 4,
+  "states": [
+   "BR"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Tainted liquor in East Champaran kills people in dry Bihar; the toll later reaches 11",
+  "hi": "शराबबंदी वाले बिहार के पूर्वी चंपारण में ज़हरीली शराब से मौतें; बाद में संख्या 11 हुई",
+  "url": "https://www.lokmattimes.com/national/east-champaran-hooch-tragedy-worsens-death-toll-climbs-to-11/amp",
+  "added": "2026-12-30",
+  "detail": "People began falling ill in Motihari on 2 April. At least six reportedly lost their sight.",
+  "detailHi": "मोतिहारी में लोग 2 अप्रैल से बीमार पड़ने लगे। कम से कम छह लोगों की आंखों की रोशनी जाने की खबर है।",
+  "districts": [
+   "BR:East Champaran"
+  ]
+ },
+ {
   "id": "0404-1",
   "month": 4,
   "day": 4,
@@ -974,6 +993,25 @@
   "added": "2026-12-28"
  },
  {
+  "id": "0420-3",
+  "month": 4,
+  "day": 20,
+  "states": [
+   "MN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Two suspected militants are arrested near Moreh in Tengnoupal district",
+  "hi": "तेंगनौपाल ज़िले में मोरेह के पास दो संदिग्ध उग्रवादी गिरफ्तार",
+  "url": "https://www.indiatodayne.in/manipur/story/manipur-police-arrest-prepak-pro-pla-militants-in-tengnoupal-1379405-2026-04-22",
+  "added": "2026-12-30",
+  "detail": "Police linked them to the banned groups PREPAK (Pro) and PLA and said arms were found.",
+  "detailHi": "पुलिस ने उन्हें प्रतिबंधित संगठन PREPAK (प्रो) और PLA से जोड़ा और हथियार मिलने की बात कही।",
+  "districts": [
+   "MN:Tengnoupal"
+  ]
+ },
+ {
   "id": "0421-1",
   "month": 4,
   "day": 21,
@@ -982,10 +1020,13 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Fireworks unit blast in Thrissur before the Pooram kills at least 13",
-  "hi": "पूरम से पहले त्रिशूर की पटाखा यूनिट में धमाका, कम से कम 13 की मौत",
-  "url": "https://www.thehindu.com/news/national/kerala/several-injured-in-blast-at-fireworks-unit-in-keralas-thrissur-ahead-of-pooram/article70888297.ece",
+  "title": "Fireworks unit blast in Thrissur before the Pooram kills 17",
+  "hi": "पूरम से पहले त्रिशूर की पटाखा यूनिट में धमाका, 17 की मौत",
+  "url": "https://keralakaumudi.com/en/news/news-amp.php?id=1737961",
   "added": "2026-12-27",
+  "detail": "The unit at Mundathikode was preparing for the festival. The state ordered a judicial inquiry.",
+  "detailHi": "मुंडत्तिकोड की यह यूनिट उत्सव की तैयारी कर रही थी। राज्य ने न्यायिक जांच के आदेश दिए।",
+  "detailUrl": "https://www.khaleejtimes.com/world/asia/kerala-orders-judicial-probe-after-thrissur-fireworks-blast-kills-14-injures-40",
   "districts": [
    "KL:Thrissur"
   ]
@@ -1178,6 +1219,44 @@
   "detailHi": "पुलिस को शक था कि एक ट्रक के ब्रेक फेल हुए थे।",
   "districts": [
    "UP:Mirzapur"
+  ]
+ },
+ {
+  "id": "0423-6",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "TS"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "A bus strike disrupts travel across Telangana, and a driver from the Narsampet depot dies",
+  "hi": "तेलंगाना में बस हड़ताल से यात्रा ठप, नरसमपेट डिपो के एक ड्राइवर की मौत",
+  "url": "https://telanganatoday.com/warangal-rtc-driver-succumbs-to-burns-as-tgsrtc-strike-enters-second-day",
+  "added": "2026-12-30",
+  "detail": "Workers wanted the 2021 pay revision. The state's buses normally carry about 55 lakh people a day.",
+  "detailHi": "कर्मचारी 2021 का वेतन संशोधन मांग रहे थे। राज्य की बसों में आम तौर पर रोज़ करीब 55 लाख लोग चलते हैं।",
+  "districts": [
+   "TS:Warangal Rural"
+  ]
+ },
+ {
+  "id": "0423-7",
+  "month": 4,
+  "day": 23,
+  "states": [
+   "WB"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "A wild elephant walks up to a polling station in Jhargram and briefly stops voting",
+  "hi": "झाड़ग्राम में जंगली हाथी मतदान केंद्र पहुंचा, वोटिंग कुछ देर रुकी",
+  "url": "https://www.outlookindia.com/elections/elephant-ramlal-walks-into-bengal-poll-booth-briefly-halts-voting-in-jhargram",
+  "added": "2026-12-30",
+  "detail": "Forest staff led the tusker, known locally as Ramlal, away within minutes.",
+  "detailHi": "वनकर्मी रामलाल नाम के इस हाथी को कुछ ही मिनटों में दूर ले गए।",
+  "districts": [
+   "WB:Jhargram"
   ]
  },
  {

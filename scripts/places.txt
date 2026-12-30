@@ -253,3 +253,13 @@ Poonch|JK|Punch
 Ahilyanagar|MH|Ahmednagar
 Siaha|MZ|Saiha
 South Salmara|AS|South Salmara Mankachar
+Kadapa|AP|Y.S.R. Kadapa
+Rimbi|SK|West Sikkim
+Tirupattur|TN|Tirupathur
+Sepahijala|TR|Sipahijala
+Medchal|TS|Medchal Malkajgiri
+Narsampet|TS|Warangal Rural
+Raiganj|WB|Uttar Dinajpur
+Balurghat|WB|Dakshin Dinajpur
+Tarapith|WB|Birbhum
+Diglipur|AN|North and Middle Andaman

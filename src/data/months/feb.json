@@ -37,6 +37,25 @@
   ]
  },
  {
+  "id": "0201-3",
+  "month": 2,
+  "day": 1,
+  "states": [
+   "OD"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹276 crore are opened or started in Subarnapur",
+  "hi": "सुबर्णपुर में ₹276 करोड़ की परियोजनाएं खुलीं या शुरू हुईं",
+  "url": "https://www.orissapost.com/odisha-cm-majhi-unveils-rs-276-crore-projects-announces-rs-633-crore-initiatives-for-subarnapur/",
+  "added": "2026-12-30",
+  "detail": "The chief minister also announced ₹633 crore of new works, most of it for a reservoir.",
+  "detailHi": "मुख्यमंत्री ने ₹633 करोड़ के नए कामों की भी घोषणा की, जिनमें सबसे बड़ा एक जलाशय है।",
+  "districts": [
+   "OD:Subarnapur"
+  ]
+ },
+ {
   "id": "0202-1",
   "month": 2,
   "day": 2,
@@ -85,7 +104,10 @@
   "added": "2026-12-28",
   "detail": "Jugal Kishore Nagar scored 88.44. Nearly 2.5 lakh village councils were compared.",
   "detailHi": "जुगल किशोर नगर को 88.44 अंक मिले। करीब 2.5 लाख ग्राम पंचायतों की तुलना हुई।",
-  "detailUrl": "https://boroktimes.com/tripura-excels-nationally-in-panchayat-advancement-index-2-0-rankings"
+  "detailUrl": "https://boroktimes.com/tripura-excels-nationally-in-panchayat-advancement-index-2-0-rankings",
+  "districts": [
+   "TR:Sipahijala"
+  ]
  },
  {
   "id": "0203-1",
@@ -138,6 +160,25 @@
   "detailHi": "राज्य के परिवहन और बिजली मंत्री एस. एस. शिवशंकर ने कार्यक्रम की अगुवाई की।",
   "districts": [
    "TN:Perambalur"
+  ]
+ },
+ {
+  "id": "0203-4",
+  "month": 2,
+  "day": 3,
+  "states": [
+   "TS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Villagers in Yadadri Bhuvanagiri are told to stay in after 5 pm as a tiger kills cattle",
+  "hi": "यादाद्री भुवनगिरि में बाघ मवेशी मार रहा है, ग्रामीणों को शाम 5 बजे के बाद बाहर न निकलने की सलाह",
+  "url": "https://telanganatoday.com/tiger-attack-in-yadadri-residents-warned-not-to-step-out-after-5-pm",
+  "added": "2026-12-30",
+  "detail": "It had been attacking cattle for over two weeks. Trackers, cages and thermal drones were used to look for it.",
+  "detailHi": "वह दो हफ्ते से ज़्यादा समय से मवेशियों पर हमला कर रहा था। उसे खोजने में ट्रैकर, पिंजरे और थर्मल ड्रोन लगे।",
+  "districts": [
+   "TS:Yadadri Bhuvanagiri"
   ]
  },
  {
@@ -837,6 +878,25 @@
   ]
  },
  {
+  "id": "0214-3",
+  "month": 2,
+  "day": 14,
+  "states": [
+   "JH"
+  ],
+  "sector": "C",
+  "major": false,
+  "title": "Surveys for rare earth minerals are under way in Koderma",
+  "hi": "कोडरमा में दुर्लभ खनिजों की खोज का सर्वे जारी",
+  "url": "https://www.newsonair.gov.in/g-4-geological-and-radiometric-surveys-commence-in-koderma-for-exploration-of-rare-strategic-minerals",
+  "added": "2026-12-30",
+  "detail": "The Atomic Minerals Directorate is doing the work, the government told the Lok Sabha.",
+  "detailHi": "सरकार ने लोकसभा को बताया कि यह काम परमाणु खनिज निदेशालय कर रहा है।",
+  "districts": [
+   "JH:Koderma"
+  ]
+ },
+ {
   "id": "0215-1",
   "month": 2,
   "day": 15,
@@ -1169,6 +1229,25 @@
   ]
  },
  {
+  "id": "0220-5",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "OD"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Odisha's budget plans an Ayurvedic college for Gajapati district",
+  "hi": "ओडिशा के बजट में गजपति ज़िले के लिए आयुर्वेदिक कॉलेज की योजना",
+  "url": "https://cm.odisha.gov.in/en/node/711",
+  "added": "2026-12-30",
+  "detail": "The Paralakhemundi MLA thanked the chief minister for the decision.",
+  "detailHi": "पारलाखेमुंडी के विधायक ने इस फैसले के लिए मुख्यमंत्री को धन्यवाद दिया।",
+  "districts": [
+   "OD:Gajapati"
+  ]
+ },
+ {
   "id": "0221-1",
   "month": 2,
   "day": 21,
@@ -1290,7 +1369,11 @@
   "hi": "रांची से उड़ी एयर एंबुलेंस जंगल में गिरी; सवार सभी सात की मौत",
   "url": "https://apnews.com/article/air-ambulance-crash-india-8150d7a9539795a00878aa28867ef031",
   "added": "2026-12-27",
+  "detail": "It came down in Chatra district. Wreckage lay over nearly a kilometre, which suggests it may have broken up in the air.",
+  "detailHi": "विमान चतरा ज़िले में गिरा। मलबा करीब एक किलोमीटर में फैला था, जिससे लगता है कि वह हवा में ही टूटा हो सकता है।",
+  "detailUrl": "https://www.tribuneindia.com/news/india/jharkhand-air-ambulance-crash-mid-air-breakup-suspected-as-aaib-flags-1-km-debris-trail/",
   "districts": [
+   "JH:Chatra",
    "JH:Ranchi"
   ]
  },
@@ -1312,6 +1395,25 @@
   "detailUrl": "https://voterlist.co.in/jharkhand-municipal-corporation-election-results-2026/",
   "districts": [
    "JH:Saraikela-Kharsawan"
+  ]
+ },
+ {
+  "id": "0223-3",
+  "month": 2,
+  "day": 23,
+  "states": [
+   "JH"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A truck falls onto a coal railway in Godda and is hit by a train, injuring two",
+  "hi": "गोड्डा में ट्रक कोयला रेल लाइन पर गिरा और ट्रेन से टकराया, दो घायल",
+  "url": "https://www.lokmattimes.com/national/jharkhand-two-injured-after-truck-falls-40-feet-onto-ntpcs-mgr-railway-track-collides-with-coal-rake-in-godda-watch-video-a517",
+  "added": "2026-12-30",
+  "detail": "The truck dropped about 40 feet near Lalmatia. One man was trapped for three hours.",
+  "detailHi": "लालमटिया के पास ट्रक करीब 40 फुट नीचे गिरा। एक व्यक्ति तीन घंटे फंसा रहा।",
+  "districts": [
+   "JH:Godda"
   ]
  },
  {
@@ -1349,6 +1451,44 @@
   "detailUrl": "https://www.lokmattimes.com/national/madhya-pradesh-tribals-week-long-bhagoria-festival-to-begin-tomorrow/amp",
   "districts": [
    "MP:Jhabua"
+  ]
+ },
+ {
+  "id": "0224-3",
+  "month": 2,
+  "day": 24,
+  "states": [
+   "AP"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "A diarrhoea outbreak in Srikakulam reaches 76 cases, with two deaths reported",
+  "hi": "श्रीकाकुलम में दस्त का प्रकोप, 76 मामले और दो मौतों की खबर",
+  "url": "https://deccanchronicle.com/amp/southern-states/andhra-pradesh/19-fall-ill-in-suspected-diarrhoea-outbreak-in-srikakulam-1939457",
+  "added": "2026-12-30",
+  "detail": "Officials began checking whether the water supply was contaminated and sent drinking water by tanker.",
+  "detailHi": "अधिकारियों ने पानी के दूषित होने की जांच शुरू की और टैंकर से पीने का पानी भेजा।",
+  "districts": [
+   "AP:Srikakulam"
+  ]
+ },
+ {
+  "id": "0224-4",
+  "month": 2,
+  "day": 24,
+  "states": [
+   "OD"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Nayagarh shuts for 12 hours to demand a medical college",
+  "hi": "मेडिकल कॉलेज की मांग पर नयागढ़ 12 घंटे बंद",
+  "url": "https://www.orissapost.com/12-hour-nayagarh-bandh-over-demand-for-medical-college/",
+  "added": "2026-12-30",
+  "detail": "Shops closed, but traffic was allowed because exams were on. The demand is more than ten years old.",
+  "detailHi": "दुकानें बंद रहीं, पर परीक्षाओं के कारण गाड़ियां चलने दी गईं। यह मांग दस साल से ज़्यादा पुरानी है।",
+  "districts": [
+   "OD:Nayagarh"
   ]
  },
  {

@@ -996,6 +996,25 @@
   ]
  },
  {
+  "id": "1017-4",
+  "month": 10,
+  "day": 17,
+  "states": [
+   "TS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Jangaon's rain is 28% short and its paddy yield falls",
+  "hi": "जनगांव में 28% कम बारिश, धान की पैदावार घटी",
+  "url": "https://telanganatoday.com/jangaon-records-28-pc-rainfall-deficit-paddy-yield-drops-amid-dry-spell-collector",
+  "added": "2026-12-30",
+  "detail": "The district had received 522 mm against a normal 727.8 mm. Raghunathapalli was 52% short.",
+  "detailHi": "ज़िले में सामान्य 727.8 मिमी के मुकाबले 522 मिमी बारिश हुई। रघुनाथपल्ली में 52% की कमी रही।",
+  "districts": [
+   "TS:Jangaon"
+  ]
+ },
+ {
   "id": "1018-1",
   "month": 10,
   "day": 18,

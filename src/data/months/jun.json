@@ -1252,6 +1252,9 @@
   "hi": "तिरुवल्लूर ज़िले में अमोनिया रिसाव; मृतकों की संख्या बाद में 18 हुई",
   "url": "https://www.thehindu.com/news/cities/chennai/ammonia-gas-leak-death-toll-rises-to-18/article71177445.ece",
   "added": "2026-12-27",
+  "detail": "It was a seafood processing plant, and 83 people were affected. Fourteen of the dead were workers from Odisha.",
+  "detailHi": "यह सीफूड प्रोसेसिंग कारखाना था और 83 लोग प्रभावित हुए। मरने वालों में 14 ओडिशा के मज़दूर थे।",
+  "detailUrl": "https://www.dtnext.in/news/tamilnadu/ammonia-leak-death-toll-rises-to-18-fourteen-patients-continue-treatment",
   "districts": [
    "TN:Thiruvallur"
   ]
@@ -1598,6 +1601,25 @@
   ]
  },
  {
+  "id": "0625-6",
+  "month": 6,
+  "day": 25,
+  "states": [
+   "TR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Work begins on a new 100-bed district hospital in Sepahijala",
+  "hi": "सेपाहिजाला में 100 बिस्तरों के नए ज़िला अस्पताल का काम शुरू",
+  "url": "https://news.webindia123.com/news/Articles/India/20260626/4467368.html",
+  "added": "2026-12-30",
+  "detail": "Round-the-clock emergency care also began at the Lalsinghmura health centre.",
+  "detailHi": "लालसिंहमुरा स्वास्थ्य केंद्र में चौबीसों घंटे आपात सेवा भी शुरू हुई।",
+  "districts": [
+   "TR:Sipahijala"
+  ]
+ },
+ {
   "id": "0626-1",
   "month": 6,
   "day": 26,
@@ -1929,7 +1951,10 @@
   "title": "General Dhiraj Seth takes charge as Army chief",
   "hi": "जनरल धीरज सेठ ने सेना प्रमुख का पद संभाला",
   "url": "https://www.telegraphindia.com/india/general-dhiraj-seth-takes-charge-as-india-new-army-chief-succeeds-general-upendra-dwivedi/cid/2167927",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "He is the 31st Army chief and joined the Armoured Corps in December 1986. He follows General Upendra Dwivedi.",
+  "detailHi": "वे 31वें सेना प्रमुख हैं और दिसंबर 1986 में बख्तरबंद कोर में शामिल हुए थे। उन्होंने जनरल उपेंद्र द्विवेदी की जगह ली।",
+  "detailUrl": "https://newsonair.gov.in/general-dhiraj-seth-takes-charge-as-31st-chief-of-the-army-staff/"
  },
  {
   "id": "0630-2",

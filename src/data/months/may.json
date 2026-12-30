@@ -142,6 +142,63 @@
   "added": "2026-12-27"
  },
  {
+  "id": "0504-2",
+  "month": 5,
+  "day": 4,
+  "states": [
+   "PY"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Independent T. Ashok Kumar wins the Mahe seat",
+  "hi": "माहे सीट निर्दलीय टी. अशोक कुमार ने जीती",
+  "url": "https://www.businesstoday.in/elections/puducherry/story/mahe-assembly-election-results-2026-live-updates-puducherry-election-polls-results-2026-paelb-528765-2026-05-04",
+  "added": "2026-12-30",
+  "detail": "He beat Ramesh Parambath of the Congress.",
+  "detailHi": "उन्होंने कांग्रेस के रमेश परम्बथ को हराया।",
+  "districts": [
+   "PY:Mahe"
+  ]
+ },
+ {
+  "id": "0504-3",
+  "month": 5,
+  "day": 4,
+  "states": [
+   "PY"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Malladi Krishna Rao of the AINRC wins the Yanam seat",
+  "hi": "यानम सीट AINRC के मल्लाडी कृष्णा राव ने जीती",
+  "url": "https://www.businesstoday.in/elections/puducherry/story/yanam-assembly-election-results-2026-live-updates-puducherry-election-polls-results-2026-paelb-528784-2026-05-04",
+  "added": "2026-12-30",
+  "detail": "Gollapalli Srinivas Ashok of the Congress came second.",
+  "detailHi": "कांग्रेस के गोल्लापल्ली श्रीनिवास अशोक दूसरे स्थान पर रहे।",
+  "districts": [
+   "PY:Yanam"
+  ]
+ },
+ {
+  "id": "0504-4",
+  "month": 5,
+  "day": 4,
+  "states": [
+   "TR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "The BJP wins the Dharmanagar by-election in North Tripura",
+  "hi": "उत्तर त्रिपुरा का धर्मनगर उपचुनाव BJP ने जीता",
+  "url": "https://tripuratimes.com/ttimes/bjps-jahar-chakraborty-wins-dharmanagar-by-election-with-record-margin-36906.html",
+  "added": "2026-12-30",
+  "detail": "Jahar Chakraborty won 24,009 votes. The seat fell vacant when Assembly Speaker Biswa Bandhu Sen died in December 2025.",
+  "detailHi": "जहर चक्रवर्ती को 24,009 वोट मिले। विधानसभा अध्यक्ष बिस्वा बंधु सेन के दिसंबर 2025 में निधन से सीट खाली हुई थी।",
+  "districts": [
+   "TR:North Tripura"
+  ]
+ },
+ {
   "id": "0505-1",
   "month": 5,
   "day": 5,
@@ -437,7 +494,10 @@
   "title": "NEET-UG, held on 3 May, is scrapped over a suspected paper leak",
   "hi": "3 मई की NEET-UG परीक्षा पेपर लीक के शक में रद्द",
   "url": "https://www.bbc.com/news/articles/cwy2gd508n9o",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The CBI was asked to investigate. The new exam was later set for 21 June.",
+  "detailHi": "जांच CBI को सौंपी गई। नई परीक्षा बाद में 21 जून को तय हुई।",
+  "detailUrl": "https://www.outlookindia.com/national/neet-ug-2026-exam-cancelled-re-exam-scheduled-for-june-21-by-nta"
  },
  {
   "id": "0512-2",
@@ -571,6 +631,25 @@
   "hi": "कैबिनेट ने कोयले और लिग्नाइट से गैस बनाने के लिए ₹37,500 करोड़ मंज़ूर किए",
   "url": "https://www.narendramodi.in/amp/category/news/cabinet",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0513-7",
+  "month": 5,
+  "day": 13,
+  "states": [
+   "AP"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Eleven people fall ill after eating a fried snack in a West Godavari village",
+  "hi": "पश्चिम गोदावरी के एक गांव में तला नाश्ता खाने से 11 लोग बीमार",
+  "url": "https://deccanchronicle.com/southern-states/andhra-pradesh/11-fall-ill-after-eating-punugulu-in-west-godavari-district-3-critical-1956599",
+  "added": "2026-12-30",
+  "detail": "Three were critical. The flour had reportedly been kept for over a year, and samples went to a food laboratory.",
+  "detailHi": "तीन की हालत गंभीर थी। बताया गया कि आटा एक साल से ज़्यादा पुराना था; नमूने खाद्य प्रयोगशाला भेजे गए।",
+  "districts": [
+   "AP:West Godavari"
+  ]
  },
  {
   "id": "0514-1",
@@ -892,6 +971,25 @@
   "detailHi": "मैच किशोर भारती क्रीड़ांगन में खेला गया।",
   "districts": [
    "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "0521-2",
+  "month": 5,
+  "day": 21,
+  "states": [
+   "RJ"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Rajasthan's chief minister hears villagers at a meeting in Dungarpur district",
+  "hi": "राजस्थान के मुख्यमंत्री ने डूंगरपुर ज़िले में चौपाल पर ग्रामीणों की बात सुनी",
+  "url": "https://news.webindia123.com/news/Articles/India/20260522/4452961.html",
+  "added": "2026-12-30",
+  "detail": "It was held in Dhambola village during a three-day tour of the south of the state.",
+  "detailHi": "यह चौपाल राज्य के दक्षिणी हिस्से के तीन दिन के दौरे में धंबोला गांव में हुई।",
+  "districts": [
+   "RJ:Dungarpur"
   ]
  },
  {
@@ -1252,6 +1350,25 @@
   "hi": "सिद्धारमैया की जगह डी. के. शिवकुमार मुख्यमंत्री चुने गए",
   "url": "https://www.thehindu.com/news/national/karnataka/dk-shivakumar-congress-troubleshooter-poised-to-become-chief-minister-of-karnataka/article71032582.ece",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0528-4",
+  "month": 5,
+  "day": 28,
+  "states": [
+   "MH"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Tainted liquor kills people in Pune; the toll reaches 21 within days",
+  "hi": "पुणे में ज़हरीली शराब से मौतें; कुछ ही दिनों में संख्या 21 पहुंची",
+  "url": "https://newsonair.gov.in/death-toll-in-pune-spurious-liquor-tragedy-rises-to-21/",
+  "added": "2026-12-30",
+  "detail": "Seven died in the city and 14 around Pimpri-Chinchwad and Uruli Kanchan. Police suspect methanol.",
+  "detailHi": "सात मौतें शहर में और 14 पिंपरी-चिंचवड़ और उरुली कांचन इलाके में हुईं। पुलिस को मेथनॉल का शक है।",
+  "districts": [
+   "MH:Pune"
+  ]
  },
  {
   "id": "0528-2",

@@ -227,6 +227,25 @@
   ]
  },
  {
+  "id": "0703-4",
+  "month": 7,
+  "day": 3,
+  "states": [
+   "AP"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Work starts on a ₹16,350 crore JSW steel plant in Kadapa district",
+  "hi": "कडपा ज़िले में JSW के ₹16,350 करोड़ के इस्पात कारखाने का काम शुरू",
+  "url": "https://telanganatoday.com/ap-cm-chandrababu-naidu-breaks-ground-on-rs-16350-crore-jsw-green-steel-plant-in-kadapa",
+  "added": "2026-12-30",
+  "detail": "It is planned to make 2 million tonnes a year, mostly from scrap. The target for first output is March 2028.",
+  "detailHi": "इसमें साल में 20 लाख टन इस्पात बनाने की योजना है, ज़्यादातर कबाड़ से। पहले उत्पादन का लक्ष्य मार्च 2028 है।",
+  "districts": [
+   "AP:Y.S.R. Kadapa"
+  ]
+ },
+ {
   "id": "0704-3",
   "month": 7,
   "day": 4,
@@ -2015,6 +2034,26 @@
   ]
  },
  {
+  "id": "0730-5",
+  "month": 7,
+  "day": 30,
+  "states": [
+   "TR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹8.9 crore open in Khowai district",
+  "hi": "खोवाई ज़िले में ₹8.9 करोड़ की परियोजनाएं खुलीं",
+  "url": "https://thenewsmill.com/2026/07/tripura-cm-inaugurates-rs-8-9-crore-development-projects-in-khowai/",
+  "added": "2026-12-30",
+  "detail": "The state also began a low-cost service to take bodies home from Agartala's hospitals.",
+  "detailHi": "राज्य ने अगरतला के अस्पतालों से शव घर पहुंचाने की सस्ती सेवा भी शुरू की।",
+  "districts": [
+   "TR:West Tripura",
+   "TR:Khowai"
+  ]
+ },
+ {
   "id": "0731-1",
   "month": 7,
   "day": 31,
@@ -2138,6 +2177,25 @@
   "hi": "कैबिनेट ने समुद्र में तेल-गैस खोज के लिए ₹84,084 करोड़ और तैरते सोलर के लिए ₹5,070 करोड़ मंज़ूर किए",
   "url": "https://sundayguardianlive.com/india/cabinet-approves-4-lakh-crore-package-for-farmers-sports-renewable-energy-and-offshore-exploration-250500/",
   "added": "2026-12-28"
+ },
+ {
+  "id": "0731-9",
+  "month": 7,
+  "day": 31,
+  "states": [
+   "TR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Thirty-five projects worth about ₹179 crore open or begin in South Tripura",
+  "hi": "दक्षिण त्रिपुरा में करीब ₹179 करोड़ की 35 परियोजनाएं खुलीं या शुरू हुईं",
+  "url": "https://www.newkerala.com/news/a/inclusive-development-key-tripuras-progress-cm-saha-621.htm",
+  "added": "2026-12-30",
+  "detail": "Twenty-three are finished and 12 are starting. Most are for health and education.",
+  "detailHi": "23 पूरी हो चुकी हैं और 12 शुरू हो रही हैं। ज़्यादातर स्वास्थ्य और शिक्षा की हैं।",
+  "districts": [
+   "TR:South Tripura"
+  ]
  },
  {
   "id": "0700-1",

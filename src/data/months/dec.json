@@ -241,6 +241,25 @@
   ]
  },
  {
+  "id": "1203-5",
+  "month": 12,
+  "day": 3,
+  "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Zunheboto opens its own three-day extension of the Hornbill Festival",
+  "hi": "ज़ुन्हेबोटो में हॉर्नबिल उत्सव का तीन दिन का आयोजन शुरू",
+  "url": "https://www.morungexpress.com/hornbill-extension-brings-naga-heritage-inter-state-cultural-exchange-to-zunheboto",
+  "added": "2026-12-30",
+  "detail": "Troupes came from Mizoram, Tripura and Bihar. Visitors also saw a Sümi kick-fighting display.",
+  "detailHi": "मिज़ोरम, त्रिपुरा और बिहार से दल आए। लोगों ने सुमी समुदाय की किक-फाइटिंग भी देखी।",
+  "districts": [
+   "NL:Zunheboto"
+  ]
+ },
+ {
   "id": "1204-1",
   "month": 12,
   "day": 4,
@@ -266,10 +285,16 @@
   ],
   "sector": "H",
   "major": true,
-  "title": "Suspected fake liquor kills at least 25; 36 others in hospital",
-  "hi": "नकली शराब के शक में कम से कम 25 की मौत; 36 अन्य अस्पताल में",
-  "url": "https://www.reuters.com/world/india/least-15-dead-indias-odisha-suspected-fake-liquor-2026-12-04/",
-  "added": "2026-12-27"
+  "title": "Suspected fake liquor kills at least 42 in Balasore",
+  "hi": "बालासोर में नकली शराब के शक में कम से कम 42 की मौत",
+  "url": "https://www.deccanchronicle.com/nation/current-affairs/odisha-hooch-tragedy-toll-mounts-to-42-bandh-underway-in-balasore-2011599",
+  "added": "2026-12-27",
+  "detail": "It happened in Balasore. By 27 December 28 people had been arrested, including the man police call the main supplier.",
+  "detailHi": "घटना बालासोर की है। 27 दिसंबर तक 28 लोग गिरफ्तार हुए, जिनमें वह भी है जिसे पुलिस मुख्य सप्लायर कहती है।",
+  "detailUrl": "https://www.thehansindia.com/odisha/odisha-hooch-tragedy-kingpin-arrested-1156469",
+  "districts": [
+   "OD:Balasore"
+  ]
  },
  {
   "id": "1204-3",
@@ -377,6 +402,25 @@
   "added": "2026-12-28",
   "detail": "He succeeds P. T. Usha for the 2026-2030 term.",
   "detailHi": "वे 2026-2030 के लिए पी. टी. उषा की जगह लेंगे।"
+ },
+ {
+  "id": "1205-2",
+  "month": 12,
+  "day": 5,
+  "states": [
+   "HP"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "AIIMS Bilaspur in Himachal announces three new physiology laboratories",
+  "hi": "हिमाचल के एम्स बिलासपुर ने तीन नई फिज़ियोलॉजी प्रयोगशालाओं की घोषणा की",
+  "url": "https://theprint.in/india/himachal-3-new-labs-to-open-at-aiims-bilaspur-patient-safety-during-complex-surgeries-to-improve/3118348/",
+  "added": "2026-12-30",
+  "detail": "They will study thinking, exercise and brain signals. Doctors will also monitor nerves during complex operations.",
+  "detailHi": "इनमें सोचने की क्षमता, व्यायाम और दिमागी संकेतों का अध्ययन होगा। जटिल ऑपरेशन के दौरान नसों की निगरानी भी होगी।",
+  "districts": [
+   "HP:Bilaspur"
+  ]
  },
  {
   "id": "1206-1",
@@ -1076,7 +1120,10 @@
   "title": "India and the US sign an interim trade agreement at the G20 in Miami",
   "hi": "मायामी में G20 के दौरान भारत और अमेरिका ने अंतरिम व्यापार समझौते पर हस्ताक्षर किए",
   "url": "https://www.bbc.com/news/articles/cm62pex2d7q0o",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "PM Modi said the US tariff on Indian goods would be 18%. India plans to buy about $500 billion of US goods over five years.",
+  "detailHi": "PM मोदी ने कहा कि भारतीय सामान पर अमेरिकी शुल्क 18% होगा। भारत पांच साल में करीब $500 अरब का अमेरिकी सामान खरीदने की योजना में है।",
+  "detailUrl": "https://www.aljazeera.com/news/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
  },
  {
   "id": "1214-2",
@@ -1234,7 +1281,10 @@
   "title": "India and the EU sign their free trade agreement",
   "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते पर हस्ताक्षर किए",
   "url": "https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "It eases trade for over 99% of Indian exports to the EU and more than 96% of EU exports to India.",
+  "detailHi": "इससे EU को जाने वाले 99% से ज़्यादा भारतीय निर्यात और भारत आने वाले 96% से ज़्यादा EU निर्यात के लिए व्यापार आसान होगा।",
+  "detailUrl": "https://newsonair.gov.in/india-eu-trade-pact-will-liberalise-over-99-of-indian-exports-to-the-european-union/"
  },
  {
   "id": "1216-2",
@@ -1321,6 +1371,25 @@
   "added": "2026-12-27",
   "detail": "It is the highest price in any IPL auction. The rules let him keep ₹18 crore of it.",
   "detailHi": "यह किसी भी IPL नीलामी की सबसे ऊंची बोली है। नियमों के अनुसार उन्हें इसमें से ₹18 करोड़ मिलेंगे।"
+ },
+ {
+  "id": "1216-7",
+  "month": 12,
+  "day": 16,
+  "states": [
+   "NL"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Wokha marks 150 years since it became the Naga Hills headquarters",
+  "hi": "वोखा ने नगा हिल्स का मुख्यालय बनने के 150 साल मनाए",
+  "url": "https://eastmojo.com/news/2026/12/16/wokha-commemorates-150-years-of-naga-hills-headquarters/",
+  "added": "2026-12-30",
+  "detail": "The headquarters was set up in 1876. Chief Minister Neiphiu Rio attended.",
+  "detailHi": "मुख्यालय 1876 में बना था। मुख्यमंत्री नेफ्यू रियो समारोह में शामिल हुए।",
+  "districts": [
+   "NL:Wokha"
+  ]
  },
  {
   "id": "1217-1",
@@ -1827,6 +1896,44 @@
   "detailUrl": "https://www.drishtiias.com/pdf/1798120576.pdf"
  },
  {
+  "id": "1222-5",
+  "month": 12,
+  "day": 22,
+  "states": [
+   "UK"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A pick-up falls into a gorge in Bageshwar, killing four",
+  "hi": "बागेश्वर में पिकअप खाई में गिरी, चार की मौत",
+  "url": "https://www.deccanherald.com/india/uttarakhand/uttarakhand-four-dead-14-injured-after-pick-up-vehicle-falls-into-gorge-in-bageshwar-4264666",
+  "added": "2026-12-30",
+  "detail": "Nineteen people were on board and 14 were hurt. A 12-year-old was among the dead.",
+  "detailHi": "गाड़ी में 19 लोग थे और 14 घायल हुए। मरने वालों में 12 साल का एक बच्चा भी था।",
+  "districts": [
+   "UK:Bageshwar"
+  ]
+ },
+ {
+  "id": "1222-6",
+  "month": 12,
+  "day": 22,
+  "states": [
+   "UK"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth about ₹1,640 crore are launched for Champawat district",
+  "hi": "चंपावत ज़िले के लिए करीब ₹1,640 करोड़ की परियोजनाएं शुरू",
+  "url": "https://thenewsmill.com/2026/12/uttarakhand-cm-dhami-unveils-rs-1640-crore-projects-in-champawat/",
+  "added": "2026-12-30",
+  "detail": "The biggest finished work is a 43 km road between Thuligad and Rupaligad, built for ₹308 crore.",
+  "detailHi": "पूरे हुए कामों में सबसे बड़ा थुलीगाड़ और रूपालीगाड़ के बीच 43 किमी की सड़क है, जो ₹308 करोड़ में बनी।",
+  "districts": [
+   "UK:Champawat"
+  ]
+ },
+ {
   "id": "1223-1",
   "month": 12,
   "day": 23,
@@ -2007,6 +2114,25 @@
   ]
  },
  {
+  "id": "1224-7",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "JH"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Three men are arrested in Jamtara over fraud using a banking app's name",
+  "hi": "जामताड़ा में बैंकिंग ऐप के नाम पर ठगी के आरोप में तीन गिरफ्तार",
+  "url": "https://www.amarujala.com/jharkhand/jharkhand-three-cybercriminals-who-carried-out-frauds-in-the-name-of-the-yono-app-arrested-in-jamtara-2026-12-24",
+  "added": "2026-12-30",
+  "detail": "Police say they offered to update the YONO app and got victims to share their screens. Eight phones and 10 SIM cards were seized.",
+  "detailHi": "पुलिस के मुताबिक वे YONO ऐप अपडेट करने के बहाने लोगों से स्क्रीन शेयर करवाते थे। आठ फोन और 10 सिम कार्ड ज़ब्त हुए।",
+  "districts": [
+   "JH:Jamtara"
+  ]
+ },
+ {
   "id": "1225-1",
   "month": 12,
   "day": 25,
@@ -2062,6 +2188,25 @@
   "detailHi": "कार्यक्रम में कार्निवल, मैराथन और संगीत था, जो 28 दिसंबर तक चलना था।",
   "districts": [
    "MP:Hoshangabad"
+  ]
+ },
+ {
+  "id": "1225-4",
+  "month": 12,
+  "day": 25,
+  "states": [
+   "TS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work on 77 rural roads and 43 bridges in Telangana is launched in Ranga Reddy district",
+  "hi": "तेलंगाना की 77 ग्रामीण सड़कों और 43 पुलों का काम रंगा रेड्डी ज़िले से शुरू",
+  "url": "https://newsonair.gov.in/telangana-rural-housing-and-infrastructure-projects-worth-%E2%82%B9401-cr-begin-in-ranga-reddy-district/",
+  "added": "2026-12-30",
+  "detail": "The central government approved ₹401 crore for them. The roads add up to 168 km.",
+  "detailHi": "केंद्र सरकार ने इनके लिए ₹401 करोड़ मंज़ूर किए। सड़कों की कुल लंबाई 168 किमी है।",
+  "districts": [
+   "TS:Ranga Reddy"
   ]
  },
  {
@@ -2234,6 +2379,25 @@
   "detailUrl": "https://www.thehawk.in/news/sports/hockey/punjab-crowned-champions-of-16th-hockey-india-sr-women-national-cship-2026",
   "districts": [
    "WB:Kolkata"
+  ]
+ },
+ {
+  "id": "1228-8",
+  "month": 12,
+  "day": 28,
+  "states": [
+   "MN"
+  ],
+  "sector": "L",
+  "major": true,
+  "title": "Gunmen kill seven Naga men in an ambush on two vehicles in Kamjong",
+  "hi": "कामजोंग में दो गाड़ियों पर घात लगाकर हमला, सात नगा पुरुषों की मौत",
+  "url": "https://www.morungexpress.com/manipur-7-killed-in-suspected-ambush-in-kamjong",
+  "added": "2026-12-30",
+  "detail": "Student and community leaders were among the dead. A Tangkhul Naga body blamed suspected Kuki militants, a claim not independently verified.",
+  "detailHi": "मरने वालों में छात्र और सामुदायिक नेता थे। एक तांगखुल नगा संगठन ने संदिग्ध कुकी उग्रवादियों पर आरोप लगाया, जिसकी स्वतंत्र पुष्टि नहीं हुई।",
+  "districts": [
+   "MN:Kamjong"
   ]
  },
  {

@@ -148,6 +148,26 @@
   ]
  },
  {
+  "id": "1102-5",
+  "month": 11,
+  "day": 2,
+  "states": [
+   "TN"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Seven empty coaches roll about 6 km and derail near Jolarpettai in Tirupattur district",
+  "hi": "तिरुपत्तूर ज़िले में जोलारपेट्टई के पास सात खाली डिब्बे करीब 6 किमी लुढ़ककर पटरी से उतरे",
+  "url": "https://news.webindia123.com/news/Articles/India/20261102/4514622.html",
+  "added": "2026-12-30",
+  "detail": "Early reports said they had not been secured in the yard. Trains between Bengaluru and Chennai ran late.",
+  "detailHi": "शुरुआती खबरों के मुताबिक यार्ड में उन्हें ठीक से रोका नहीं गया था। बेंगलुरु-चेन्नई की ट्रेनें देर से चलीं।",
+  "districts": [
+   "TN:Tirupathur",
+   "TN:Chennai"
+  ]
+ },
+ {
   "id": "1103-1",
   "month": 11,
   "day": 3,
@@ -367,6 +387,25 @@
   "added": "2026-12-28",
   "detail": "It is the first Indian civil society group to win.",
   "detailHi": "यह जीतने वाली पहली भारतीय सामाजिक संस्था है।"
+ },
+ {
+  "id": "1105-5",
+  "month": 11,
+  "day": 5,
+  "states": [
+   "TS"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A fire at a chemical store in Medchal spreads to nearby factories",
+  "hi": "मेडचल में रसायन गोदाम की आग पास के कारखानों तक फैली",
+  "url": "https://telanganatoday.com/massive-fire-at-chemical-godown-in-medchal-spreads-to-neighbouring-industrial-units",
+  "added": "2026-12-30",
+  "detail": "No deaths or injuries were reported that night.",
+  "detailHi": "उस रात किसी की मौत या घायल होने की खबर नहीं थी।",
+  "districts": [
+   "TS:Medchal Malkajgiri"
+  ]
  },
  {
   "id": "1106-1",
@@ -607,6 +646,25 @@
   "districts": [
    "UP:Muzaffarnagar",
    "UP:Jalaun"
+  ]
+ },
+ {
+  "id": "1109-4",
+  "month": 11,
+  "day": 9,
+  "states": [
+   "WB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Police shoot dead a man accused of a child's rape and murder near Raiganj",
+  "hi": "रायगंज के पास बच्ची से बलात्कार और हत्या का आरोपी पुलिस की गोली से मारा गया",
+  "url": "https://www.outlookindia.com/national/rape-murder-accused-killed-in-police-firing-fourth-case-in-bengal-since-bjp-came-to-power-2",
+  "added": "2026-12-30",
+  "detail": "Police say he fired first. It was the fourth such death reported in the state since the new government took office.",
+  "detailHi": "पुलिस का कहना है कि उसने पहले गोली चलाई। नई सरकार बनने के बाद राज्य में यह ऐसी चौथी मौत थी।",
+  "districts": [
+   "WB:Uttar Dinajpur"
   ]
  },
  {
@@ -890,12 +948,15 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Bus and truck collide near Kaziranga; 24 dead",
-  "hi": "काज़ीरंगा के पास बस और ट्रक की टक्कर; 24 की मौत",
-  "url": "https://www.bbc.com/news/articles/c6r7g5lp1zrxo",
+  "title": "Bus and truck collide near Kaziranga; 26 dead",
+  "hi": "काज़ीरंगा के पास बस और ट्रक की टक्कर; 26 की मौत",
+  "url": "https://dailypioneer.com/india/death-toll-climbs-to-26-in-assams-kaziranga-highway-crash",
   "added": "2026-12-27",
+  "detail": "At least 20 others were hurt. The minibus was going from Golaghat towards Nagaon.",
+  "detailHi": "कम से कम 20 और लोग घायल हुए। मिनीबस गोलाघाट से नगांव की ओर जा रही थी।",
   "districts": [
-   "AS:Golaghat"
+   "AS:Golaghat",
+   "AS:Nagaon"
   ]
  },
  {
@@ -1480,10 +1541,16 @@
   ],
   "sector": "H",
   "major": true,
-  "title": "Adulterated alcohol kills at least 11 and hospitalises more than 180",
-  "hi": "मिलावटी शराब से कम से कम 11 की मौत, 180 से ज़्यादा अस्पताल में",
-  "url": "https://www.reuters.com/world/india/least-11-die-after-drinking-adulterated-alcohol-indias-manipur-state-2026-11-21/",
-  "added": "2026-12-27"
+  "title": "Adulterated alcohol kills 17 in Manipur and puts hundreds in hospital",
+  "hi": "मणिपुर में मिलावटी शराब से 17 की मौत, सैकड़ों अस्पताल में",
+  "url": "https://www.uniindia.com/east-india/admin-manipur-illicit-liquor-81-hospitalised/255066",
+  "added": "2026-12-27",
+  "detail": "The deaths were in Kakching and Chandel districts. Police set about tracing who supplied the liquor.",
+  "detailHi": "मौतें काकचिंग और चंदेल ज़िलों में हुईं। पुलिस ने शराब की सप्लाई करने वालों की तलाश शुरू की।",
+  "districts": [
+   "MN:Kakching",
+   "MN:Chandel"
+  ]
  },
  {
   "id": "1121-2",
@@ -1753,6 +1820,44 @@
    "UP:Kannauj",
    "UP:Lucknow",
    "UP:Agra"
+  ]
+ },
+ {
+  "id": "1124-6",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "UK"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Jhankaiya river fair opens at Khatima in Udham Singh Nagar",
+  "hi": "ऊधम सिंह नगर के खटीमा में झनकईया गंगा स्नान मेला शुरू",
+  "url": "https://theprint.in/india/cm-dhami-inaugurates-jhankaiya-fair-in-udham-singh-nagar-visits-gurudwara-on-nanak-jayanti/3107893/",
+  "added": "2026-12-30",
+  "detail": "It is held on the Sharda river near the Nepal border. The chief minister promised new bathing ghats.",
+  "detailHi": "यह नेपाल सीमा के पास शारदा नदी पर लगता है। मुख्यमंत्री ने नए स्नान घाटों का वादा किया।",
+  "districts": [
+   "UK:Udham Singh Nagar"
+  ]
+ },
+ {
+  "id": "1124-7",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "AN"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on a polytechnic at Diglipur in North Andaman",
+  "hi": "उत्तरी अंडमान के डिगलीपुर में पॉलिटेक्निक का काम शुरू",
+  "url": "https://nicobartimes.com/local-news/lgs-maiden-visit-to-diglipur-lays-foundation-stones-for-government-polytechnic-and-gabion-wall-inspects-sub-district-hospital-and-holds-janata-darshan/",
+  "added": "2026-12-30",
+  "detail": "It will cost about ₹12 crore. The Lieutenant Governor also announced ₹49.70 crore of other works for the area.",
+  "detailHi": "इस पर करीब ₹12 करोड़ खर्च होंगे। उपराज्यपाल ने इलाके के लिए ₹49.70 करोड़ के दूसरे कामों की भी घोषणा की।",
+  "districts": [
+   "AN:North and Middle Andaman"
   ]
  },
  {

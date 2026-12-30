@@ -614,7 +614,10 @@
   "title": "Supreme Court allows passive euthanasia for a patient for the first time in India",
   "hi": "सुप्रीम कोर्ट ने भारत में पहली बार एक मरीज़ के लिए निष्क्रिय इच्छामृत्यु की अनुमति दी",
   "url": "https://www.bbc.com/news/articles/c62v64rz6mko",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Harish Rana, 32, had been in a coma since a fall in 2013. AIIMS Delhi was told to give him palliative care.",
+  "detailHi": "32 साल के हरीश राणा 2013 में गिरने के बाद से कोमा में थे। AIIMS दिल्ली को उनकी पैलिएटिव देखभाल करने को कहा गया।",
+  "detailUrl": "https://www.newsonair.gov.in/sc-allows-passive-euthanasia-for-comatose-man-in-first-ever-order-of-its-kind"
  },
  {
   "id": "0311-2",
@@ -1517,6 +1520,9 @@
   "hi": "मार्कापुरम ज़िले में बस लॉरी से टकराकर जली; कम से कम 14 की मौत, 20 घायल",
   "url": "https://www.ndtv.com/india-news/andhra-bus-fire-8-dead-after-bus-collided-with-lorry-and-caught-fire-in-andhra-pradesh-11267774",
   "added": "2026-12-27",
+  "detail": "It happened near Rayavaram. The state gave ₹5 lakh to each bereaved family.",
+  "detailHi": "हादसा रायवरम के पास हुआ। राज्य ने हर मृतक के परिवार को ₹5 लाख दिए।",
+  "detailUrl": "https://www.newsonair.gov.in/andhra-pradesh-cm-chandrababu-naidu-announces-compensation-for-rayavaram-bus-accident-victims",
   "districts": [
    "AP:Prakasam"
   ]

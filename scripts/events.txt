@@ -80,7 +80,7 @@
 0417|IN|P|1|Bill to redraw seats and bring in women's quota falls short of two-thirds in the Lok Sabha|https://www.indiatoday.in/india/story/bills-to-fast-track-womens-quota-carry-out-delimitation-without-new-census-defeated-in-lok-sabha-2897883-2026-04-17
 0419|TN|A|1|Firecracker factory explosion near Virudhunagar kills at least 25|https://telanganatoday.com/virudhunagar-firecracker-unit-blast-toll-climbs-to-25-rs-5-5-lakh-ex-gratia-announced
 0420|JK|A|1|Bus leaves the road in Udhampur and falls into a gorge; 21 dead, 45 injured|https://www.aljazeera.com/news/2026/4/20/at-least-21-killed-as-bus-skids-off-kashmir-road-into-gorge
-0421|KL|A|1|Fireworks unit blast in Thrissur before the Pooram kills at least 13|https://www.thehindu.com/news/national/kerala/several-injured-in-blast-at-fireworks-unit-in-keralas-thrissur-ahead-of-pooram/article70888297.ece
+0421|KL|A|1|Fireworks unit blast in Thrissur before the Pooram kills 17|https://keralakaumudi.com/en/news/news-amp.php?id=1737961
 0423|TN|P|1|Tamil Nadu votes with 85.1% turnout; Vijay's TVK finishes first with 108 of 234 seats|https://www.bbc.com/news/articles/c8xwjx54zggo
 0429|WB|P|1|West Bengal finishes voting; the BJP wins the state for the first time with 208 of 294 seats|https://apnews.com/article/india-state-elections-west-bengal-joseph-vija-561dc6a5460485df5c4d6d84c9bc1502
 0428|IN|W|1|India and New Zealand sign a free trade agreement|https://www.1news.co.nz/2026/04/28/new-zealand-and-india-sign-landmark-free-trade-agreement/
@@ -236,11 +236,11 @@
 1111|JK|D|0|Three CRPF personnel injured in an attack on a Kulgam checkpoint|https://www.thehindu.com/news/national/kulgam-jammu-kashmir-crpf-attack-updates-november-11-2026/article71689037.ece
 1111|RJ|A|0|Four members of a family drown in a Bikaner water tank|https://www.hindustantimes.com/india-news/14yearold-falls-into-bikaner-water-tank-while-fetching-water-3-jump-in-to-rescue-her-all-4-drown-101794393596209-amp.html
 1113|MN|D|0|Woman killed and two men injured in a gun attack in Kangpokpi|https://www.dnaindia.com/india/report-manipur-firing-woman-killed-two-men-wounded-in-gun-attack-at-kangpokpi-village-3223980/amp
-1113|AS|A|1|Bus and truck collide near Kaziranga; 24 dead|https://www.bbc.com/news/articles/c6r7g5lp1zrxo
+1113|AS|A|1|Bus and truck collide near Kaziranga; 26 dead|https://dailypioneer.com/india/death-toll-climbs-to-26-in-assams-kaziranga-highway-crash
 1117|UK|A|0|Bus falls into a ravine in Tehri; eight dead, 26 injured|https://timesofindia.indiatimes.com/city/dehradun/bus-plunges-into-100-metre-deep-gorge-in-uttarakhand-20-passengers-rescued/articleshow/135907146.cms
 1117|ML|D|0|BSF jawan who strayed across the Bangladesh border is returned the same day|https://www.dnaindia.com/world/report-india-bangladesh-border-tension-escalates-bsf-jawan-captured-detained-by-bgb-3224239/
 1118|JK|D|0|Suspect in the Kulgam attack killed in an encounter|https://www.ndtv.com/india-news/lashkar-terrorist-lateef-bhat-killed-in-j-k-encounter-he-was-hiding-inside-mosque-12342224/amp/1
-1121|MN|H|1|Adulterated alcohol kills at least 11 and hospitalises more than 180|https://www.reuters.com/world/india/least-11-die-after-drinking-adulterated-alcohol-indias-manipur-state-2026-11-21/
+1121|MN|H|1|Adulterated alcohol kills 17 in Manipur and puts hundreds in hospital|https://www.uniindia.com/east-india/admin-manipur-illicit-liquor-81-hospitalised/255066
 1124|KL|Y|0|Student carrying a gun accidentally shoots a classmate near Thrithala|https://www.ndtv.com/india-news/kerala-student-carrying-gun-to-show-off-accidentally-shoots-classmate-12372885
 1128|TN|L|1|CRPF takes over security at Thiruparankundram hill after a Supreme Court order on lamp lighting|https://www.indiatoday.in/india/tamil-nadu/story/deepathoon-row-crpf-thirupparankundram-deployment-supreme-court-order-madurai-hill-security-ptag-3048852-2026-11-28
 1129|JH|A|1|Speeding SUV hits a heavy vehicle in Ramgarh; 13 of one family die|https://www.independent.co.uk/asia/india/jharkhand-car-accident-suv-temple-b3093425.html
@@ -250,7 +250,7 @@
 1203|IN|P|1|Parliament clears the delimitation amendment that enables women's reservation|https://avenuemail.in/parliament-passes-delimitation-bill-rajya-sabha-vote-177-votes/
 1203|IN|C|0|NavIC positioning service is back with four working satellites|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
 1204|IN|E|1|RBI lifts the repo rate by half a point to 6% and raises its growth forecast to 7.5%|https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html
-1204|OD|H|1|Suspected fake liquor kills at least 25; 36 others in hospital|https://www.reuters.com/world/india/least-15-dead-indias-odisha-suspected-fake-liquor-2026-12-04/
+1204|OD|H|1|Suspected fake liquor kills at least 42 in Balasore|https://www.deccanchronicle.com/nation/current-affairs/odisha-hooch-tragedy-toll-mounts-to-42-bandh-underway-in-balasore-2011599
 1206|LA|P|1|Congress wins 50 seats and five of eight councils in Ladakh's hill council polls|https://www.newindianexpress.com/amp/story/india/2026/Dec/06/ladakh-hill-council-polls-major-blow-to-bjp-as-congress-bags-50-seats-sweeps-5-out-of-8-councils-2
 1208|BR|A|0|Boat with wedding guests sinks in Rohtas; nine drown|https://www.independent.co.uk/asia/india/bihar-drowning-wedding-guests-boat-capsize-rohtas-b3099442.html
 1208|MH|L|0|NIA court declares Hafiz Saeed and seven others proclaimed offenders in the 26/11 case|https://www.aninews.in/news/national/general-news/nia-court-declares-hafiz-saeed-zaki-ur-rehman-lakhvi-six-others-proclaimed-offenders-in-2611-mumbai-attacks-conspiracy-case20261208211607/

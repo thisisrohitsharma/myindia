@@ -77,6 +77,25 @@
   ]
  },
  {
+  "id": "0801-5",
+  "month": 8,
+  "day": 1,
+  "states": [
+   "KL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Landslides and sea erosion hit Kasaragod after five days of heavy rain",
+  "hi": "पांच दिन की भारी बारिश के बाद कासरगोड में भूस्खलन और समुद्री कटाव",
+  "url": "https://www.onmanorama.com/news/kerala/2026/08/01/kasaragod-battered-landslides-in-the-east-coastal-erosion-in-the-west.html",
+  "added": "2026-12-30",
+  "detail": "Twelve families were moved in East Eleri. About 100 metres of a coastal road at Mogral Puthur was washed away.",
+  "detailHi": "ईस्ट एलेरी में 12 परिवार हटाए गए। मोगराल पुथुर में तटीय सड़क का करीब 100 मीटर हिस्सा बह गया।",
+  "districts": [
+   "KL:Kasaragod"
+  ]
+ },
+ {
   "id": "0802-1",
   "month": 8,
   "day": 2,
@@ -357,6 +376,25 @@
   "districts": [
    "TN:Tiruppur",
    "TN:Dindigul"
+  ]
+ },
+ {
+  "id": "0804-9",
+  "month": 8,
+  "day": 4,
+  "states": [
+   "NL"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Longleng asks to be declared a disaster area after landslides cut its roads",
+  "hi": "भूस्खलन से सड़कें कटने के बाद लोंगलेंग ने आपदा क्षेत्र घोषित करने की मांग की",
+  "url": "https://ipr.nagaland.gov.in/node/21630",
+  "added": "2026-12-30",
+  "detail": "Villages, farms and forests were damaged. The highway company said permanent repairs could not start before September.",
+  "detailHi": "गांव, खेत और जंगल को नुकसान हुआ। राजमार्ग कंपनी ने कहा कि पक्की मरम्मत सितंबर से पहले शुरू नहीं हो सकती।",
+  "districts": [
+   "NL:Longleng"
   ]
  },
  {
@@ -811,6 +849,25 @@
   ]
  },
  {
+  "id": "0810-3",
+  "month": 8,
+  "day": 10,
+  "states": [
+   "NL"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Phek's district board backs a central government school for the district",
+  "hi": "फेक ज़िला बोर्ड ने ज़िले में केंद्रीय विद्यालय के प्रस्ताव का समर्थन किया",
+  "url": "https://ipr.nagaland.gov.in/node/22081",
+  "added": "2026-12-30",
+  "detail": "The proposal now goes to higher authorities. Engineers said the district's roads were open despite the monsoon.",
+  "detailHi": "प्रस्ताव अब ऊपर के अधिकारियों के पास जाएगा। इंजीनियरों ने बताया कि मानसून में भी ज़िले की सड़कें खुली हैं।",
+  "districts": [
+   "NL:Phek"
+  ]
+ },
+ {
   "id": "0811-1",
   "month": 8,
   "day": 11,
@@ -1144,6 +1201,25 @@
   ]
  },
  {
+  "id": "0814-5",
+  "month": 8,
+  "day": 14,
+  "states": [
+   "MN"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Thirteen militants are arrested in a day in Kakching and five other Manipur districts",
+  "hi": "काकचिंग और मणिपुर के पांच अन्य ज़िलों में एक दिन में 13 उग्रवादी गिरफ्तार",
+  "url": "https://telanganatoday.com/manipur-security-forces-arrest-13-militants-recover-arms-cache",
+  "added": "2026-12-30",
+  "detail": "Arms and ammunition were also found in three separate searches.",
+  "detailHi": "तीन अलग-अलग तलाशियों में हथियार और गोला-बारूद भी मिले।",
+  "districts": [
+   "MN:Kakching"
+  ]
+ },
+ {
   "id": "0815-1",
   "month": 8,
   "day": 15,
@@ -1293,6 +1369,25 @@
   "districts": [
    "MP:Dindori",
    "MP:Sidhi"
+  ]
+ },
+ {
+  "id": "0817-6",
+  "month": 8,
+  "day": 17,
+  "states": [
+   "WB"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A hotel fire at Tarapith in Birbhum kills nine",
+  "hi": "बीरभूम के तारापीठ में होटल में आग, नौ की मौत",
+  "url": "https://telanganatoday.com/tarapith-hotel-fire-toll-rises-to-9-two-detained",
+  "added": "2026-12-30",
+  "detail": "Five of the dead were from one family from Meghalaya. The hotel's owner was among two people detained.",
+  "detailHi": "मरने वालों में पांच मेघालय के एक ही परिवार के थे। हिरासत में लिए गए दो लोगों में होटल मालिक भी था।",
+  "districts": [
+   "WB:Birbhum"
   ]
  },
  {
@@ -1469,6 +1564,25 @@
   "added": "2026-12-27",
   "detail": "On whether the 1978 ruling was right, LiveLaw reads the judges as split 4-4-1. Other reports call it 5-4.",
   "detailHi": "1978 का फैसला सही था या नहीं, इस पर लाइव लॉ के मुताबिक जज 4-4-1 में बंटे। दूसरी रिपोर्टें इसे 5-4 बताती हैं।"
+ },
+ {
+  "id": "0820-4",
+  "month": 8,
+  "day": 20,
+  "states": [
+   "GJ"
+  ],
+  "sector": "H",
+  "major": true,
+  "title": "Tainted liquor kills people in Bhavnagar in dry Gujarat; the toll later reaches 13",
+  "hi": "शराबबंदी वाले गुजरात के भावनगर में ज़हरीली शराब से मौतें; बाद में संख्या 13 हुई",
+  "url": "https://www.deccanchronicle.com/nation/gujarat-hooch-tragedy-death-toll-rises-to-13-13-arrested-1981520",
+  "added": "2026-12-30",
+  "detail": "The liquor contained methanol and was sold at Vartej. About 67 people drank it.",
+  "detailHi": "वर्तेज में बिकी इस शराब में मेथनॉल था। करीब 67 लोगों ने इसे पिया।",
+  "districts": [
+   "GJ:Bhavnagar"
+  ]
  },
  {
   "id": "0820-1",
@@ -1896,6 +2010,25 @@
   ]
  },
  {
+  "id": "0826-7",
+  "month": 8,
+  "day": 26,
+  "states": [
+   "WB"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A fire in a five-storey block in Howrah kills a 65-year-old woman",
+  "hi": "हावड़ा की पांच मंज़िला इमारत में आग, 65 साल की महिला की मौत",
+  "url": "https://www.deccanchronicle.com/amp/nation/65-year-old-woman-dies-in-howrah-building-fire-12-rescued-1982472",
+  "added": "2026-12-30",
+  "detail": "Twelve people were rescued at Ankurhati. Residents said a lack of water nearby slowed the firefighters.",
+  "detailHi": "अंकुरहाटी में 12 लोग बचाए गए। लोगों ने कहा कि पास में पानी न होने से आग बुझाने में देर हुई।",
+  "districts": [
+   "WB:Howrah"
+  ]
+ },
+ {
   "id": "0827-1",
   "month": 8,
   "day": 27,
@@ -2205,6 +2338,25 @@
   "detailUrl": "https://medicaldialogues.in/amp/news/education/medical-colleges/health-ministry-approval-to-aiims-rewari-for-50-mbbs-seats-admissions-to-begin-from-2026-academic-session-171786",
   "districts": [
    "HR:Rewari"
+  ]
+ },
+ {
+  "id": "0831-7",
+  "month": 8,
+  "day": 31,
+  "states": [
+   "WB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Border guards seize 125 gold biscuits worth nearly ₹25 crore in Nadia",
+  "hi": "नदिया में सीमा सुरक्षा बल ने करीब ₹25 करोड़ के 125 सोने के बिस्कुट पकड़े",
+  "url": "https://www.businesstoday.in/india/story/india-bangladesh-border-bsf-seizes-gold-biscuits-worth-rs25-crore-from-woman-552186-2026-08-31",
+  "added": "2026-12-30",
+  "detail": "They weighed about 15.6 kg and were found with a woman near the Bangladesh border.",
+  "detailHi": "इनका वज़न करीब 15.6 किलो था और ये बांग्लादेश सीमा के पास एक महिला से मिले।",
+  "districts": [
+   "WB:Nadia"
   ]
  },
  {

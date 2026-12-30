@@ -223,6 +223,25 @@
   ]
  },
  {
+  "id": "0104-3",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "AP"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Police in Guntur arrest 14 people in a raid on a cannabis network",
+  "hi": "गुंटूर पुलिस ने गांजा गिरोह पर छापे में 14 लोगों को गिरफ्तार किया",
+  "url": "https://www.deccanchronicle.com/southern-states/andhra-pradesh/guntur-police-bust-ganja-network-14-arrested-nearly-5-kg-seized-1928246",
+  "added": "2026-12-30",
+  "detail": "Nearly 5 kg was seized in Pedakakani. Four of the 14 are accused of selling it, ten of using it.",
+  "detailHi": "पेदाकाकानी में करीब 5 किलो गांजा मिला। 14 में से चार पर बेचने और दस पर सेवन का आरोप है।",
+  "districts": [
+   "AP:Guntur"
+  ]
+ },
+ {
   "id": "0105-1",
   "month": 1,
   "day": 5,
@@ -592,6 +611,26 @@
   "detailHi": "इसका स्तर BSL-4 है, जो सबसे ऊंचा है।",
   "districts": [
    "GJ:Gandhinagar"
+  ]
+ },
+ {
+  "id": "0113-4",
+  "month": 1,
+  "day": 13,
+  "states": [
+   "MN"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Security forces destroy about 95 acres of poppy in Chandel and Senapati",
+  "hi": "सुरक्षा बलों ने चंदेल और सेनापति में करीब 95 एकड़ अफीम की खेती नष्ट की",
+  "url": "https://www.indiatodayne.in/manipur/story/security-forces-destroy-95-acres-of-poppy-fields-across-senapati-and-chandel-in-manipur-1330963-2026-01-14",
+  "added": "2026-12-30",
+  "detail": "About 65 acres were in the Govok hills of Chandel and 30 in the Sadim hills of Senapati.",
+  "detailHi": "करीब 65 एकड़ चंदेल की गोवोक पहाड़ियों में और 30 एकड़ सेनापति की सादिम पहाड़ियों में थी।",
+  "districts": [
+   "MN:Senapati",
+   "MN:Chandel"
   ]
  },
  {
