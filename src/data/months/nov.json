@@ -484,6 +484,25 @@
   ]
  },
  {
+  "id": "1107-2",
+  "month": 11,
+  "day": 7,
+  "states": [
+   "PB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Police and the BSF find a drone and two pistols in fields near the border in Fazilka",
+  "hi": "फाज़िल्का में सीमा के पास खेतों से पुलिस और बीएसएफ को ड्रोन और दो पिस्तौल मिलीं",
+  "url": "https://www.tribuneindia.com/news/bathinda/drone-pistols-recovered-from-fields-near-border-meth-haul-in-fazilka",
+  "added": "2026-12-30",
+  "detail": "They were near Dona Sikandri village. Police suspect they were smuggled from Pakistan.",
+  "detailHi": "ये दोना सिकंदरी गांव के पास थे। पुलिस को शक है कि ये पाकिस्तान से तस्करी कर लाए गए।",
+  "districts": [
+   "PB:Fazilka"
+  ]
+ },
+ {
   "id": "1108-1",
   "month": 11,
   "day": 8,
@@ -549,6 +568,26 @@
   "detailHi": "इनमें एक रेडियल सड़क, लिफ्ट सिंचाई योजना और कृषि कॉलेज शामिल हैं।",
   "districts": [
    "TS:Vikarabad"
+  ]
+ },
+ {
+  "id": "1109-3",
+  "month": 11,
+  "day": 9,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Nine road accidents in Uttar Pradesh kill 22 people on the day after Diwali",
+  "hi": "दिवाली के अगले दिन उत्तर प्रदेश में नौ सड़क हादसों में 22 लोगों की मौत",
+  "url": "https://www.siasat.com/22-killed-64-injured-in-up-road-accidents-after-diwali-3572780/amp/",
+  "added": "2026-12-30",
+  "detail": "Seven died in Muzaffarnagar and three in Jalaun. Across the state 64 people were hurt.",
+  "detailHi": "सात मौतें मुज़फ्फरनगर में और तीन जालौन में हुईं। पूरे राज्य में 64 लोग घायल हुए।",
+  "districts": [
+   "UP:Muzaffarnagar",
+   "UP:Jalaun"
   ]
  },
  {
@@ -1123,6 +1162,25 @@
   ]
  },
  {
+  "id": "1115-5",
+  "month": 11,
+  "day": 15,
+  "states": [
+   "PB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Armed men take a car at gunpoint near Pathankot, setting off a security alert",
+  "hi": "पठानकोट के पास हथियारबंद लोगों ने बंदूक दिखाकर कार छीनी, सुरक्षा अलर्ट जारी",
+  "url": "https://www.tribuneindia.com/news/punjab/carjacking-in-punjabs-pathankot-triggers-security-alert",
+  "added": "2026-12-30",
+  "detail": "The alert reached Himachal Pradesh and Jammu and Kashmir. Police said there was no terror link.",
+  "detailHi": "अलर्ट हिमाचल प्रदेश और जम्मू-कश्मीर तक गया। पुलिस ने आतंकी संबंध से इनकार किया।",
+  "districts": [
+   "PB:Pathankot"
+  ]
+ },
+ {
   "id": "1116-1",
   "month": 11,
   "day": 16,
@@ -1241,6 +1299,45 @@
   "added": "2026-12-27",
   "districts": [
    "JK:Kulgam"
+  ]
+ },
+ {
+  "id": "1118-2",
+  "month": 11,
+  "day": 18,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Unidentified vehicles hit two motorcycles in Etawah, killing four people",
+  "hi": "इटावा में अज्ञात गाड़ियों ने दो बाइकों को टक्कर मारी, चार की मौत",
+  "url": "https://theprint.in/india/four-killed-in-two-accidents-in-ups-etawah/3102548/",
+  "added": "2026-12-30",
+  "detail": "Both crashes were on the Etawah-Kanpur highway. A one-year-old girl was hurt.",
+  "detailHi": "दोनों हादसे इटावा-कानपुर राजमार्ग पर हुए। एक साल की बच्ची घायल हुई।",
+  "districts": [
+   "UP:Etawah",
+   "UP:Kanpur Nagar"
+  ]
+ },
+ {
+  "id": "1118-3",
+  "month": 11,
+  "day": 18,
+  "states": [
+   "BR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Car falls into a canal in Araria, killing six people returning from a wedding ceremony",
+  "hi": "अररिया में कार नहर में गिरी, शादी की रस्म से लौट रहे छह लोगों की मौत",
+  "url": "https://telanganatoday.com/six-killed-one-injured-as-car-falls-into-canal-in-bihars-araria",
+  "added": "2026-12-30",
+  "detail": "It happened at night at Bidi bridge in the Tarabari area. One person was hurt.",
+  "detailHi": "हादसा रात में ताराबाड़ी इलाके के बीड़ी पुल पर हुआ। एक व्यक्ति घायल हुआ।",
+  "districts": [
+   "BR:Araria"
   ]
  },
  {
@@ -1600,6 +1697,27 @@
   ]
  },
  {
+  "id": "1124-5",
+  "month": 11,
+  "day": 24,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Truck rams a parked school bus in Kannauj, killing four children",
+  "hi": "कन्नौज में खड़ी स्कूल बस से ट्रक टकराया, चार बच्चों की मौत",
+  "url": "https://www.deccanherald.com/india/uttar-pradesh/4-children-killed-32-injured-as-truck-rams-stationary-school-bus-in-ups-kannauj-4229218",
+  "added": "2026-12-30",
+  "detail": "Of the 32 injured, 24 were pupils. The bus was standing at the edge of the Agra-Lucknow Expressway near Thathia.",
+  "detailHi": "32 घायलों में 24 छात्र थे। बस ठठिया के पास आगरा-लखनऊ एक्सप्रेसवे के किनारे खड़ी थी।",
+  "districts": [
+   "UP:Kannauj",
+   "UP:Lucknow",
+   "UP:Agra"
+  ]
+ },
+ {
   "id": "1125-1",
   "month": 11,
   "day": 25,
@@ -1632,6 +1750,8 @@
   "hi": "तिरुवल्लूर के कामराजर बंदरगाह को ₹4,288 करोड़ का कंटेनर टर्मिनल",
   "url": "https://newsonair.gov.in/cabinet-approves-%E2%82%B911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
   "added": "2026-12-27",
+  "detail": "It will be the port's second container terminal, on 111 acres. It is planned to handle 20 lakh standard containers a year.",
+  "detailHi": "यह बंदरगाह का दूसरा कंटेनर टर्मिनल होगा, जो 111 एकड़ में बनेगा। इसकी क्षमता साल में 20 लाख मानक कंटेनर रखी गई है।",
   "districts": [
    "TN:Thiruvallur"
   ]
@@ -1648,7 +1768,9 @@
   "title": "Cabinet approves ₹11,000 crore to make construction machines in India",
   "hi": "कैबिनेट ने देश में निर्माण मशीनें बनाने के लिए ₹11,000 करोड़ मंज़ूर किए",
   "url": "https://newsonair.gov.in/cabinet-approves-%E2%82%B911000-crore-scheme-to-boost-construction-equipment-manufacturing/",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It runs for eight years, to 2033-34. It covers seven kinds of machine that are mostly imported, such as cranes and tunnel borers.",
+  "detailHi": "यह योजना आठ साल, 2033-34 तक चलेगी। इसमें क्रेन और सुरंग खोदने वाली मशीन जैसी सात तरह की मशीनें हैं, जो ज़्यादातर बाहर से आती हैं।"
  },
  {
   "id": "1125-4",
@@ -1722,6 +1844,26 @@
   "detailUrl": "https://www.drishtiias.com/state-pcs-current-affairs/nitin-gadkari-announces-highway-projects-for-west-bengal",
   "districts": [
    "WB:Purba Medinipur"
+  ]
+ },
+ {
+  "id": "1126-4",
+  "month": 11,
+  "day": 26,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Two road crashes in Hathras and Etah kill six people",
+  "hi": "हाथरस और एटा में दो सड़क हादसों में छह लोगों की मौत",
+  "url": "https://www.deccanherald.com/india/uttar-pradesh/six-killed-including-2-kids-in-separate-road-accidents-in-ups-hathras-etah-4232821",
+  "added": "2026-12-30",
+  "detail": "Three died when a goods vehicle hit an electric auto-rickshaw near Sasni. In Etah a pickup killed a father and his two children.",
+  "detailHi": "सासनी के पास मालवाहक गाड़ी के ई-ऑटो से टकराने पर तीन की मौत हुई। एटा में पिकअप ने पिता और दो बच्चों की जान ली।",
+  "districts": [
+   "UP:Hathras",
+   "UP:Etah"
   ]
  },
  {

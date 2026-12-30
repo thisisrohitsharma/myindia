@@ -284,6 +284,25 @@
   ]
  },
  {
+  "id": "0903-3",
+  "month": 9,
+  "day": 3,
+  "states": [
+   "AS"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "Irrigation workers in Morigaon are trained to respond to disasters",
+  "hi": "मोरीगांव में सिंचाई कर्मचारियों को आपदा से निपटने का प्रशिक्षण मिला",
+  "url": "https://www.indiatodayne.in/assam/story/disaster-response-training-held-for-irrigation-staff-in-assams-morigaon-1446488-2026-09-03",
+  "added": "2026-12-30",
+  "detail": "The training was held at Gandhi Bhawan. It was for staff of the irrigation department.",
+  "detailHi": "प्रशिक्षण गांधी भवन में हुआ। यह सिंचाई विभाग के कर्मचारियों के लिए था।",
+  "districts": [
+   "AS:Morigaon"
+  ]
+ },
+ {
   "id": "0904-1",
   "month": 9,
   "day": 4,
@@ -543,6 +562,26 @@
   ]
  },
  {
+  "id": "0906-4",
+  "month": 9,
+  "day": 6,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A bus with 32 pilgrims overturns in Baghpat, killing four",
+  "hi": "बागपत में 32 श्रद्धालुओं की बस पलटी, चार की मौत",
+  "url": "https://www.indiatvnews.com/uttar-pradesh/bus-carrying-32-pilgrims-overturns-in-baghpat-many-killed-several-injured-latest-updates-2026-09-07-1053515",
+  "added": "2026-12-30",
+  "detail": "It hit a divider on the Eastern Peripheral Expressway after midnight. They were going from Rajasthan to Budaun.",
+  "detailHi": "आधी रात के बाद बस ईस्टर्न पेरिफेरल एक्सप्रेसवे पर डिवाइडर से टकराई। वे राजस्थान से बदायूं जा रहे थे।",
+  "districts": [
+   "UP:Baghpat",
+   "UP:Budaun"
+  ]
+ },
+ {
   "id": "0907-2",
   "month": 9,
   "day": 7,
@@ -653,6 +692,25 @@
    "KA:Chikkaballapura",
    "KA:Bengaluru Urban",
    "KA:Kolar"
+  ]
+ },
+ {
+  "id": "0907-7",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "AS"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Seventy-three houses are pulled down in an eviction drive in Goalpara",
+  "hi": "गोलपारा में बेदखली अभियान में 73 घर तोड़े गए",
+  "url": "https://nenews.in/assam/eviction-drive-in-assams-goalpara-leaves-73-families-displaced-across-five-villages/63436/",
+  "added": "2026-12-30",
+  "detail": "Officials said the houses stood on farm land and blocked drains. Some families said a river had washed away their earlier homes.",
+  "detailHi": "अधिकारियों ने कहा कि घर खेती की ज़मीन पर थे और नाले रोक रहे थे। कुछ परिवारों ने कहा कि नदी उनके पुराने घर बहा ले गई थी।",
+  "districts": [
+   "AS:Goalpara"
   ]
  },
  {
@@ -1547,6 +1605,25 @@
   "added": "2026-12-28",
   "detail": "It is ₹5,000 to ₹22,000 on top of the Centre's aid.",
   "detailHi": "यह केंद्र की मदद के ऊपर ₹5,000 से ₹22,000 है।"
+ },
+ {
+  "id": "0921-5",
+  "month": 9,
+  "day": 21,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Fire at a tyre oil factory in Kanpur Dehat kills two workers",
+  "hi": "कानपुर देहात में टायर से तेल बनाने वाली फैक्टरी में आग, दो मज़दूरों की मौत",
+  "url": "https://theprint.in/india/two-workers-killed-in-fire-at-tyre-oil-factory-in-up/3049255/",
+  "added": "2026-12-30",
+  "detail": "The two were on a tank almost 30 feet high when the fire broke out, and fell. Five other people escaped.",
+  "detailHi": "आग लगने के समय दोनों करीब 30 फुट ऊंची टंकी पर थे और गिर गए। पांच दूसरे लोग बच निकले।",
+  "districts": [
+   "UP:Kanpur Dehat"
+  ]
  },
  {
   "id": "0922-1",

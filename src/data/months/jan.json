@@ -84,7 +84,9 @@
   "title": "Nifty 50 closes at a record 26,328.55, a level it does not reach again by late December",
   "hi": "निफ्टी 50 रिकॉर्ड 26,328.55 पर बंद; दिसंबर के आखिर तक यह स्तर दोबारा नहीं आया",
   "url": "https://www.siasat.com/nifty-sensex-2026-10-yr-winning-streak-set-to-end-after-wild-ride-3607694/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Its lowest close of the year was 22,231.80, on 8 October. On 24 December it stood about 3.2% below the end of 2025.",
+  "detailHi": "साल का सबसे निचला बंद स्तर 8 अक्टूबर को 22,231.80 रहा। 24 दिसंबर को यह 2025 के अंत से करीब 3.2% नीचे था।"
  },
  {
   "id": "0102-3",
@@ -199,6 +201,25 @@
   "detailHi": "उन्होंने वीडियो लिंक से उद्घाटन किया। यह 72वां संस्करण है।",
   "districts": [
    "UP:Varanasi"
+  ]
+ },
+ {
+  "id": "0104-2",
+  "month": 1,
+  "day": 4,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Wild elephants kill three people in Hojai in the first days of the year",
+  "hi": "साल के पहले दिनों में होजाई में जंगली हाथियों ने तीन लोगों की जान ली",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/3-deaths-in-4-days-of-2026-due-to-human-elephant-conflict-in-hojai",
+  "added": "2026-12-30",
+  "detail": "The report covers the first four days of January. It links the attacks to a lack of food in the forest in winter.",
+  "detailHi": "यह खबर जनवरी के पहले चार दिनों की है। इसमें हमलों की वजह सर्दी में जंगल में खाने की कमी बताई गई।",
+  "districts": [
+   "AS:Hojai"
   ]
  },
  {
@@ -1203,6 +1224,25 @@
   "hi": "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौता पूरा किया (हस्ताक्षर 16 दिसंबर को)",
   "url": "https://www.bbc.com/news/articles/crrnee01r9jo",
   "added": "2026-12-27"
+ },
+ {
+  "id": "0127-2",
+  "month": 1,
+  "day": 27,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth ₹391 crore are opened or started in Madhubani",
+  "hi": "मधुबनी में ₹391 करोड़ की परियोजनाओं का उद्घाटन या शिलान्यास",
+  "url": "https://www.lokmattimes.com/national/bihar-nitish-kumar-lays-foundation-of-rs-391-crore-development-projects-in-madhubani/amp",
+  "added": "2026-12-30",
+  "detail": "There were 101 new projects worth ₹298 crore and 294 finished ones worth ₹93 crore.",
+  "detailHi": "इनमें ₹298 करोड़ की 101 नई और ₹93 करोड़ की 294 पूरी परियोजनाएं थीं।",
+  "districts": [
+   "BR:Madhubani"
+  ]
  },
  {
   "id": "0128-1",

@@ -247,3 +247,5 @@ Kabirdham|CG|Kabeerdham
 Bemetara|CG|Bametara
 Roing|AR|Lower Dibang Valley
 Devanahalli|KA|Bengaluru Rural
+Nawanshahr|PB|Shahid Bhagat Singh Nagar
+Anandpur Sahib|PB|Rupnagar

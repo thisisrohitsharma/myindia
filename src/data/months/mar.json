@@ -103,6 +103,25 @@
   "detailUrl": "https://wnn.world-nuclear.org/articles/cameco-and-india-sign-new-uranium-supply-agreement"
  },
  {
+  "id": "0302-3",
+  "month": 3,
+  "day": 2,
+  "states": [
+   "PB"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Punjab announces a permanent tent city at Anandpur Sahib for the Hola Mohalla festival",
+  "hi": "पंजाब ने होला मोहल्ला के लिए आनंदपुर साहिब में स्थायी टेंट सिटी की घोषणा की",
+  "url": "https://www.rozanaspokesman.com/news/punjab/030326/punjab-unveils-indias-first-permanent-all-weather-tent-city-for-hol.html",
+  "added": "2026-12-30",
+  "detail": "The town is in Rupnagar district. The tents are meant for use in all seasons.",
+  "detailHi": "यह शहर रूपनगर ज़िले में है। टेंट हर मौसम में इस्तेमाल के लिए हैं।",
+  "districts": [
+   "PB:Rupnagar"
+  ]
+ },
+ {
   "id": "0303-1",
   "month": 3,
   "day": 3,
@@ -256,6 +275,25 @@
   "detail": "The two are shown as a woman and a man collecting census data. Four digital tools came out the same day.",
   "detailHi": "दोनों को जनगणना करने वाली महिला और पुरुष के रूप में दिखाया गया है। उसी दिन चार डिजिटल टूल भी जारी हुए।",
   "detailUrl": "https://assamtribune.com/centre-unveils-mascots-digital-tools-for-indias-1st-fully-digital-census-2027"
+ },
+ {
+  "id": "0305-6",
+  "month": 3,
+  "day": 5,
+  "states": [
+   "BR"
+  ],
+  "sector": "D",
+  "major": false,
+  "title": "Residents of Kishanganj oppose a plan to take about 250 acres for an Army base",
+  "hi": "किशनगंज में सेना के अड्डे के लिए करीब 250 एकड़ लेने की योजना का लोगों ने विरोध किया",
+  "url": "https://swarajyamag.com/amp/story/news-brief/army-land-acquisition-plan-in-bihars-kishanganj-draws-protests-from-residents-opposition-leaders",
+  "added": "2026-12-30",
+  "detail": "They say the land has homes, farms and places of worship. Officials say a base there would help guard the borders; no final order had been issued.",
+  "detailHi": "उनका कहना है कि ज़मीन पर घर, खेत और धार्मिक स्थल हैं। अधिकारियों के अनुसार अड्डे से सीमा की सुरक्षा में मदद मिलेगी; अंतिम आदेश जारी नहीं हुआ था।",
+  "districts": [
+   "BR:Kishanganj"
+  ]
  },
  {
   "id": "0306-1",
@@ -704,7 +742,9 @@
   "title": "The Andaman police school at Prothrapur becomes a training institute named after Netaji",
   "hi": "प्रोथरापुर का अंडमान पुलिस स्कूल नेताजी के नाम पर प्रशिक्षण संस्थान बना",
   "url": "https://andamansheekha.com/?p=153170",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "It will train new sub-inspectors and promoted assistant sub-inspectors. It has a firing range and a firearm simulator.",
+  "detailHi": "यहां नए सब-इंस्पेक्टरों और पदोन्नत एएसआई को प्रशिक्षण मिलेगा। इसमें फायरिंग रेंज और हथियार सिम्युलेटर है।"
  },
  {
   "id": "0313-3",
@@ -830,6 +870,26 @@
    "WB:Birbhum",
    "WB:Bankura",
    "WB:Hooghly"
+  ]
+ },
+ {
+  "id": "0314-4",
+  "month": 3,
+  "day": 14,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Begusarai and Sheikhpura get projects worth about ₹480 crore",
+  "hi": "बेगूसराय और शेखपुरा को करीब ₹480 करोड़ की परियोजनाएं",
+  "url": "https://newsarenaindia.com/states/nitish-unveils-480-crore-projects-during-samridhi-yatra/72237",
+  "added": "2026-12-30",
+  "detail": "Sheikhpura's share was about ₹206 crore: 196 finished works and 120 new ones.",
+  "detailHi": "शेखपुरा का हिस्सा करीब ₹206 करोड़ था: 196 पूरे और 120 नए काम।",
+  "districts": [
+   "BR:Sheikhpura",
+   "BR:Begusarai"
   ]
  },
  {
@@ -1010,6 +1070,25 @@
   ]
  },
  {
+  "id": "0317-4",
+  "month": 3,
+  "day": 17,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Banka gets projects worth about ₹709 crore",
+  "hi": "बांका को करीब ₹709 करोड़ की परियोजनाएं",
+  "url": "https://theprint.in/india/nitish-kumar-launches-projects-worth-rs-1151-crore-in-bhagalpur-banka-districts/2881878",
+  "added": "2026-12-30",
+  "detail": "There were 497 schemes, 278 of them finished. They include a power substation at Amarpur and wider state roads.",
+  "detailHi": "कुल 497 योजनाएं थीं, जिनमें 278 पूरी हो चुकी थीं। इनमें अमरपुर का बिजली सबस्टेशन और राज्य सड़कों का सुधार शामिल है।",
+  "districts": [
+   "BR:Banka"
+  ]
+ },
+ {
   "id": "0318-1",
   "month": 3,
   "day": 18,
@@ -1128,6 +1207,26 @@
   "detailHi": "टैंकर में सवार दूसरा व्यक्ति बच निकला। जलता ईंधन सड़क पर कई मीटर तक फैला।",
   "districts": [
    "RJ:Jalore"
+  ]
+ },
+ {
+  "id": "0318-8",
+  "month": 3,
+  "day": 18,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects worth about ₹1,213 crore are opened or started in Jamui and Nawada",
+  "hi": "जमुई और नवादा में करीब ₹1,213 करोड़ की परियोजनाओं का उद्घाटन या शिलान्यास",
+  "url": "https://dailypioneer.com/india/bihar-cm-unveils-projects-worth-rs-1213-crore-in-jamui-nawada-districts",
+  "added": "2026-12-30",
+  "detail": "Jamui's share was 370 projects worth ₹914 crore. Nawada had 37 finished works and 21 new ones.",
+  "detailHi": "जमुई का हिस्सा ₹914 करोड़ की 370 परियोजनाएं था। नवादा में 37 पूरे और 21 नए काम थे।",
+  "districts": [
+   "BR:Nawada",
+   "BR:Jamui"
   ]
  },
  {
@@ -1344,6 +1443,26 @@
   ]
  },
  {
+  "id": "0323-3",
+  "month": 3,
+  "day": 23,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects are opened or started in Arwal and Jehanabad during Nitish Kumar's tour of Bihar",
+  "hi": "नीतीश कुमार की बिहार यात्रा में अरवल और जहानाबाद में कई परियोजनाएं शुरू",
+  "url": "https://www.lokmattimes.com/national/nitish-kumar-inaugurates-several-projects-during-the-samridhi-yatra-in-jehanabad-and-arwal/amp",
+  "added": "2026-12-30",
+  "detail": "Arwal had 250 finished works and 22 new ones. In Jehanabad 88 finished works cost ₹70 crore.",
+  "detailHi": "अरवल में 250 पूरे और 22 नए काम थे। जहानाबाद में 88 पूरे कामों पर ₹70 करोड़ लगे।",
+  "districts": [
+   "BR:Jehanabad",
+   "BR:Arwal"
+  ]
+ },
+ {
   "id": "0324-1",
   "month": 3,
   "day": 24,
@@ -1495,6 +1614,25 @@
   ]
  },
  {
+  "id": "0327-3",
+  "month": 3,
+  "day": 27,
+  "states": [
+   "UP"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A leopard kills a 57-year-old woman in Bijnor",
+  "hi": "बिजनौर में 57 साल की महिला को तेंदुए ने मार डाला",
+  "url": "https://www.siasat.com/57-year-old-woman-mauled-to-death-by-leopard-in-up-village-locals-hold-protest-3442052/",
+  "added": "2026-12-30",
+  "detail": "It happened at Hidayatpur Chauhadwala in the Afzalgarh area. People blocked a road in protest, and a cage was set.",
+  "detailHi": "घटना अफज़लगढ़ इलाके के हिदायतपुर चौहड़वाला में हुई। लोगों ने विरोध में सड़क रोकी और पिंजरा लगाया गया।",
+  "districts": [
+   "UP:Bijnor"
+  ]
+ },
+ {
   "id": "0328-1",
   "month": 3,
   "day": 28,
@@ -1560,6 +1698,25 @@
   "added": "2026-12-27",
   "districts": [
    "TN:Chennai"
+  ]
+ },
+ {
+  "id": "0329-2",
+  "month": 3,
+  "day": 29,
+  "states": [
+   "PB"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "House under repair collapses in Barnala district, killing three labourers",
+  "hi": "बरनाला ज़िले में मरम्मत के दौरान घर गिरा, तीन मज़दूरों की मौत",
+  "url": "https://newsarenaindia.com/states/three-workers-dead-in-barnala-house-collapse/73436",
+  "added": "2026-12-30",
+  "detail": "It happened early in the morning in Pharwahi village. A private contractor was doing the work.",
+  "detailHi": "हादसा सुबह-सुबह फरवाही गांव में हुआ। काम एक निजी ठेकेदार करा रहा था।",
+  "districts": [
+   "PB:Barnala"
   ]
  },
  {

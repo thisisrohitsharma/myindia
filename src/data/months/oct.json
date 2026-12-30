@@ -250,6 +250,26 @@
   ]
  },
  {
+  "id": "1005-5",
+  "month": 10,
+  "day": 5,
+  "states": [
+   "PB"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A bus from Manali to Amritsar overturns in Nawanshahr, killing four people",
+  "hi": "मनाली से अमृतसर जा रही बस नवांशहर में पलटी, चार की मौत",
+  "url": "https://dailypioneer.com/news/punjab-bus-overturns-four-killed-17-injured",
+  "added": "2026-12-30",
+  "detail": "About 40 people were on board, several of them students. Police said the driver seemed to have lost control.",
+  "detailHi": "बस में करीब 40 लोग थे, जिनमें कई छात्र थे। पुलिस के अनुसार ड्राइवर का नियंत्रण छूटा लगता है।",
+  "districts": [
+   "PB:Shahid Bhagat Singh Nagar",
+   "PB:Amritsar"
+  ]
+ },
+ {
   "id": "1006-1",
   "month": 10,
   "day": 6,
@@ -1344,6 +1364,8 @@
   "hi": "कुल्लू में ₹206 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
   "url": "https://www.uniindia.com/north-india/himachal-cm-25-projects-rs-206-crore-kullu-rural-development/226335",
   "added": "2026-12-28",
+  "detail": "There were 25 projects. The chief minister spoke at a public meeting in Bajaura.",
+  "detailHi": "कुल 25 परियोजनाएं थीं। मुख्यमंत्री ने बजौरा में जनसभा की।",
   "districts": [
    "HP:Kullu"
   ]

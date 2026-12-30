@@ -625,7 +625,12 @@
   "title": "Chief Minister Bhagwant Mann says PM Modi announced nothing for Punjab on his visit",
   "hi": "मुख्यमंत्री भगवंत मान ने कहा कि दौरे पर प्रधानमंत्री मोदी ने पंजाब को कुछ नहीं दिया",
   "url": "https://theprint.in/india/modi-gave-nothing-to-punjab-during-his-visit-mann/3122324/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The PM had spoken in Moga. Mann said he did not mention farmers' debt, river waters or pending funds.",
+  "detailHi": "पीएम ने मोगा में भाषण दिया था। मान ने कहा कि उन्होंने किसानों के कर्ज़, नदी के पानी या बकाया पैसे का ज़िक्र नहीं किया।",
+  "districts": [
+   "PB:Moga"
+  ]
  },
  {
   "id": "1209-3",
@@ -956,6 +961,8 @@
   "hi": "गुजरात के मेहसाणा में गुरुद्वारा गिराए जाने का मामला मान ने पंजाब के राज्यपाल के सामने उठाया",
   "url": "https://theprint.in/india/gujarat-gurdwara-row-mann-meets-punjab-guv-seeks-punishment-in-sacrilege-incident/3125255/",
   "added": "2026-12-27",
+  "detail": "He asked for a police case. Gujarat had suspended a city official and given land for a new gurdwara.",
+  "detailHi": "उन्होंने पुलिस केस की मांग की। गुजरात ने नगरपालिका के एक अधिकारी को निलंबित किया और नए गुरुद्वारे के लिए ज़मीन दी थी।",
   "districts": [
    "GJ:Mehsana"
   ]
@@ -1026,6 +1033,25 @@
   "added": "2026-12-28",
   "detail": "Onion prices rose 117.87% while tomatoes fell 19.23%.",
   "detailHi": "प्याज़ 117.87% महंगा और टमाटर 19.23% सस्ता हुआ।"
+ },
+ {
+  "id": "1214-4",
+  "month": 12,
+  "day": 14,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "About 1,000 families in Hailakandi start getting notices to leave a reserved forest",
+  "hi": "हैलाकांदी में करीब 1,000 परिवारों को आरक्षित वन खाली करने के नोटिस मिलने शुरू",
+  "url": "https://www.sentinelassam.com/north-east-india-news/assam-news/assam-1000-families-served-eviction-notices-in-hailakandi",
+  "added": "2026-12-30",
+  "detail": "The land is about 961 hectares in seven villages. Two opposition parties, the Congress and Raijor Dal, are against it.",
+  "detailHi": "ज़मीन सात गांवों में करीब 961 हेक्टेयर है। दो विपक्षी दल, कांग्रेस और रायजोर दल, इसके खिलाफ हैं।",
+  "districts": [
+   "AS:Hailakandi"
+  ]
  },
  {
   "id": "1215-1",
@@ -1395,6 +1421,8 @@
   "hi": "शहरी ज़मीन के नक्शे के काम के लिए चंडीगढ़ को राज्य श्रेणी का रजत पुरस्कार",
   "url": "https://newsonair.gov.in/chandigarh-administration-receives-naksha-achiever-award-at-national-symposium/",
   "added": "2026-12-28",
+  "detail": "The award is for the central NAKSHA pilot. Nagaland, Uttarakhand and Kerala were in the same group of winners.",
+  "detailHi": "यह पुरस्कार केंद्र की नक्शा पायलट योजना के लिए है। इसी समूह में नागालैंड, उत्तराखंड और केरल भी विजेता रहे।",
   "districts": [
    "CH:Chandigarh"
   ]

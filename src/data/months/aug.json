@@ -114,6 +114,25 @@
   ]
  },
  {
+  "id": "0802-3",
+  "month": 8,
+  "day": 2,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A wild elephant kills a woman fetching river water for a ritual in West Karbi Anglong",
+  "hi": "पश्चिम कार्बी आंगलोंग में पूजा के लिए नदी का पानी लेने जा रही महिला को जंगली हाथी ने मारा",
+  "url": "https://www.indiatodayne.in/assam/story/woman-killed-in-wild-elephant-attack-in-assams-west-karbi-anglong-1433018-2026-08-03",
+  "added": "2026-12-30",
+  "detail": "It happened at about 11 pm at Bor Matikhola. The water was for the Bol Bam rites.",
+  "detailHi": "घटना रात करीब 11 बजे बोर माटीखोला में हुई। पानी बोल बम पूजा के लिए था।",
+  "districts": [
+   "AS:West Karbi Anglong"
+  ]
+ },
+ {
   "id": "0803-2",
   "month": 8,
   "day": 3,
@@ -521,6 +540,27 @@
   "detail": "The safari began on 7 October with six vehicles.",
   "detailHi": "सफारी 7 अक्टूबर को छह वाहनों के साथ शुरू हुई।",
   "detailUrl": "https://theprint.in/india/ladakh-launches-indias-first-high-altitude-snow-leopard-wildlife-safari/3064832/"
+ },
+ {
+  "id": "0806-6",
+  "month": 8,
+  "day": 6,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Floods still affect over 1.68 lakh people in 15 districts of Assam",
+  "hi": "असम के 15 ज़िलों में 1.68 लाख से ज़्यादा लोग अब भी बाढ़ से प्रभावित",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/08/shillong.pdf",
+  "added": "2026-12-30",
+  "detail": "Golaghat is worst hit, with about 54,000 people. Kamrup and Darrang are also on the list; 97 people have died this year.",
+  "detailHi": "गोलाघाट सबसे ज़्यादा प्रभावित है, जहां करीब 54,000 लोग हैं। कामरूप और दरांग भी सूची में हैं; इस साल 97 लोगों की मौत हुई है।",
+  "districts": [
+   "AS:Golaghat",
+   "AS:Darrang",
+   "AS:Kamrup"
+  ]
  },
  {
   "id": "0807-1",

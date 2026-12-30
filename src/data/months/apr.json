@@ -1198,6 +1198,25 @@
   "detailUrl": "https://www.rbi.org.in/scripts/bs_pressreleasedisplay.aspx/BS_PressReleaseDisplay.aspx?prid=62621"
  },
  {
+  "id": "0424-2",
+  "month": 4,
+  "day": 24,
+  "states": [
+   "PB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Eleven drones and over 10 kg of heroin are found within days along the Ferozepur border",
+  "hi": "फिरोज़पुर सीमा पर कुछ ही दिनों में 11 ड्रोन और 10 किलो से ज़्यादा हेरोइन मिली",
+  "url": "https://www.tribuneindia.com/news/punjab/ferozepur-drone-surge-along-indo-pak-border-raises-security-alarm/",
+  "added": "2026-12-30",
+  "detail": "One find near Kohala village on 13 April held 6.93 kg. Police have put up systems to stop drones.",
+  "detailHi": "13 अप्रैल को कोहाला गांव के पास एक बार में 6.93 किलो मिली। पुलिस ने ड्रोन रोकने के सिस्टम लगाए हैं।",
+  "districts": [
+   "PB:Ferozepur"
+  ]
+ },
+ {
   "id": "0425-1",
   "month": 4,
   "day": 25,

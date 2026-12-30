@@ -6,10 +6,10 @@ As of 30 December 2026.
 
 | | Before this round | Now |
 |---|---|---|
-| Events | 823 | 1265 |
+| Events | 823 | 1300 |
 | Days with an event | 359 | 363 |
-| Districts named by an event | 191 of 724 | 613 of 724 |
-| Events with a second line of detail | 417 | 958 |
+| Districts named by an event | 191 of 724 | 649 of 724 |
+| Events with a second line of detail | 417 | 1005 |
 
 Days still empty: 30/12, 31/12. The last two had not ended when this was written.
 
@@ -17,13 +17,13 @@ Days still empty: 30/12, 31/12. The last two had not ended when this was written
 |---|---|
 | Economy | 168 |
 | Politics | 108 |
-| Accidents, disasters | 118 |
-| Infrastructure | 191 |
-| Defence | 77 |
-| Society, education | 79 |
-| Law, crime | 68 |
-| Culture, film | 95 |
-| Environment | 103 |
+| Accidents, disasters | 129 |
+| Infrastructure | 200 |
+| Defence | 78 |
+| Society, education | 81 |
+| Law, crime | 73 |
+| Culture, film | 96 |
+| Environment | 109 |
 | World, trade | 53 |
 | Sport | 70 |
 | Startups, tech | 48 |
@@ -169,6 +169,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 - Round 22 entries dated by the day of the report, because the source gives no event day: Biaora rain (12 August), tiger cubs from Seoni (5 February) and the Bandhavgarh elephant study (2 September). The Pachmarhi festival (25 December) and the Harda visit (9 October) rest on reports published before the events.
 - Round 23, 30 December. Tolls brought up to later counts: Cuttack hospital fire (11; one report says 12), Satna bus (27, with 13 injured), Gumla tanker (11) and the Sangam Vihar bus (8). The Chinakuri mine entry now says 42 confirmed dead, with others missing, in place of "at least 50 reported killed".
 - Round 23 entries dated by the day of the report: Lower Siang projects (6 February) and the Longding arrest (20 February). The Saja projects (3 December) and the relics at Namsai (14 November) rest on reports published before or as the events were due. The Bidar entry is dated by the day in the assembly, not the day of the killing.
+- Round 24, 30 December. Every district of Uttar Pradesh, Bihar and Punjab now has an entry, and in Assam only South Salmara Mankachar has none. Entries dated by the day of the report: the Hojai elephant deaths (first four days of January), the Ferozepur drone finds (24 April) and the Kishanganj land protest (5 March).
 - 12 entries, none of them big ones, still rest on exam-preparation sites that summarise news. In a check of 345 entries against original sources, 90 needed a correction, so expect more errors among the rest. Check these first if you plan to quote them.
 - Some entries were announced in advance and say "due", "set to" or "scheduled". Their outcome was not confirmed.
 - Source links were collected with each entry, and most were not opened one by one.
@@ -177,7 +178,7 @@ Two dates still rest on exam-preparation sites even though the facts now have or
 ## Still open
 
 1. 30 and 31 December, once those days are over.
-2. The second line for 307 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
+2. The second line for 295 events. Many are on news sites that the build machine cannot open, so these need another source or a person to read them.
 3. Dadra and Nagar Haveli and Daman and Diu has three events. Two searches returned mostly older news.
 4. Sensex closes after 19 October, and vegetable prices in rupees by month.
 5. Tennis, more esports, and confirmed CERT-In figures.

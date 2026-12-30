@@ -569,6 +569,25 @@
   ]
  },
  {
+  "id": "0211-2",
+  "month": 2,
+  "day": 11,
+  "states": [
+   "AS"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Nalbari gets a sports stadium, a convention centre and a new district office",
+  "hi": "नलबाड़ी को स्टेडियम, सम्मेलन केंद्र और नया ज़िला कार्यालय मिला",
+  "url": "https://www.indiatodayne.in/assam/story/assam-cm-dedicates-convention-centre-dc-office-and-international-standard-sports-stadium-in-nalbari-launches-states-first-athletics-academy-1344773-2026-02-11",
+  "added": "2026-12-30",
+  "detail": "The stadium cost ₹58.22 crore. Assam's first athletics academy starts there.",
+  "detailHi": "स्टेडियम पर ₹58.22 करोड़ लगे। असम की पहली एथलेटिक्स अकादमी वहीं शुरू हुई।",
+  "districts": [
+   "AS:Nalbari"
+  ]
+ },
+ {
   "id": "0212-1",
   "month": 2,
   "day": 12,
@@ -1137,7 +1156,9 @@
   "title": "India and Brazil agree to work together on critical minerals and rare earths",
   "hi": "भारत और ब्राज़ील अहम खनिजों और रेयर अर्थ पर साथ काम करने को राज़ी",
   "url": "https://www.aljazeera.com/news/2026/2/21/india-brazil-sign-critical-minerals-deal-as-partners-seek-trade-growth",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "Nine other agreements were signed, from digital work to health. PM Modi set a goal of over $20 billion in trade within five years.",
+  "detailHi": "डिजिटल से स्वास्थ्य तक नौ और समझौते हुए। पीएम मोदी ने पांच साल में $20 अरब से ज़्यादा व्यापार का लक्ष्य रखा।"
  },
  {
   "id": "0221-2",
@@ -1211,6 +1232,25 @@
   "detailHi": "ये पर्व मैदान की अतिथि दीर्घा और मंच हैं। बाना में पुजारियों का भवन खुला।",
   "districts": [
    "AR:East Kameng"
+  ]
+ },
+ {
+  "id": "0222-4",
+  "month": 2,
+  "day": 22,
+  "states": [
+   "PB"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Two policemen on duty are found shot dead at a check post in Gurdaspur",
+  "hi": "गुरदासपुर की चौकी पर ड्यूटी कर रहे दो पुलिसकर्मी गोली लगे मृत मिले",
+  "url": "https://www.newsonair.gov.in/punjab-two-on-duty-policemen-found-dead-near-international-border-in-gurdaspur",
+  "added": "2026-12-30",
+  "detail": "The post is in the Dorangla area, near the border with Pakistan. Forensic teams were called in.",
+  "detailHi": "चौकी पाकिस्तान सीमा के पास दोरांगला इलाके में है। फोरेंसिक टीमें बुलाई गईं।",
+  "districts": [
+   "PB:Gurdaspur"
   ]
  },
  {
@@ -1555,7 +1595,9 @@
   "title": "DRDO carries out three flight trials of a very short-range air defence missile at Chandipur",
   "hi": "DRDO ने चांदीपुर में बहुत कम दूरी की वायु रक्षा मिसाइल के तीन परीक्षण किए",
   "url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2233776",
-  "added": "2026-12-28"
+  "added": "2026-12-28",
+  "detail": "All three missiles destroyed fast targets that copied enemy aircraft. Soldiers fired them in the form planned for service.",
+  "detailHi": "तीनों मिसाइलों ने दुश्मन के विमान जैसे तेज़ लक्ष्यों को नष्ट किया। सैनिकों ने इन्हें सेवा के लिए तय रूप में दागा।"
  },
  {
   "id": "0227-3",

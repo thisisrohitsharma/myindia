@@ -292,7 +292,9 @@
   "title": "CPI(M) MP John Brittas asks the Centre to bring the Ram temple trust under RTI",
   "hi": "माकपा सांसद जॉन ब्रिटास ने राम मंदिर ट्रस्ट को RTI के दायरे में लाने की मांग की",
   "url": "https://www.deccanchronicle.com/nation/cpm-urges-centre-to-bring-ram-trust-under-rti-1968624",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The Centre's position is that the trust is not a public authority. Brittas says the government set it up and it handles devotees' donations.",
+  "detailHi": "केंद्र का कहना है कि ट्रस्ट सार्वजनिक प्राधिकरण नहीं है। ब्रिटास का कहना है कि इसे सरकार ने बनाया और यह भक्तों का दान संभालता है।"
  },
  {
   "id": "0704-4",
@@ -971,6 +973,8 @@
   "hi": "वाराणसी के लिए ₹25,000 करोड़ से ज़्यादा के दो एलिवेटेड राजमार्ग मंज़ूर",
   "url": "https://newsonair.gov.in/cabinet-approves-highway-projects-worth-over-%E2%82%B925000-crore-for-varanasiuttar-pradesh/",
   "added": "2026-12-28",
+  "detail": "One, 46 km long, links NH-19 to the Varanasi ring road. The other runs about 43 km along the Varuna river.",
+  "detailHi": "46 किमी का एक रास्ता एनएच-19 को वाराणसी रिंग रोड से जोड़ेगा। दूसरा वरुणा नदी के साथ करीब 43 किमी चलेगा।",
   "districts": [
    "UP:Varanasi"
   ]
@@ -1355,6 +1359,25 @@
   "detailHi": "कुछ का उद्घाटन हुआ और कुछ की नींव रखी गई।",
   "districts": [
    "UP:Bahraich"
+  ]
+ },
+ {
+  "id": "0721-6",
+  "month": 7,
+  "day": 21,
+  "states": [
+   "UP"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Shrawasti gets 83 projects worth over ₹396 crore",
+  "hi": "श्रावस्ती को ₹396 करोड़ से ज़्यादा की 83 परियोजनाएं",
+  "url": "https://swarajyamag.com/news-brief/cm-yogi-adityanath-unveils-rs-748-crore-development-drive-in-shravasti-and-bahraich-with-major-highway-rail-and-flood-protection-projects",
+  "added": "2026-12-30",
+  "detail": "Of these, 42 were finished works and 41 were new ones. The finished works cost over ₹176 crore.",
+  "detailHi": "इनमें 42 पूरे काम और 41 नए काम थे। पूरे कामों पर ₹176 करोड़ से ज़्यादा लगे।",
+  "districts": [
+   "UP:Shrawasti"
   ]
  },
  {

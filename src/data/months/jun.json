@@ -937,6 +937,25 @@
   ]
  },
  {
+  "id": "0616-4",
+  "month": 6,
+  "day": 16,
+  "states": [
+   "BR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Kaimur gets 60 projects worth about ₹196 crore",
+  "hi": "कैमूर को करीब ₹196 करोड़ की 60 परियोजनाएं",
+  "url": "https://www.newkerala.com/news/a/bihar-cm-launches-development-projects-kaimur-siwan-240.htm",
+  "added": "2026-12-30",
+  "detail": "Chief Minister Samrat Choudhary also promised a ropeway for pilgrims to the Mundeshwari temple.",
+  "detailHi": "मुख्यमंत्री सम्राट चौधरी ने मुंडेश्वरी मंदिर के श्रद्धालुओं के लिए रोपवे का वादा भी किया।",
+  "districts": [
+   "BR:Kaimur"
+  ]
+ },
+ {
   "id": "0617-1",
   "month": 6,
   "day": 17,
@@ -1083,6 +1102,25 @@
   "added": "2026-12-28",
   "districts": [
    "NL:Dimapur"
+  ]
+ },
+ {
+  "id": "0618-6",
+  "month": 6,
+  "day": 18,
+  "states": [
+   "AS"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "A three-day camp for government schemes opens in Baksa",
+  "hi": "बक्सा में सरकारी योजनाओं का तीन दिन का शिविर शुरू",
+  "url": "https://www.indiatodayne.in/assam/story/jan-kalyan-shivir-2026-formally-inaugurated-in-baksa-welfare-services-to-reach-citizens-across-five-blocks-1410425-2026-06-18",
+  "added": "2026-12-30",
+  "detail": "The camp was held at Adalbari, for people from five blocks. It ran until 20 June.",
+  "detailHi": "शिविर अदालबारी में पांच ब्लॉकों के लोगों के लिए लगा। यह 20 जून तक चला।",
+  "districts": [
+   "AS:Baksa"
   ]
  },
  {
@@ -1423,6 +1461,25 @@
   "detailHi": "यह नर बाघ साढ़े तीन साल का है। 18 दिन के अंदर वह शिकार करने और इलाका चिह्नित करने लगा।",
   "districts": [
    "RJ:Bundi"
+  ]
+ },
+ {
+  "id": "0624-4",
+  "month": 6,
+  "day": 24,
+  "states": [
+   "PB"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Faridkot gets two new steel bridges over its feeder canals for ₹38.16 crore",
+  "hi": "फरीदकोट को फीडर नहरों पर ₹38.16 करोड़ के दो नए स्टील पुल मिले",
+  "url": "https://www.gktoday.in/barinder-kumar-goyal-inaugurates-faridkot-bridges-and-irrigation-works/",
+  "added": "2026-12-30",
+  "detail": "They replace bridges about 60 years old. Lined field channels were opened too, to water 780 acres.",
+  "detailHi": "ये करीब 60 साल पुराने पुलों की जगह बने हैं। 780 एकड़ की सिंचाई के लिए पक्के खाल भी शुरू हुए।",
+  "districts": [
+   "PB:Faridkot"
   ]
  },
  {
@@ -1816,6 +1873,25 @@
   "detail": "The Cabinet had cleared it the week before. The government's share of the fund is now ₹60,000 crore.",
   "detailHi": "कैबिनेट ने इसे एक हफ्ते पहले मंज़ूर किया था। कोष में सरकार की कुल प्रतिबद्धता अब ₹60,000 करोड़ है।",
   "detailUrl": "https://pib.gov.in/PressReleasePage.aspx?PRID=2279107"
+ },
+ {
+  "id": "0629-3",
+  "month": 6,
+  "day": 29,
+  "states": [
+   "AS"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Rivers flood villages in Chirang, affecting over 5,000 families",
+  "hi": "चिरांग में नदियों से गांवों में बाढ़, 5,000 से ज़्यादा परिवार प्रभावित",
+  "url": "https://newsonair.gov.in/as/chirang-flood/",
+  "added": "2026-12-30",
+  "detail": "The Ai, Champavati and Nanglabhanga rose with water from Bhutan. The district stopped boats on its rivers during the flood.",
+  "detailHi": "भूटान से आए पानी से आई, चंपावती और नंगलाभंगा नदियां चढ़ीं। ज़िले ने बाढ़ के दौरान नदियों में नाव चलाने पर रोक लगाई।",
+  "districts": [
+   "AS:Chirang"
+  ]
  },
  {
   "id": "0630-1",

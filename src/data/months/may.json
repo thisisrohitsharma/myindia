@@ -54,6 +54,25 @@
   ]
  },
  {
+  "id": "0502-3",
+  "month": 5,
+  "day": 2,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "A boy dies as the stairs of a water tank collapse in Siddharthnagar; two others are stranded on top",
+  "hi": "सिद्धार्थनगर में पानी की टंकी की सीढ़ी गिरने से लड़के की मौत; दो ऊपर फंसे",
+  "url": "https://www.deccanherald.com/india/uttar-pradesh/up-boy-dies-after-water-tank-stairs-collapse-2-rescued-by-army-chopper-3989219",
+  "added": "2026-12-30",
+  "detail": "An Air Force Mi-17 helicopter lifted the two to safety at about 5:20 the next morning.",
+  "detailHi": "अगली सुबह करीब 5:20 बजे वायुसेना के एमआई-17 हेलीकॉप्टर ने दोनों को सुरक्षित निकाला।",
+  "districts": [
+   "UP:Siddharthnagar"
+  ]
+ },
+ {
   "id": "0503-1",
   "month": 5,
   "day": 3,
@@ -83,6 +102,25 @@
   "added": "2026-12-28",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "0503-3",
+  "month": 5,
+  "day": 3,
+  "states": [
+   "UP"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Speeding car runs over people helping injured bikers in Ambedkar Nagar, killing eight",
+  "hi": "अंबेडकर नगर में घायल बाइक सवारों की मदद कर रहे लोगों को तेज़ कार ने कुचला, आठ की मौत",
+  "url": "https://www.siasat.com/speeding-car-kills-eight-after-bike-collision-in-uttar-pradesh-3464599/",
+  "added": "2026-12-30",
+  "detail": "Two motorcycles had collided on the Jalalpur-Akbarpur road at about 11:30 pm. The car's driver fled.",
+  "detailHi": "रात करीब 11:30 बजे जलालपुर-अकबरपुर सड़क पर दो बाइकें टकराई थीं। कार का ड्राइवर भाग गया।",
+  "districts": [
+   "UP:Ambedkar Nagar"
   ]
  },
  {
