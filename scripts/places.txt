@@ -243,3 +243,7 @@ Gurez|JK|Bandipora
 Agar|MP|Agar Malwa
 Narmadapuram|MP|Hoshangabad
 Pachmarhi|MP|Hoshangabad
+Kabirdham|CG|Kabeerdham
+Bemetara|CG|Bametara
+Roing|AR|Lower Dibang Valley
+Devanahalli|KA|Bengaluru Rural

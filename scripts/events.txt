@@ -42,7 +42,7 @@
 0311|IN|P|0|Lok Sabha votes down a no-confidence motion against Speaker Om Birla|https://www.thehindu.com/news/national/parliament-budget-session-march-11-2026-rajya-sabha-lok-sabha-speaker-om-birla-no-confidence-motion/article70729683.ece
 0311|IN|L|1|Supreme Court allows passive euthanasia for a patient for the first time in India|https://www.bbc.com/news/articles/c62v64rz6mko
 0314|LA|P|1|Government drops the NSA case against Sonam Wangchuk and frees him|https://timesofindia.indiatimes.com/india/ladakh-protest-climate-activist-sonam-wangchuk-to-be-released-as-govt-revokes-nsa-detention/articleshow/129569858.cms
-0316|OD|A|1|Fire at SCB Medical College in Cuttack kills at least 10 patients|https://www.ndtv.com/india-news/10-patients-killed-in-major-fire-at-scb-medical-college-hospital-in-odishas-cuttack-11220411
+0316|OD|A|1|Fire at SCB Medical College in Cuttack kills at least 11 patients|https://www.deccanherald.com/india/odisha/odisha-hospital-fire-toll-rises-to-11-as-one-more-person-succumbs-to-burn-injuries-3934734
 0318|MP|A|0|Short circuit at an EV charging point in Indore starts a blaze that kills seven|https://www.ndtv.com/india-news/indore-fire-news-7-dead-after-short-circuit-at-indore-ev-charging-station-sparks-blast-11231560
 0318|DL|A|0|Nine people, three of them children, die in a residential fire in Palam|https://timesofindia.indiatimes.com/city/delhi/several-people-trapped-inside-as-fire-breaks-out-in-southwest-delhis-palam-residential-building/articleshow/129646975.cms
 0319|IN|H|0|National Dental Commission takes the place of the Dental Council of India|https://www.insightsonindia.com/2026/03/21/upsc-current-affairs-21-march-2026/
@@ -244,9 +244,9 @@
 1124|KL|Y|0|Student carrying a gun accidentally shoots a classmate near Thrithala|https://www.ndtv.com/india-news/kerala-student-carrying-gun-to-show-off-accidentally-shoots-classmate-12372885
 1128|TN|L|1|CRPF takes over security at Thiruparankundram hill after a Supreme Court order on lamp lighting|https://www.indiatoday.in/india/tamil-nadu/story/deepathoon-row-crpf-thirupparankundram-deployment-supreme-court-order-madurai-hill-security-ptag-3048852-2026-11-28
 1129|JH|A|1|Speeding SUV hits a heavy vehicle in Ramgarh; 13 of one family die|https://www.independent.co.uk/asia/india/jharkhand-car-accident-suv-temple-b3093425.html
-1130|MP|A|1|Stone-laden truck topples onto a bus in Satna; 26 dead, 12 injured|https://indianexpress.com/article/india/two-cops-anganwadi-workers-among-26-killed-after-stone-laden-dumper-crushes-bus-in-madhya-pradesh-10985156/lite/
+1130|MP|A|1|Stone-laden truck topples onto a bus in Satna; 27 dead, 13 injured|https://www.deccanherald.com/india/madhya-pradesh/gravel-rained-into-overturned-bus-screams-filled-air-survivors-recount-satna-crash-that-killed-27-4236943
 1100|IN|E|1|Sensex rallies about 14% in one month as foreign money returns|https://hdfcsky.com/news/indian-stock-market-2026-the-year-in-10-charts-from-crash-to-recovery
-1202|JH|A|0|Tanker overturns on an autorickshaw in Gumla; 10 dead|https://www.newindianexpress.com/india/2026/Dec/02/jharkhand-10-killed-as-tanker-overturns-on-auto-rickshaw-in-gumla
+1202|JH|A|0|Tanker overturns on an autorickshaw in Gumla; 11 dead|https://www.deccanherald.com/india/jharkhand/eleven-killed-as-tanker-overturns-on-autorickshaw-in-jharkhand-pm-announces-rs-2l-ex-gratia-for-kin-4239490
 1203|IN|P|1|Parliament clears the delimitation amendment that enables women's reservation|https://avenuemail.in/parliament-passes-delimitation-bill-rajya-sabha-vote-177-votes/
 1203|IN|C|0|NavIC positioning service is back with four working satellites|https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/
 1204|IN|E|1|RBI lifts the repo rate by half a point to 6% and raises its growth forecast to 7.5%|https://www.goodreturns.in/news/rbi-december-policy-2026-rate-increased-to-gdp-growth-forecast-upgraded-to-7-5-amid-inflation-concer-1551405.html
@@ -257,11 +257,11 @@
 1211|UP|S|1|Drone maker Raphe mPhibr becomes India's first defence-tech unicorn at $2.25 billion|https://inc42.com/buzz/rockets-drones-and-ai-inside-indias-2026-unicorn-class/
 1212|IN|N|1|The 1996 Ganga water treaty with Bangladesh lapses without renewal|https://www.thehindu.com/news/national/what-next-after-lapse-of-ganga-water-treaty-explained/article71805238.ece
 1212|IN|P|1|President signs the delimitation laws: 50% more seats and one-third reserved for women|https://www.thehindu.com/news/national/president-murmu-gives-assent-to-delimitation-bills/article71807725.ece/
-1213|WB|A|1|Explosion at Chinakuri No. 3 colliery in Kulti; at least 50 miners reported killed|https://www.bbc.com/news/articles/c9zr55xdvexlo
+1213|WB|A|1|Explosion at Chinakuri No. 3 colliery in Kulti; 42 miners confirmed dead and others missing|https://telanganatoday.com/bengal-mine-disaster-another-body-recovered-from-chinakuri-mine
 1214|IN|W|1|India and the US sign an interim trade agreement at the G20 in Miami|https://www.bbc.com/news/articles/cm62pex2d7q0o
 1216|IN|W|1|India and the EU sign their free trade agreement|https://www.dw.com/en/european-union-and-india-sign-landmark-trade-deal/live-80235556
 1220|GJ|A|0|Furniture unit fire in Surat kills nine workers|https://indianexpress.com/article/cities/ahmedabad/surat-furniture-warehouse-fire-nine-dead-ichhapore-11013506/
-1221|DL|A|0|DTC bus loses control in Sangam Vihar; seven dead, over 30 injured|https://www.hindustantimes.com/cities/delhi-news/dtc-bus-runs-over-people-in-delhis-sangam-vihar-taken-to-aiims-dead-injured-casualties-101797843502175.html
+1221|DL|A|0|DTC bus loses control in Sangam Vihar; eight dead, over 30 injured|https://www.deccanherald.com/india/delhi/delhi-bus-accident-dtc-probe-says-driver-responsible-brakes-were-working-4264855
 1221|IN|P|0|Home ministry bars foreigners and OCI holders from anti-government protests|https://www.bbc.com/news/articles/cm9ddyl099qpo
 1221|IN|K|1|Ramayana: Part One tops the year's worldwide box office at about ₹1,952 crore|https://www.business-standard.com/entertainment/india-s-10-highest-grossing-films-of-2026-ramayana-dhurandhar-2-to-jailer-2-nc-126122100412_1.html
 1222|WB|A|0|Suspected carbon monoxide leak at a Durgapur steel plant kills four|https://timesofindia.indiatimes.com/city/kolkata/4-workers-die-of-suspected-carbon-monoxide-poisoning-at-west-bengals-durgapur-plant/articleshow/136966718.cms

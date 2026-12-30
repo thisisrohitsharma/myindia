@@ -66,6 +66,8 @@
   "hi": "अमित शाह ने चंडीगढ़ में ₹258 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास किया",
   "url": "https://newsonair.gov.in/amit-shah-inaugurates-lays-foundation-stones-for-several-development-projects-worth-rs-258-crore-in-chandigarh/",
   "added": "2026-12-28",
+  "detail": "They include a school at Sarangpur and a ₹68 crore bus depot at Raipur Kalan. The police got 141 new vehicles.",
+  "detailHi": "इनमें सारंगपुर का स्कूल और रायपुर कलां का ₹68 करोड़ का बस डिपो हैं। पुलिस को 141 नई गाड़ियां मिलीं।",
   "districts": [
    "CH:Chandigarh"
   ]
@@ -100,6 +102,8 @@
   "hi": "झुंझुनूं में वाहन हाई-वोल्टेज लाइन से छुआ; करंट से आठ की मौत",
   "url": "https://english.news.cn/20261102/0a5788a4c490493781903b35adfa486a/c.html",
   "added": "2026-12-27",
+  "detail": "The eight were road workers. Police said a gravel-mixing machine touched the overhead line.",
+  "detailHi": "मरने वाले आठों सड़क मज़दूर थे। पुलिस के अनुसार गिट्टी मिलाने की मशीन ऊपर की लाइन से छू गई।",
   "districts": [
    "RJ:Jhunjhunu"
   ]
@@ -195,6 +199,8 @@
   "hi": "चंबा के भटियात में ₹419.90 करोड़ की परियोजनाओं का उद्घाटन और शिलान्यास",
   "url": "https://theprint.in/india/himachal-cm-sukhu-unveils-developmental-projects-worth-rs-419-90-crore-in-bhatiyat/3089683/",
   "added": "2026-12-28",
+  "detail": "There are 36 of them, 19 of which are roads and bridges. A water scheme costs ₹60.78 crore.",
+  "detailHi": "कुल 36 परियोजनाएं हैं, जिनमें 19 सड़क और पुल हैं। एक पेयजल योजना ₹60.78 करोड़ की है।",
   "districts": [
    "HP:Chamba"
   ]
@@ -281,6 +287,9 @@
   "hi": "खूंटी में सड़क किनारे खड़े लोगों को ट्रक ने कुचला; चार महिलाओं और तीन बच्चों की मौत",
   "url": "https://indianexpress.com/article/india/jharkhand-khunti-accident-truck-scooterist-7-dead-women-infant-10953055/",
   "added": "2026-12-27",
+  "detail": "They had gathered after an earlier accident. Another report counts three women, three children and one man.",
+  "detailHi": "वे पहले हुए एक हादसे के बाद जमा थे। एक और खबर में तीन महिलाएं, तीन बच्चे और एक पुरुष गिने गए।",
+  "detailUrl": "https://www.siasat.com/7-including-3-children-killed-in-truck-accident-in-jharkhand-3570459/",
   "districts": [
    "JH:Khunti"
   ]
@@ -429,6 +438,8 @@
   "hi": "सिक्किम ने गंगटोक में योजना संस्था इंस्टीट्यूट फॉर ट्रांसफॉर्मिंग सिक्किम शुरू की",
   "url": "https://nenews.in/politics/sikkim-cm-launches-logo-website-of-institute-for-transforming-sikkim/70231/",
   "added": "2026-12-28",
+  "detail": "Its logo and website were released on 6 November. It will advise the state on long-term policy.",
+  "detailHi": "इसका लोगो और वेबसाइट 6 नवंबर को जारी हुए। यह राज्य को लंबी अवधि की नीति पर सलाह देगा।",
   "districts": [
    "SK:East Sikkim"
   ]
@@ -876,8 +887,11 @@
   "hi": "110 किमी की जिरीबाम-इम्फाल रेल लाइन आधी तैयार; नया लक्ष्य जून 2029",
   "url": "https://organiser.org/2026/11/13/426108/bharat/manipur-50-per-cent-track-ready-countdown-to-2029-begins-imphal-set-to-join-national-rail-network-via-jiribam-line",
   "added": "2026-12-28",
+  "detail": "The next 9 km, from Khongsang to Awankhul, was expected that month. Noney station is planned for December 2027.",
+  "detailHi": "खोंगसांग से अवांगखुल तक के अगले 9 किमी उसी महीने तैयार होने थे। नोनी स्टेशन दिसंबर 2027 तक बनना है।",
   "districts": [
-   "MN:Jiribam"
+   "MN:Jiribam",
+   "MN:Noney"
   ]
  },
  {
@@ -900,6 +914,27 @@
    "KA:Chitradurga",
    "KA:Davanagere",
    "KA:Ballari"
+  ]
+ },
+ {
+  "id": "1113-6",
+  "month": 11,
+  "day": 13,
+  "states": [
+   "AR"
+  ],
+  "sector": "G",
+  "major": false,
+  "title": "A badminton championship for seven Arunachal districts opens at Yupia, Papum Pare",
+  "hi": "अरुणाचल के सात ज़िलों की बैडमिंटन प्रतियोगिता पापुम पारे के युपिया में शुरू",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/ita-eng-text-1950.pdf",
+  "added": "2026-12-30",
+  "detail": "The 315 players come from districts such as Kra Daadi and Lower Subansiri. About 450 matches were planned over three days.",
+  "detailHi": "315 खिलाड़ी क्रा दादी और लोअर सुबनसिरी जैसे ज़िलों से हैं। तीन दिन में करीब 450 मैच तय थे।",
+  "districts": [
+   "AR:Lower Subansiri",
+   "AR:Papum Pare",
+   "AR:Kra Daadi"
   ]
  },
  {
@@ -966,6 +1001,47 @@
    "MP:Betul",
    "MP:Katni",
    "MP:Dewas"
+  ]
+ },
+ {
+  "id": "1114-4",
+  "month": 11,
+  "day": 14,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Relics of the Buddha are due to go on view at the Golden Pagoda in Namsai",
+  "hi": "नामसाई के गोल्डन पैगोडा में बुद्ध के अवशेष दर्शन के लिए रखे जाने तय",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/11/ita-eng-text-1950.pdf",
+  "added": "2026-12-30",
+  "detail": "They had been shown in Tawang and West Kameng first. It is their first visit to the state in 13 years.",
+  "detailHi": "इससे पहले इन्हें तवांग और पश्चिम कामेंग में रखा गया था। 13 साल में यह राज्य में इनकी पहली यात्रा है।",
+  "detailUrl": "https://newsonair.gov.in/wp-content/uploads/2026/10/eng-ita-4.pdf",
+  "districts": [
+   "AR:West Kameng",
+   "AR:Tawang",
+   "AR:Namsai"
+  ]
+ },
+ {
+  "id": "1114-5",
+  "month": 11,
+  "day": 14,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Mungeli district gets 77 projects worth over ₹465 crore",
+  "hi": "मुंगेली ज़िले को ₹465 करोड़ से ज़्यादा की 77 परियोजनाएं",
+  "url": "https://indianmasterminds.com/news/chhattisgarh-cm-vishnu-deo-sai-77-development-projects-rs-465-crore-mungeli-250403/",
+  "added": "2026-12-30",
+  "detail": "Of these, 24 are finished and 53 are new. A drinking water scheme of over ₹203 crore is the largest.",
+  "detailHi": "इनमें 24 पूरी हो चुकी हैं और 53 नई हैं। ₹203 करोड़ से ज़्यादा की पेयजल योजना सबसे बड़ी है।",
+  "districts": [
+   "CG:Mungeli"
   ]
  },
  {
@@ -1092,6 +1168,8 @@
   "hi": "गंगटोक के STNM अस्पताल में 14 बिस्तरों का आईसीयू शुरू",
   "url": "https://nenews.in/politics/cm-tamang-inaugurates-14-bedded-micu-at-sikkims-stnm-hospital/71088/",
   "added": "2026-12-28",
+  "detail": "A drug company, Sun Pharma, helped pay for it from its social spending.",
+  "detailHi": "दवा कंपनी सन फार्मा ने अपने सामाजिक खर्च से इसमें मदद दी।",
   "districts": [
    "SK:East Sikkim"
   ]
@@ -1126,7 +1204,11 @@
   "hi": "टिहरी में बस खाई में गिरी; आठ की मौत, 26 घायल",
   "url": "https://timesofindia.indiatimes.com/city/dehradun/bus-plunges-into-100-metre-deep-gorge-in-uttarakhand-20-passengers-rescued/articleshow/135907146.cms",
   "added": "2026-12-27",
+  "detail": "It was going from Haridwar to Joshimath. It broke a railing near Gular bridge at about 5:15 am.",
+  "detailHi": "बस हरिद्वार से जोशीमठ जा रही थी। सुबह करीब 5:15 बजे गूलर पुल के पास रेलिंग तोड़कर गिरी।",
+  "detailUrl": "https://www.siasat.com/eight-killed-26-injured-as-bus-plunges-into-gorge-in-uttarakhand-3579308/",
   "districts": [
+   "UK:Haridwar",
    "UK:Tehri Garhwal"
   ]
  },
@@ -1569,6 +1651,25 @@
   "added": "2026-12-28"
  },
  {
+  "id": "1125-4",
+  "month": 11,
+  "day": 25,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Work begins on 10 projects worth ₹12.47 crore in Kondagaon district",
+  "hi": "कोंडागांव ज़िले में ₹12.47 करोड़ की 10 परियोजनाओं का काम शुरू",
+  "url": "https://indianmasterminds.com/news/kedar-kashyap-kondagaon-development-projects-12-crore-253504/",
+  "added": "2026-12-30",
+  "detail": "The biggest is a 6 km road to Hadeli. Kudhur gets a hostel with 100 beds.",
+  "detailHi": "सबसे बड़ी हडेली तक करीब 6 किमी की सड़क है। कुधुर को 100 बिस्तर का छात्रावास मिलेगा।",
+  "districts": [
+   "CG:Kondagaon"
+  ]
+ },
+ {
   "id": "1126-1",
   "month": 11,
   "day": 26,
@@ -1727,6 +1828,9 @@
   "hi": "रामगढ़ में तेज़ रफ्तार SUV भारी वाहन से टकराई; एक ही परिवार के 13 की मौत",
   "url": "https://www.independent.co.uk/asia/india/jharkhand-car-accident-suv-temple-b3093425.html",
   "added": "2026-12-27",
+  "detail": "They were from Nalanda in Bihar and were going to the Rajrappa temple. One person survived.",
+  "detailHi": "वे बिहार के नालंदा से थे और रजरप्पा मंदिर जा रहे थे। एक व्यक्ति बचा।",
+  "detailUrl": "https://www.siasat.com/13-killed-in-road-crash-in-jharkhands-ramgarh-3589514/",
   "districts": [
    "JH:Ramgarh"
   ]
@@ -1740,12 +1844,15 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Stone-laden truck topples onto a bus in Satna; 26 dead, 12 injured",
-  "hi": "सतना में पत्थर से लदा ट्रक बस पर पलटा; 26 की मौत, 12 घायल",
-  "url": "https://indianexpress.com/article/india/two-cops-anganwadi-workers-among-26-killed-after-stone-laden-dumper-crushes-bus-in-madhya-pradesh-10985156/lite/",
+  "title": "Stone-laden truck topples onto a bus in Satna; 27 dead, 13 injured",
+  "hi": "सतना में पत्थर से लदा ट्रक बस पर पलटा; 27 की मौत, 13 घायल",
+  "url": "https://www.deccanherald.com/india/madhya-pradesh/gravel-rained-into-overturned-bus-screams-filled-air-survivors-recount-satna-crash-that-killed-27-4236943",
   "added": "2026-12-27",
+  "detail": "The bus was going from Satna towards Panna. The truck driver and a witness blamed the bus's speed on a curve near Nagod.",
+  "detailHi": "बस सतना से पन्ना की ओर जा रही थी। ट्रक ड्राइवर और एक गवाह ने नागौद के पास मोड़ पर बस की रफ्तार को कारण बताया।",
   "districts": [
-   "MP:Satna"
+   "MP:Satna",
+   "MP:Panna"
   ]
  },
  {
@@ -1765,6 +1872,25 @@
   "detailHi": "जनवरी से नवंबर का औसत 179 रहा, 2025 में 187 था।",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "1130-3",
+  "month": 11,
+  "day": 30,
+  "states": [
+   "AR"
+  ],
+  "sector": "H",
+  "major": false,
+  "title": "Kamle district finishes getting land papers for 31 health facilities",
+  "hi": "कामले ज़िले ने 31 स्वास्थ्य केंद्रों के ज़मीन के कागज़ात बनवाने का काम पूरा किया",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/12/eng-ita.pdf",
+  "added": "2026-12-30",
+  "detail": "The month-long work began on 28 October and ended at Yom village.",
+  "detailHi": "एक महीने का यह काम 28 अक्टूबर को शुरू हुआ और योम गांव में खत्म हुआ।",
+  "districts": [
+   "AR:Kamle"
   ]
  },
  {

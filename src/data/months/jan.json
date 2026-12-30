@@ -34,6 +34,25 @@
   "detailUrl": "https://indigenousherald.com/News/tripura-sldc-receives-the-isoiec-270012022-certificate-24423.html"
  },
  {
+  "id": "0101-3",
+  "month": 1,
+  "day": 1,
+  "states": [
+   "CG"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "Work begins on a temple corridor at Bhoramdev in Kabirdham district",
+  "hi": "कबीरधाम ज़िले के भोरमदेव में मंदिर कॉरिडोर का काम शुरू",
+  "url": "https://www.newsonair.gov.in/foundation-stone-of-bhoramdev-corridor-development-project-laid-in-chhattisgarh",
+  "added": "2026-12-30",
+  "detail": "It is put at about ₹146 crore, though some reports say ₹148 crore. The model is the Kashi Vishwanath corridor in Varanasi.",
+  "detailHi": "इसकी लागत करीब ₹146 करोड़ बताई गई, कुछ खबरों में ₹148 करोड़। नमूना वाराणसी का काशी विश्वनाथ कॉरिडोर है।",
+  "districts": [
+   "CG:Kabeerdham"
+  ]
+ },
+ {
   "id": "0102-1",
   "month": 1,
   "day": 2,
@@ -406,6 +425,25 @@
   "detailHi": "यह उस दिन के कई फैसलों में से एक था।",
   "districts": [
    "PB:Sangrur"
+  ]
+ },
+ {
+  "id": "0109-5",
+  "month": 1,
+  "day": 9,
+  "states": [
+   "CG"
+  ],
+  "sector": "Y",
+  "major": false,
+  "title": "The first national Rover-Ranger jamboree opens at Dudhli in Balod",
+  "hi": "बालोद के दुधली में पहली राष्ट्रीय रोवर-रेंजर जंबूरी शुरू",
+  "url": "https://www.thehitavada.com/Encyc/2026/1/10/governor-inaugurates-first-national-rover-ranger-jamboree-at-dudhli-village-scout-guide-inspires-youth-to-deve.html",
+  "added": "2026-12-30",
+  "detail": "The governor opened the scout and guide camp. Young people came from 33 states, the report says.",
+  "detailHi": "स्काउट और गाइड के इस शिविर का उद्घाटन राज्यपाल ने किया। खबर के अनुसार 33 राज्यों से युवा आए।",
+  "districts": [
+   "CG:Balod"
   ]
  },
  {
@@ -812,6 +850,25 @@
   ]
  },
  {
+  "id": "0119-4",
+  "month": 1,
+  "day": 19,
+  "states": [
+   "CG"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Nine Maoists, six of them women, surrender in Gariaband",
+  "hi": "गरियाबंद में नौ माओवादियों का आत्मसमर्पण, इनमें छह महिलाएं",
+  "url": "https://www.newsonair.gov.in/chhattisgarh-nine-maoists-surrender-in-gariaband-district",
+  "added": "2026-12-30",
+  "detail": "Rewards of ₹48 lakh in all had been set on them. They handed over an AK-47 and an INSAS rifle, among other arms.",
+  "detailHi": "इन पर कुल ₹48 लाख का इनाम था। इन्होंने एके-47 और इंसास राइफल समेत हथियार सौंपे।",
+  "districts": [
+   "CG:Gariaband"
+  ]
+ },
+ {
   "id": "0120-1",
   "month": 1,
   "day": 20,
@@ -918,6 +975,25 @@
   "detailHi": "अनल नाम से जाने जाने वाले पतिराम मांझी पर ₹1 करोड़ का इनाम था।",
   "districts": [
    "JH:West Singhbhum"
+  ]
+ },
+ {
+  "id": "0122-3",
+  "month": 1,
+  "day": 22,
+  "states": [
+   "CG"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Blast at a sponge iron plant in Baloda Bazar kills six workers and injures five",
+  "hi": "बलौदाबाज़ार के स्पंज आयरन संयंत्र में धमाका, छह मज़दूरों की मौत और पांच घायल",
+  "url": "https://www.newsonair.gov.in/chhattisgarh-explosion-at-sponge-iron-factory-kills-six-injures-five",
+  "added": "2026-12-30",
+  "detail": "It happened in the chamber where dust settles. The plant was sealed and an inquiry was ordered.",
+  "detailHi": "धमाका धूल जमने वाले कक्ष में हुआ। संयंत्र सील किया गया और जांच के आदेश हुए।",
+  "districts": [
+   "CG:Baloda Bazar"
   ]
  },
  {
@@ -1141,6 +1217,9 @@
   "hi": "बारामती में लियरजेट हादसे में उपमुख्यमंत्री अजित पवार और चार अन्य की मौत",
   "url": "https://www.hindustantimes.com/india-news/ajit-pawar-maharashtra-deputy-cm-dies-in-baramati-plane-crash-101769573704960.html",
   "added": "2026-12-27",
+  "detail": "The jet crashed while landing. An early report put visibility at about 3 km; the final cause was not settled by late December.",
+  "detailHi": "विमान उतरते समय गिरा। शुरुआती रिपोर्ट में दृश्यता करीब 3 किमी बताई गई; दिसंबर के आखिर तक अंतिम कारण तय नहीं हुआ था।",
+  "detailUrl": "https://www.siasat.com/from-mines-to-skies-deadly-accidents-that-shook-india-in-2026-3608055/",
   "districts": [
    "MH:Pune"
   ]

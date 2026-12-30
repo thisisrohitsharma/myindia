@@ -111,6 +111,9 @@
   "hi": "तिरुपति ज़िले के श्री सिटी में बॉयलर फटा, पांच मज़दूरों की मौत",
   "url": "https://www.thehindu.com/news/national/andhra-pradesh/workers-killed-injured-in-a-boiler-explosion-at-a-sri-city-sez-facility/article71539836.ece/amp/",
   "added": "2026-12-27",
+  "detail": "It was at a medicine factory during a shift change. About 12 others were hurt.",
+  "detailHi": "धमाका एक दवा कारखाने में पाली बदलते समय हुआ। करीब 12 और लोग घायल हुए।",
+  "detailUrl": "https://www.deccanherald.com/elections/andhra-pradesh/andhra-pradesh-5-killed-in-boiler-blast-at-sri-city-pharma-unit-4169464",
   "districts": [
    "AP:Chittoor"
   ]
@@ -1063,6 +1066,8 @@
   "hi": "छत्तीसगढ़ में दो रेल लाइनें खुलीं, रावघाट और कुरूद रायपुर से जुड़े",
   "url": "https://newsonair.gov.in/indian-railways-inaugurates-new-broad-gauge-lines-in-chhattisgarh-flags-off-new-train-services-from-raipur/",
   "added": "2026-12-28",
+  "detail": "The Tadoki-Rowghat stretch is 17.5 km long. It is part of a 95 km line that cost ₹1,628 crore.",
+  "detailHi": "ताड़ोकी-रावघाट हिस्सा 17.5 किमी का है। यह ₹1,628 करोड़ की 95 किमी लाइन का भाग है।",
   "districts": [
    "CG:Raipur"
   ]
@@ -1110,6 +1115,9 @@
   "hi": "मनेंद्रगढ़ में बस पेड़ से टकराई; छह की मौत, 40 घायल",
   "url": "https://www.ndtv.com/india-news/6-killed-40-injured-as-bus-crashes-into-tree-in-chhattisgarhs-manendragarh-chirmiri-bharatpur-12221250",
   "added": "2026-12-27",
+  "detail": "It carried 46 passengers and was going to Kelhari. Four of the dead were women.",
+  "detailHi": "बस में 46 यात्री थे और वह केल्हारी जा रही थी। मरने वालों में चार महिलाएं थीं।",
+  "detailUrl": "https://www.deccanherald.com/india/chhattisgarh/six-dead-40-injured-as-bus-hits-tree-in-chhattisgarhs-manendragarh-chirmiri-bharatpur-district-4191607",
   "districts": [
    "CG:Koriya"
   ]
@@ -1607,6 +1615,9 @@
   "hi": "चमोली में छह लोगों को ले जा रहा हेलीकॉप्टर गिरा",
   "url": "https://www.bbc.com/news/articles/cr93zxyn9eqeo",
   "added": "2026-12-27",
+  "detail": "All six died. It came down near Joshimath.",
+  "detailHi": "सभी छह लोगों की मौत हुई। हेलीकॉप्टर जोशीमठ के पास गिरा।",
+  "detailUrl": "https://www.siasat.com/from-mines-to-skies-deadly-accidents-that-shook-india-in-2026-3608055/",
   "districts": [
    "UK:Chamoli"
   ]
@@ -1626,6 +1637,25 @@
   "added": "2026-12-27",
   "districts": [
    "DL:Delhi"
+  ]
+ },
+ {
+  "id": "1030-5",
+  "month": 10,
+  "day": 30,
+  "states": [
+   "KA"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Karnataka issues a final notice to take 1,895 acres at Bidadi, Ramanagara, for a new township",
+  "hi": "कर्नाटक ने नई टाउनशिप के लिए रामनगर के बिदादी में 1,895 एकड़ ज़मीन लेने की अंतिम अधिसूचना जारी की",
+  "url": "https://www.thenewsminute.com/karnataka/karnataka-issues-final-land-acquisition-notification-for-greater-bengaluru-township",
+  "added": "2026-12-30",
+  "detail": "Landowners can take developed plots instead of cash. Farmers oppose it and say a review committee had not yet reported.",
+  "detailHi": "ज़मीन मालिक नकद की जगह विकसित प्लॉट ले सकते हैं। किसान विरोध में हैं और कहते हैं कि समीक्षा समिति की रिपोर्ट अभी नहीं आई थी।",
+  "districts": [
+   "KA:Ramanagara"
   ]
  },
  {

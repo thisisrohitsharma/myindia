@@ -12,6 +12,8 @@
   "hi": "नागपुर के पास काटोल में विस्फोटक फैक्ट्री में धमाका: कम से कम 15 की मौत, 18 गंभीर घायल",
   "url": "https://www.dnaindia.com/india/report-maharashtra-massive-explosion-at-explosive-factory-in-nagpur-s-katol-15-killed-18-injured-3201845",
   "added": "2026-12-27",
+  "detail": "It happened at SBL Energy Limited. The cause was not known when the toll was reported.",
+  "detailHi": "धमाका एसबीएल एनर्जी लिमिटेड में हुआ। मौतों की खबर आने तक कारण पता नहीं था।",
   "districts": [
    "MH:Nagpur"
   ]
@@ -919,10 +921,12 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Fire at SCB Medical College in Cuttack kills at least 10 patients",
-  "hi": "कटक के SCB मेडिकल कॉलेज में आग से कम से कम 10 मरीज़ों की मौत",
-  "url": "https://www.ndtv.com/india-news/10-patients-killed-in-major-fire-at-scb-medical-college-hospital-in-odishas-cuttack-11220411",
+  "title": "Fire at SCB Medical College in Cuttack kills at least 11 patients",
+  "hi": "कटक के SCB मेडिकल कॉलेज में आग से कम से कम 11 मरीज़ों की मौत",
+  "url": "https://www.deccanherald.com/india/odisha/odisha-hospital-fire-toll-rises-to-11-as-one-more-person-succumbs-to-burn-injuries-3934734",
   "added": "2026-12-27",
+  "detail": "It began in the intensive care unit; a short circuit was suspected. One report the next day put the toll at 12.",
+  "detailHi": "आग गहन चिकित्सा इकाई में लगी; शॉर्ट सर्किट का शक था। अगले दिन एक खबर में मौतें 12 बताई गईं।",
   "districts": [
    "OD:Cuttack"
   ]
@@ -984,6 +988,25 @@
   "detailHi": "सात या आठ लोग घायल हुए। बस सरसों से लदी दो खड़ी ट्रॉलियों के पास से निकल रही थी।",
   "districts": [
    "RJ:Hanumangarh"
+  ]
+ },
+ {
+  "id": "0317-3",
+  "month": 3,
+  "day": 17,
+  "states": [
+   "KA"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A young tiger dies on an illegal electric fence near Bandipur in Chamarajanagara",
+  "hi": "चामराजनगर में बांदीपुर के पास अवैध बिजली वाली बाड़ से युवा बाघ की मौत",
+  "url": "https://greenminute.in/2026/03/17/thermal-drone-finds-electrocuted-tiger-in-bandipur-buffer-zone/",
+  "added": "2026-12-30",
+  "detail": "Forest staff found it with a thermal drone near Padaguru village at about 1 am. A case was registered.",
+  "detailHi": "वनकर्मियों को यह रात करीब 1 बजे पडागुरु गांव के पास थर्मल ड्रोन से मिला। मामला दर्ज हुआ।",
+  "districts": [
+   "KA:Chamarajanagara"
   ]
  },
  {

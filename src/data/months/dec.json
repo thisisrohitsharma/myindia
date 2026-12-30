@@ -142,10 +142,12 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "Tanker overturns on an autorickshaw in Gumla; 10 dead",
-  "hi": "गुमला में टैंकर ऑटो पर पलटा; 10 की मौत",
-  "url": "https://www.newindianexpress.com/india/2026/Dec/02/jharkhand-10-killed-as-tanker-overturns-on-auto-rickshaw-in-gumla",
+  "title": "Tanker overturns on an autorickshaw in Gumla; 11 dead",
+  "hi": "गुमला में टैंकर ऑटो पर पलटा; 11 की मौत",
+  "url": "https://www.deccanherald.com/india/jharkhand/eleven-killed-as-tanker-overturns-on-autorickshaw-in-jharkhand-pm-announces-rs-2l-ex-gratia-for-kin-4239490",
   "added": "2026-12-27",
+  "detail": "The tanker was carrying cement. Police said the autorickshaw had tried to overtake it near Dobdobi.",
+  "detailHi": "टैंकर में सीमेंट था। पुलिस के अनुसार ऑटो ने डोबडोबी के पास उससे आगे निकलने की कोशिश की थी।",
   "districts": [
    "JH:Gumla"
   ]
@@ -198,6 +200,45 @@
   "hi": "चार चालू उपग्रहों के साथ NavIC सेवा बहाल",
   "url": "https://ddindia.co.in/2026/12/department-of-space-year-end-review-2026-isro-records-major-milestones-in-space-exploration-gaganyaan-and-commercial-launches/",
   "added": "2026-12-27"
+ },
+ {
+  "id": "1203-3",
+  "month": 12,
+  "day": 3,
+  "states": [
+   "CG"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Saja in Bemetara is due to get 36 projects worth ₹136.67 crore",
+  "hi": "बेमेतरा के साजा को ₹136.67 करोड़ की 36 परियोजनाएं मिलनी तय",
+  "url": "https://indianmasterminds.com/news/chhattisgarh-saja-development-projects-vishnu-deo-sai-255272/",
+  "added": "2026-12-30",
+  "detail": "The plan had 21 finished works and 15 new ones. Roads and buildings make up ₹91.44 crore.",
+  "detailHi": "कार्यक्रम में 21 पूरे और 15 नए काम थे। इनमें लोक निर्माण विभाग के काम ₹91.44 करोड़ के हैं।",
+  "districts": [
+   "CG:Bametara"
+  ]
+ },
+ {
+  "id": "1203-4",
+  "month": 12,
+  "day": 3,
+  "states": [
+   "KA"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "The killing of a right-to-information activist in Bidar disrupts the Karnataka assembly",
+  "hi": "बीदर में सूचना का अधिकार कार्यकर्ता की हत्या पर कर्नाटक विधानसभा में हंगामा",
+  "url": "https://www.uniindia.com/south-india/winter-session-bidar-rti-murder-rocks-assembly/265268",
+  "added": "2026-12-30",
+  "detail": "The assembly was meeting in Belagavi. Police had arrested three people, among them an opposition legislator's son.",
+  "detailHi": "विधानसभा बेलगावी में चल रही थी। पुलिस ने तीन लोगों को गिरफ्तार किया था, जिनमें एक विपक्षी विधायक का बेटा है।",
+  "districts": [
+   "KA:Belagavi",
+   "KA:Bidar"
+  ]
  },
  {
   "id": "1204-1",
@@ -455,6 +496,9 @@
   "hi": "रोहतास में बारातियों की नाव डूबी; नौ की मौत",
   "url": "https://www.independent.co.uk/asia/india/bihar-drowning-wedding-guests-boat-capsize-rohtas-b3099442.html",
   "added": "2026-12-27",
+  "detail": "It sank in the Sone river near Chainpur village. Six of the dead were children, and divers saved 15 people.",
+  "detailHi": "नाव चैनपुर गांव के पास सोन नदी में डूबी। मरने वालों में छह बच्चे थे और गोताखोरों ने 15 लोगों को बचाया।",
+  "detailUrl": "https://www.deccanherald.com/india/bihar/9-including-six-children-drown-as-boat-capsizes-in-bihars-sone-river-4246977",
   "districts": [
    "BR:Rohtas"
   ]
@@ -673,6 +717,25 @@
   ]
  },
  {
+  "id": "1210-5",
+  "month": 12,
+  "day": 10,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Lepa Rada marks its eighth foundation day at Basar with a ₹133.60 crore package",
+  "hi": "लेपा राडा का आठवां स्थापना दिवस बसर में, ₹133.60 करोड़ का पैकेज",
+  "url": "https://theprint.in/india/arunachal-cm-announces-rs-133-60-crore-development-package-for-leparada-district/3123121/",
+  "added": "2026-12-30",
+  "detail": "A police station, a training institute and a sports complex opened. The long-delayed Akajan-Likabali-Basar-Bame road becomes a national highway.",
+  "detailHi": "थाना, प्रशिक्षण संस्थान और खेल परिसर खुले। लंबे समय से अटकी अकाजन-लिकाबाली-बसर-बामे सड़क राष्ट्रीय राजमार्ग बनेगी।",
+  "districts": [
+   "AR:Lepa Rada"
+  ]
+ },
+ {
   "id": "1211-1",
   "month": 12,
   "day": 11,
@@ -834,6 +897,8 @@
   "hi": "अपर सुबनसिरी में ₹147.38 करोड़ की परियोजनाएं शुरू",
   "url": "https://theprint.in/india/arunachal-cm-launches-projects-worth-rs-147-38-crore-in-upper-subansiri/3124871/",
   "added": "2026-12-28",
+  "detail": "They include four bridges, school buildings and irrigation works. Most are around Dumporijo.",
+  "detailHi": "इनमें चार पुल, स्कूल भवन और सिंचाई के काम हैं। ज़्यादातर दुम्पोरिजो के आसपास हैं।",
   "districts": [
    "AR:Upper Subansiri"
   ]
@@ -867,10 +932,12 @@
   ],
   "sector": "A",
   "major": true,
-  "title": "Explosion at Chinakuri No. 3 colliery in Kulti; at least 50 miners reported killed",
-  "hi": "कुल्टी की चिनाकुड़ी नंबर 3 खदान में धमाका; कम से कम 50 खनिकों की मौत की खबर",
-  "url": "https://www.bbc.com/news/articles/c9zr55xdvexlo",
+  "title": "Explosion at Chinakuri No. 3 colliery in Kulti; 42 miners confirmed dead and others missing",
+  "hi": "कुल्टी की चिनाकुड़ी नंबर 3 खदान में धमाका; 42 खनिकों की मौत की पुष्टि, कई लापता",
+  "url": "https://telanganatoday.com/bengal-mine-disaster-another-body-recovered-from-chinakuri-mine",
   "added": "2026-12-27",
+  "detail": "Early reports had spoken of at least 50 deaths. Six of the 42 bodies were still in flooded parts on 21 December.",
+  "detailHi": "शुरुआती खबरों में कम से कम 50 मौतों की बात थी। 21 दिसंबर को 42 में से छह शव पानी भरे हिस्सों में ही थे।",
   "districts": [
    "WB:Paschim Bardhaman"
   ]
@@ -1401,6 +1468,9 @@
   "hi": "सूरत की फर्नीचर यूनिट में आग, नौ मज़दूरों की मौत",
   "url": "https://indianexpress.com/article/cities/ahmedabad/surat-furniture-warehouse-fire-nine-dead-ichhapore-11013506/",
   "added": "2026-12-27",
+  "detail": "They died of smoke on the second floor; the fire was on the ground floor. Officials suspected a short circuit.",
+  "detailHi": "उनकी मौत दूसरी मंज़िल पर धुएं से हुई; आग भूतल पर थी। अधिकारियों को शॉर्ट सर्किट का शक था।",
+  "detailUrl": "https://www.siasat.com/nine-workers-suffocate-to-death-in-surat-warehouse-fire-3604830/",
   "districts": [
    "GJ:Surat"
   ]
@@ -1470,10 +1540,12 @@
   ],
   "sector": "A",
   "major": false,
-  "title": "DTC bus loses control in Sangam Vihar; seven dead, over 30 injured",
-  "hi": "संगम विहार में DTC बस बेकाबू; सात की मौत, 30 से ज़्यादा घायल",
-  "url": "https://www.hindustantimes.com/cities/delhi-news/dtc-bus-runs-over-people-in-delhis-sangam-vihar-taken-to-aiims-dead-injured-casualties-101797843502175.html",
+  "title": "DTC bus loses control in Sangam Vihar; eight dead, over 30 injured",
+  "hi": "संगम विहार में DTC बस बेकाबू; आठ की मौत, 30 से ज़्यादा घायल",
+  "url": "https://www.deccanherald.com/india/delhi/delhi-bus-accident-dtc-probe-says-driver-responsible-brakes-were-working-4264855",
   "added": "2026-12-27",
+  "detail": "An early report by the bus company found the brakes were working and that the driver seemed responsible.",
+  "detailHi": "बस कंपनी की शुरुआती रिपोर्ट में ब्रेक ठीक मिले और ड्राइवर ज़िम्मेदार लगा।",
   "districts": [
    "DL:Delhi"
   ]
@@ -1792,6 +1864,25 @@
   ]
  },
  {
+  "id": "1224-6",
+  "month": 12,
+  "day": 24,
+  "states": [
+   "CG"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "A radio-collared elephant kills a four-year-old girl in a Surguja village",
+  "hi": "सरगुजा के गांव में रेडियो कॉलर वाले हाथी ने चार साल की बच्ची को मार डाला",
+  "url": "https://www.deccanherald.com/india/chhattisgarh/chhattisgarh-radio-collared-elephant-kills-girl-forest-dept-seeks-to-shift-it-to-rescue-centre-4267178",
+  "added": "2026-12-30",
+  "detail": "Her grandmother was badly hurt. Officials link the elephant to 16 earlier deaths and want it moved to a rescue centre.",
+  "detailHi": "उसकी दादी गंभीर घायल हुईं। अधिकारी इस हाथी को पहले की 16 मौतों से जोड़ते हैं और इसे बचाव केंद्र भेजना चाहते हैं।",
+  "districts": [
+   "CG:Surguja"
+  ]
+ },
+ {
   "id": "1225-1",
   "month": 12,
   "day": 25,
@@ -1935,6 +2026,8 @@
   "hi": "उपराष्ट्रपति ने श्री विजयपुरम में द्वीपोत्सव 2026 का उद्घाटन किया",
   "url": "https://ddindia.co.in/2026/12/vice-president-inaugurates-dweepotsav-2026-in-sri-vijaya-puram-highlights-andaman-and-nicobar-islands-tourism-potential/",
   "added": "2026-12-27",
+  "detail": "The festival lasts five days. The islands had over 8 lakh visitors in 2025, up from about 2.6 lakh in 2013.",
+  "detailHi": "यह उत्सव पांच दिन का है। द्वीपों में 2025 में 8 लाख से ज़्यादा सैलानी आए, जो 2013 में करीब 2.6 लाख थे।",
   "districts": [
    "AN:South Andaman"
   ]
@@ -1952,7 +2045,10 @@
   "hi": "बेंगलुरु-मैसूरु एक्सप्रेसवे हादसे के मृतकों के परिवारों को प्रधानमंत्री ने ₹2 लाख देने की घोषणा की",
   "url": "https://ddindia.co.in/2026/12/pm-modi-announces-rs-2-lakh-ex-gratia-for-bengaluru-mysuru-expressway-accident-victims-kin/",
   "added": "2026-12-27",
+  "detail": "Nine people died, two of them children, when an SUV hit a barrier at about 1:30 am. It was near Bidadi in Ramanagara.",
+  "detailHi": "रात करीब 1:30 बजे एसयूवी के बैरियर से टकराने पर नौ लोगों की मौत हुई, जिनमें दो बच्चे थे। हादसा रामनगर के बिदादी के पास हुआ।",
   "districts": [
+   "KA:Ramanagara",
    "KA:Bengaluru Urban",
    "KA:Mysuru"
   ]
@@ -1970,6 +2066,8 @@
   "hi": "गंगटोक में नए बौद्ध मंदिर डेनजोंग डोल्मा ल्हाखांग की प्राण प्रतिष्ठा",
   "url": "https://www.thehansindia.com/news/national/denjong-dolma-lhakhang-consecrated-in-gangtok-1156460",
   "added": "2026-12-28",
+  "detail": "It stands at Tadong. Senior lamas led the rites, with prayers by monks of Pemayangtse monastery.",
+  "detailHi": "यह ताडोंग में है। वरिष्ठ लामाओं ने अनुष्ठान कराए और पेमायांग्त्से मठ के भिक्षुओं ने प्रार्थना की।",
   "districts": [
    "SK:East Sikkim"
   ]

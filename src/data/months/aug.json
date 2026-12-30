@@ -1066,6 +1066,25 @@
   ]
  },
  {
+  "id": "0814-4",
+  "month": 8,
+  "day": 14,
+  "states": [
+   "AR"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Landslide kills four at a road site in Upper Subansiri; five soldiers go missing in a Dibang Valley flash flood",
+  "hi": "अपर सुबनसिरी में सड़क निर्माण स्थल पर भूस्खलन से चार की मौत; दिबांग घाटी की अचानक बाढ़ में पांच जवान लापता",
+  "url": "https://newsonair.gov.in/arunachal-flood-4-people-dead-5-army-personnel-missing/",
+  "added": "2026-12-30",
+  "detail": "The flood washed away two shelters. Border police, road engineers and volunteers joined the search.",
+  "detailHi": "बाढ़ में दो आश्रय बह गए। सीमा पुलिस, सड़क इंजीनियर और स्वयंसेवक खोज में लगे।",
+  "districts": [
+   "AR:Upper Subansiri"
+  ]
+ },
+ {
   "id": "0815-1",
   "month": 8,
   "day": 15,
@@ -1776,6 +1795,26 @@
   "detailHi": "बाद में पुलिस ने हत्या के दो आरोपियों को मार गिराया।",
   "districts": [
    "UP:Shamli"
+  ]
+ },
+ {
+  "id": "0826-6",
+  "month": 8,
+  "day": 26,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "Machine maker DN Solutions opens a ₹600 crore plant at Devanahalli, Bengaluru Rural",
+  "hi": "मशीन कंपनी डीएन सॉल्यूशंस का ₹600 करोड़ का संयंत्र बेंगलुरु ग्रामीण के देवनहल्ली में खुला",
+  "url": "https://www.thehansindia.com/news/cities/bengaluru/rs-600-cr-manufacturing-and-rd-facility-opens-in-devanahalli-1114299",
+  "added": "2026-12-30",
+  "detail": "The South Korean company will also do research there. It is the firm's first plant in India.",
+  "detailHi": "दक्षिण कोरिया की यह कंपनी वहां शोध भी करेगी। भारत में यह उसका पहला संयंत्र है।",
+  "detailUrl": "https://www.outlookbusiness.com/corporate/korean-firm-dn-solutions-opens-first-india-plant-in-bengaluru-with-600-cr-investment",
+  "districts": [
+   "KA:Bengaluru Rural"
   ]
  },
  {

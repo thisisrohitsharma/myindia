@@ -17,6 +17,26 @@
   "detailHi": "पूंजीगत खर्च ₹12.2 लाख करोड़ और कुल उधारी ₹17.2 लाख करोड़ है।"
  },
  {
+  "id": "0201-2",
+  "month": 2,
+  "day": 1,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "The Idu Mishmi community's Reh festival opens, with Anini and Roing as its main centres",
+  "hi": "इदु मिश्मी समुदाय का रेह पर्व शुरू, मुख्य केंद्र अनीनी और रोइंग",
+  "url": "https://www.indiatodayne.in/arunachal-pradesh/video/arunachals-idu-mishmi-community-celebrates-reh-festival-with-grandeur-near-indo-china-border-1339904-2026-02-01",
+  "added": "2026-12-30",
+  "detail": "It prays to the mother Nanyi Inyitaya for peace and plenty. A shared celebration this year cut costs for families.",
+  "detailHi": "इसमें माता नान्यी इन्यिताया से शांति और समृद्धि मांगी जाती है। इस साल साझा आयोजन से परिवारों का खर्च घटा।",
+  "districts": [
+   "AR:Upper Dibang Valley",
+   "AR:Lower Dibang Valley"
+  ]
+ },
+ {
   "id": "0202-1",
   "month": 2,
   "day": 2,
@@ -296,6 +316,25 @@
   "detail": "The vote was unanimous. The bank had cut the rate by 1.25 points in all since February 2025.",
   "detailHi": "फैसला सर्वसम्मति से हुआ। फरवरी 2025 से बैंक दर में कुल 1.25 अंक की कटौती कर चुका था।",
   "detailUrl": "https://rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62169"
+ },
+ {
+  "id": "0206-2",
+  "month": 2,
+  "day": 6,
+  "states": [
+   "AR"
+  ],
+  "sector": "I",
+  "major": false,
+  "title": "Projects including a mini secretariat are launched at Siji in Lower Siang",
+  "hi": "लोअर सियांग के सिजी में मिनी सचिवालय समेत कई परियोजनाएं शुरू",
+  "url": "https://thenewsmill.com/2026/02/pema-khandu-launches-major-infrastructure-projects-in-lower-siang/",
+  "added": "2026-12-30",
+  "detail": "The list has a bridge over the Siji river, a fire station and a school. Gensi, Upper Litemori and Sile got drinking water projects.",
+  "detailHi": "सूची में सिजी नदी पर पुल, दमकल केंद्र और स्कूल हैं। गेंसी, अपर लितेमोरी और सिले को पेयजल परियोजनाएं मिलीं।",
+  "districts": [
+   "AR:Lower Siang"
+  ]
  },
  {
   "id": "0207-1",
@@ -1006,7 +1045,9 @@
   "title": "Supreme Court orders an inquiry after an order goes missing from the Goa tiger reserve file",
   "hi": "गोवा टाइगर रिज़र्व की फाइल से आदेश गायब मिलने पर सुप्रीम कोर्ट ने जांच के आदेश दिए",
   "url": "https://www.heraldgoa.in/goa/goa-tiger-reserve-case-sc-flags-deliberate-lapse-orders-inquiry/465069/",
-  "added": "2026-12-27"
+  "added": "2026-12-27",
+  "detail": "The missing order was dated 8 September 2025. The court's Secretary General will look into how it was lost.",
+  "detailHi": "गायब आदेश 8 सितंबर 2025 का था। अदालत के महासचिव जांच करेंगे कि वह कैसे गायब हुआ।"
  },
  {
   "id": "0220-1",
@@ -1063,6 +1104,25 @@
   "detailUrl": "https://www.mptourism.com/khajuraho-dance-festival.htm",
   "districts": [
    "MP:Chhatarpur"
+  ]
+ },
+ {
+  "id": "0220-4",
+  "month": 2,
+  "day": 20,
+  "states": [
+   "AR"
+  ],
+  "sector": "L",
+  "major": false,
+  "title": "Security forces say they foiled a planned attack in Longding and arrested one armed militant",
+  "hi": "लोंगडिंग में सुरक्षा बलों ने एक हथियारबंद उग्रवादी को पकड़कर हमले की साज़िश नाकाम करने की बात कही",
+  "url": "https://telanganatoday.com/terror-plot-foiled-in-arunachals-longding-nscn-im-militant-arrested-arms-recovered",
+  "added": "2026-12-30",
+  "detail": "A rifle, a pistol and 20 rounds were recovered. Officials said a group of four had come to kidnap or kill someone.",
+  "detailHi": "एक राइफल, एक पिस्तौल और 20 गोलियां मिलीं। अधिकारियों के अनुसार चार लोगों का गुट किसी का अपहरण या हत्या करने आया था।",
+  "districts": [
+   "AR:Longding"
   ]
  },
  {
@@ -1133,6 +1193,25 @@
   "detail": "It is Lakshmipriya Devi's first film as director, about a young boy named Boong.",
   "detailHi": "यह निर्देशक लक्ष्मीप्रिया देवी की पहली फिल्म है, जो बूंग नाम के एक लड़के की कहानी है।",
   "detailUrl": "https://www.outlookindia.com/art-entertainment/boong-wins-bafta-2026-for-best-childrens-film"
+ },
+ {
+  "id": "0222-3",
+  "month": 2,
+  "day": 22,
+  "states": [
+   "AR"
+  ],
+  "sector": "K",
+  "major": false,
+  "title": "New buildings open at Seppa in East Kameng on the eve of the Nyokum Yullo festival",
+  "hi": "न्योकुम युल्लो पर्व से एक दिन पहले पूर्वी कामेंग के सेप्पा में नए भवन खुले",
+  "url": "https://easternsentinel.in/news/state/home-minister-inaugurates-infrastructure-on-eve-of-nyokum-yullo.html",
+  "added": "2026-12-30",
+  "detail": "They are a visitors' gallery and a stage at the festival ground. A house for priests opened at Bana.",
+  "detailHi": "ये पर्व मैदान की अतिथि दीर्घा और मंच हैं। बाना में पुजारियों का भवन खुला।",
+  "districts": [
+   "AR:East Kameng"
+  ]
  },
  {
   "id": "0223-1",

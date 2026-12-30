@@ -922,6 +922,25 @@
   ]
  },
  {
+  "id": "0419-4",
+  "month": 4,
+  "day": 19,
+  "states": [
+   "CG"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "An ash dam of a power station breaks in Korba, killing a machine operator",
+  "hi": "कोरबा में बिजलीघर का राख बांध टूटा, मशीन चालक की मौत",
+  "url": "https://sandrp.in/2026/04/22/april-2026-htps-fly-ash-dam-burst-in-korba-chhattisgarh/",
+  "added": "2026-12-30",
+  "detail": "Five other workers escaped. The slurry reached the Hasdeo river, which supplies drinking water.",
+  "detailHi": "पांच और मज़दूर बच निकले। राख का घोल हसदेव नदी तक पहुंचा, जिससे पीने का पानी मिलता है।",
+  "districts": [
+   "CG:Korba"
+  ]
+ },
+ {
   "id": "0420-1",
   "month": 4,
   "day": 20,

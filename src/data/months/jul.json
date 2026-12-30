@@ -832,6 +832,26 @@
   ]
  },
  {
+  "id": "0713-5",
+  "month": 7,
+  "day": 13,
+  "states": [
+   "AR"
+  ],
+  "sector": "N",
+  "major": false,
+  "title": "Floods and landslides kill seven in Arunachal; Kurung Kumey is hit hardest",
+  "hi": "अरुणाचल में बाढ़ और भूस्खलन से सात की मौत; कुरुंग कुमे सबसे ज़्यादा प्रभावित",
+  "url": "https://www.dynamitenews.com/national/arunachal-rains-heavy-rainfall-triggers-flash-floods-landslides-7-dead-over-97000-affected/amp",
+  "added": "2026-12-30",
+  "detail": "More than 97,000 people were affected. In Pakke Kessang a landslide blocked National Highway 13.",
+  "detailHi": "97,000 से ज़्यादा लोग प्रभावित हुए। पक्के केसांग में भूस्खलन से राष्ट्रीय राजमार्ग 13 बंद हो गया।",
+  "districts": [
+   "AR:Pakke Kessang",
+   "AR:Kurung Kumey"
+  ]
+ },
+ {
   "id": "0714-1",
   "month": 7,
   "day": 14,

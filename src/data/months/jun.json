@@ -95,6 +95,9 @@
   "hi": "नई दिल्ली के होटल में आग, कम से कम 21 की मौत",
   "url": "https://www.reuters.com/world/india/fire-delhi-restaurant-kills-least-20-2026-06-03/",
   "added": "2026-12-27",
+  "detail": "A later count was 22 dead, 13 of them foreigners. The fire began at an unattended fryer, and there was one narrow staircase.",
+  "detailHi": "बाद की गिनती में 22 मौतें थीं, जिनमें 13 विदेशी थे। आग बिना निगरानी के फ्रायर से लगी और सीढ़ी एक ही और संकरी थी।",
+  "detailUrl": "https://www.siasat.com/from-mines-to-skies-deadly-accidents-that-shook-india-in-2026-3608055/",
   "districts": [
    "DL:Delhi"
   ]
@@ -208,6 +211,25 @@
   "detailUrl": "https://www.latestly.com/technology/t-mobile-opens-1st-global-tech-centre-in-hyderabad-7459373.html",
   "districts": [
    "TS:Hyderabad"
+  ]
+ },
+ {
+  "id": "0604-3",
+  "month": 6,
+  "day": 4,
+  "states": [
+   "KA"
+  ],
+  "sector": "E",
+  "major": false,
+  "title": "A farmers' training centre and a food processing unit open at Gurmitkal in Yadgir",
+  "hi": "यादगीर के गुरमितकल में किसान प्रशिक्षण केंद्र और खाद्य प्रसंस्करण इकाई खुली",
+  "url": "https://www.newkerala.com/news/a/nirmala-sitharaman-inaugurates-farmers-training-agro-processing-centre-karnatakas-337.htm",
+  "added": "2026-12-30",
+  "detail": "Finance minister Nirmala Sitharaman opened them. The money came from an MP's local area fund, with guidance from NABARD.",
+  "detailHi": "वित्त मंत्री निर्मला सीतारमण ने उद्घाटन किया। पैसा सांसद निधि से आया और नाबार्ड ने मार्गदर्शन दिया।",
+  "districts": [
+   "KA:Yadgir"
   ]
  },
  {
@@ -415,6 +437,25 @@
   "detail": "That is about 9% more than a year earlier. The government owns about 55% of the bank.",
   "detailHi": "यह पिछले साल से करीब 9% ज़्यादा है। बैंक में सरकार की हिस्सेदारी करीब 55% है।",
   "detailUrl": "https://www.indiablooms.com/finance/sbis-record-profit-bonanza-govt-receives-rs8813-crore-dividend/details"
+ },
+ {
+  "id": "0608-5",
+  "month": 6,
+  "day": 8,
+  "states": [
+   "AR"
+  ],
+  "sector": "P",
+  "major": false,
+  "title": "Shi Yomi is among five Arunachal districts to finish printing forms for the voter list revision",
+  "hi": "मतदाता सूची पुनरीक्षण के फॉर्म छापने का काम पूरा करने वाले अरुणाचल के पांच ज़िलों में शि योमी",
+  "url": "https://newsonair.gov.in/wp-content/uploads/2026/06/eng-ita-3.pdf",
+  "added": "2026-12-30",
+  "detail": "Across the state 50.23% were printed. House visits were to begin on 1 July and the final list to come on 22 September.",
+  "detailHi": "पूरे राज्य में 50.23% फॉर्म छपे थे। घर-घर दौरा 1 जुलाई से शुरू होना था और अंतिम सूची 22 सितंबर को आनी थी।",
+  "districts": [
+   "AR:Shi Yomi"
+  ]
  },
  {
   "id": "0609-1",
@@ -1230,6 +1271,9 @@
   "hi": "लखनऊ में कोचिंग सेंटर वाली इमारत में आग, 15 की मौत",
   "url": "https://www.ndtv.com/india-news/massive-fire-at-coaching-centre-in-lucknow-students-jump-from-1st-floor-11670747",
   "added": "2026-12-27",
+  "detail": "A city inquiry found lapses by 25 officials. Fifteen coaching centre buildings in Lucknow were sealed.",
+  "detailHi": "शहर की जांच में 25 अधिकारियों की लापरवाही मिली। लखनऊ में कोचिंग वाली 15 इमारतें सील हुईं।",
+  "detailUrl": "https://www.indiatvnews.com/uttar-pradesh/lucknow-coaching-centre-fire-tragedy-probe-exposes-lapses-by-25-officials-action-recommended-against-all-2026-06-24-1046022",
   "districts": [
    "UP:Lucknow"
   ]

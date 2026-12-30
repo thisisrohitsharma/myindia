@@ -492,6 +492,9 @@
   "hi": "दिल्ली में पांच मंज़िला इमारत गिरी, सात की मौत",
   "url": "https://www.bbc.com/news/articles/c8r6ezx1jmro",
   "added": "2026-12-27",
+  "detail": "It was a hostel at Satya Niketan. Five students and two workers died while floors and a basement were being added without permission.",
+  "detailHi": "यह सत्य निकेतन का एक हॉस्टल था। बिना इजाज़त मंज़िलें और तहखाना जोड़ने के दौरान पांच छात्रों और दो मज़दूरों की मौत हुई।",
+  "detailUrl": "https://www.siasat.com/from-mines-to-skies-deadly-accidents-that-shook-india-in-2026-3608055/",
   "districts": [
    "DL:Delhi"
   ]
@@ -630,6 +633,27 @@
   "added": "2026-12-28",
   "detail": "Amit Shah presented it at Taleigao.",
   "detailHi": "अमित शाह ने इसे तालेगांव में प्रदान किया।"
+ },
+ {
+  "id": "0907-6",
+  "month": 9,
+  "day": 7,
+  "states": [
+   "KA"
+  ],
+  "sector": "A",
+  "major": false,
+  "title": "Two road crashes on one day kill three farm workers in Chikkaballapura and four travellers in Kolar",
+  "hi": "एक ही दिन दो सड़क हादसे: चिक्कबल्लापुर में तीन खेत मज़दूर और कोलार में चार यात्रियों की मौत",
+  "url": "https://www.siasat.com/seven-killed-in-two-separate-road-accidents-in-chikkaballapur-kolar-3537748/",
+  "added": "2026-12-30",
+  "detail": "The first was near Shidlaghatta. In the second, a car overturned on the Chennai-Bengaluru Expressway and four others were badly hurt.",
+  "detailHi": "पहला हादसा शिडलघट्टा के पास हुआ। दूसरे में चेन्नई-बेंगलुरु एक्सप्रेसवे पर कार पलटी और चार और लोग गंभीर घायल हुए।",
+  "districts": [
+   "KA:Chikkaballapura",
+   "KA:Bengaluru Urban",
+   "KA:Kolar"
+  ]
  },
  {
   "id": "0908-1",
