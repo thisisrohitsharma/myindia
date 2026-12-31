@@ -14,6 +14,7 @@ const MENU: [string, string, Item[]][] = [
   ["Subjects", "विषय", [["/sector/", "Sectors", "क्षेत्र", "sectors"], ["/ministries/", "Ministries", "मंत्रालय"], ["/topics/", "Topics", "विषय"], ["/parliament/", "Parliament", "संसद", "parliament"], ["/pm-visits/", "PM visits", "प्रधानमंत्री के दौरे", "pm"]]],
   ["Numbers", "आंकड़े", [["/prices/", "Prices", "दाम", "prices"], ["/budget/", "Budget and tax", "बजट और टैक्स"], ["/rankings/", "Rankings", "रैंकिंग", "rankings"], ["/compare/", "2025 and 2026", "2025 और 2026"]]],
   ["Explore", "देखें", [["/moments/", "Big moments", "बड़े पल"], ["/proud/", "Proud India", "गर्व के पल"], ["/festivals/", "Festivals", "त्योहार"], ["/search/", "Search with filters", "फ़िल्टर के साथ खोज"], ["/sources/", "Sources", "स्रोत", "sources"]]]];
+const LEGAL: Item[] = [["/legal/privacy/", "Privacy", "निजता"], ["/legal/terms/", "Terms", "शर्तें"], ["/legal/disclaimer/", "Disclaimer", "अस्वीकरण"], ["/legal/copyright/", "Copyright", "कॉपीराइट"], ["/legal/contact/", "Contact and complaints", "संपर्क और शिकायत"]];
 const Name = ({ i }: { i: Item }) => i[3] ? <T k={i[3]} /> : <L en={i[1]} hi={i[2]} />;
 const Mark = () => <><span className="mk" aria-hidden><Chakra /></span><span>India <b>2026</b></span></>;
 function Inner({ children }: { children: React.ReactNode }) {
@@ -35,12 +36,15 @@ function Inner({ children }: { children: React.ReactNode }) {
         <button className="ib thm" aria-label={t(theme === "dark" ? "light" : "dark")} title={t(theme === "dark" ? "light" : "dark")} onClick={flip}><Icon d={theme === "dark" ? "sun" : "moon"} /></button></div></div></header>
     <dialog ref={menu} className="sheet" aria-label={lang === "hi" ? "मेन्यू" : "Menu"} onClick={e => { if (e.target === menu.current || (e.target as HTMLElement).closest("a")) menu.current?.close(); }}><div className="shi"><div className="shh"><span className="brand"><Mark /></span><button className="ib" onClick={() => menu.current?.close()} aria-label={lang === "hi" ? "बंद करें" : "Close"}><Icon d="close" /></button></div>
       {MENU.map(([en, hi, l]) => <div key={en} className="shg"><p className="sm mut"><L en={en} hi={hi} /></p><div>{l.map(i => <Link key={i[0]} href={i[0]} {...cur(i[0])}><Name i={i} /></Link>)}</div></div>)}
+      <div className="shg"><p className="sm mut"><L en="Legal" hi="कानूनी" /></p><div>{LEGAL.map(i => <Link key={i[0]} href={i[0]} {...cur(i[0])}><Name i={i} /></Link>)}</div></div>
       <button className="ib" onClick={flip}><Icon d={theme === "dark" ? "sun" : "moon"} />{t(theme === "dark" ? "light" : "dark")}</button></div></dialog>
     <main id="main" ref={main}><div key={p} className={moved.current ? "page" : undefined}>{children}</div></main>
     <footer className="ft"><div className="w"><div className="fg"><div className="fa"><Link className="brand" href="/"><Mark /></Link><p><strong>India 2026</strong> is an independent, non-partisan record compiled from news reports, government releases and Wikipedia.</p><p>Jai Hind • Jai Bharat</p></div>
-      {MENU.map(([en, hi, l]) => <nav key={en} aria-label={en}><h2><L en={en} hi={hi} /></h2>{en === "Places" && <Link href="/calendar/">{t("calendar")}</Link>}{l.map(i => <Link key={i[0]} href={i[0]}><Name i={i} /></Link>)}</nav>)}</div>
-      <div className="jh" aria-hidden><span className="ck"><Chakra /></span><p lang="hi">जय हिन्द</p></div>
-      <div className="fb"><p>Architected &amp; built by <a href="https://rohitsharma.live">Rohit Sharma</a> <a href="https://instagram.com/thisisrohitsharma">@thisisrohitsharma</a></p><p>Corrections: <a href="mailto:hello@rohitsharma.live">hello@rohitsharma.live</a></p><p>Entries up to {human(LAST)} 2026</p></div></div></footer>
+      {MENU.map(([en, hi, l]) => <nav key={en} aria-label={en}><h2><L en={en} hi={hi} /></h2>{en === "Places" && <Link href="/calendar/">{t("calendar")}</Link>}{l.map(i => <Link key={i[0]} href={i[0]}><Name i={i} /></Link>)}</nav>)}</div></div>
+      <div className="jh" lang="hi"><p role="img" aria-label="जय हिन्द"><span aria-hidden>जय</span><i aria-hidden><Chakra /></i><span aria-hidden>हिन्द</span></p></div>
+      <div className="fb"><div className="w"><nav aria-label="Legal">{LEGAL.map(i => <Link key={i[0]} href={i[0]} {...cur(i[0])}><Name i={i} /></Link>)}</nav>
+        <div><p>Architected &amp; built by <a href="https://rohitsharma.live">Rohit Sharma</a> <a href="https://instagram.com/thisisrohitsharma">@thisisrohitsharma</a></p><p><L en="Contact" hi="संपर्क" /> <a href="mailto:hello@rohitsharma.live">hello@rohitsharma.live</a></p><p>Entries up to {human(LAST)} 2026</p></div>
+        <p className="ng"><L en="A private, independent archive. Not a government website." hi="निजी और स्वतंत्र संग्रह। यह सरकारी वेबसाइट नहीं है।" /></p></div></div></footer>
     <nav className="bot" aria-label="Quick"><Link href="/" {...cur("/")}><Icon d="home" />{t("home")}</Link><Link href="/calendar/" {...cur("/calendar/")}><Icon d="calendar" />{t("calendar")}</Link><button className="mid" onClick={() => setOpen(true)}><Icon d="search" />{t("search")}</button><Link href="/states/" {...cur("/states/")}><Icon d="map" />{t("map")}</Link><button aria-haspopup="dialog" onClick={() => menu.current?.showModal()}><Icon d="menu" /><L en="Menu" hi="मेन्यू" /></button></nav>
     <SearchDialog open={open} close={() => setOpen(false)} /></>;
 }

@@ -68,6 +68,8 @@ Design and speed, since 30 December:
 - Link with `@/components/Go`, not `next/link`. It loads the next page on hover or touch only. The default link made the home page download 9.6 MB.
 - The home and states maps fetch `/lite.json` when they come near the screen. Do not pass the full event list into them.
 - `public/audio/desh.mp3` is an original tune written by `scripts/music.py`, so it needs no licence. It is off until someone presses Music, and it stops when a video starts. Do not swap in the national anthem, Vande Mataram or a film song.
+- The legal pages are in `src/data/legal.ts`, in English and Hindi. They say there is no tracking, no ads and no forms. If you add any of these, change the privacy page first and its date.
+- The footer जय हिन्द is saffron, white and green on navy in both themes, so the white stays readable.
 - Colours are the variables at the top of `src/app/globals.css`, one set for dark and one for light.
 
 ### Limits
