@@ -2,7 +2,7 @@
 
 A static, searchable archive of India in 2026. Next.js (App Router), TypeScript, Three.js and Fuse.js.
 
-The site is non-commercial: no ads, sponsors, sales or tracking. Who owns the text, photos, fonts and map data is in [CREDITS.md](CREDITS.md). Questions: hello@rohitsharma.live.
+The site is non-commercial: no ads, sponsors, sales or tracking. The code is open source under the [MIT licence](LICENSE). Who owns the text, photos, fonts and map data is in [CREDITS.md](CREDITS.md). Questions: hello@rohitsharma.live.
 
 ## Run
 

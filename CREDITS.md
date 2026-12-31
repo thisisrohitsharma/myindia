@@ -1,6 +1,6 @@
 # Credits and licences
 
-These parts are not covered by any licence on the code.
+The code is under the [MIT licence](LICENSE). These parts are not covered by it:
 
 | Part | Owner and licence |
 |---|---|
@@ -10,4 +10,4 @@ These parts are not covered by any licence on the code.
 | State and district outlines | [india-maps-data](https://github.com/udit-001/india-maps-data), simplified. That repository gathered them from public sources and gives no licence, so check before you reuse them. |
 | World outline | [Natural Earth](https://www.naturalearthdata.com/), public domain. |
 | Videos | Played from YouTube. They belong to the channels that posted them. |
-| `public/audio/desh.mp3` | Made for this site by `scripts/music.py`. |
+| `public/audio/desh.mp3` | Made for this site by `scripts/music.py`. MIT, like the code. |
